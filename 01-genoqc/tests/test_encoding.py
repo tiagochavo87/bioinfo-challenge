@@ -1,8 +1,8 @@
-"""Garante que o GenoQC não depende da codificação padrão do sistema.
+"""Ensure GenoQC does not depend on the system's default encoding.
 
-No Windows, open()/write_text() sem encoding usam cp1252, que não tem
-caracteres como '−' (U+2212) presentes nos relatórios. Reproduzimos isso
-rodando a CLI num subprocesso com codificação ASCII forçada.
+On Windows, open()/write_text() without encoding use cp1252, which lacks
+characters such as '−' (U+2212) used in the reports. We reproduce this by
+running the CLI in a subprocess with a forced ASCII locale.
 """
 import ast
 import os
@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_all_text_io_declares_encoding():
-    """Toda chamada open/write_text/read_text em modo texto deve passar encoding=."""
+    """Every open/write_text/read_text call in text mode must pass encoding=."""
     offenders = []
     for py in list((ROOT / "src").rglob("*.py")) + list((ROOT / "scripts").glob("*.py")):
         tree = ast.parse(py.read_text(encoding="utf-8"))
@@ -33,7 +33,7 @@ def test_all_text_io_declares_encoding():
                 continue
             if not any(k.arg == "encoding" for k in node.keywords):
                 offenders.append(f"{py.name}:{node.lineno}")
-    assert not offenders, f"I/O de texto sem encoding=: {offenders}"
+    assert not offenders, f"Text I/O without encoding=: {offenders}"
 
 
 def test_cli_runs_with_non_utf8_locale(tmp_path):

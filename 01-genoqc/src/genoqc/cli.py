@@ -1,4 +1,4 @@
-"""Interface de linha de comando: `genoqc INPUT -o OUTDIR`."""
+"""Command-line interface: `genoqc INPUT -o OUTDIR`."""
 from __future__ import annotations
 
 import argparse

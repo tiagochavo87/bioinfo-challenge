@@ -1,4 +1,4 @@
-"""Figuras do relatório (matplotlib, backend Agg)."""
+"""Report figures (matplotlib, Agg backend)."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -91,7 +91,7 @@ def plot_lengths(result, outdir: Path) -> Path:
 
 
 def plot_dinuc(result, outdir: Path) -> Path:
-    # rho agregado ponderado pelo comprimento
+    # aggregate rho weighted by sequence length
     total = sum(r.stats.length for r in result.sequences) or 1
     rho = {d: np.nansum([r.stats.dinucleotide_rho[d] * r.stats.length for r in result.sequences]) / total
            for d in DINUCLEOTIDES}

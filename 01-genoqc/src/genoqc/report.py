@@ -1,4 +1,4 @@
-"""Exporta resultados: JSON, TSV, Markdown e HTML autocontido."""
+"""Export results: JSON, TSV, Markdown and self-contained HTML."""
 from __future__ import annotations
 
 import base64
@@ -15,7 +15,7 @@ _BADGE = {"PASS": "#2a9d8f", "WARN": "#e9a23b", "FAIL": "#d62828"}
 
 
 def _clean(o):
-    """Converte NaN/numpy em tipos serializáveis em JSON."""
+    """Convert NaN/numpy values into JSON-serializable types."""
     if isinstance(o, dict):
         return {k: _clean(v) for k, v in o.items()}
     if isinstance(o, (list, tuple)):

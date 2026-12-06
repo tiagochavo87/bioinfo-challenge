@@ -107,7 +107,7 @@ def test_genbank_circular_topology(tmp_path):
 
 
 def test_gc_outlier_relative_to_whole_genome(tmp_path):
-    # contig "contaminante" com GC ~70% num genoma de GC ~35%
+    # "contaminant" contig with ~70% GC in a ~35% GC genome
     rng = np.random.default_rng(3)
     host = "".join(rng.choice(list("ACGT"), 40000, p=[.325, .175, .175, .325]))
     cont = "".join(rng.choice(list("ACGT"), 5000, p=[.15, .35, .35, .15]))

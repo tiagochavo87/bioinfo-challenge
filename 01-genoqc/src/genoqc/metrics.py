@@ -1,4 +1,4 @@
-"""Métricas de composição e qualidade de sequências nucleotídicas."""
+"""Composition and quality metrics for nucleotide sequences."""
 from __future__ import annotations
 
 import re
@@ -9,7 +9,7 @@ from itertools import product
 import numpy as np
 
 CANONICAL = "ACGT"
-IUPAC_AMBIGUOUS = set("RYSWKMBDHV")  # N tratado à parte
+IUPAC_AMBIGUOUS = set("RYSWKMBDHV")  # N is handled separately
 VALID = set(CANONICAL) | IUPAC_AMBIGUOUS | {"N"}
 DINUCLEOTIDES = ["".join(p) for p in product(CANONICAL, repeat=2)]
 
@@ -19,19 +19,19 @@ class SequenceStats:
     id: str
     length: int
     topology: str
-    gc_percent: float          # GC / (A+C+G+T), ignora N e ambíguos
+    gc_percent: float          # GC / (A+C+G+T), ignores N and ambiguous bases
     at_percent: float
     gc_skew: float             # (G-C)/(G+C) global
     at_skew: float             # (A-T)/(A+T) global
     n_count: int
     n_percent: float
-    ambiguous_count: int       # IUPAC ambíguos exceto N
-    invalid_count: int         # caracteres fora do alfabeto IUPAC
-    lowercase_percent: float   # proxy de soft-masking
+    ambiguous_count: int       # IUPAC ambiguity codes except N
+    invalid_count: int         # characters outside the IUPAC alphabet
+    lowercase_percent: float   # soft-masking proxy
     longest_homopolymer: int
     longest_homopolymer_base: str
     longest_n_run: int
-    n_gaps: int                # blocos contíguos de N
+    n_gaps: int                # contiguous runs of N
     composition: dict[str, int] = field(default_factory=dict)
     cpg_obs_exp: float = float("nan")
     dinucleotide_rho: dict[str, float] = field(default_factory=dict)
@@ -45,7 +45,7 @@ def _safe_div(a: float, b: float) -> float:
 
 
 def longest_run(seq: str) -> tuple[int, str]:
-    """Maior homopolímero de base canônica (A/C/G/T)."""
+    """Longest homopolymer of a canonical base (A/C/G/T)."""
     best, best_base = 0, ""
     for m in re.finditer(r"A+|C+|G+|T+", seq):
         L = m.end() - m.start()
@@ -55,14 +55,14 @@ def longest_run(seq: str) -> tuple[int, str]:
 
 
 def n_runs(seq: str) -> list[tuple[int, int]]:
-    """Intervalos [início, fim) de blocos de N (0-based)."""
+    """[start, end) intervals of N runs (0-based)."""
     return [(m.start(), m.end()) for m in re.finditer(r"N+", seq)]
 
 
 def dinucleotide_rho(seq: str) -> dict[str, float]:
-    """Razão observado/esperado de dinucleotídeos (rho de Karlin).
+    """Observed/expected dinucleotide ratio (Karlin's rho).
 
-    rho_XY = f(XY) / (f(X) * f(Y)), contando apenas pares canônicos.
+    rho_XY = f(XY) / (f(X) * f(Y)), counting canonical pairs only.
     """
     mono = Counter(c for c in seq if c in CANONICAL)
     total_mono = sum(mono.values())
@@ -120,7 +120,7 @@ def sequence_stats(seq_id: str, raw_seq: str, topology: str = "linear") -> Seque
 
 
 def nx_stats(lengths: list[int], x: float = 50) -> tuple[int, int]:
-    """Retorna (Nx, Lx). Ex.: x=50 -> (N50, L50)."""
+    """Return (Nx, Lx). E.g. x=50 -> (N50, L50)."""
     if not lengths:
         return 0, 0
     s = sorted(lengths, reverse=True)
@@ -162,16 +162,16 @@ def assembly_stats(stats: list[SequenceStats]) -> dict:
 
 
 def sliding_windows(seq: str, window: int, step: int, circular: bool = False):
-    """Calcula GC% e GC skew em janelas deslizantes, mais o skew cumulativo.
+    """Compute GC% and GC skew in sliding windows, plus the cumulative skew.
 
-    Retorna dict com arrays numpy: start, end, gc, skew, cum_skew.
-    Janelas com < 50% de bases canônicas recebem NaN.
-    Implementação vetorizada com somas acumuladas (O(n)).
+    Returns a dict of numpy arrays: start, end, mid, gc, skew, cum_skew.
+    Windows with < 50% canonical bases get NaN.
+    Vectorized implementation using cumulative sums (O(n)).
     """
     seq = seq.upper()
     L = len(seq)
     if window <= 0 or step <= 0:
-        raise ValueError("window e step devem ser > 0")
+        raise ValueError("window and step must be > 0")
     if L == 0:
         empty = np.array([], dtype=float)
         return {"start": empty, "end": empty, "mid": empty, "gc": empty, "skew": empty, "cum_skew": empty}
@@ -195,16 +195,16 @@ def sliding_windows(seq: str, window: int, step: int, circular: bool = False):
         skew = np.where((G + C) > 0, (G - C) / (G + C), np.nan)
     skew = np.where(V >= window * 0.5, skew, np.nan)
     cum = np.nancumsum(np.nan_to_num(skew, nan=0.0))
-    mid = starts + window / 2  # em genomas circulares pode passar de L (janela que dá a volta)
+    mid = starts + window / 2  # in circular genomes this can exceed L (window that wraps around)
     return {"start": starts, "end": ends % L if circular else ends, "mid": mid,
             "gc": gc, "skew": skew, "cum_skew": cum}
 
 
 def predict_ori_ter(win: dict) -> dict:
-    """Estimativa de origem/terminus pelo mínimo/máximo do GC skew cumulativo.
+    """Estimate origin/terminus from the minimum/maximum of the cumulative GC skew.
 
-    Válido principalmente para cromossomos bacterianos circulares; para outros
-    genomas é apenas descritivo.
+    Meaningful mainly for circular bacterial chromosomes; for other genomes
+    it is descriptive only.
     """
     cum = win["cum_skew"]
     if len(cum) < 3:

@@ -1,98 +1,98 @@
 <div align="center">
 
 # 🧬 GenoQC
-### Genome Quality Control: o primeiro passo de qualquer análise genômica
+### Genome Quality Control: the first step of any genomic analysis
 
-**Projeto 01 / 10 · Desafio "10 projetos de bioinformática em 14 dias"**
+**Project 01 / 10 · "10 bioinformatics projects in 14 days" challenge**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Biopython](https://img.shields.io/badge/Biopython-1.8x-5b3fa8)
-![NumPy](https://img.shields.io/badge/NumPy-vetorizado-013243?logo=numpy&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-vectorized-013243?logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-MAD%20robusto-8CAAE6?logo=scipy&logoColor=white)
-![Tests](https://img.shields.io/badge/testes-34%20passando-2a9d8f)
-![Docker](https://img.shields.io/badge/Docker-pronto-2496ED?logo=docker&logoColor=white)
-![License](https://img.shields.io/badge/licença-MIT-lightgrey)
+![SciPy](https://img.shields.io/badge/SciPy-robust%20MAD-8CAAE6?logo=scipy&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-34%20passing-2a9d8f)
+![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-<img src="docs/img/genoqc_card.png" alt="Resumo do GenoQC no genoma de E. coli K-12" width="900">
+<img src="docs/img/genoqc_card.png" alt="GenoQC summary for the E. coli K-12 genome" width="900">
 
 </div>
 
 ---
 
-## 🎯 O desafio
+## 🎯 The challenge
 
-> **Pergunta biológica:** *este genoma está íntegro, e o que a composição dele revela sobre sua biologia?*
+> **Biological question:** *is this genome intact, and what does its composition reveal about its biology?*
 
-Antes de anotar genes, comparar espécies ou procurar variantes, é preciso saber se a sequência é confiável. O **GenoQC** recebe um genoma em FASTA ou GenBank e devolve, num único comando, um **relatório automático de qualidade e composição** em HTML, Markdown, JSON e TSV.
+Before annotating genes, comparing species or calling variants, you need to know whether the sequence can be trusted. **GenoQC** takes a genome in FASTA or GenBank format and, with a single command, returns an **automated quality and composition report** in HTML, Markdown, JSON and TSV.
 
 ---
 
-## ⚡ O que ele faz
+## ⚡ What it does
 
-| | Módulo | O que mede |
+| | Module | What it measures |
 |:-:|---|---|
-| 🧪 | **Composição** | A/C/G/T/N, GC%, AT%, GC skew e AT skew |
-| 🔍 | **Qualidade** | % de N, gaps, bases IUPAC ambíguas, caracteres inválidos, soft-masking, homopolímeros |
-| 🧩 | **Montagem** | nº de sequências, tamanhos, **N50/L50**, **N90/L90** |
-| 📈 | **Janelas deslizantes** | GC% e GC skew ao longo do genoma, **skew cumulativo** |
-| 🎯 | **Origem e término** | estimativa de *oriC* e *ter* pelo mínimo/máximo do skew cumulativo |
-| 🚨 | **Regiões atípicas** | janelas com GC fora do padrão (z robusto, mediana/MAD) → ilhas genômicas, profagos, contaminação |
-| 🔡 | **Dinucleotídeos** | abundância relativa ρ dos 16 pares, CpG obs/esp |
-| ✅ | **Veredito** | regras **PASS / WARN / FAIL** configuráveis |
-| 📄 | **Relatórios** | HTML autocontido, Markdown, JSON (com SHA-256 e parâmetros), TSV |
+| 🧪 | **Composition** | A/C/G/T/N, GC%, AT%, GC skew and AT skew |
+| 🔍 | **Quality** | % N, gaps, IUPAC ambiguous bases, invalid characters, soft-masking, homopolymers |
+| 🧩 | **Assembly** | number of sequences, lengths, **N50/L50**, **N90/L90** |
+| 📈 | **Sliding windows** | GC% and GC skew along the genome, **cumulative skew** |
+| 🎯 | **Origin and terminus** | *oriC* and *ter* estimated from the min/max of the cumulative skew |
+| 🚨 | **Atypical regions** | windows with unusual GC (robust z, median/MAD) → genomic islands, prophages, contamination |
+| 🔡 | **Dinucleotides** | relative abundance ρ of all 16 pairs, CpG obs/exp |
+| ✅ | **Verdict** | configurable **PASS / WARN / FAIL** rules |
+| 📄 | **Reports** | self-contained HTML, Markdown, JSON (with SHA-256 and parameters), TSV |
 
 ---
 
-## 🦠 Estudo de caso: *Escherichia coli* K-12 MG1655
+## 🦠 Case study: *Escherichia coli* K-12 MG1655
 
-Genoma completo de referência, **NC_000913.3** (NCBI RefSeq), analisado com os parâmetros padrão (janela de 1 kb, passo de 500 bp).
+Complete reference genome, **NC_000913.3** (NCBI RefSeq), analyzed with default parameters (1 kb window, 500 bp step).
 
-### 📊 Números principais
+### 📊 Key numbers
 
-| Métrica | Resultado | Leitura |
+| Metric | Result | Interpretation |
 |---|---:|---|
-| 📏 Tamanho | **4.641.652 bp** | cromossomo único, N50 = tamanho total |
-| 🧬 GC | **50,79 %** | valor de referência da *E. coli* K-12 |
-| ❓ N / ambíguos / inválidos | **0 / 0 / 0** | montagem completa, sem gaps |
-| 🔁 Maior homopolímero | **10 (G)** | nada suspeito |
-| 🔡 CpG obs/esp | **1,16** | sem depleção de CpG, como esperado em bactérias |
-| 🎯 *oriC* estimado | **3.925.500** | oriC real ≈ 3,926 Mb |
-| 🏁 *ter* estimado | **1.552.000** | dentro da região de término (sítio *dif* ≈ 1,59 Mb) |
-| 🚨 Janelas de GC atípico | **227 / 9.282 (2,45 %)** | quase todas de **GC baixo** |
-| ✅ **Veredito** | **PASS** | |
+| 📏 Size | **4,641,652 bp** | single chromosome, N50 = total length |
+| 🧬 GC | **50.79 %** | reference value for *E. coli* K-12 |
+| ❓ N / ambiguous / invalid | **0 / 0 / 0** | complete assembly, no gaps |
+| 🔁 Longest homopolymer | **10 (G)** | nothing suspicious |
+| 🔡 CpG obs/exp | **1.16** | no CpG depletion, as expected in bacteria |
+| 🎯 Estimated *oriC* | **3,925,500** | actual oriC ≈ 3.926 Mb |
+| 🏁 Estimated *ter* | **1,552,000** | inside the terminus region (*dif* site ≈ 1.59 Mb) |
+| 🚨 GC-outlier windows | **227 / 9,282 (2.45 %)** | almost all **low GC** |
+| ✅ **Verdict** | **PASS** | |
 
-### 📈 GC skew: a "assinatura" da replicação
+### 📈 GC skew: the replication "signature"
 
-<img src="docs/img/ecoli_windows.png" alt="GC%, GC skew e skew cumulativo ao longo do genoma de E. coli" width="900">
+<img src="docs/img/ecoli_windows.png" alt="GC%, GC skew and cumulative skew along the E. coli genome" width="900">
 
-O GC skew muda de sinal exatamente onde a replicação começa e termina. Na fita líder há excesso de G sobre C, então o skew cumulativo forma um **"V" invertido perfeito**:
+GC skew changes sign exactly where replication starts and ends. The leading strand carries an excess of G over C, so the cumulative skew forms a **perfect inverted "V"**:
 
-- o **mínimo** marca a **origem de replicação (*oriC*)**, estimada em 3.925.500, a poucas centenas de bp da posição real;
-- o **máximo** marca o **término (*ter*)**, em 1.552.000.
+- the **minimum** marks the **origin of replication (*oriC*)**, estimated at 3,925,500, a few hundred bp from the actual position;
+- the **maximum** marks the **terminus (*ter*)**, at 1,552,000.
 
-Resultado: **localizamos a origem de replicação de uma bactéria apenas pela composição de bases**, sem nenhuma anotação. 🎉
+Result: **we located a bacterium's origin of replication from base composition alone**, without any annotation. 🎉
 
-### 🚨 Regiões atípicas = DNA "estrangeiro"
+### 🚨 Atypical regions = "foreign" DNA
 
-As janelas com GC muito abaixo da média se concentram em blocos. Cruzando com as coordenadas dos profagos crípticos do MG1655 ([Wang et al., 2010, *Nat Commun*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3105296)):
+Windows with GC well below average cluster into blocks. Cross-referencing them with the coordinates of MG1655's cryptic prophages ([Wang et al., 2010, *Nat Commun*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3105296)):
 
-| Bloco detectado pelo GenoQC | Região conhecida | Coordenadas publicadas |
+| Block detected by GenoQC | Known region | Published coordinates |
 |---|---|---|
-| 568–584 kb | 🦠 profago **DLP12** | 564.025–585.326 |
-| 1.196–1.220 kb | 🦠 profago **e14** | 1.195.443–1.210.635 |
-| 1.632–1.640 kb | 🦠 profago **Qin** | 1.630.310–1.650.767 |
-| 2.455–2.483 kb | 🦠 profago **CPS-53** | 2.464.407–2.474.621 |
-| 2.757–2.788 kb | 🦠 profago **CP4-57** | 2.753.979–2.776.008 |
-| 2.103–2.109 kb | 🍬 cluster do antígeno O (*rfb/wb\**) | ≈ 2,1 Mb* |
-| 3.792–3.804 kb | 🧱 cluster do LPS (*waa/rfa*) | ≈ 3,8 Mb* |
+| 568–584 kb | 🦠 prophage **DLP12** | 564,025–585,326 |
+| 1,196–1,220 kb | 🦠 prophage **e14** | 1,195,443–1,210,635 |
+| 1,632–1,640 kb | 🦠 prophage **Qin** | 1,630,310–1,650,767 |
+| 2,455–2,483 kb | 🦠 prophage **CPS-53** | 2,464,407–2,474,621 |
+| 2,757–2,788 kb | 🦠 prophage **CP4-57** | 2,753,979–2,776,008 |
+| 2,103–2,109 kb | 🍬 O-antigen cluster (*rfb/wb\**) | ≈ 2.1 Mb* |
+| 3,792–3,804 kb | 🧱 LPS core cluster (*waa/rfa*) | ≈ 3.8 Mb* |
 
-\* Coordenadas aproximadas, não conferidas em base curada; confira no [EcoCyc](https://ecocyc.org) antes de citar.
+\* Approximate coordinates, not checked against a curated database; verify in [EcoCyc](https://ecocyc.org) before citing.
 
-DNA adquirido por **transferência horizontal** (fagos, clusters de polissacarídeos de superfície) costuma ter GC mais baixo que o genoma hospedeiro. O GenoQC encontrou essas ilhas **sem saber nada sobre genes**. 🔬
+DNA acquired by **horizontal gene transfer** (phages, surface polysaccharide clusters) tends to have lower GC than the host genome. GenoQC found these islands **without knowing anything about genes**. 🔬
 
 <details>
-<summary>📦 Mais figuras (composição, distribuição de GC, dinucleotídeos)</summary>
+<summary>📦 More figures (composition, GC distribution, dinucleotides)</summary>
 
 <img src="docs/img/ecoli_composition.png" width="420"> <img src="docs/img/ecoli_gc_hist.png" width="420">
 <img src="docs/img/ecoli_dinucleotide_rho.png" width="360">
@@ -101,94 +101,94 @@ DNA adquirido por **transferência horizontal** (fagos, clusters de polissacarí
 
 ---
 
-## 🧪 Outros genomas testados
+## 🧪 Other genomes tested
 
-| Genoma | Tamanho | GC | Status | Destaque |
+| Genome | Size | GC | Status | Highlight |
 |---|---:|---:|:-:|---|
-| 🌱 Cloroplasto de *Arabidopsis thaliana* (NC_000932) | 154 kb | 36,29 % | ✅ PASS | picos de GC nas repetições invertidas (operons de rRNA) |
-| 🦠 Plasmídeo pPCP1 de *Yersinia pestis* (NC_005816) | 9,6 kb | 45,26 % | ✅ PASS | |
-| 🧫 *E. coli* K-12, primeiros 10 kb | 10 kb | 52,07 % | ✅ PASS | |
-| 🧪 Rascunho de montagem **sintético** (9 contigs) | 154 kb | 36,41 % | ❌ FAIL | contig com 10 % de N (FAIL), bases IUPAC e contig curto (WARN) |
+| 🌱 *Arabidopsis thaliana* chloroplast (NC_000932) | 154 kb | 36.29 % | ✅ PASS | GC peaks in the inverted repeats (rRNA operons) |
+| 🦠 *Yersinia pestis* plasmid pPCP1 (NC_005816) | 9.6 kb | 45.26 % | ✅ PASS | |
+| 🧫 *E. coli* K-12, first 10 kb | 10 kb | 52.07 % | ✅ PASS | |
+| 🧪 **Synthetic** draft assembly (9 contigs) | 154 kb | 36.41 % | ❌ FAIL | contig with 10 % N (FAIL), IUPAC bases and a short contig (WARN) |
 
-O rascunho sintético (`examples/demo_draft.fasta`) é um caso de teste gerado a partir do cloroplasto, não um dado biológico.
+The synthetic draft (`examples/demo_draft.fasta`) is a test case derived from the chloroplast, not biological data.
 
 ---
 
-## 🚀 Como rodar (Windows / PowerShell)
+## 🚀 How to run (Windows / PowerShell)
 
-Na pasta `bioinfo-challenge`, com o ambiente já criado (veja o README da raiz):
+From the `bioinfo-challenge` folder, with the environment already created (see the root README):
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 
-# 1) baixar o genoma completo de E. coli K-12 (4,6 Mb)
+# 1) download the complete E. coli K-12 genome (4.6 Mb)
 curl.exe -L "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000913.3&rettype=fasta&retmode=text" -o 01-genoqc\data\ecoli_k12.fasta
 
-# 2) rodar o GenoQC (--circular: o cromossomo bacteriano é circular)
-genoqc 01-genoqc\data\ecoli_k12.fasta -o resultados\ecoli_k12 --circular
+# 2) run GenoQC (--circular: the bacterial chromosome is circular)
+genoqc 01-genoqc\data\ecoli_k12.fasta -o results\ecoli_k12 --circular
 
-# 3) abrir o relatório
-start resultados\ecoli_k12\genoqc_report.html
+# 3) open the report
+start results\ecoli_k12\genoqc_report.html
 ```
 
-🐧 Linux/macOS: os mesmos comandos, com `source .venv/bin/activate`, `curl` e `xdg-open`/`open`.
+🐧 Linux/macOS: same commands, with `source .venv/bin/activate`, `curl` and `xdg-open`/`open`.
 🐳 Docker: `docker run --rm -v "${PWD}:/workspace" -w /workspace/01-genoqc bioinfo-challenge genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast`
 
-### ⚙️ Opções úteis
+### ⚙️ Useful options
 
 ```
--w/--window 1000        tamanho da janela (bp)
--s/--step 500           passo da janela (bp)
---circular | --linear   topologia (padrão: GenBank declara; FASTA = linear)
+-w/--window 1000        window size (bp)
+-s/--step 500           window step (bp)
+--circular | --linear   topology (default: as declared in GenBank; FASTA = linear)
 --report html,md,json,tsv
 --max-n-warn 1 --max-n-fail 5 --min-length 500 --gc-z 3.5 --max-homopolymer 20
---strict                sai com código 1 em WARN (para pipelines)
+--strict                exit with code 1 on WARN (for pipelines)
 ```
 
-Códigos de saída: `0` PASS/WARN · `1` erro · `2` FAIL.
+Exit codes: `0` PASS/WARN · `1` error · `2` FAIL.
 
-### 🐍 Como biblioteca
+### 🐍 As a library
 
 ```python
 from genoqc.pipeline import run_qc
-res = run_qc("genoma.fasta", window=1000, step=500, circular=True)
+res = run_qc("genome.fasta", window=1000, step=500, circular=True)
 print(res.status, res.assembly["gc_percent"], res.sequences[0].ori_ter)
 ```
 
 ---
 
-## 🧮 Regras de QC
+## 🧮 QC rules
 
 | Check | ⚠️ WARN | ❌ FAIL |
 |---|---|---|
-| Conteúdo de N | > 1 % | > 5 % |
-| Bases IUPAC ambíguas | > 0 | |
-| Caracteres inválidos | | > 0 |
-| Comprimento | < 500 bp | |
-| Maior homopolímero | > 20 | |
-| Janelas de GC atípico | > 5 % das janelas | |
+| N content | > 1 % | > 5 % |
+| IUPAC ambiguous bases | > 0 | |
+| Invalid characters | | > 0 |
+| Sequence length | < 500 bp | |
+| Longest homopolymer | > 20 | |
+| GC-outlier windows | > 5 % of windows | |
 
-**GC atípico:** z robusto = 0,6745 · (x − mediana) / MAD, calculado sobre todas as janelas do arquivo. Um contig com GC diferente do resto (possível contaminação) se destaca. GC atípico nem sempre é defeito: profagos, ilhas genômicas e operons de rRNA também aparecem. O relatório mostra onde olhar, e a interpretação é biológica.
+**Atypical GC:** robust z = 0.6745 · (x − median) / MAD, computed over all windows in the file, so a contig whose GC differs from the rest (possible contamination) stands out. Atypical GC is not always a defect: prophages, genomic islands and rRNA operons show up too. The report tells you where to look; the interpretation is biological.
 
 ---
 
-## 🗂️ Estrutura
+## 🗂️ Layout
 
 ```
 01-genoqc/
 ├── src/genoqc/
-│   ├── io.py         📥 leitura FASTA/GenBank (+ .gz)
-│   ├── metrics.py    🧮 composição, skews, N50, janelas (O(n), NumPy)
-│   ├── qc.py         ✅ regras PASS/WARN/FAIL, z robusto
-│   ├── pipeline.py   🔗 orquestração, SHA-256, metadados
-│   ├── plots.py      📈 figuras (matplotlib)
+│   ├── io.py         📥 FASTA/GenBank reading (+ .gz)
+│   ├── metrics.py    🧮 composition, skews, N50, windows (O(n), NumPy)
+│   ├── qc.py         ✅ PASS/WARN/FAIL rules, robust z
+│   ├── pipeline.py   🔗 orchestration, SHA-256, metadata
+│   ├── plots.py      📈 figures (matplotlib)
 │   ├── report.py     📄 HTML / Markdown / JSON / TSV
-│   └── cli.py        💻 linha de comando
-├── tests/            🧪 34 testes (pytest)
-├── data/             🧬 genomas de referência (NCBI RefSeq)
-├── examples/         📊 relatórios gerados
-├── docs/img/         🖼️ figuras deste README
-└── scripts/          🛠️ download de dados e gerador do rascunho sintético
+│   └── cli.py        💻 command line
+├── tests/            🧪 34 tests (pytest)
+├── data/             🧬 reference genomes (NCBI RefSeq)
+├── examples/         📊 generated reports
+├── docs/img/         🖼️ figures for this README
+└── scripts/          🛠️ data download and synthetic draft generator
 ```
 
 ```powershell
@@ -197,30 +197,30 @@ pytest 01-genoqc/tests -q     # 34 passed
 
 ---
 
-## ⚠️ Limitações
+## ⚠️ Limitations
 
-- 🧩 Não mede completude gênica (para isso: BUSCO/CheckM) nem qualidade de reads (FastQC). O foco é a sequência montada.
-- 🎯 A estimativa de *oriC*/*ter* vale para cromossomos bacterianos circulares. Em plasmídeos, organelas e eucariotos é só descritiva.
-- 💾 O genoma inteiro é carregado na memória: ótimo para procariotos e organelas; genomas de Gb exigem RAM proporcional.
-- 🔁 Arquivos FASTA não informam topologia: use `--circular` em cromossomos bacterianos.
+- 🧩 Does not measure gene completeness (use BUSCO/CheckM) or read quality (FastQC). The focus is the assembled sequence.
+- 🎯 The *oriC*/*ter* estimate applies to circular bacterial chromosomes. For plasmids, organelles and eukaryotes it is descriptive only.
+- 💾 The whole genome is loaded into memory: fine for prokaryotes and organelles; Gb-scale genomes need proportional RAM.
+- 🔁 FASTA files carry no topology: use `--circular` for bacterial chromosomes.
 
 ---
 
-## 🔭 Próximos passos
+## 🔭 Roadmap
 
-- [x] **01 · GenoQC**: QC de genoma, GC e composição
-- [ ] **02 · PhyloCompare**: distância de Robinson–Foulds e comparação de topologias
-- [ ] **03 · OrthologFinder**: ortólogos por BLAST e Best Hit Recíproco
-- [ ] **04 · EvoRate**: dN/dS e padrões de seleção
-- [ ] **05 · VariantScope**: VCF, SNPs e indels
-- [ ] **06 · GeneNetwork**: redes gênicas e genes centrais
-- [ ] **07 · PromoterScan**: ilhas CpG e motivos de TF
-- [ ] **08 · ProteinStability**: GRAVY, pI e índice de instabilidade
-- [ ] **09 · BioDataForge**: integração e padronização de dados
-- [ ] **10 · BioAutoReport**: relatórios científicos automatizados
+- [x] **01 · GenoQC**: genome QC, GC and composition
+- [ ] **02 · PhyloCompare**: Robinson–Foulds distance and topology comparison
+- [ ] **03 · OrthologFinder**: orthologs via BLAST and Reciprocal Best Hit
+- [ ] **04 · EvoRate**: dN/dS and selection patterns
+- [ ] **05 · VariantScope**: VCF, SNPs and indels
+- [ ] **06 · GeneNetwork**: gene networks and hub genes
+- [ ] **07 · PromoterScan**: CpG islands and TF motifs
+- [ ] **08 · ProteinStability**: GRAVY, pI and instability index
+- [ ] **09 · BioDataForge**: data integration and standardization
+- [ ] **10 · BioAutoReport**: automated scientific reports
 
 <div align="center">
 
-### 🧬 10 projetos. 14 dias. 1 concluído. Vamos construir algo significativo! 🚀
+### 🧬 10 projects. 14 days. 1 done. Let's build something meaningful! 🚀
 
 </div>

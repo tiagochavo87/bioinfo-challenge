@@ -1,6 +1,6 @@
-# Ambiente único para todos os projetos do desafio.
+# Single environment for every project in the challenge.
 # Build: docker build -t bioinfo-challenge .
-# Uso:   docker run --rm -it -v "$PWD":/workspace bioinfo-challenge
+# Usage:   docker run --rm -it -v "$PWD":/workspace bioinfo-challenge
 FROM python:3.12-slim
 
 RUN apt-get update \
@@ -13,7 +13,7 @@ WORKDIR /workspace
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Projetos (instalados em modo editável: ao montar a pasta com -v, o código local é usado)
+# Projects (installed in editable mode: when the folder is mounted with -v, local code is used)
 COPY . .
 RUN pip install --no-cache-dir --no-deps -e 01-genoqc
 

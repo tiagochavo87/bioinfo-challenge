@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Gera um 'rascunho de montagem' SINTÉTICO a partir de um genoma real.
+"""Generate a SYNTHETIC 'draft assembly' from a real genome.
 
-Fragmenta a sequência em contigs de tamanhos variados, insere gaps de N,
-bases IUPAC ambíguas, trechos soft-masked e um contig curto, para demonstrar
-os estados WARN/FAIL do GenoQC. Não é um dado biológico real: é um caso de teste.
+Splits the sequence into contigs of varying sizes and inserts N gaps,
+IUPAC ambiguity codes, soft-masked stretches and a short contig, to demonstrate
+GenoQC's WARN/FAIL states. This is not real biological data: it is a test case.
 
-Uso: python scripts/make_demo_draft.py data/NC_000932.gb examples/demo_draft.fasta
+Usage: python scripts/make_demo_draft.py data/NC_000932.gb examples/demo_draft.fasta
 """
 import random
 import sys
@@ -21,12 +21,12 @@ pos, contigs = 0, []
 for i, size in enumerate(sizes, 1):
     s = list(seq[pos:pos + size])
     pos += size
-    if i == 2:   # scaffold com gaps de N (~0.7%)
+    if i == 2:   # scaffold with N gaps (~0.7%)
         for start in (8000, 20000):
             s[start:start + 100] = "N" * 100
-    if i == 4:   # contig com muitos N (~10%): FAIL
+    if i == 4:   # contig with many Ns (~10%): FAIL
         s[5000:6800] = "N" * 1800
-    if i == 5:   # bases ambíguas
+    if i == 5:   # ambiguous bases
         for k in rng.sample(range(len(s)), 6):
             s[k] = rng.choice("RYSWKM")
     if i == 6:   # soft-masking

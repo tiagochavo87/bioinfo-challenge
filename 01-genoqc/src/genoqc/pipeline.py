@@ -1,4 +1,4 @@
-"""Orquestra leitura -> métricas -> janelas -> QC."""
+"""Orchestrates reading -> metrics -> windows -> QC."""
 from __future__ import annotations
 
 import datetime as _dt
@@ -55,9 +55,9 @@ def sha256sum(path: str | Path) -> str:
 def run_qc(path: str | Path, window: int = 1000, step: int = 500,
            fmt: str | None = None, thresholds: Thresholds | None = None,
            circular: bool | None = None) -> QCResult:
-    """Executa o QC completo.
+    """Run the full QC.
 
-    circular=None usa a topologia declarada no GenBank (FASTA = linear).
+    circular=None uses the topology declared in the GenBank file (FASTA = linear).
     """
     th = thresholds or Thresholds()
     computed = []
@@ -66,8 +66,8 @@ def run_qc(path: str | Path, window: int = 1000, step: int = 500,
         st = sequence_stats(rec.id, rec.seq, topo)
         win = sliding_windows(rec.seq, window, step, circular=(topo == "circular"))
         computed.append((st, win))
-    # referência de GC = todas as janelas do arquivo (detecta contigs/regiões atípicas
-    # em relação ao genoma, p.ex. contaminação, ilhas genômicas, rRNA)
+    # GC reference = all windows in the file (flags contigs/regions that are atypical
+    # relative to the whole genome, e.g. contamination, genomic islands, rRNA)
     ref = robust_center(np.concatenate([w["gc"] for _, w in computed]))
     results: list[SequenceResult] = []
     for st, win in computed:

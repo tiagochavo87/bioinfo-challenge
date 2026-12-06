@@ -1,4 +1,4 @@
-"""Regras de QC (PASS/WARN/FAIL) e detecção de janelas com GC atípico."""
+"""QC rules (PASS/WARN/FAIL) and detection of windows with atypical GC."""
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
@@ -16,8 +16,8 @@ class Thresholds:
     max_ambiguous_warn: int = 0
     max_invalid_fail: int = 0
     min_length_warn: int = 500
-    gc_outlier_z: float = 3.5       # z robusto (mediana/MAD)
-    max_outlier_windows_warn: float = 5.0   # % de janelas atípicas
+    gc_outlier_z: float = 3.5       # robust z (median/MAD)
+    max_outlier_windows_warn: float = 5.0   # % of outlier windows
     max_homopolymer_warn: int = 20
 
     def to_dict(self) -> dict:
@@ -44,7 +44,7 @@ def worst(statuses) -> str:
 
 
 def robust_center(values: np.ndarray) -> tuple[float, float]:
-    """(mediana, MAD) ignorando NaN."""
+    """(median, MAD) ignoring NaN."""
     v = np.asarray(values, dtype=float)
     v = v[~np.isnan(v)]
     if v.size < 3:
@@ -53,9 +53,9 @@ def robust_center(values: np.ndarray) -> tuple[float, float]:
 
 
 def robust_z(values: np.ndarray, reference: tuple[float, float] | None = None) -> np.ndarray:
-    """z-score robusto: 0.6745*(x - mediana)/MAD (Iglewicz & Hoaglin).
+    """Robust z-score: 0.6745*(x - median)/MAD (Iglewicz & Hoaglin).
 
-    reference=(mediana, MAD) permite comparar com a distribuição do genoma inteiro.
+    reference=(median, MAD) allows comparison against the whole-genome distribution.
     """
     v = np.asarray(values, dtype=float)
     ok = ~np.isnan(v)
@@ -82,8 +82,8 @@ def gc_outlier_windows(win: dict, z_cut: float, reference=None) -> list[dict]:
 
 def evaluate_sequence(s: SequenceStats, win: dict, th: Thresholds,
                       gc_reference: tuple[float, float] | None = None) -> tuple[list[Check], list[dict]]:
-    """Aplica as regras. gc_reference=(mediana, MAD) do GC das janelas de TODO o
-    arquivo; se None, usa só as janelas desta sequência."""
+    """Apply the rules. gc_reference=(median, MAD) of window GC across the WHOLE
+    file; if None, only this sequence's windows are used."""
     checks: list[Check] = []
 
     st = "PASS"

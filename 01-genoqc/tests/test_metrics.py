@@ -45,14 +45,14 @@ def test_dinucleotide_rho_uniform_random_close_to_one():
 
 
 def test_cpg_depletion_detected():
-    # sequência sem nenhum CG
+    # sequence with no CG at all
     seq = "CAGT" * 1000
     assert sequence_stats("x", seq).cpg_obs_exp == 0.0
 
 
 @pytest.mark.parametrize("lengths,n50,l50", [
     ([100], 100, 1),
-    ([80, 70, 50, 40, 30, 20], 70, 2),   # total 290, metade 145: 80+70=150
+    ([80, 70, 50, 40, 30, 20], 70, 2),   # total 290, half 145: 80+70=150
     ([10, 10, 10, 10], 10, 2),
 ])
 def test_nx(lengths, n50, l50):
@@ -105,7 +105,7 @@ def test_bad_window_raises():
 
 
 def test_ori_ter_on_synthetic_bacterial_skew():
-    # leading strand G-rico na 1ª metade, C-rico na 2ª -> mínimo do cumulativo em ~0, máximo em ~meio
+    # leading strand G-rich in the 1st half, C-rich in the 2nd -> cumulative min at ~0, max at ~middle
     half = "G" * 30 + "C" * 20 + "AT" * 25
     other = "C" * 30 + "G" * 20 + "AT" * 25
     seq = half * 100 + other * 100

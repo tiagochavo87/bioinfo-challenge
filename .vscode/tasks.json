@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "1. Criar ambiente (.venv + dependências)",
+      "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
       "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc",
       "windows": {
@@ -11,7 +11,7 @@
       "problemMatcher": []
     },
     {
-      "label": "GenoQC: testes",
+      "label": "GenoQC: tests",
       "type": "shell",
       "command": ".venv/bin/pytest 01-genoqc/tests -q",
       "windows": { "command": ".venv\\Scripts\\pytest 01-genoqc/tests -q" },
@@ -19,7 +19,7 @@
       "problemMatcher": []
     },
     {
-      "label": "GenoQC: relatório do cloroplasto",
+      "label": "GenoQC: chloroplast report",
       "type": "shell",
       "command": "../.venv/bin/genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast",
       "windows": { "command": "..\\.venv\\Scripts\\genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast" },
@@ -27,7 +27,7 @@
       "problemMatcher": []
     },
     {
-      "label": "GenoQC: rodar no arquivo aberto",
+      "label": "GenoQC: run on open file",
       "type": "shell",
       "command": "${workspaceFolder}/.venv/bin/genoqc \"${file}\" -o \"results/${fileBasenameNoExtension}\"",
       "windows": { "command": "${workspaceFolder}\\.venv\\Scripts\\genoqc \"${file}\" -o \"results/${fileBasenameNoExtension}\"" },
@@ -41,14 +41,14 @@
       "problemMatcher": []
     },
     {
-      "label": "Docker: testes do GenoQC",
+      "label": "Docker: GenoQC tests",
       "type": "shell",
       "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },
     {
-      "label": "Docker: GenoQC no cloroplasto",
+      "label": "Docker: GenoQC on chloroplast",
       "type": "shell",
       "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" -w /workspace/01-genoqc bioinfo-challenge genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast",
       "dependsOn": "Docker: build",

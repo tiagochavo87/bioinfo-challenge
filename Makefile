@@ -1,4 +1,4 @@
-# Atalhos (Linux/macOS/WSL). No Windows sem make, use as tasks do VS Code.
+# Shortcuts (Linux/macOS/WSL). On Windows without make, use the VS Code tasks.
 PY ?= python3
 VENV = .venv
 BIN = $(VENV)/bin

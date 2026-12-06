@@ -1,83 +1,86 @@
-# Desafio: 10 projetos de bioinformática em 14 dias
+# Challenge: 10 bioinformatics projects in 14 days
 
-Uma pasta, um ambiente, dez ferramentas. Cada projeto fica numa subpasta numerada,
-e todos compartilham o mesmo `requirements.txt`, o mesmo `.venv` e a mesma imagem Docker.
+[![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 
-| # | Projeto | Pasta | Status |
+One folder, one environment, ten tools. Each project lives in its own numbered subfolder,
+and they all share the same `requirements.txt`, the same `.venv` and the same Docker image.
+
+| # | Project | Folder | Status |
 |---|---|---|---|
-| 01 | GenoQC: QC de genoma, GC, composição | `01-genoqc/` | v0.1.0 ✔ |
-| 02–10 | PhyloCompare, OrthologFinder, EvoRate, VariantScope, GeneNetwork, PromoterScan, ProteinStability, BioDataForge, BioAutoReport | `02-…` a `10-…` | a fazer |
+| 01 | GenoQC: genome QC, GC content, composition | [`01-genoqc/`](01-genoqc/) | v0.1.0 ✔ |
+| 02–10 | PhyloCompare, OrthologFinder, EvoRate, VariantScope, GeneNetwork, PromoterScan, ProteinStability, BioDataForge, BioAutoReport | `02-…` to `10-…` | to do |
 
-## Opção A: VS Code com ambiente local (.venv)
+## Option A: VS Code with a local environment (.venv)
 
-Requer Python 3.10+ instalado.
+Requires Python 3.10+.
 
-1. `File > Open Folder…` e abra **esta pasta** (`bioinfo-challenge`), não a subpasta.
-2. Aceite as extensões recomendadas (Python, Pylance, Jupyter, Dev Containers).
-3. `Terminal > Run Task… > 1. Criar ambiente (.venv + dependências)`.
-4. `Ctrl+Shift+P > Python: Select Interpreter` e escolha `.venv`.
-5. Pronto:
-   - **Testes**: aba *Testing* (ícone de frasco) ou `Terminal > Run Task… > GenoQC: testes`.
-   - **Rodar/depurar**: aba *Run and Debug*, configuração `GenoQC: cloroplasto de A. thaliana`
-     (aceita breakpoints em `01-genoqc/src/genoqc/*.py`).
-   - **Rodar num FASTA qualquer**: abra o arquivo no editor e use a configuração
-     `GenoQC: arquivo aberto no editor`. O relatório sai em `01-genoqc/results/<nome>/`.
+1. `File > Open Folder…` and open **this folder** (`bioinfo-challenge`), not the subfolder.
+2. Accept the recommended extensions (Python, Pylance, Jupyter, Dev Containers).
+3. `Terminal > Run Task… > 1. Create environment (.venv + dependencies)`.
+4. `Ctrl+Shift+P > Python: Select Interpreter` and pick `.venv`.
+5. Done:
+   - **Tests**: *Testing* tab (flask icon) or `Terminal > Run Task… > GenoQC: tests`.
+   - **Run/debug**: *Run and Debug* tab, configuration `GenoQC: A. thaliana chloroplast`
+     (breakpoints work in `01-genoqc/src/genoqc/*.py`).
+   - **Run on any FASTA**: open the file in the editor and use the
+     `GenoQC: file open in editor` configuration. The report is written to `01-genoqc/results/<name>/`.
 
-### Pelo terminal no Windows (PowerShell)
+### From the terminal on Windows (PowerShell)
 
-Abra `Terminal > New Terminal` no VS Code (já abre na pasta `bioinfo-challenge`) e rode:
+Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` folder) and run:
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1          # o prompt passa a mostrar (.venv)
+.\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
 pip install --no-deps -e 01-genoqc
 
-pytest 01-genoqc/tests -q             # deve terminar com "34 passed"
+pytest 01-genoqc/tests -q             # should end with "34 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
-start examples\arabidopsis_chloroplast\genoqc_report.html   # abre o relatório no navegador
+start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
 cd ..
 ```
 
-Se o `Activate.ps1` for bloqueado ("execution of scripts is disabled"), rode uma vez
-`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` e tente de novo.
-Quando já existir o `.venv`, basta ativá-lo (`.\.venv\Scripts\Activate.ps1`) ao abrir um terminal novo.
+If `Activate.ps1` is blocked ("execution of scripts is disabled"), run
+`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once and try again.
+Once `.venv` exists, you only need to activate it (`.\.venv\Scripts\Activate.ps1`) in each new terminal.
 
-No Linux/macOS/WSL o equivalente é `make setup && make test`.
+On Linux/macOS/WSL the equivalent is `make setup && make test`.
 
-## Opção B: Docker
+## Option B: Docker
 
-Útil para não instalar nada no sistema, ou no Windows sem Python.
+Useful if you don't want to install anything on your system, or on Windows without Python.
 
 ```bash
 docker build -t bioinfo-challenge .
 docker run --rm -v "$PWD":/workspace bioinfo-challenge pytest 01-genoqc/tests -q
 docker run --rm -v "$PWD":/workspace -w /workspace/01-genoqc bioinfo-challenge \
     genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast
-docker run --rm -it -v "$PWD":/workspace bioinfo-challenge     # shell interativo
+docker run --rm -it -v "$PWD":/workspace bioinfo-challenge     # interactive shell
 ```
 
-No PowerShell troque `"$PWD"` por `"${PWD}"`. As mesmas ações existem como tasks
-`Docker: …` no VS Code. Como a pasta é montada com `-v`, os relatórios aparecem no seu disco.
+In PowerShell replace `"$PWD"` with `"${PWD}"`. The same actions exist as `Docker: …` tasks
+in VS Code. Because the folder is mounted with `-v`, the reports show up on your disk.
 
-## Opção C: VS Code dentro do contêiner (Dev Container)
+## Option C: VS Code inside the container (Dev Container)
 
-Com Docker e a extensão *Dev Containers* instalados: `Ctrl+Shift+P > Dev Containers: Reopen in Container`.
-O VS Code passa a rodar dentro da imagem acima, com Python e dependências prontos. Testes e debug
-funcionam igual (interpretador `/usr/local/bin/python`; no terminal, chame `genoqc` e `pytest` direto).
+With Docker and the *Dev Containers* extension installed: `Ctrl+Shift+P > Dev Containers: Reopen in Container`.
+VS Code then runs inside the image above, with Python and dependencies ready. Tests and debugging
+work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `genoqc` and `pytest` directly).
 
-## Estrutura
+## Layout
 
 ```
 bioinfo-challenge/
-├── requirements.txt     dependências comuns (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, pytest)
-├── Dockerfile           imagem única para todos os projetos
-├── Makefile             atalhos: setup, test, genoqc-demo, docker-*
-├── .vscode/             tasks, debug, testes e extensões recomendadas
-├── .devcontainer/       configuração do Dev Container
-└── 01-genoqc/           projeto 01 (README próprio, código, testes, dados, exemplos)
+├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, pytest)
+├── Dockerfile           single image for every project
+├── Makefile             shortcuts: setup, test, genoqc-demo, docker-*
+├── .github/workflows/   CI: runs the tests on every push
+├── .vscode/             tasks, debugging, tests and recommended extensions
+├── .devcontainer/       Dev Container configuration
+└── 01-genoqc/           project 01 (own README, code, tests, data, examples)
 ```
 
-Para adicionar um projeto novo: crie `NN-nome/` com `pyproject.toml` e `src/`, e acrescente
-`pip install --no-deps -e NN-nome` à task de setup, ao `Makefile` e ao `Dockerfile`.
+To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
+`pip install --no-deps -e NN-name` to the setup task, the `Makefile`, the `Dockerfile` and the CI workflow.

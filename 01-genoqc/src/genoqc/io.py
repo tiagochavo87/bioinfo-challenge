@@ -1,4 +1,4 @@
-"""Leitura de sequências (FASTA/GenBank, opcionalmente .gz) via Biopython."""
+"""Sequence reading (FASTA/GenBank, optionally .gz) via Biopython."""
 from __future__ import annotations
 
 import gzip
@@ -17,7 +17,7 @@ _FORMAT_BY_SUFFIX = {
 
 @dataclass(frozen=True)
 class SeqRecordLite:
-    """Registro mínimo usado pelo GenoQC (id, descrição, sequência)."""
+    """Minimal record used by GenoQC (id, description, sequence)."""
     id: str
     description: str
     seq: str
@@ -31,7 +31,7 @@ def detect_format(path: str | Path) -> str:
         suffixes = suffixes[:-1]
     if not suffixes or suffixes[-1] not in _FORMAT_BY_SUFFIX:
         raise ValueError(
-            f"Extensão não reconhecida em '{p.name}'. Use --format fasta|genbank."
+            f"Unrecognized file extension in '{p.name}'. Use --format fasta|genbank."
         )
     return _FORMAT_BY_SUFFIX[suffixes[-1]]
 
@@ -43,9 +43,9 @@ def _open(path: Path):
 
 
 def read_sequences(path: str | Path, fmt: str | None = None) -> Iterator[SeqRecordLite]:
-    """Itera sobre os registros do arquivo. Sequências são convertidas para str.
+    """Iterate over the records in the file. Sequences are converted to str.
 
-    Caixa (maiúscula/minúscula) é preservada para permitir medir soft-masking.
+    Letter case is preserved so that soft-masking can be measured.
     """
     path = Path(path)
     fmt = fmt or detect_format(path)
@@ -61,4 +61,4 @@ def read_sequences(path: str | Path, fmt: str | None = None) -> Iterator[SeqReco
                 topology=topology,
             )
         if n == 0:
-            raise ValueError(f"Nenhuma sequência encontrada em '{path}' (formato {fmt}).")
+            raise ValueError(f"No sequences found in '{path}' (format {fmt}).")
