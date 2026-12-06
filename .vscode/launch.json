@@ -159,6 +159,40 @@
         "${workspaceFolder}/05-variantscope/results/${fileBasenameNoExtension}"
       ],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "GeneNetwork: TP53 neighbourhood (committed data)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "genenetwork",
+      "cwd": "${workspaceFolder}/06-genenetwork",
+      "args": [
+        "analyze",
+        "data/9606.protein.links.v12.0.min700.txt.gz",
+        "--info",
+        "data/9606.protein.info.v12.0.names.txt.gz",
+        "--seeds",
+        "TP53",
+        "--max-nodes",
+        "250",
+        "-o",
+        "results/tp53"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "GeneNetwork: edge list open in editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "genenetwork",
+      "cwd": "${workspaceFolder}/06-genenetwork",
+      "args": [
+        "analyze",
+        "${file}",
+        "-o",
+        "${workspaceFolder}/06-genenetwork/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
     }
   ]
 }

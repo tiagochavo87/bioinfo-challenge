@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork"
       },
       "problemMatcher": []
     },
@@ -180,6 +180,39 @@
       "problemMatcher": []
     },
     {
+      "label": "GeneNetwork: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 06-genenetwork/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 06-genenetwork/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GeneNetwork: human interactome and essential genes",
+      "type": "shell",
+      "command": "../.venv/bin/genenetwork analyze data/9606.protein.links.v12.0.min700.txt.gz --info data/9606.protein.info.v12.0.names.txt.gz --aliases data/9606.protein.aliases.v12.0.genes.txt.gz --gene-set essential=data/CEGv2.txt --control non_essential=data/NEGv1.txt -o results/essential",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\genenetwork analyze data/9606.protein.links.v12.0.min700.txt.gz --info data/9606.protein.info.v12.0.names.txt.gz --aliases data/9606.protein.aliases.v12.0.genes.txt.gz --gene-set essential=data/CEGv2.txt --control non_essential=data/NEGv1.txt -o results/essential"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/06-genenetwork"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GeneNetwork: download STRING v12 human",
+      "type": "shell",
+      "command": "../.venv/bin/python scripts/fetch_string.py",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\python scripts/fetch_string.py"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/06-genenetwork"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -188,7 +221,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },

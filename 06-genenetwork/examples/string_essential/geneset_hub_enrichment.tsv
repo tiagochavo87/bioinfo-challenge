@@ -1,0 +1,3 @@
+gene_set	background	set_hubs	other_hubs	set_non_hubs	other_non_hubs	fraction_of_set_that_are_hubs	fraction_of_other_that_are_hubs	odds_ratio	p_value
+essential	all other genes	224	589	459	18427	0.327965	0.0309739	15.2677	5.22012e-145
+essential	non_essential	224	6	459	900	0.327965	0.00662252	73.2026	1.90878e-83

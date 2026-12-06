@@ -1,0 +1,17 @@
+gene_set	background	metric	auc	p_value	median_in_set	median_background	n_set	n_background	q_value
+essential	all other genes	degree	0.8642	4.98908e-232	69	8	683	19016	9.97816e-232
+essential	all other genes	strength	0.865695	1.11785e-233	60.672	6.337	683	19016	2.98093e-233
+essential	all other genes	betweenness	0.781148	1.44469e-142	0.000159743	7.8593e-06	683	19016	1.65107e-142
+essential	all other genes	closeness	0.814216	3.82098e-173	0.285301	0.24454	683	19016	5.09465e-173
+essential	all other genes	eigenvector	0.887295	3.05969e-262	0.00124316	8.08207e-06	683	19016	2.44775e-261
+essential	all other genes	pagerank	0.823788	1.04403e-183	0.0001016	3.27162e-05	683	19016	1.67045e-183
+essential	all other genes	core	0.868833	5.41915e-238	39	6	683	19016	2.16766e-237
+essential	all other genes	clustering	0.665994	3.92426e-51	0.424488	0.261162	683	19016	3.92426e-51
+essential	non_essential	degree	0.926125	1.99228e-187	69	4	683	906	3.98456e-187
+essential	non_essential	strength	0.928558	1.81564e-189	60.672	3.186	683	906	4.84169e-189
+essential	non_essential	betweenness	0.832997	1.08022e-116	0.000159743	9.68e-07	683	906	1.23454e-116
+essential	non_essential	closeness	0.902893	9.9565e-168	0.285301	0.218849	683	906	1.59304e-167
+essential	non_essential	eigenvector	0.949259	3.90021e-208	0.00124316	5.27198e-07	683	906	3.12017e-207
+essential	non_essential	pagerank	0.87642	1.04552e-146	0.0001016	2.69042e-05	683	906	1.39403e-146
+essential	non_essential	core	0.929055	4.81911e-190	39	3	683	906	1.92764e-189
+essential	non_essential	clustering	0.679639	1.97012e-35	0.424488	0.204678	683	906	1.97012e-35

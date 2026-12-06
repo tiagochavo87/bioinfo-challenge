@@ -7,7 +7,7 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-5%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-6%20of%2010-5b3fa8)
 
 </div>
 
@@ -29,7 +29,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 
 #### 🧬 Variation & regulation
 - 🔎 **[VariantScope](05-variantscope/)** · `05` · ✅ *v0.1.0*: VCF statistics in pure Python (matches bcftools stats), Ts/Tv by FILTER, 96-channel spectra, per-sample QC, F<sub>ST</sub>, π, Tajima's D and PCA; region fetch over HTTP via tabix.
-- 🕸️ **GeneNetwork** · `06`: ranks genes by centrality in interaction graphs.
+- 🕸️ **[GeneNetwork](06-genenetwork/)** · `06` · ✅ *v0.1.0*: STRING, BioGRID or edge lists; exact betweenness and every other centrality (match igraph), hubs and bottlenecks, Louvain modules and module roles, robustness to hub removal, and gene-set tests (essential genes are central: AUC 0.93).
 - 🎛️ **PromoterScan** · `07`: finds CpG islands and transcription factor binding motifs upstream of genes.
 
 #### 🧫 Proteins
@@ -43,7 +43,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 
 | | Rule | In practice |
 |:-:|---|---|
-| 🧾 | Public data only | Every example cites its public source (NCBI accession, 1000 Genomes release, published study) and how to download it |
+| 🧾 | Public data only | Every example cites its public source (NCBI accession, 1000 Genomes release, STRING version, published study) and how to download it |
 | ✅ | Tested before shipped | `pytest` runs on Python 3.10 and 3.12 for every push |
 | 📦 | One environment | A single `requirements.txt`, `.venv` and Docker image serve all ten folders |
 | 🔁 | Re-runnable | Reports record the input SHA-256, parameters and software versions |
@@ -51,7 +51,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 <details>
 <summary>🧰 Libraries used across the toolbox</summary>
 
-Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only)
+Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only) · python-igraph (GeneNetwork validation only)
 
 External tools: NCBI BLAST+ (native, in the toolbox Docker image or via `ncbi/blast`) · DIAMOND (optional)
 
@@ -84,13 +84,14 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope
+pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
 pytest 02-phylocompare/tests -q       # should end with "45 passed"
 pytest 03-orthologfinder/tests -q     # "26 passed, 2 skipped" (27 passed if BLAST+ is installed)
 pytest 04-evorate/tests -q            # should end with "29 passed"
 pytest 05-variantscope/tests -q       # should end with "49 passed"
+pytest 06-genenetwork/tests -q        # should end with "43 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
@@ -116,6 +117,11 @@ cd 05-variantscope
 python scripts\fetch_1000g.py         # ~30 MB of chr22 from the 1000 Genomes mirror
 variantscope stats data\large\phase3_chr22_36-38Mb.vcf.gz --panel data\1000g_phase3.panel -o results\phase3
 start results\phase3\variantscope_report.html
+cd ..
+
+cd 06-genenetwork
+genenetwork analyze data\9606.protein.links.v12.0.min700.txt.gz --info data\9606.protein.info.v12.0.names.txt.gz --aliases data\9606.protein.aliases.v12.0.genes.txt.gz --gene-set essential=data\CEGv2.txt --control non_essential=data\NEGv1.txt -o results\essential
+start results\essential\genenetwork_report.html
 cd ..
 ```
 
@@ -154,7 +160,7 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 bioinfo-challenge/
 ├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
 ├── Dockerfile           single image for every project (includes BLAST+)
-├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, docker-*
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
@@ -162,7 +168,8 @@ bioinfo-challenge/
 ├── 02-phylocompare/     project 02
 ├── 03-orthologfinder/   project 03
 ├── 04-evorate/          project 04
-└── 05-variantscope/     project 05
+├── 05-variantscope/     project 05
+└── 06-genenetwork/      project 06
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -170,4 +177,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪🟪🟪🟪🟪⬜⬜⬜⬜⬜ <b>5 / 10</b> · next up: 🕸️ GeneNetwork</p>
+<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪⬜⬜⬜⬜ <b>6 / 10</b> · next up: 🎛️ PromoterScan</p>

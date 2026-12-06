@@ -1,0 +1,154 @@
+strategy	removed	removed_fraction	lcc_fraction	lcc_sd
+degree	0	0	1	
+degree	2	0.008	0.992	
+degree	5	0.02	0.98	
+degree	8	0.032	0.968	
+degree	10	0.04	0.96	
+degree	12	0.048	0.952	
+degree	15	0.06	0.94	
+degree	18	0.072	0.928	
+degree	20	0.08	0.92	
+degree	22	0.088	0.912	
+degree	25	0.1	0.9	
+degree	28	0.112	0.888	
+degree	30	0.12	0.88	
+degree	32	0.128	0.872	
+degree	35	0.14	0.86	
+degree	38	0.152	0.848	
+degree	40	0.16	0.84	
+degree	42	0.168	0.832	
+degree	45	0.18	0.82	
+degree	48	0.192	0.808	
+degree	50	0.2	0.8	
+degree	52	0.208	0.792	
+degree	55	0.22	0.78	
+degree	58	0.232	0.768	
+degree	60	0.24	0.76	
+degree	62	0.248	0.752	
+degree	65	0.26	0.74	
+degree	68	0.272	0.728	
+degree	70	0.28	0.72	
+degree	72	0.288	0.712	
+degree	75	0.3	0.7	
+degree	78	0.312	0.688	
+degree	80	0.32	0.68	
+degree	82	0.328	0.672	
+degree	85	0.34	0.66	
+degree	88	0.352	0.648	
+degree	90	0.36	0.64	
+degree	92	0.368	0.632	
+degree	95	0.38	0.62	
+degree	98	0.392	0.608	
+degree	100	0.4	0.6	
+degree	103	0.412	0.588	
+degree	105	0.42	0.58	
+degree	108	0.432	0.568	
+degree	110	0.44	0.56	
+degree	112	0.448	0.552	
+degree	115	0.46	0.54	
+degree	118	0.472	0.528	
+degree	120	0.48	0.52	
+degree	122	0.488	0.512	
+degree	125	0.5	0.5	
+betweenness	0	0	1	
+betweenness	2	0.008	0.992	
+betweenness	5	0.02	0.98	
+betweenness	8	0.032	0.968	
+betweenness	10	0.04	0.96	
+betweenness	12	0.048	0.952	
+betweenness	15	0.06	0.94	
+betweenness	18	0.072	0.928	
+betweenness	20	0.08	0.92	
+betweenness	22	0.088	0.912	
+betweenness	25	0.1	0.9	
+betweenness	28	0.112	0.888	
+betweenness	30	0.12	0.88	
+betweenness	32	0.128	0.872	
+betweenness	35	0.14	0.86	
+betweenness	38	0.152	0.848	
+betweenness	40	0.16	0.84	
+betweenness	42	0.168	0.832	
+betweenness	45	0.18	0.82	
+betweenness	48	0.192	0.808	
+betweenness	50	0.2	0.8	
+betweenness	52	0.208	0.792	
+betweenness	55	0.22	0.78	
+betweenness	58	0.232	0.768	
+betweenness	60	0.24	0.76	
+betweenness	62	0.248	0.752	
+betweenness	65	0.26	0.74	
+betweenness	68	0.272	0.728	
+betweenness	70	0.28	0.72	
+betweenness	72	0.288	0.712	
+betweenness	75	0.3	0.7	
+betweenness	78	0.312	0.688	
+betweenness	80	0.32	0.68	
+betweenness	82	0.328	0.672	
+betweenness	85	0.34	0.66	
+betweenness	88	0.352	0.648	
+betweenness	90	0.36	0.64	
+betweenness	92	0.368	0.632	
+betweenness	95	0.38	0.62	
+betweenness	98	0.392	0.608	
+betweenness	100	0.4	0.6	
+betweenness	103	0.412	0.588	
+betweenness	105	0.42	0.58	
+betweenness	108	0.432	0.568	
+betweenness	110	0.44	0.56	
+betweenness	112	0.448	0.552	
+betweenness	115	0.46	0.54	
+betweenness	118	0.472	0.528	
+betweenness	120	0.48	0.52	
+betweenness	122	0.488	0.512	
+betweenness	125	0.5	0.5	
+random	0	0	1	0
+random	2	0.008	0.992	0
+random	5	0.02	0.98	1.24127e-16
+random	8	0.032	0.968	0
+random	10	0.04	0.96	0
+random	12	0.048	0.952	0
+random	15	0.06	0.94	1.24127e-16
+random	18	0.072	0.928	1.24127e-16
+random	20	0.08	0.92	1.24127e-16
+random	22	0.088	0.912	1.24127e-16
+random	25	0.1	0.9	0
+random	28	0.112	0.888	1.24127e-16
+random	30	0.12	0.88	1.24127e-16
+random	32	0.128	0.872	1.24127e-16
+random	35	0.14	0.86	0
+random	38	0.152	0.848	1.24127e-16
+random	40	0.16	0.84	1.24127e-16
+random	42	0.168	0.832	1.24127e-16
+random	45	0.18	0.82	0
+random	48	0.192	0.808	0
+random	50	0.2	0.8	0
+random	52	0.208	0.792	0
+random	55	0.22	0.78	0
+random	58	0.232	0.768	0
+random	60	0.24	0.76	0
+random	62	0.248	0.752	0
+random	65	0.26	0.74	0
+random	68	0.272	0.728	0
+random	70	0.28	0.72	0
+random	72	0.288	0.712	0
+random	75	0.3	0.7	0
+random	78	0.312	0.688	0
+random	80	0.32	0.68	0
+random	82	0.328	0.672	0
+random	85	0.34	0.66	0
+random	88	0.352	0.648	0
+random	90	0.36	0.64	0
+random	92	0.368	0.632	0
+random	95	0.38	0.62	0
+random	98	0.392	0.608	0
+random	100	0.4	0.6	0
+random	103	0.412	0.588	0
+random	105	0.42	0.58	0
+random	108	0.432	0.568	0
+random	110	0.44	0.56	0
+random	112	0.448	0.552	0
+random	115	0.46	0.54	0
+random	118	0.472	0.528	0
+random	120	0.48	0.52	0
+random	122	0.488	0.512	0
+random	125	0.5	0.5	0
