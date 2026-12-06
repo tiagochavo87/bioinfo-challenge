@@ -253,7 +253,7 @@ pytest 03-orthologfinder/tests -q     # 27 passed, 1 skipped (26 passed, 2 skipp
 - [x] **01 · GenoQC**: genome QC, GC and composition
 - [x] **02 · PhyloCompare**: Robinson–Foulds distance and topology comparison
 - [x] **03 · OrthologFinder**: orthologs via BLAST and Reciprocal Best Hit
-- [ ] **04 · EvoRate**: dN/dS and selection patterns
+- [x] **04 · EvoRate**: dN/dS and selection patterns
 - [ ] **05 · VariantScope**: VCF, SNPs and indels
 - [ ] **06 · GeneNetwork**: gene networks and hub genes
 - [ ] **07 · PromoterScan**: CpG islands and TF motifs

@@ -232,7 +232,7 @@ pytest 02-phylocompare/tests -q     # 45 passed
 - [x] **01 · GenoQC**: genome QC, GC and composition
 - [x] **02 · PhyloCompare**: Robinson–Foulds distance and topology comparison
 - [ ] **03 · OrthologFinder**: orthologs via BLAST and Reciprocal Best Hit
-- [ ] **04 · EvoRate**: dN/dS and selection patterns
+- [x] **04 · EvoRate**: dN/dS and selection patterns
 - [ ] **05 · VariantScope**: VCF, SNPs and indels
 - [ ] **06 · GeneNetwork**: gene networks and hub genes
 - [ ] **07 · PromoterScan**: CpG islands and TF motifs

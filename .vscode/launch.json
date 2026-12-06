@@ -96,6 +96,37 @@
         "-q"
       ],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "EvoRate: chloroplast dN/dS",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "evorate",
+      "cwd": "${workspaceFolder}/04-evorate",
+      "args": [
+        "pairs",
+        "data/chloroplast/A_thaliana.gb",
+        "data/chloroplast/N_tabacum.gb",
+        "--orthologs",
+        "data/chloroplast/A_thaliana__N_tabacum.orthologs.tsv",
+        "-o",
+        "results/chloroplast"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "EvoRate: codon alignment open in editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "evorate",
+      "cwd": "${workspaceFolder}/04-evorate",
+      "args": [
+        "align",
+        "${file}",
+        "-o",
+        "${workspaceFolder}/04-evorate/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
     }
   ]
 }

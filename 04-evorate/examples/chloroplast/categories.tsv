@@ -1,0 +1,10 @@
+category	genes	median	q1	q3
+Photosystem II	15	0.02083	0.002641	0.05798
+Cytochrome b6f	6	0.03222	0.006188	0.07634
+Photosystem I	7	0.03571	0.02574	0.087
+ATP synthase	6	0.07073	0.04243	0.09118
+Rubisco	1	0.08988	0.08988	0.08988
+NADH dehydrogenase	11	0.1047	0.06907	0.1317
+Ribosomal proteins	21	0.1318	0.07617	0.1963
+RNA polymerase	4	0.1331	0.07984	0.1994
+Other / unknown function	8	0.3106	0.1939	0.3657

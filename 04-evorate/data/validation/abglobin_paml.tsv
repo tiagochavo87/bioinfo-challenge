@@ -1,0 +1,13 @@
+# Reference values printed by PAML for examples/abglobin.nuc (file examples/YN00abglobin.result.txt,
+# github.com/abacus-gene/paml). NG86 from yn00/codeml; ML from codeml runmode = -2 (GY94, F3x4).
+seq_1	seq_2	ng86_dN	ng86_dS	ng86_omega	ml_S	ml_N	ml_dN	ml_dS	ml_omega	ml_t	ml_kappa	ml_lnL
+goat-cow	human	0.0863	0.3443	0.251	186.0	669.0	0.0839	0.4309	0.1948	0.4783	2.2914	-1508.6
+rabbit	human	0.0867	0.3301	0.263	179.9	675.1	0.0842	0.4247	0.1982	0.4676	2.1904	-1512.5
+rabbit	goat-cow	0.1054	0.3581	0.294	183.5	671.5	0.1036	0.4570	0.2267	0.5384	2.2643	-1557.3
+rat	human	0.1261	0.6164	0.204	190.2	664.8	0.1223	0.8097	0.1511	0.8258	1.7892	-1649.7
+rat	goat-cow	0.1493	0.6065	0.246	200.2	654.8	0.1458	0.7773	0.1876	0.8809	2.4058	-1677.1
+rat	rabbit	0.1348	0.6187	0.218	193.2	661.8	0.1306	0.8105	0.1611	0.8528	2.2165	-1666.4
+marsupial	human	0.1931	1.0148	0.190	176.2	678.8	0.1729	3.0396	0.0569	2.2908	0.9866	-1769.0
+marsupial	goat-cow	0.1910	1.0099	0.189	180.8	674.2	0.1762	2.1879	0.0805	1.8049	1.1964	-1774.7
+marsupial	rabbit	0.2111	0.9668	0.218	173.1	681.9	0.1882	2.7162	0.0693	2.0998	1.0659	-1794.5
+marsupial	rat	0.2404	0.8852	0.272	180.6	674.4	0.2214	1.7973	0.1232	1.6631	1.0212	-1842.6

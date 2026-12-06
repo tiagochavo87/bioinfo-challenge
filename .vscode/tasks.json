@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate"
       },
       "problemMatcher": []
     },
@@ -71,7 +71,7 @@
     {
       "label": "OrthologFinder: tests",
       "type": "shell",
-      "command": ".venv/bin/pytest 03-orthologfinder/tests -q",
+      "command": ".venv/bin/pytest 03-orthologfinder/tests 04-evorate/tests -q",
       "windows": {
         "command": ".venv\\Scripts\\pytest 03-orthologfinder/tests -q"
       },
@@ -102,6 +102,39 @@
       "problemMatcher": []
     },
     {
+      "label": "EvoRate: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 04-evorate/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 04-evorate/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "EvoRate: chloroplast dN/dS (A. thaliana vs tobacco)",
+      "type": "shell",
+      "command": "../.venv/bin/evorate pairs data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --orthologs data/chloroplast/A_thaliana__N_tabacum.orthologs.tsv --windows ycf1,matK,rbcL --window 60 --step 10 --threads 4 -o results/chloroplast",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\evorate pairs data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --orthologs data/chloroplast/A_thaliana__N_tabacum.orthologs.tsv --windows ycf1,matK,rbcL --window 60 --step 10 --threads 4 -o results/chloroplast"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/04-evorate"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "EvoRate: abalone lysin (positive selection)",
+      "type": "shell",
+      "command": "../.venv/bin/evorate align data/lysin/lysin.fasta --window-max-ds 0.2 --threads 4 -o results/abalone_lysin",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\evorate align data/lysin/lysin.fasta --window-max-ds 0.2 --threads 4 -o results/abalone_lysin"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/04-evorate"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -110,7 +143,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },

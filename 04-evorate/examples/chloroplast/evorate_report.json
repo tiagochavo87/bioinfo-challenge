@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "genome_a": "A_thaliana",
+    "genome_b": "N_tabacum",
+    "genetic_code": 11,
+    "pairs": {
+      "source": "A_thaliana__N_tabacum.orthologs.tsv",
+      "input_pairs": 97,
+      "kept": 79,
+      "duplicate_copies_skipped": 18,
+      "unknown_ids": []
+    },
+    "genes_analysed": 79,
+    "primary_method": "ml",
+    "selection_counts": {
+      "purifying": 76,
+      "not significant": 3
+    },
+    "median_omega": 0.09086229152671524,
+    "concatenated": {
+      "codons": 22792.0,
+      "ng86_dN": 0.06916213815309782,
+      "ng86_dS": 0.34831978723167334,
+      "ng86_omega": 0.19855931442418148,
+      "ml_dN": 0.0669230362283294,
+      "ml_dS": 0.41474924670659313,
+      "ml_omega": 0.16135782466091586,
+      "ml_kappa": 2.360823839487486
+    },
+    "lowest_omega": [
+      {
+        "gene": "rps12",
+        "omega": 0.0010000000000000002
+      },
+      {
+        "gene": "psaC",
+        "omega": 0.0010000000000000002
+      },
+      {
+        "gene": "psbE",
+        "omega": 0.0010000000000000002
+      },
+      {
+        "gene": "psbN",
+        "omega": 0.0010000000000000002
+      },
+      {
+        "gene": "psbI",
+        "omega": 0.0010000000000000002
+      }
+    ],
+    "highest_omega": [
+      {
+        "gene": "rpl23",
+        "omega": 0.6325357364350087
+      },
+      {
+        "gene": "ycf2",
+        "omega": 0.6019839585952385
+      },
+      {
+        "gene": "ycf1 (NP_051105.1)",
+        "omega": 0.5048633688231419
+      },
+      {
+        "gene": "rps18",
+        "omega": 0.3272080973759541
+      },
+      {
+        "gene": "ycf1 (NP_051117.1)",
+        "omega": 0.31936116185495395
+      }
+    ],
+    "method_agreement": {
+      "ng86 vs lwl85": {
+        "genes": 79,
+        "spearman": 0.9807225090665511,
+        "median_abs_diff": 0.008154022913907322
+      },
+      "ng86 vs ml": {
+        "genes": 79,
+        "spearman": 0.9690287051025879,
+        "median_abs_diff": 0.023007904386398617
+      },
+      "lwl85 vs ml": {
+        "genes": 79,
+        "spearman": 0.9403162497060055,
+        "median_abs_diff": 0.027877620734689135
+      }
+    },
+    "positive": []
+  },
+  "meta": {
+    "tool": "evorate 0.1.0",
+    "command": "evorate pairs data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --orthologs data/chloroplast/A_thaliana__N_tabacum.orthologs.tsv --name-a A_thaliana --name-b N_tabacum --windows ycf1,matK,rbcL --window 60 --step 10 --threads 4 -o examples/chloroplast",
+    "python": "3.13.18",
+    "biopython": "1.88",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "parameters": {
+      "methods": [
+        "ng86",
+        "lwl85",
+        "ml"
+      ],
+      "genetic_code": 11,
+      "bootstrap": 200,
+      "seed": 1,
+      "alpha": 0.05,
+      "min_dS": 0.01,
+      "saturation_dS": 3.0,
+      "window": 60,
+      "step": 10
+    },
+    "inputs": [
+      {
+        "file": "A_thaliana.gb",
+        "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480"
+      },
+      {
+        "file": "N_tabacum.gb",
+        "sha256": "25c5b39fd25d702c0a390fe5e7480eda0ccc1e4d6d7c388445b4686049412a24"
+      },
+      {
+        "file": "A_thaliana__N_tabacum.orthologs.tsv",
+        "sha256": "7b0baf96f6ce45389bbb124c57e3efd3a0551eeb8bf55df06bb388ecca3b1c59"
+      }
+    ]
+  }
+}

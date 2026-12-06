@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "alignment": "abalone_lysin",
+    "sequences": 25,
+    "codons": 135,
+    "pairs": 300,
+    "stop_codons_masked": 0,
+    "genetic_code": 1,
+    "primary_method": "ml",
+    "selection_counts": {
+      "not significant": 165,
+      "purifying": 119,
+      "positive": 12,
+      "too few synonymous changes": 4
+    },
+    "median_omega": 0.5701101246513329,
+    "pairs_omega_gt_1": 60,
+    "pooled_ng86": {
+      "dN": 0.28826762397864053,
+      "dS": 0.46987456271347217,
+      "omega": 0.6134991056207167
+    },
+    "window_pairs": 53,
+    "window_max_dS": 0.2,
+    "windows_omega_gt_1": [
+      "1-30",
+      "6-35",
+      "11-40",
+      "16-45",
+      "21-50",
+      "26-55",
+      "31-60",
+      "36-65",
+      "41-70",
+      "46-75",
+      "51-80",
+      "56-85",
+      "61-90",
+      "66-95",
+      "71-100",
+      "76-105",
+      "81-110",
+      "101-130",
+      "106-135"
+    ],
+    "max_window": {
+      "start": 11.0,
+      "end": 40.0,
+      "omega": 2.788372112565324
+    },
+    "method_agreement": {
+      "ng86 vs lwl85": {
+        "genes": 298,
+        "spearman": 0.9823294779831319,
+        "median_abs_diff": 0.03599364821687401
+      },
+      "ng86 vs ml": {
+        "genes": 298,
+        "spearman": 0.9739026494134656,
+        "median_abs_diff": 0.04174683460080461
+      },
+      "lwl85 vs ml": {
+        "genes": 299,
+        "spearman": 0.9612791559513411,
+        "median_abs_diff": 0.04687891160026936
+      }
+    }
+  },
+  "meta": {
+    "tool": "evorate 0.1.0",
+    "command": "evorate align data/lysin/lysin.fasta --name abalone_lysin --window-max-ds 0.2 --threads 4 -o examples/abalone_lysin",
+    "python": "3.13.18",
+    "biopython": "1.88",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "parameters": {
+      "methods": [
+        "ng86",
+        "lwl85",
+        "ml"
+      ],
+      "genetic_code": 1,
+      "bootstrap": 200,
+      "seed": 1,
+      "alpha": 0.05,
+      "min_dS": 0.01,
+      "saturation_dS": 3.0,
+      "window": 30,
+      "step": 5
+    },
+    "inputs": [
+      {
+        "file": "lysin.fasta",
+        "sha256": "426458c53c3cac9012b46b8e2ebd539318761c7cfe750b1fc589188e0e209aa7"
+      }
+    ]
+  }
+}

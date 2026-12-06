@@ -22,10 +22,12 @@ jobs:
         run: |
           python -m pip install -U pip
           pip install -r requirements.txt
-          pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder
+          pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate
       - name: GenoQC tests
         run: pytest 01-genoqc/tests -q
       - name: PhyloCompare tests
         run: pytest 02-phylocompare/tests -q
       - name: OrthologFinder tests
         run: pytest 03-orthologfinder/tests -q -rs
+      - name: EvoRate tests
+        run: pytest 04-evorate/tests -q

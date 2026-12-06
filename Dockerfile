@@ -15,6 +15,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Projects (installed in editable mode: when the folder is mounted with -v, local code is used)
 COPY . .
-RUN pip install --no-cache-dir --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder
+RUN pip install --no-cache-dir --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate
 
 CMD ["bash"]

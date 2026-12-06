@@ -7,7 +7,7 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-3%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-4%20of%2010-5b3fa8)
 
 </div>
 
@@ -25,7 +25,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 #### 🌿 Evolution & comparison
 - 🌳 **[PhyloCompare](02-phylocompare/)** · `02` · ✅ *v0.1.0*: Robinson–Foulds distances, conflicting vs unresolved splits, tanglegrams, tree space and consensus.
 - 🔗 **[OrthologFinder](03-orthologfinder/)** · `03` · ✅ *v0.1.0*: Reciprocal Best Hits with BLAST+ (native or Docker) or DIAMOND, filters, gene-order plots, validation and ortholog groups.
-- ⚖️ **EvoRate** · `04`: estimates dN/dS to spot purifying or positive selection.
+- ⚖️ **[EvoRate](04-evorate/)** · `04` · ✅ *v0.1.0*: dN/dS by Nei–Gojobori, Li–Wu–Luo and codon-model ML (matches PAML), likelihood-ratio tests, bootstrap and sliding windows.
 
 #### 🧬 Variation & regulation
 - 🔎 **VariantScope** · `05`: parses VCF files and sorts SNPs from indels.
@@ -84,11 +84,12 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder
+pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
 pytest 02-phylocompare/tests -q       # should end with "45 passed"
 pytest 03-orthologfinder/tests -q     # "26 passed, 2 skipped" (27 passed if BLAST+ is installed)
+pytest 04-evorate/tests -q            # should end with "29 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
@@ -103,6 +104,11 @@ cd 03-orthologfinder
 docker pull ncbi/blast                 # BLAST+ for the real search (Docker Desktop must be running)
 orthologfinder rbh data\chloroplast\A_thaliana.gb data\chloroplast\N_tabacum.gb --backend docker -o results\chloroplast
 start results\chloroplast\orthologfinder_report.html
+cd ..
+
+cd 04-evorate
+evorate pairs data\chloroplast\A_thaliana.gb data\chloroplast\N_tabacum.gb --orthologs data\chloroplast\A_thaliana__N_tabacum.orthologs.tsv --threads 4 -o results\chloroplast
+start results\chloroplast\evorate_report.html
 cd ..
 ```
 
@@ -141,13 +147,14 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 bioinfo-challenge/
 ├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
 ├── Dockerfile           single image for every project (includes BLAST+)
-├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, docker-*
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
 ├── 01-genoqc/           project 01 (own README, code, tests, data, examples)
 ├── 02-phylocompare/     project 02
-└── 03-orthologfinder/   project 03
+├── 03-orthologfinder/   project 03
+└── 04-evorate/          project 04
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -155,4 +162,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪🟪🟪⬜⬜⬜⬜⬜⬜⬜ <b>3 / 10</b> · next up: ⚖️ EvoRate</p>
+<p align="center">📈 Progress: 🟪🟪🟪🟪⬜⬜⬜⬜⬜⬜ <b>4 / 10</b> · next up: 🔎 VariantScope</p>

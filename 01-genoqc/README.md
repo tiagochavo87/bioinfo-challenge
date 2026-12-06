@@ -211,7 +211,7 @@ pytest 01-genoqc/tests -q     # 34 passed
 - [x] **01 · GenoQC**: genome QC, GC and composition
 - [ ] **02 · PhyloCompare**: Robinson–Foulds distance and topology comparison
 - [ ] **03 · OrthologFinder**: orthologs via BLAST and Reciprocal Best Hit
-- [ ] **04 · EvoRate**: dN/dS and selection patterns
+- [x] **04 · EvoRate**: dN/dS and selection patterns
 - [ ] **05 · VariantScope**: VCF, SNPs and indels
 - [ ] **06 · GeneNetwork**: gene networks and hub genes
 - [ ] **07 · PromoterScan**: CpG islands and TF motifs
