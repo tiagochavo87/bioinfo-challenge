@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "bioinfo-challenge: 10 Python bioinformatics tools in 14 days"
+title: "bioinfo-challenge: a genomics toolbox in Python"
 type: software
 authors:
   - family-names: Chaves
@@ -17,7 +17,7 @@ keywords:
   - computational biology
   - genome quality control
 abstract: >-
-  A monorepo of ten Python bioinformatics tools built in 14 days, sharing one
+  A monorepo of command-line genomics tools written in a two-week sprint, sharing one
   environment and one Docker image. Project 01, GenoQC, performs genome quality
   control: GC content, nucleotide composition, N/ambiguous bases, N50/L50,
   sliding-window GC skew with oriC/ter estimation, robust GC-outlier detection

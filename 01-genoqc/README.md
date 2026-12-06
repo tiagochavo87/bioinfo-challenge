@@ -3,7 +3,7 @@
 # 🧬 GenoQC
 ### Genome Quality Control: the first step of any genomic analysis
 
-**Project 01 / 10 · "10 bioinformatics projects in 14 days" challenge**
+**Tool 01 of the [bioinfo-challenge](../README.md) genomics toolbox**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Biopython](https://img.shields.io/badge/Biopython-1.8x-5b3fa8)
@@ -221,6 +221,6 @@ pytest 01-genoqc/tests -q     # 34 passed
 
 <div align="center">
 
-### 🧬 10 projects. 14 days. 1 done. Let's build something meaningful! 🚀
+### 🧪 Tool 01 shipped · ⬅️ [back to the toolbox](../README.md)
 
 </div>
