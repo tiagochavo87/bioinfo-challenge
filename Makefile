@@ -1,0 +1,25 @@
+# Atalhos (Linux/macOS/WSL). No Windows sem make, use as tasks do VS Code.
+PY ?= python3
+VENV = .venv
+BIN = $(VENV)/bin
+IMAGE = bioinfo-challenge
+
+.PHONY: setup test genoqc-demo docker-build docker-test docker-shell clean
+setup:
+	$(PY) -m venv $(VENV)
+	$(BIN)/pip install -U pip
+	$(BIN)/pip install -r requirements.txt
+	$(BIN)/pip install --no-deps -e 01-genoqc
+test:
+	$(BIN)/pytest 01-genoqc/tests -q
+genoqc-demo:
+	cd 01-genoqc && PATH=$(abspath $(BIN)):$$PATH $(MAKE) demo
+docker-build:
+	docker build -t $(IMAGE) .
+docker-test: docker-build
+	docker run --rm -v "$(CURDIR)":/workspace $(IMAGE) pytest 01-genoqc/tests -q
+docker-shell: docker-build
+	docker run --rm -it -v "$(CURDIR)":/workspace $(IMAGE)
+clean:
+	rm -rf $(VENV)
+	find . -name __pycache__ -prune -exec rm -rf {} +

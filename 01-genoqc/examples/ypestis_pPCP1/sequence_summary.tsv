@@ -1,0 +1,2 @@
+id	status	length	topology	gc_percent	gc_skew	at_skew	n_count	n_percent	n_gaps	ambiguous	invalid	lowercase_percent	longest_homopolymer	cpg_obs_exp	gc_outlier_windows	ori_estimate	ter_estimate	count_A	count_C	count_G	count_T	count_N	count_other
+gi|45478711|ref|NC_005816.1|	PASS	9609	linear	45.2597	-0.03472	0.0616	0	0.0	0	0	0	0.0	8	0.9828	0	9250	250	2792	2250	2099	2468	0	0

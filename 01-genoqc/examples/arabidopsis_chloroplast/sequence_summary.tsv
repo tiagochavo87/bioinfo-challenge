@@ -1,0 +1,2 @@
+id	status	length	topology	gc_percent	gc_skew	at_skew	n_count	n_percent	n_gaps	ambiguous	invalid	lowercase_percent	longest_homopolymer	cpg_obs_exp	gc_outlier_windows	ori_estimate	ter_estimate	count_A	count_C	count_G	count_T	count_N	count_other
+NC_000932.1	PASS	154478	circular	36.2938	-0.01652	-0.01341	0	0.0	0	0	0	0.0	17	0.9122	3	152000	500	48546	28496	27570	49866	0	0

@@ -1,0 +1,863 @@
+{
+  "status": "FAIL",
+  "input": {
+    "path": "examples/demo_draft.fasta",
+    "sha256": "931c8ce30a9658d632cd6bc9cc5734fb597a11f7ef3ceda2759ca215595f942e"
+  },
+  "parameters": {
+    "window": 1000,
+    "step": 500,
+    "thresholds": {
+      "max_n_percent_warn": 1.0,
+      "max_n_percent_fail": 5.0,
+      "max_ambiguous_warn": 0,
+      "max_invalid_fail": 0,
+      "min_length_warn": 500,
+      "gc_outlier_z": 3.5,
+      "max_outlier_windows_warn": 5.0,
+      "max_homopolymer_warn": 20
+    }
+  },
+  "assembly": {
+    "n_sequences": 9,
+    "total_length": 153900,
+    "min_length": 400,
+    "max_length": 52000,
+    "mean_length": 17100.0,
+    "median_length": 12000.0,
+    "N50": 31000,
+    "L50": 2,
+    "N90": 9000,
+    "L90": 6,
+    "gc_percent": 36.4116,
+    "n_count": 2000,
+    "n_percent": 1.2995,
+    "n_per_100kb": 1299.55,
+    "ambiguous_count": 6,
+    "invalid_count": 0,
+    "composition": {
+      "A": 47511,
+      "C": 28157,
+      "G": 27150,
+      "T": 49076,
+      "N": 2000,
+      "other": 6
+    }
+  },
+  "sequences": [
+    {
+      "status": "PASS",
+      "id": "contig_01",
+      "length": 52000,
+      "topology": "linear",
+      "gc_percent": 34.2519,
+      "at_percent": 65.7481,
+      "gc_skew": -0.05025,
+      "at_skew": 0.00535,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 15,
+      "longest_homopolymer_base": "A",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 17186,
+        "C": 9353,
+        "G": 8458,
+        "T": 17003,
+        "N": 0,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.9052,
+      "dinucleotide_rho": {
+        "AA": 1.1803,
+        "AC": 0.7347,
+        "AG": 0.9634,
+        "AT": 0.982,
+        "CA": 0.8903,
+        "CC": 1.3761,
+        "CG": 0.9052,
+        "CT": 0.9512,
+        "GA": 1.0961,
+        "GC": 0.9433,
+        "GG": 1.2779,
+        "GT": 0.7959,
+        "TA": 0.8302,
+        "TC": 1.0895,
+        "TG": 0.951,
+        "TT": 1.1467
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "52,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "15 (A)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/103 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 50500,
+        "ter_estimate": 500
+      }
+    },
+    {
+      "status": "PASS",
+      "id": "contig_02",
+      "length": 31000,
+      "topology": "linear",
+      "gc_percent": 33.7273,
+      "at_percent": 66.2727,
+      "gc_skew": 0.01194,
+      "at_skew": -0.06869,
+      "n_count": 200,
+      "n_percent": 0.6452,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 16,
+      "longest_homopolymer_base": "T",
+      "longest_n_run": 100,
+      "n_gaps": 2,
+      "composition": {
+        "A": 9505,
+        "C": 5132,
+        "G": 5256,
+        "T": 10907,
+        "N": 200,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.9547,
+      "dinucleotide_rho": {
+        "AA": 1.1872,
+        "AC": 0.8146,
+        "AG": 0.9464,
+        "AT": 0.9496,
+        "CA": 0.9112,
+        "CC": 1.2888,
+        "CG": 0.9547,
+        "CT": 0.9636,
+        "GA": 1.0839,
+        "GC": 0.8816,
+        "GG": 1.3369,
+        "GT": 0.8205,
+        "TA": 0.8382,
+        "TC": 1.0824,
+        "TG": 0.9059,
+        "TT": 1.1476
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.645% (2 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "31,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "16 (T)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/61 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 2000,
+        "ter_estimate": 26500
+      }
+    },
+    {
+      "status": "PASS",
+      "id": "contig_03",
+      "length": 24000,
+      "topology": "linear",
+      "gc_percent": 41.7375,
+      "at_percent": 58.2625,
+      "gc_skew": 0.04003,
+      "at_skew": -0.0158,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 17,
+      "longest_homopolymer_base": "A",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 6881,
+        "C": 4808,
+        "G": 5209,
+        "T": 7102,
+        "N": 0,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.8807,
+      "dinucleotide_rho": {
+        "AA": 1.1127,
+        "AC": 0.745,
+        "AG": 1.0104,
+        "AT": 1.0559,
+        "CA": 0.9373,
+        "CC": 1.2023,
+        "CG": 0.8807,
+        "CT": 1.0115,
+        "GA": 1.2321,
+        "GC": 0.8088,
+        "GG": 1.218,
+        "GT": 0.7448,
+        "TA": 0.7632,
+        "TC": 1.2504,
+        "TG": 0.9109,
+        "TT": 1.1249
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "24,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "17 (A)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "1/47 (2.13%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [
+        {
+          "start": 18500,
+          "end": 19500,
+          "mid": 19000.0,
+          "gc_percent": 56.5,
+          "robust_z": 3.52
+        }
+      ],
+      "ori_ter": {
+        "ori_estimate": 3500,
+        "ter_estimate": 23500
+      }
+    },
+    {
+      "status": "FAIL",
+      "id": "contig_04",
+      "length": 18000,
+      "topology": "linear",
+      "gc_percent": 32.9938,
+      "at_percent": 67.0062,
+      "gc_skew": -0.02077,
+      "at_skew": 0.02368,
+      "n_count": 1800,
+      "n_percent": 10.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 12,
+      "longest_homopolymer_base": "T",
+      "longest_n_run": 1800,
+      "n_gaps": 1,
+      "composition": {
+        "A": 5556,
+        "C": 2728,
+        "G": 2617,
+        "T": 5299,
+        "N": 1800,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.9055,
+      "dinucleotide_rho": {
+        "AA": 1.1673,
+        "AC": 0.744,
+        "AG": 0.9583,
+        "AT": 0.9763,
+        "CA": 0.9738,
+        "CC": 1.3803,
+        "CG": 0.9055,
+        "CT": 0.8787,
+        "GA": 1.0508,
+        "GC": 0.9214,
+        "GG": 1.3768,
+        "GT": 0.8015,
+        "TA": 0.8128,
+        "TC": 1.1118,
+        "TG": 0.9066,
+        "TT": 1.1852
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "FAIL",
+          "value": "10.000% (1 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "18,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "12 (T)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/32 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 17500,
+        "ter_estimate": 8500
+      }
+    },
+    {
+      "status": "WARN",
+      "id": "contig_05",
+      "length": 12000,
+      "topology": "linear",
+      "gc_percent": 43.33,
+      "at_percent": 56.67,
+      "gc_skew": -0.08024,
+      "at_skew": -0.09136,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 6,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 13,
+      "longest_homopolymer_base": "T",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 3088,
+        "C": 2807,
+        "G": 2390,
+        "T": 3709,
+        "N": 0,
+        "other": 6
+      },
+      "cpg_obs_exp": 0.8748,
+      "dinucleotide_rho": {
+        "AA": 1.251,
+        "AC": 0.7878,
+        "AG": 1.0602,
+        "AT": 0.9147,
+        "CA": 0.9207,
+        "CC": 1.2627,
+        "CG": 0.8748,
+        "CT": 0.9464,
+        "GA": 1.1496,
+        "GC": 0.9052,
+        "GG": 1.2963,
+        "GT": 0.7541,
+        "TA": 0.7555,
+        "TC": 1.0386,
+        "TG": 0.8543,
+        "TT": 1.2693
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "WARN",
+          "value": "6",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "12,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "13 (T)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/23 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 11500,
+        "ter_estimate": 1000
+      }
+    },
+    {
+      "status": "PASS",
+      "id": "contig_06",
+      "length": 9000,
+      "topology": "linear",
+      "gc_percent": 40.0444,
+      "at_percent": 59.9556,
+      "gc_skew": -0.02664,
+      "at_skew": 0.01927,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 22.2222,
+      "longest_homopolymer": 17,
+      "longest_homopolymer_base": "T",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 2750,
+        "C": 1850,
+        "G": 1754,
+        "T": 2646,
+        "N": 0,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.9043,
+      "dinucleotide_rho": {
+        "AA": 1.1224,
+        "AC": 0.7289,
+        "AG": 1.0021,
+        "AT": 1.0613,
+        "CA": 0.9041,
+        "CC": 1.1782,
+        "CG": 0.9043,
+        "CT": 1.0389,
+        "GA": 1.2633,
+        "GC": 0.7933,
+        "GG": 1.2405,
+        "GT": 0.7118,
+        "TA": 0.7657,
+        "TC": 1.2945,
+        "TG": 0.9038,
+        "TT": 1.1005
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "9,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "17 (T)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/17 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 1500,
+        "ter_estimate": 6000
+      }
+    },
+    {
+      "status": "PASS",
+      "id": "contig_07",
+      "length": 5000,
+      "topology": "linear",
+      "gc_percent": 36.64,
+      "at_percent": 63.36,
+      "gc_skew": -0.00109,
+      "at_skew": 0.00568,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 9,
+      "longest_homopolymer_base": "T",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 1593,
+        "C": 917,
+        "G": 915,
+        "T": 1575,
+        "N": 0,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.8881,
+      "dinucleotide_rho": {
+        "AA": 1.0878,
+        "AC": 0.6642,
+        "AG": 1.0121,
+        "AT": 1.1003,
+        "CA": 0.9689,
+        "CC": 1.1895,
+        "CG": 0.8881,
+        "CT": 0.9869,
+        "GA": 1.4925,
+        "GC": 0.5901,
+        "GG": 1.0214,
+        "GT": 0.7287,
+        "TA": 0.6418,
+        "TC": 1.4682,
+        "TG": 1.0411,
+        "TT": 1.0645
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "5,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "9 (T)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/9 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 2000,
+        "ter_estimate": 3500
+      }
+    },
+    {
+      "status": "PASS",
+      "id": "contig_08",
+      "length": 2500,
+      "topology": "linear",
+      "gc_percent": 38.2,
+      "at_percent": 61.8,
+      "gc_skew": -0.02408,
+      "at_skew": 0.06019,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 7,
+      "longest_homopolymer_base": "A",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 819,
+        "C": 489,
+        "G": 466,
+        "T": 726,
+        "N": 0,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.8561,
+      "dinucleotide_rho": {
+        "AA": 1.0366,
+        "AC": 0.8118,
+        "AG": 0.9567,
+        "AT": 1.1147,
+        "CA": 1.0179,
+        "CC": 1.2551,
+        "CG": 0.8561,
+        "CT": 0.9017,
+        "GA": 1.2975,
+        "GC": 0.7244,
+        "GG": 1.2208,
+        "GT": 0.7097,
+        "TA": 0.7571,
+        "TC": 1.2187,
+        "TG": 1.0054,
+        "TT": 1.1198
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "2,500 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "7 (A)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/4 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 1000,
+        "ter_estimate": 2000
+      }
+    },
+    {
+      "status": "WARN",
+      "id": "contig_09",
+      "length": 400,
+      "topology": "linear",
+      "gc_percent": 39.5,
+      "at_percent": 60.5,
+      "gc_skew": 0.07595,
+      "at_skew": 0.09917,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 5,
+      "longest_homopolymer_base": "C",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 133,
+        "C": 73,
+        "G": 85,
+        "T": 109,
+        "N": 0,
+        "other": 0
+      },
+      "cpg_obs_exp": 0.9048,
+      "dinucleotide_rho": {
+        "AA": 0.8388,
+        "AC": 0.7434,
+        "AG": 1.0996,
+        "AT": 1.3001,
+        "CA": 0.8673,
+        "CC": 1.4297,
+        "CG": 0.9048,
+        "CT": 0.9071,
+        "GA": 1.2415,
+        "GC": 0.7109,
+        "GG": 1.11,
+        "GT": 0.8223,
+        "TA": 1.1064,
+        "TC": 1.2599,
+        "TG": 0.8223,
+        "TT": 0.8438
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "WARN",
+          "value": "400 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "5 (C)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/1 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": null,
+        "ter_estimate": null
+      }
+    }
+  ],
+  "meta": {
+    "genoqc_version": "0.1.0",
+    "python": "3.13.18",
+    "timestamp_utc": "2026-12-06T11:09:56+00:00"
+  }
+}

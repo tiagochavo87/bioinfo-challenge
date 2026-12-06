@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "input": {
+    "path": "data/ecoli_k12_first10kb.fasta",
+    "sha256": "b84a8b3c3e7130b7485ac63da29c9f5cecc234f5cd490e0c3e3a6f375c49e92b"
+  },
+  "parameters": {
+    "window": 500,
+    "step": 100,
+    "thresholds": {
+      "max_n_percent_warn": 1.0,
+      "max_n_percent_fail": 5.0,
+      "max_ambiguous_warn": 0,
+      "max_invalid_fail": 0,
+      "min_length_warn": 500,
+      "gc_outlier_z": 3.5,
+      "max_outlier_windows_warn": 5.0,
+      "max_homopolymer_warn": 20
+    }
+  },
+  "assembly": {
+    "n_sequences": 1,
+    "total_length": 10000,
+    "min_length": 10000,
+    "max_length": 10000,
+    "mean_length": 10000.0,
+    "median_length": 10000.0,
+    "N50": 10000,
+    "L50": 1,
+    "N90": 10000,
+    "L90": 1,
+    "gc_percent": 52.07,
+    "n_count": 0,
+    "n_percent": 0.0,
+    "n_per_100kb": 0.0,
+    "ambiguous_count": 0,
+    "invalid_count": 0,
+    "composition": {
+      "A": 2491,
+      "C": 2511,
+      "G": 2696,
+      "T": 2302,
+      "N": 0,
+      "other": 0
+    }
+  },
+  "sequences": [
+    {
+      "status": "PASS",
+      "id": "gi|49175990|ref|NC_000913.2|",
+      "length": 10000,
+      "topology": "linear",
+      "gc_percent": 52.07,
+      "at_percent": 47.93,
+      "gc_skew": 0.03553,
+      "at_skew": 0.03943,
+      "n_count": 0,
+      "n_percent": 0.0,
+      "ambiguous_count": 0,
+      "invalid_count": 0,
+      "lowercase_percent": 0.0,
+      "longest_homopolymer": 9,
+      "longest_homopolymer_base": "T",
+      "longest_n_run": 0,
+      "n_gaps": 0,
+      "composition": {
+        "A": 2491,
+        "C": 2511,
+        "G": 2696,
+        "T": 2302,
+        "N": 0,
+        "other": 0
+      },
+      "cpg_obs_exp": 1.1405,
+      "dinucleotide_rho": {
+        "AA": 1.312,
+        "AC": 0.8362,
+        "AG": 0.7714,
+        "AT": 1.1092,
+        "CA": 1.0041,
+        "CC": 0.9057,
+        "CG": 1.1405,
+        "CT": 0.9343,
+        "GA": 0.9665,
+        "GC": 1.2868,
+        "GG": 0.8861,
+        "GT": 0.8557,
+        "TA": 0.6959,
+        "TC": 0.9447,
+        "TG": 1.2279,
+        "TT": 1.1229
+      },
+      "checks": [
+        {
+          "name": "N content",
+          "status": "PASS",
+          "value": "0.000% (0 gaps)",
+          "rule": "WARN > 1.0%, FAIL > 5.0%"
+        },
+        {
+          "name": "IUPAC ambiguous bases",
+          "status": "PASS",
+          "value": "0",
+          "rule": "WARN > 0"
+        },
+        {
+          "name": "Invalid characters",
+          "status": "PASS",
+          "value": "0",
+          "rule": "FAIL > 0"
+        },
+        {
+          "name": "Sequence length",
+          "status": "PASS",
+          "value": "10,000 bp",
+          "rule": "WARN < 500 bp"
+        },
+        {
+          "name": "Longest homopolymer",
+          "status": "PASS",
+          "value": "9 (T)",
+          "rule": "WARN > 20"
+        },
+        {
+          "name": "GC outlier windows",
+          "status": "PASS",
+          "value": "0/96 (0.00%)",
+          "rule": "abs(robust z) > 3.5 vs. genome-wide windows; WARN if > 5.0% of windows"
+        }
+      ],
+      "gc_outlier_windows": [],
+      "ori_ter": {
+        "ori_estimate": 650,
+        "ter_estimate": 5250
+      }
+    }
+  ],
+  "meta": {
+    "genoqc_version": "0.1.0",
+    "python": "3.13.18",
+    "timestamp_utc": "2026-12-06T11:09:54+00:00"
+  }
+}

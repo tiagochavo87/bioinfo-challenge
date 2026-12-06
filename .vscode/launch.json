@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "GenoQC: cloroplasto de A. thaliana",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "genoqc",
+      "cwd": "${workspaceFolder}/01-genoqc",
+      "args": ["data/NC_000932.gb", "-o", "examples/arabidopsis_chloroplast"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "GenoQC: arquivo aberto no editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "genoqc",
+      "cwd": "${workspaceFolder}/01-genoqc",
+      "args": ["${file}", "-o", "${workspaceFolder}/01-genoqc/results/${fileBasenameNoExtension}"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "GenoQC: testes (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "cwd": "${workspaceFolder}",
+      "args": ["01-genoqc/tests", "-q"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
