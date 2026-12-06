@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "bioinfo-challenge: 10 Python bioinformatics tools in 14 days"
+type: software
+authors:
+  - family-names: Chaves
+    alias: tiagochavo87
+repository-code: "https://github.com/tiagochavo87/bioinfo-challenge"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-06
+keywords:
+  - bioinformatics
+  - genomics
+  - python
+  - biopython
+  - computational biology
+  - genome quality control
+abstract: >-
+  A monorepo of ten Python bioinformatics tools built in 14 days, sharing one
+  environment and one Docker image. Project 01, GenoQC, performs genome quality
+  control: GC content, nucleotide composition, N/ambiguous bases, N50/L50,
+  sliding-window GC skew with oriC/ter estimation, robust GC-outlier detection
+  and automated HTML/Markdown/JSON/TSV reports.

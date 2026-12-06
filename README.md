@@ -1,6 +1,8 @@
 # Challenge: 10 bioinformatics projects in 14 days
 
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 
 One folder, one environment, ten tools. Each project lives in its own numbered subfolder,
 and they all share the same `requirements.txt`, the same `.venv` and the same Docker image.
