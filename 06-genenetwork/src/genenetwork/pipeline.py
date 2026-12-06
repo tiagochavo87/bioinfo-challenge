@@ -92,6 +92,10 @@ def prepare(path: str, o: NetworkOptions, log=print) -> tuple[Loaded, nx.Graph, 
     return ld, g, notes
 
 
+def _safe_name(text: str) -> str:
+    return "".join(c if c.isalnum() or c in "-_" else "_" for c in text)
+
+
 def _fmt_p(p) -> str:
     if p is None or (isinstance(p, float) and np.isnan(p)):
         return "–"
@@ -209,6 +213,8 @@ def run_analyze(path: str, outdir: str | Path, o: AnalyzeOptions) -> dict:
         figs["corr"] = P.correlation_heatmap(corr, pd_ / "centrality_correlation.png")
         if len(mods):
             figs["modules"] = P.module_sizes(mods, pd_ / "modules.png")
+            if len(mods) >= 2:
+                figs["module_map"] = P.module_map(g, member, mods, pd_ / "module_map.png", seed=o.seed)
         figs["roles"] = P.role_plot(roles, nodes, pd_ / "roles.png")
         if curves is not None:
             figs["robustness"] = P.robustness_plot(curves, pd_ / "robustness.png")
@@ -216,6 +222,11 @@ def run_analyze(path: str, outdir: str | Path, o: AnalyzeOptions) -> dict:
             main_bg = o.control[0] if o.control else "all other genes"
             figs["auc"] = P.geneset_auc(tests_df[tests_df.background == main_bg], pd_ / "geneset_auc.png")
             figs["bins"] = P.degree_bin_plot(bins, list(sets), pd_ / "geneset_degree_bins.png")
+            for nm, _ in o.gene_sets:
+                f = P.geneset_network(g, nodes, member, sets[nm], nm, pd_ / f"network_{_safe_name(nm)}.png",
+                                      seed=o.seed)
+                if f is not None:
+                    figs[f"setnet:{nm}"] = f
 
     # ------------------------------------------------------------------ report
     rep = Report(title=f"GeneNetwork: {name}",
@@ -274,7 +285,7 @@ def run_analyze(path: str, outdir: str | Path, o: AnalyzeOptions) -> dict:
         rep.table(mods.head(25))
     rc = nodes.role.value_counts().reindex(H.ROLES).dropna().astype(int)
     rep.table(pd.DataFrame({"role (Guimerà & Amaral)": rc.index, "genes": rc.to_numpy()}))
-    for k in ("modules", "roles"):
+    for k in ("module_map", "modules", "roles"):
         if k in figs:
             rep.figure(figs[k])
 
@@ -308,6 +319,8 @@ def run_analyze(path: str, outdir: str | Path, o: AnalyzeOptions) -> dict:
         for k in ("auc", "bins"):
             if k in figs:
                 rep.figure(figs[k])
+        for k in [k for k in figs if k.startswith("setnet:")]:
+            rep.figure(figs[k])
 
     rep.meta = {"input": ld.source, "sha256": sha256(ld.source), "format": ld.fmt,
                 "info": o.network.info, "aliases": o.network.aliases,

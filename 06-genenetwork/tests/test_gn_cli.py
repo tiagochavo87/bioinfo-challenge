@@ -19,7 +19,8 @@ def test_analyze_end_to_end(tmp_path, capsys):
     assert {t["background"] for t in d["geneset_tests"]} == {"all other genes", "ctl"}
     for f in ("nodes.tsv", "hubs.tsv", "modules.tsv", "edges.tsv.gz", "robustness.tsv", "geneset_tests.tsv",
               "geneset_mapping.tsv", "network.graphml", "genenetwork_report.md", "plots/hub_network.png",
-              "plots/robustness.png", "plots/geneset_auc.png", "plots/roles.png"):
+              "plots/robustness.png", "plots/geneset_auc.png", "plots/roles.png", "plots/module_map.png",
+              "plots/network_leaders.png"):
         assert (out / f).exists(), f
     html = (out / "genenetwork_report.html").read_text(encoding="utf-8")
     assert "Hubs and bottlenecks" in html and "NOT_A_GENE" not in html

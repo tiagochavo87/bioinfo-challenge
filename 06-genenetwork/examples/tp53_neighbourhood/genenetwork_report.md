@@ -98,6 +98,8 @@ Louvain (resolution 1, seed 1): 4 modules with at least 3 genes, modularity Q = 
 | peripheral | 201 |
 | connector | 46 |
 
+![module_map](plots/module_map.png)
+
 ![modules](plots/modules.png)
 
 ![roles](plots/roles.png)
@@ -140,6 +142,6 @@ Share of genes that must be removed to halve the largest component — degree: 5
     "pandas": "3.1.2",
     "matplotlib": "3.11.2"
   },
-  "runtime_s": 13.4
+  "runtime_s": 16.6
 }
 ```

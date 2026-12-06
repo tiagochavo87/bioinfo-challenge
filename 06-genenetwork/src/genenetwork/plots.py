@@ -221,3 +221,97 @@ def compare_plot(rows: pd.DataFrame, labels: tuple[str, str], path: Path) -> Pat
     ax.legend(frameon=False, fontsize=8)
     ax.grid(alpha=0.3, color=GRID)
     return _save(fig, path)
+
+
+def module_map(g: nx.Graph, member: dict, mods: pd.DataFrame, path: Path, top: int = 16, seed: int = 1) -> Path:
+    """The whole network seen from above: modules on a circle (area = genes), chords = links between modules."""
+    keep = list(mods.sort_values("genes", ascending=False).module[:top])
+    ks = set(keep)
+    between: dict = {}
+    for a, b in g.edges:
+        ma, mb = member.get(a, 0), member.get(b, 0)
+        if ma != mb and ma in ks and mb in ks:
+            k = (min(ma, mb), max(ma, mb))
+            between[k] = between.get(k, 0) + 1
+    info = mods.set_index("module")
+    ang = {m: np.pi / 2 - 2 * np.pi * i / len(keep) for i, m in enumerate(keep)}
+    pos = {m: (np.cos(a), np.sin(a)) for m, a in ang.items()}
+    fig, ax = plt.subplots(figsize=(10.5, 10.5))
+    wmax = max(between.values()) if between else 1
+    for (a, b), w in sorted(between.items(), key=lambda t: t[1]):
+        if w < 0.03 * wmax:
+            continue
+        (x0, y0), (x1, y1) = pos[a], pos[b]
+        t = np.linspace(0, 1, 40)                      # quadratic Bezier bent towards the centre
+        cx, cy = 0.15 * (x0 + x1), 0.15 * (y0 + y1)
+        xs = (1 - t) ** 2 * x0 + 2 * (1 - t) * t * cx + t ** 2 * x1
+        ys = (1 - t) ** 2 * y0 + 2 * (1 - t) * t * cy + t ** 2 * y1
+        ax.plot(xs, ys, color="#94a3b8", lw=0.3 + 9 * w / wmax, alpha=0.25 + 0.55 * w / wmax, zorder=1,
+                solid_capstyle="round")
+    size = np.array([info.loc[m, "genes"] for m in keep], float)
+    colors = [SERIES[i] if i < len(SERIES) - 1 else "#94a3b8" for i in range(len(keep))]
+    ax.scatter([pos[m][0] for m in keep], [pos[m][1] for m in keep], s=80 + 3200 * size / size.max(), c=colors,
+               edgecolors="white", linewidths=2, zorder=2)
+    for m in keep:
+        a = ang[m]
+        r = 1.22 + 0.10 * np.sqrt(info.loc[m, "genes"] / size.max())
+        genes = ", ".join(str(info.loc[m, "top_genes"]).split(", ")[:3])
+        ha = "left" if np.cos(a) > 0.2 else ("right" if np.cos(a) < -0.2 else "center")
+        ax.text(r * np.cos(a), r * np.sin(a), f"M{m} · {int(info.loc[m, 'genes']):,} genes\n{genes}", fontsize=8,
+                color=INK, ha=ha, va="center", zorder=3)
+    ax.set_xlim(-1.9, 1.9)
+    ax.set_ylim(-1.75, 1.75)
+    ax.set_aspect("equal")
+    ax.axis("off")
+    ax.set_title(f"The network seen from above: its {len(keep)} largest modules\n"
+                 "circle area = genes in the module · chord width = links between two modules", fontsize=11.5)
+    return _save(fig, path)
+
+
+def geneset_network(g: nx.Graph, nodes: pd.DataFrame, member: dict, genes, name: str, path: Path,
+                    max_nodes: int = 150, per_module: int = 25, label: int = 4, seed: int = 1) -> Path | None:
+    """Links among the best-connected genes of a set, coloured by module, sized by degree in the whole network."""
+    present = [v for v in genes if v in g]
+    if len(present) < 3:
+        return None
+    # best-connected genes, at most ``per_module`` from one module, so one dense complex (the
+    # ribosome, for essential genes) does not fill the whole picture
+    ranked = nodes.loc[present].sort_values(["degree", "betweenness"], ascending=False)
+    taken: dict = {}
+    chosen = []
+    for v in ranked.index:
+        m = member.get(v, 0)
+        if taken.get(m, 0) < per_module:
+            chosen.append(v)
+            taken[m] = taken.get(m, 0) + 1
+        if len(chosen) >= max_nodes:
+            break
+    from .metrics import induced
+    sub = induced(g, chosen)
+    sub.remove_nodes_from([v for v in list(sub) if sub.degree(v) == 0])
+    if sub.number_of_nodes() < 3:
+        return None
+    vs = list(sub)
+    pos = nx.spring_layout(sub, seed=seed, k=1.5 / np.sqrt(len(vs)), iterations=200)
+    mods = [m for m, _ in pd.Series([member.get(v, 0) for v in vs]).value_counts().items()]
+    col = {m: SERIES[i] if i < len(SERIES) - 1 else NEUTRAL for i, m in enumerate(mods)}
+    fig, ax = plt.subplots(figsize=(11, 9))
+    nx.draw_networkx_edges(sub, pos, ax=ax, edge_color=NEUTRAL, width=0.4, alpha=0.6)
+    deg = nodes.loc[vs, "degree"].to_numpy(float)
+    nx.draw_networkx_nodes(sub, pos, ax=ax, nodelist=vs, node_size=20 + 380 * deg / deg.max(),
+                           node_color=[col[member.get(v, 0)] for v in vs], edgecolors="white", linewidths=0.8)
+    top = set()
+    for m in mods:                                     # label the best-connected genes of every module
+        in_m = [v for v in vs if member.get(v, 0) == m]
+        top |= set(nodes.loc[in_m].sort_values("degree", ascending=False).index[:label])
+    nx.draw_networkx_labels(sub, pos, labels={v: v for v in vs if v in top}, ax=ax, font_size=7, font_color=INK)
+    for m in mods[:len(SERIES) - 1]:
+        ax.scatter([], [], c=col[m], s=60, label=f"module {m}" if m else "small modules")
+    if len(mods) > len(SERIES) - 1:
+        ax.scatter([], [], c=NEUTRAL, s=60, label=f"{len(mods) - len(SERIES) + 1} other modules")
+    ax.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(1, 1), title="Louvain module",
+              title_fontsize=8.5)
+    ax.set_title(f"{name}: {len(vs)} best-connected genes of the set (at most {per_module} per module) and their links\n"
+                 f"size = degree in the whole network · colour = module · labels = top {label} per module")
+    ax.axis("off")
+    return _save(fig, path)

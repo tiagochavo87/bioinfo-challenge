@@ -133,6 +133,6 @@ Links are compared only among genes present in both networks, so a database that
     "pandas": "3.1.2",
     "matplotlib": "3.11.2"
   },
-  "runtime_s": 14.0
+  "runtime_s": 17.2
 }
 ```

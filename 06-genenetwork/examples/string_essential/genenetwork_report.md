@@ -123,6 +123,8 @@ Louvain (resolution 1, seed 1): 65 modules with at least 3 genes, modularity Q =
 | kinless | 142 |
 | unassigned | 178 |
 
+![module_map](plots/module_map.png)
+
 ![modules](plots/modules.png)
 
 ![roles](plots/roles.png)
@@ -170,6 +172,8 @@ Gene symbols are matched by name, then through HGNC ids and previous or alias sy
 
 ![geneset_degree_bins](plots/geneset_degree_bins.png)
 
+![network_essential](plots/network_essential.png)
+
 ## Reproducibility
 
 ```json
@@ -209,6 +213,6 @@ Gene symbols are matched by name, then through HGNC ids and previous or alias sy
     "pandas": "3.1.2",
     "matplotlib": "3.11.2"
   },
-  "runtime_s": 273.4
+  "runtime_s": 276.3
 }
 ```

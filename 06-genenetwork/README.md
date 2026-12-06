@@ -41,6 +41,7 @@ Interaction databases such as STRING and BioGRID turn decades of experiments int
 | 💥 | **Robustness** | size of the largest component as genes are removed by degree, by betweenness or at random |
 | 🧪 | **Gene sets** | AUC and Mann–Whitney test per centrality against all other genes or a control list, hub enrichment (Fisher), membership by degree decile; genes left without links are kept as degree 0, not dropped |
 | ⚖️ | **Compare** | two networks over the same genes: shared links (Jaccard), degree correlation, shared hubs with a hypergeometric test |
+| 🗺️ | **Network drawings** | the most central genes and their links, a map of the modules and the links between them, and the network of each gene set, coloured by module and sized by degree |
 | 🧾 | **Output** | HTML (self-contained), Markdown, JSON, TSV tables, PNG figures, optional GraphML for Cytoscape or Gephi |
 
 ---
@@ -74,6 +75,8 @@ The consensus ranking is led by **RPS27A, UBA52 and FAU**, three genes that each
 
 ### 3️⃣ Modules are biological machines
 
+<img src="docs/img/string_module_map.png" width="760">
+
 <img src="docs/img/string_modules.png" width="850">
 
 Louvain finds **65 modules (modularity Q = 0.69)**, and their best-connected genes name them almost by themselves: the ribosome (RPS/RPL), the spliceosome (EFTUD2, SNRP…), DNA repair and the cell cycle (BRCA1, CDK1, PLK1, RAD51, ATM), oxidative phosphorylation (ATP5F1A, NDUF…), vesicle traffic (CLTC, VAMP2, SNAP25), cilia (CEP290, IFT88), keratin-associated proteins, defensins and tRNA synthetases. The ribosome module is the densest (density 0.10, conductance 0.09).
@@ -96,6 +99,10 @@ Louvain finds **65 modules (modularity Q = 0.69)**, and their best-connected gen
 A random essential gene has more partners than a random non-essential gene **93% of the time** (median 69 vs 4 partners, p < 10⁻¹⁸⁰). **33% of essential genes are hubs, against 3% of all other genes and 0.7% of non-essential genes** (odds ratio 15 against all genes). Among the 1% most connected genes, 53 are essential and one is non-essential.
 
 <img src="docs/img/essential_degree_bins.png" width="850">
+
+<img src="docs/img/essential_network.png" width="850">
+
+Drawn as a network, the best-connected essential genes fall into the cell's core machines: the ribosome (RPS/RPL, FAU, UBA52), the spliceosome (SNRPF, SNRPD2, EFTUD2, EIF4A3), oxidative phosphorylation (ATP5F1A, UQCRFS1, CYCS), RNA polymerase II (POLR2A/B/C), the cell cycle (CDK1, PLK1, CCNA2, CDC20) and protein turnover (VCP, RBX1, SKP1). At most 25 genes are taken per module so that the ribosome does not fill the picture.
 
 Is it just the ribosome? Removing the 53 ribosomal proteins from the essential list leaves the degree AUC at **0.92**; removing every gene of the ribosome module (177 essential genes) leaves **0.91**. Is it text mining? On STRING's **physical** network alone (10,746 genes, 86,519 links with score ≥ 700, [`examples/physical_essential`](examples/physical_essential/genenetwork_report.md)) the AUC is **0.91**.
 
