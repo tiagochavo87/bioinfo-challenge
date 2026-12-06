@@ -177,7 +177,7 @@ def run_analyze(path: str, outdir: str | Path, o: AnalyzeOptions) -> dict:
     write_tsv(mods, out / "modules.tsv")
     write_tsv(dist, out / "degree_distribution.tsv")
     write_tsv(corr.reset_index().rename(columns={"index": "metric"}), out / "centrality_correlation.tsv")
-    with gzip.open(out / "edges.tsv.gz", "wt", encoding="utf-8") as fh:
+    with gzip.open(out / "edges.tsv.gz", "wt", encoding="utf-8", newline="\n") as fh:
         fh.write("gene_a\tgene_b\tweight\n")
         for a, b, w in g.edges(data="weight", default=1.0):
             fh.write(f"{a}\t{b}\t{w:.6g}\n")

@@ -9,7 +9,7 @@
 ![Data](https://img.shields.io/badge/data-STRING%20v12%20human-1d5fb8)
 ![igraph](https://img.shields.io/badge/centralities-identical%20to%20igraph-008a17)
 ![NetworkX](https://img.shields.io/badge/graphs-NetworkX-6b7280)
-![Tests](https://img.shields.io/badge/tests-43-2a9d8f)
+![Tests](https://img.shields.io/badge/tests-44-2a9d8f)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 <img src="docs/img/genenetwork_card.png" alt="GeneNetwork summary for the human STRING v12 interactome" width="900">
@@ -137,7 +137,7 @@ Every physical link with score ≥ 700 is also a functional link with score ≥ 
 
 The last line is why betweenness is exact by default up to 25,000 genes: sampling ranks genes well overall but moves many genes across the bottleneck cut-off. NetworkX's own exact algorithm, a Python loop, would need about half an hour here.
 
-The 43 tests use graphs with known answers (Zachary's karate club, stars, paths, barbells, two cliques), brute-force AUCs, SciPy's Benjamini–Hochberg, hand-made STRING, BioGRID, TSV, CSV and SIF files, a run with a non-UTF-8 locale, two runs under different Python hash seeds that must agree, and the committed STRING slices themselves (sizes, TP53 degree, old gene symbols reaching current names).
+The 44 tests use graphs with known answers (Zachary's karate club, stars, paths, barbells, two cliques), brute-force AUCs, SciPy's Benjamini–Hochberg, hand-made STRING, BioGRID, TSV, CSV and SIF files, a run with a non-UTF-8 locale, two runs under different Python hash seeds that must agree, Unix line endings on every platform, and the committed STRING slices themselves (sizes, TP53 degree, old gene symbols reaching current names).
 
 ---
 
@@ -150,7 +150,7 @@ cd X:\bioinfo-challenge-git
 .\.venv\Scripts\Activate.ps1
 pip install --no-deps -e 06-genenetwork      # once, to add the genenetwork command
 
-pytest 06-genenetwork\tests -q               # should end with "43 passed"
+pytest 06-genenetwork\tests -q               # should end with "44 passed"
 
 cd 06-genenetwork
 genenetwork analyze data\9606.protein.links.v12.0.min700.txt.gz --info data\9606.protein.info.v12.0.names.txt.gz --aliases data\9606.protein.aliases.v12.0.genes.txt.gz --gene-set essential=data\CEGv2.txt --control non_essential=data\NEGv1.txt -o results\essential

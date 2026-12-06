@@ -91,7 +91,7 @@ pytest 02-phylocompare/tests -q       # should end with "45 passed"
 pytest 03-orthologfinder/tests -q     # "26 passed, 2 skipped" (27 passed if BLAST+ is installed)
 pytest 04-evorate/tests -q            # should end with "29 passed"
 pytest 05-variantscope/tests -q       # should end with "49 passed"
-pytest 06-genenetwork/tests -q        # should end with "43 passed"
+pytest 06-genenetwork/tests -q        # should end with "44 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser

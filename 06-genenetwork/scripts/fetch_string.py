@@ -72,7 +72,7 @@ def slice_links(src: Path, dest: Path, min_score: int) -> int:
     slice is read by the same parser as the official file.
     """
     n = 0
-    with gzip.open(src, "rt", encoding="utf-8") as fh, gzip.open(dest, "wt", encoding="utf-8",
+    with gzip.open(src, "rt", encoding="utf-8") as fh, gzip.open(dest, "wt", encoding="utf-8", newline="\n",
                                                                   compresslevel=9) as out:
         out.write(fh.readline())
         for line in fh:
@@ -85,21 +85,21 @@ def slice_links(src: Path, dest: Path, min_score: int) -> int:
 
 def slim_info(src: Path, dest: Path) -> int:
     n = 0
-    with gzip.open(src, "rt", encoding="utf-8") as fh, gzip.open(dest, "wt", encoding="utf-8",
+    with gzip.open(src, "rt", encoding="utf-8") as fh, gzip.open(dest, "wt", encoding="utf-8", newline="\n",
                                                                   compresslevel=9) as out:
         for line in fh:
-            out.write("\t".join(line.rstrip("\n").split("\t")[:3]) + "\n")
+            out.write("\t".join(line.rstrip("\r\n").split("\t")[:3]) + "\n")
             n += 1
     return n - 1
 
 
 def slim_aliases(src: Path, dest: Path) -> int:
     n = 0
-    with gzip.open(src, "rt", encoding="utf-8") as fh, gzip.open(dest, "wt", encoding="utf-8",
+    with gzip.open(src, "rt", encoding="utf-8") as fh, gzip.open(dest, "wt", encoding="utf-8", newline="\n",
                                                                   compresslevel=9) as out:
         out.write(fh.readline())
         for line in fh:
-            if line.rstrip("\n").rsplit("\t", 1)[-1] in ALIAS_SOURCES:
+            if line.rstrip("\r\n").rsplit("\t", 1)[-1] in ALIAS_SOURCES:
                 out.write(line)
                 n += 1
     return n

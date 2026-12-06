@@ -113,7 +113,7 @@ Share of genes that must be removed to halve the largest component — degree: 5
 ```json
 {
   "input": "data/9606.protein.links.v12.0.min700.txt.gz",
-  "sha256": "99a3d04528374aec79cdf7f316520986b495a5fd3f31b421fef9d1f237bbdb97",
+  "sha256": "6323c0f380cbb1fa07a5af326bd834c9b9f9833ac7e29d7180701e320993e634",
   "format": "string",
   "info": "data/9606.protein.info.v12.0.names.txt.gz",
   "aliases": "data/9606.protein.aliases.v12.0.genes.txt.gz",
@@ -140,6 +140,6 @@ Share of genes that must be removed to halve the largest component — degree: 5
     "pandas": "3.1.2",
     "matplotlib": "3.11.2"
   },
-  "runtime_s": 13.8
+  "runtime_s": 13.4
 }
 ```

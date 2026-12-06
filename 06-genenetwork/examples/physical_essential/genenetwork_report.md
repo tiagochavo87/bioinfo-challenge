@@ -175,7 +175,7 @@ Gene symbols are matched by name, then through HGNC ids and previous or alias sy
 ```json
 {
   "input": "data/9606.protein.physical.links.v12.0.min400.txt.gz",
-  "sha256": "0fb92b531651f0afd3aef34786d1dd61a52a22708fa5bf150e2e4ccead36f2c1",
+  "sha256": "736da130e36a3aca32e4f4664f149c4f66421cd2a56fb3fc6b55cc84b0d7a5db",
   "format": "string",
   "info": "data/9606.protein.info.v12.0.names.txt.gz",
   "aliases": "data/9606.protein.aliases.v12.0.genes.txt.gz",
@@ -209,6 +209,6 @@ Gene symbols are matched by name, then through HGNC ids and previous or alias sy
     "pandas": "3.1.2",
     "matplotlib": "3.11.2"
   },
-  "runtime_s": 72.7
+  "runtime_s": 76.3
 }
 ```

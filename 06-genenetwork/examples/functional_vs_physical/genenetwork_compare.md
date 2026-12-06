@@ -113,8 +113,8 @@ Links are compared only among genes present in both networks, so a database that
     "data/9606.protein.physical.links.v12.0.min400.txt.gz"
   ],
   "sha256": [
-    "99a3d04528374aec79cdf7f316520986b495a5fd3f31b421fef9d1f237bbdb97",
-    "0fb92b531651f0afd3aef34786d1dd61a52a22708fa5bf150e2e4ccead36f2c1"
+    "6323c0f380cbb1fa07a5af326bd834c9b9f9833ac7e29d7180701e320993e634",
+    "736da130e36a3aca32e4f4664f149c4f66421cd2a56fb3fc6b55cc84b0d7a5db"
   ],
   "parameters": {
     "min_score": [
@@ -133,6 +133,6 @@ Links are compared only among genes present in both networks, so a database that
     "pandas": "3.1.2",
     "matplotlib": "3.11.2"
   },
-  "runtime_s": 16.8
+  "runtime_s": 14.0
 }
 ```

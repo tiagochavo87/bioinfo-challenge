@@ -69,7 +69,7 @@ def read_string_info(path) -> dict[str, str]:
         for line in fh:
             if line.startswith("#") or not line.strip():
                 continue
-            parts = line.rstrip("\n").split("\t")
+            parts = line.rstrip("\r\n").split("\t")
             if len(parts) >= 2:
                 out[parts[0]] = parts[1]
     return out
@@ -82,7 +82,7 @@ def read_string_aliases(path) -> dict[str, list[tuple[str, str]]]:
         for line in fh:
             if line.startswith("#") or not line.strip():
                 continue
-            pid, alias, source = line.rstrip("\n").split("\t")[:3]
+            pid, alias, source = line.rstrip("\r\n").split("\t")[:3]
             out[alias].append((pid, source))
     return dict(out)
 
@@ -290,7 +290,7 @@ def read_gene_table(path) -> tuple[list[str], list[str] | None]:
     if p.exists():
         with open_text(p) as fh:
             first = fh.readline()
-        cols = first.rstrip("\n").split("\t")
+        cols = first.rstrip("\r\n").split("\t")
         if "HGNC_ID" in cols:
             with open_text(p) as fh:
                 df = pd.read_csv(fh, sep="\t", dtype=str).dropna(subset=[cols[0]])
@@ -359,6 +359,12 @@ def load_network(path, fmt: str = "auto", min_score: int = 0, info=None, aliases
 
 
 def write_tsv(df: pd.DataFrame, path) -> None:
+    """Tab-separated, UTF-8, always with Unix line endings.
+
+    pandas ends lines with os.linesep ("\r\n" on Windows) and text mode on Windows would turn
+    each "\n" into "\r\n" again, leaving a blank line after every row; both are pinned here.
+    """
     buf = io.StringIO()
-    df.to_csv(buf, sep="\t", index=False, float_format="%.6g")
-    Path(path).write_text(buf.getvalue(), encoding="utf-8")
+    df.to_csv(buf, sep="\t", index=False, float_format="%.6g", lineterminator="\n")
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(buf.getvalue())

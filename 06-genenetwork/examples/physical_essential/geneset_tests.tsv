@@ -3,7 +3,7 @@ essential	all other genes	degree	0.835477	2.51867e-216	25	1	683	19016	5.03735e-2
 essential	all other genes	strength	0.837001	6.03814e-218	22.348	0.778	683	19016	1.61017e-217
 essential	all other genes	betweenness	0.759066	1.45884e-161	8.90022e-05	0	683	19016	1.66725e-161
 essential	all other genes	closeness	0.795096	1.1387e-167	0.213519	0.000186133	683	19016	1.51827e-167
-essential	all other genes	eigenvector	0.833664	2.12749e-221	0.000280457	0	683	19016	1.70199e-220
+essential	all other genes	eigenvector	0.833664	2.13145e-221	0.000280457	0	683	19016	1.70516e-220
 essential	all other genes	pagerank	0.802728	2.47985e-176	0.000115512	2.11443e-05	683	19016	3.96776e-176
 essential	all other genes	core	0.836659	6.03276e-218	17	1	683	19016	1.61017e-217
 essential	all other genes	clustering	0.731916	5.34938e-119	0.582418	0	683	19016	5.34938e-119
@@ -11,7 +11,7 @@ essential	non_essential	degree	0.912458	1.34583e-187	25	0	683	906	5.38333e-187
 essential	non_essential	strength	0.913683	1.39853e-188	22.348	0	683	906	1.11882e-187
 essential	non_essential	betweenness	0.847964	1.68018e-153	8.90022e-05	0	683	906	1.92021e-153
 essential	non_essential	closeness	0.892487	5.47802e-170	0.213519	0	683	906	8.76483e-170
-essential	non_essential	eigenvector	0.902862	3.21108e-183	0.000280457	0	683	906	6.42216e-183
+essential	non_essential	eigenvector	0.902862	3.21106e-183	0.000280457	0	683	906	6.42213e-183
 essential	non_essential	pagerank	0.888422	1.55935e-166	0.000115512	0	683	906	2.07914e-166
 essential	non_essential	core	0.909824	2.74382e-185	17	0	683	906	7.31686e-185
 essential	non_essential	clustering	0.793736	5.83401e-103	0.582418	0	683	906	5.83401e-103

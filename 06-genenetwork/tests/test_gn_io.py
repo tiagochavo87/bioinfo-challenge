@@ -101,3 +101,13 @@ def test_gzip_detected_by_content(tmp_path):
     with gzip.open(p, "wt", encoding="utf-8") as f:
         f.write("A\tB\nB\tC\n")
     assert len(read_edgelist(p)) == 2
+
+
+def test_tsv_output_has_unix_line_endings(tmp_path):
+    import pandas as pd
+
+    from genenetwork.io import write_tsv
+    p = tmp_path / "t.tsv"
+    write_tsv(pd.DataFrame({"gene": ["A", "B"], "x": [1.0, 2.5]}), p)
+    raw = p.read_bytes()
+    assert b"\r" not in raw and raw.count(b"\n") == 3 and b"\n\n" not in raw
