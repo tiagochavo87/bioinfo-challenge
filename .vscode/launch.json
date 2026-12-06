@@ -45,6 +45,23 @@
       "console": "integratedTerminal"
     },
     {
+      "name": "OrthologFinder: chloroplast RBH",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "orthologfinder",
+      "cwd": "${workspaceFolder}/03-orthologfinder",
+      "args": [
+        "rbh",
+        "data/chloroplast/A_thaliana.gb",
+        "data/chloroplast/N_tabacum.gb",
+        "--hits-dir",
+        "data/hits",
+        "-o",
+        "results/chloroplast"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
       "name": "GenoQC: tests (pytest)",
       "type": "debugpy",
       "request": "launch",
@@ -64,6 +81,18 @@
       "cwd": "${workspaceFolder}",
       "args": [
         "02-phylocompare/tests",
+        "-q"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "OrthologFinder: tests (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "03-orthologfinder/tests",
         "-q"
       ],
       "console": "integratedTerminal"

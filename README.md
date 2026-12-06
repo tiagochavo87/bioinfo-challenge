@@ -7,7 +7,7 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-2%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-3%20of%2010-5b3fa8)
 
 </div>
 
@@ -24,7 +24,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 
 #### 🌿 Evolution & comparison
 - 🌳 **[PhyloCompare](02-phylocompare/)** · `02` · ✅ *v0.1.0*: Robinson–Foulds distances, conflicting vs unresolved splits, tanglegrams, tree space and consensus.
-- 🔗 **OrthologFinder** · `03`: pairs genes across species via reciprocal BLAST hits.
+- 🔗 **[OrthologFinder](03-orthologfinder/)** · `03` · ✅ *v0.1.0*: Reciprocal Best Hits with BLAST+ (native or Docker) or DIAMOND, filters, gene-order plots, validation and ortholog groups.
 - ⚖️ **EvoRate** · `04`: estimates dN/dS to spot purifying or positive selection.
 
 #### 🧬 Variation & regulation
@@ -52,6 +52,8 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 <summary>🧰 Libraries used across the toolbox</summary>
 
 Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only)
+
+External tools: NCBI BLAST+ (native, in the toolbox Docker image or via `ncbi/blast`) · DIAMOND (optional)
 
 </details>
 
@@ -82,10 +84,11 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc -e 02-phylocompare
+pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
 pytest 02-phylocompare/tests -q       # should end with "45 passed"
+pytest 03-orthologfinder/tests -q     # "26 passed, 2 skipped" (27 passed if BLAST+ is installed)
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
@@ -94,6 +97,12 @@ cd ..
 cd 02-phylocompare
 phylocompare compare data\pythonidae_ml.nex data\gene_trees\concatenated_nj.nwk -o results\ml_vs_nj --outgroup Candoia_aspera
 start results\ml_vs_nj\phylocompare_report.html
+cd ..
+
+cd 03-orthologfinder
+docker pull ncbi/blast                 # BLAST+ for the real search (Docker Desktop must be running)
+orthologfinder rbh data\chloroplast\A_thaliana.gb data\chloroplast\N_tabacum.gb --backend docker -o results\chloroplast
+start results\chloroplast\orthologfinder_report.html
 cd ..
 ```
 
@@ -110,6 +119,8 @@ Useful if you don't want to install anything on your system, or on Windows witho
 ```bash
 docker build -t bioinfo-challenge .
 docker run --rm -v "$PWD":/workspace bioinfo-challenge pytest 01-genoqc/tests -q
+docker run --rm -v "$PWD":/workspace -w /workspace/03-orthologfinder bioinfo-challenge \
+    orthologfinder rbh data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb -o results/chloroplast
 docker run --rm -v "$PWD":/workspace -w /workspace/01-genoqc bioinfo-challenge \
     genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast
 docker run --rm -it -v "$PWD":/workspace bioinfo-challenge     # interactive shell
@@ -129,13 +140,14 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 ```
 bioinfo-challenge/
 ├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
-├── Dockerfile           single image for every project
-├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, docker-*
+├── Dockerfile           single image for every project (includes BLAST+)
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
 ├── 01-genoqc/           project 01 (own README, code, tests, data, examples)
-└── 02-phylocompare/     project 02
+├── 02-phylocompare/     project 02
+└── 03-orthologfinder/   project 03
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -143,4 +155,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪🟪⬜⬜⬜⬜⬜⬜⬜⬜ <b>2 / 10</b> · next up: 🔗 OrthologFinder</p>
+<p align="center">📈 Progress: 🟪🟪🟪⬜⬜⬜⬜⬜⬜⬜ <b>3 / 10</b> · next up: ⚖️ EvoRate</p>

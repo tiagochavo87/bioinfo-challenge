@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "proteomes": {
+      "M_agalactiae": 820,
+      "M_gallisepticum": 763,
+      "M_genitalium": 476,
+      "M_hyopneumoniae": 674
+    },
+    "groups": {
+      "groups_with_2plus_members": 519,
+      "core_all_proteomes": 261,
+      "core_single_copy": 254,
+      "core_single_copy_cliques": 228,
+      "singletons": 1065,
+      "by_occupancy": {
+        "1": 1065,
+        "2": 181,
+        "3": 77,
+        "4": 261
+      }
+    },
+    "pairwise": [
+      {
+        "a": "M_agalactiae",
+        "b": "M_gallisepticum",
+        "rbh_pairs": 329,
+        "median_identity": 38.182
+      },
+      {
+        "a": "M_agalactiae",
+        "b": "M_genitalium",
+        "rbh_pairs": 282,
+        "median_identity": 37.5475
+      },
+      {
+        "a": "M_agalactiae",
+        "b": "M_hyopneumoniae",
+        "rbh_pairs": 372,
+        "median_identity": 44.55
+      },
+      {
+        "a": "M_gallisepticum",
+        "b": "M_genitalium",
+        "rbh_pairs": 372,
+        "median_identity": 44.902
+      },
+      {
+        "a": "M_gallisepticum",
+        "b": "M_hyopneumoniae",
+        "rbh_pairs": 313,
+        "median_identity": 39.161
+      },
+      {
+        "a": "M_genitalium",
+        "b": "M_hyopneumoniae",
+        "rbh_pairs": 269,
+        "median_identity": 38.598
+      }
+    ]
+  },
+  "meta": {
+    "tool": "orthologfinder 0.1.0",
+    "command": "orthologfinder groups data/mycoplasma/M_agalactiae.faa.gz data/mycoplasma/M_gallisepticum.faa.gz data/mycoplasma/M_genitalium.faa.gz data/mycoplasma/M_hyopneumoniae.faa.gz --hits-dir data/hits -o examples/mycoplasma_groups",
+    "python": "3.13.18",
+    "biopython": "1.88",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "search": "precomputed tabular hits",
+    "parameters": {
+      "evalue": 1e-05,
+      "min_identity": 0.0,
+      "min_coverage": 0.5,
+      "tie_tolerance": 0.0,
+      "search_evalue": 0.001,
+      "max_targets": 50,
+      "sensitive": true
+    },
+    "inputs": [
+      {
+        "name": "M_agalactiae",
+        "file": "M_agalactiae.faa.gz",
+        "format": "fasta",
+        "proteins": 820,
+        "sha256": "71bcbb1957c1423acd1199df9f7d4854af2b983a5206c4429ec79fbdbd586768"
+      },
+      {
+        "name": "M_gallisepticum",
+        "file": "M_gallisepticum.faa.gz",
+        "format": "fasta",
+        "proteins": 763,
+        "sha256": "887c06ff4ac82da8baa07b293460d3307c9e51d2c0efa3733f5c7cb7ac8a935c"
+      },
+      {
+        "name": "M_genitalium",
+        "file": "M_genitalium.faa.gz",
+        "format": "fasta",
+        "proteins": 476,
+        "sha256": "5c974cd96e4394fb87ea79cad04c513b96fed4af13f8c7f0650bc0a7359172dd"
+      },
+      {
+        "name": "M_hyopneumoniae",
+        "file": "M_hyopneumoniae.faa.gz",
+        "format": "fasta",
+        "proteins": 674,
+        "sha256": "9d8092ed56b2a9a0534be4b0ac4d62c40af1ce241740b1bd78238965e029bfc9"
+      }
+    ]
+  }
+}

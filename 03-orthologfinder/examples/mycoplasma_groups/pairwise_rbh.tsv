@@ -1,0 +1,7 @@
+a	b	rbh_pairs	median_identity
+M_agalactiae	M_gallisepticum	329	38.18
+M_agalactiae	M_genitalium	282	37.55
+M_agalactiae	M_hyopneumoniae	372	44.55
+M_gallisepticum	M_genitalium	372	44.9
+M_gallisepticum	M_hyopneumoniae	313	39.16
+M_genitalium	M_hyopneumoniae	269	38.6

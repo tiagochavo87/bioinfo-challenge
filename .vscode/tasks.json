@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder"
       },
       "problemMatcher": []
     },
@@ -69,6 +69,39 @@
       "problemMatcher": []
     },
     {
+      "label": "OrthologFinder: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 03-orthologfinder/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 03-orthologfinder/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "OrthologFinder: chloroplast RBH (recorded hits)",
+      "type": "shell",
+      "command": "../.venv/bin/orthologfinder rbh data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --hits-dir data/hits -o results/chloroplast",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\orthologfinder rbh data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --hits-dir data/hits -o results/chloroplast"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/03-orthologfinder"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "OrthologFinder: chloroplast RBH (BLAST in Docker)",
+      "type": "shell",
+      "command": "../.venv/bin/orthologfinder rbh data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --backend docker -o results/chloroplast_docker",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\orthologfinder rbh data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --backend docker -o results/chloroplast_docker"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/03-orthologfinder"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -77,7 +110,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },

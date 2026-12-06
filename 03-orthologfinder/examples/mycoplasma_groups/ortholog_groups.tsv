@@ -1,0 +1,1585 @@
+group	size	n_proteomes	single_copy	density	M_agalactiae	M_gallisepticum	M_genitalium	M_hyopneumoniae	gene	product
+OG00001	10	4	False	0.222	CBH40754.1,CBH40939.1,CBH40989.1	AAP56899.2,AAP56970.1	AAC71343.1,AAC71487.1	AAZ44434.1,AAZ44519.2,AAZ44568.1		Conserved hypothetical protein
+OG00002	7	4	False	0.333	CBH40241.1,CBH40741.1	AAP56562.1,AAP56683.1	AAC71532.1,AAC71551.1	AAZ44221.2		Esterase/lipase
+OG00003	7	4	False	0.286	CBH40347.1,CBH40671.1,CBH41050.1	AAP56973.1	AAC72453.1,AAC72463.1	AAZ44222.2		Conserved hypothetical protein
+OG00004	6	4	False	0.467	CBH40272.1,CBH40341.1	AAP56870.1	AAC71295.1	AAZ44299.1,AAZ44587.2		Oligopeptide ABC transporter, permease protein(OppB)
+OG00005	6	4	False	0.467	CBH41057.1	AAP56372.1,AAP56605.1	AAC71283.1,AAC72487.1	AAZ44535.2		ABC transporter, ATP-binding protein
+OG00006	6	2	False	0.333		AAP56616.1		AAZ44418.1,AAZ44578.1,AAZ44603.1,AAZ44636.1,AAZ44649.1		putative ISMHp1 transposase
+OG00007	5	4	False	0.6	CBH40374.1,CBH40749.1	AAP56971.2	AAC71521.1	AAZ44592.1		Phosphate acetyltransferase(Phosphotransacetylase)
+OG00008	5	3	False	0.4	CBH40512.1,CBH40539.1	AAP57047.2,AAP57056.2		AAZ44706.2		Conserved hypothetical protein, predictedlipoprotein
+OG00009	5	3	False	0.6	CBH40531.1,CBH40712.1,CBH40896.1		AAC71366.1	AAZ44185.2		CDSF
+OG00010	5	4	False	0.4	CBH40818.1	AAP56493.1,AAP56771.2	AAC71578.1	AAZ44161.1		DNA binding histone like protein HU
+OG00011	4	4	True	1	CBH40238.1	AAP56353.1	AAC72490.1	AAZ44095.2		chromosomal replication initiator protein DnaA
+OG00012	4	4	True	0.667	CBH40239.1	AAP57076.2	AAC71217.2	AAZ44096.1		DNA polymerase III, beta chain
+OG00013	4	4	True	1	CBH40251.1	AAP56939.2	AAC71337.1	AAZ44691.2		ABC transporter, ATP binding protein, P59
+OG00014	4	4	True	0.667	CBH40252.1	AAP56938.1	AAC71338.1	AAZ44692.1		Sugar ABC transporter Permease
+OG00015	4	4	True	1	CBH40253.1	AAP56937.2	AAC71339.1	AAZ44693.2		Sugar ABC transporter permease protein
+OG00016	4	4	True	1	CBH40275.1	AAP57029.2	AAC71473.1	AAZ44724.2		cysteinyl-tRNA synthetase
+OG00017	4	4	True	1	CBH40276.1	AAP57028.1	AAC71472.1	AAZ44723.1		tRNA/rRNA methyltransferase
+OG00018	4	4	True	0.5	CBH40280.1	AAP56997.2	AAC71270.1	AAZ44720.1		Transcription antitermination protein (NusG)
+OG00019	4	4	True	1	CBH40282.1	AAP56439.2	AAC72455.1	AAZ44622.1		uridylate kinase
+OG00020	4	4	True	1	CBH40283.1	AAP56440.2	AAC72456.1	AAZ44621.2		ribosome recycling factor
+OG00021	4	4	True	1	CBH40287.1	AAP56360.2	AAC72483.1	AAZ44735.2		dimethyladenosine transferase
+OG00022	4	4	True	1	CBH40288.1	AAP57068.2	AAC71225.1	AAZ44736.2		Conserved Hypothetical protein, Putative deoxyribonuclease (YabD) Deoxyribonuclease (TatD)
+OG00023	4	4	True	1	CBH40289.1	AAP57069.2	AAC71224.1	AAZ44296.1		TRNA modification GTPase (TrmE)
+OG00024	4	4	True	1	CBH40291.1	AAP56661.1	AAC71523.1	AAZ44125.1		Glyceraldehyde 3 phosphate dehydrogenase(GAPDH)
+OG00025	4	4	True	1	CBH40292.1	AAP57072.2	AAC71221.1	AAZ44334.2		seryl-tRNA synthetase
+OG00026	4	4	True	1	CBH40294.1	AAP56357.1	AAC72486.1	AAZ44759.1		50S ribosomal protein L34
+OG00027	4	4	True	0.5	CBH40295.1	AAP56358.2	AAC72485.1	AAZ44758.1		ribonuclease P protein component
+OG00028	4	4	True	1	CBH40297.1	AAP56831.1	AAC71492.1	AAZ44337.2		Lipoate protein ligase A
+OG00029	4	4	True	1	CBH40301.1	AAP56444.2	AAC71247.1	AAZ44619.1		DNA polymerase III alpha subunit
+OG00030	4	4	True	1	CBH40303.1	AAP56711.2	AAC71412.1	AAZ44356.2		Phenylalanyl tRNA Synthetase alpha chain (PheS)
+OG00031	4	4	True	1	CBH40304.1	AAP56959.1	AAC71315.1	AAZ44218.2		Uracil DNA glycosylase (Ung)
+OG00032	4	4	True	0.833	CBH40305.1	AAP56712.2	AAC71413.1	AAZ44357.1		Phenylalanyl tRNA synthetase beta chain (PheT)
+OG00033	4	4	True	1	CBH40306.1	AAP56640.2	AAC71622.1	AAZ44309.1		Serine hydroxymethyltransferase (Serine methylase) (SHMT)
+OG00034	4	4	True	1	CBH40308.1	AAP56629.2	AAC71561.1	AAZ44251.1		Nitrogen fixation protein NifS
+OG00035	4	4	True	0.5	CBH40309.1	AAP56630.1	AAC71562.1	AAZ44252.2		conserved hypothetical protein
+OG00036	4	4	True	0.833	CBH40310.1	AAP56923.2	AAC71585.1	AAZ44135.2		DNA polymerase IV
+OG00037	4	4	True	1	CBH40311.1	AAP56767.2	AAC71461.2	AAZ44559.2		bidomainal protein
+OG00038	4	4	True	1	CBH40315.1	AAP57011.2	AAC71239.1	AAZ44108.1		Fructose bisphosphate aldolase (Fba)
+OG00039	4	4	True	1	CBH40317.1	AAP57014.1	AAC71299.1	AAZ44543.1		50S ribosomal protein L11
+OG00040	4	4	True	1	CBH40318.1	AAP57015.1	AAC71300.1	AAZ44542.1		50S ribosomal protein L1
+OG00041	4	4	True	1	CBH40322.1	AAP56668.2	AAC71571.1	AAZ44230.2		tRNA/rRNA methyltransferase
+OG00042	4	4	True	1	CBH40325.1	AAP56972.2	AAC72462.1	AAZ44177.1		GTP binding protein
+OG00043	4	4	True	1	CBH40328.1	AAP57065.1	AAC71304.1	AAZ44188.2		Prolipoprotein diacylglyceryl transferase
+OG00044	4	4	True	1	CBH40329.1	AAP56811.2	AAC71320.1	AAZ44189.1		thioredoxin reductase
+OG00045	4	4	True	1	CBH40331.1	AAP56835.1	AAC71496.1	AAZ44203.1		Pyruvate dehydrogenase E1 component, alpha subunit
+OG00046	4	4	True	1	CBH40332.1	AAP56834.2	AAC71495.1	AAZ44204.1		Pyruvate dehydrogenase E1 component, betasubunit
+OG00047	4	4	True	1	CBH40334.1	AAP56833.1	AAC71494.1	AAZ44589.1		dihydrolipoamide acetyltransferase
+OG00048	4	4	True	1	CBH40335.1	AAP56832.1	AAC71493.1	AAZ44590.1		dihydrolipoamide dehydrogenase
+OG00049	4	4	True	1	CBH40336.1	AAP56880.2	AAC72447.1	AAZ44210.1		50S ribosomal protein L28
+OG00050	4	4	True	1	CBH40337.1	AAP56511.2	AAC71245.1	AAZ44335.2		Conserved hypothetical protein
+OG00051	4	4	True	1	CBH40342.1	AAP56865.1	AAC71296.1	AAZ44586.1		Oligopeptide ABC transporter system, permeaseprotein (OppC)
+OG00052	4	4	True	1	CBH40343.1	AAP56864.2	AAC71297.1	AAZ44585.1		Oligopeptide ABC transporter, ATP bindingprotein (OppD)
+OG00053	4	4	True	1	CBH40344.1	AAP56863.2	AAC71298.1	AAZ44584.2		Oligopeptide ABC transporter, ATP bindingprotein (OppF)
+OG00054	4	4	True	1	CBH40349.1	AAP56490.2	AAC71624.1	AAZ44662.1		ribose 5-phosphate isomerase B
+OG00055	4	4	True	1	CBH40350.1	AAP56746.2	AAC71618.1	AAZ44247.1		Hypothetical protein MAGa1190
+OG00056	4	4	True	1	CBH40352.1	AAP56744.2	AAC71615.2	AAZ44245.1		Conserved hypothetical protein
+OG00057	4	4	True	1	CBH40353.1	AAP56933.2	AAC71268.1	AAZ44244.1		cytidine deaminase
+OG00058	4	4	True	1	CBH40354.1	AAP56743.1	AAC71614.1	AAZ44243.1		GTP-binding protein Era
+OG00059	4	4	True	1	CBH40355.1	AAP56795.2	AAC71546.1	AAZ44742.1		XAA PRO aminopeptidase
+OG00060	4	4	True	1	CBH40356.1	AAP56571.1	AAC71505.1	AAZ44469.1		prolyl-tRNA synthetase
+OG00061	4	4	True	1	CBH40362.1	AAP56819.2	AAC71258.1	AAZ44630.1		Spermidine/putrescine ABC transporterATP binding protein PotA
+OG00062	4	4	True	1	CBH40363.1	AAP56818.2	AAC71259.1	AAZ44629.2		Spermidine/putrescine ABC transporter permeaseprotein PotB
+OG00063	4	4	True	1	CBH40364.1	AAP56817.2	AAC71260.1	AAZ44628.1		Spermidine/putrescine ABC transporter permeaseprotein PotC
+OG00064	4	4	True	0.833	CBH40366.1	AAP56498.1	AAC71589.1	AAZ44358.1		50S ribosomal protein L32
+OG00065	4	4	True	1	CBH40372.1	AAP56918.2	AAC71557.1	AAZ44754.1		valyl-tRNA synthetase
+OG00066	4	4	True	1	CBH40375.1	AAP56837.2	AAC71582.1	AAZ44591.1		acetate kinase
+OG00067	4	4	True	1	CBH40377.1	AAP56919.2	AAC71558.1	AAZ44532.2		GTP binding protein engB
+OG00068	4	4	True	1	CBH40379.1	AAP56829.1	AAC71435.1	AAZ44214.1		pyruvate kinase
+OG00069	4	4	True	1	CBH40381.1	AAP56889.2	AAC71527.1	AAZ44157.1		Chaperone protein dnaK
+OG00070	4	4	True	1	CBH40391.1	AAP56723.2	AAC71459.1	AAZ44236.2		Trigger factor
+OG00071	4	4	True	1	CBH40397.1	AAP56583.2	AAC71483.1	AAZ44666.1		DNA polymerase I: 5' 3' exonuclease domain
+OG00072	4	4	True	1	CBH40398.1	AAP56582.1	AAC71482.1	AAZ44667.1		DNA polymerase III, alpha subunit
+OG00073	4	4	True	1	CBH40404.1	AAP56993.2	AAC71606.1	AAZ44097.2		Glucose inhibited division protein A
+OG00074	4	3	False	0.5	CBH40406.1	AAP56502.2,AAP56579.2	AAC72467.1			conserved hypothetical membrane protein
+OG00075	4	4	True	1	CBH40411.1	AAP56770.2	AAC71421.1	AAZ44124.1		Topoisomerase IV subunit B
+OG00076	4	4	True	1	CBH40412.1	AAP56769.2	AAC71422.1	AAZ44123.1		Topoisomerase IV subunit A
+OG00077	4	4	True	1	CBH40416.1	AAP56994.1	AAC71607.1	AAZ44738.1		Methyltransferase GidB (Glucose inhibiteddivision protein B)
+OG00078	4	4	True	1	CBH40417.1	AAP56925.2	AAC71275.2	AAZ44737.2		ribose-phosphate pyrophosphokinase
+OG00079	4	4	True	1	CBH40422.1	AAP56380.2	AAC71284.1	AAZ44512.1		transketolase
+OG00080	4	4	True	1	CBH40423.1	AAP56625.2	AAC71576.1	AAZ44689.1		inorganic pyrophosphatase
+OG00081	4	4	True	1	CBH40428.1	AAP56857.1	AAC71349.1	AAZ44437.1		HIT like protein (Cell cycle regulation)
+OG00082	4	4	True	0.667	CBH40430.1	AAP56796.1	AAC71547.1	AAZ44741.1		50S ribosomal protein L33
+OG00083	4	4	True	1	CBH40433.1	AAP56521.2	AAC71519.1	AAZ44102.1		Cell division protein FtsY
+OG00084	4	4	True	1	CBH40435.1	AAP56507.1	AAC71237.1	AAZ44495.1		methionyl-tRNA synthetase
+OG00085	4	4	True	1	CBH40437.1	AAP56808.2	AAC71322.1	AAZ44127.2		Ribonuclease R (VacB like (Shigella flexneri) ribonuclease II)
+OG00086	4	4	True	1	CBH40439.1	AAP56990.1	AAC71325.1	AAZ44240.1		guanylate kinase
+OG00087	4	4	True	1	CBH40442.1	AAP56987.1	AAC71328.1	AAZ44239.1		GTPase EngC
+OG00088	4	4	True	1	CBH40443.1	AAP56985.2	AAC71330.1	AAZ44238.2		ribulose-phosphate 3-epimerase
+OG00089	4	4	True	1	CBH40452.1	AAP56669.2	AAC71570.2	AAZ44122.2		isoleucyl-tRNA synthetase
+OG00090	4	4	True	1	CBH40455.1	AAP56954.1	AAC71583.2	AAZ44504.1		Holliday junction DNA helicase ruvA
+OG00091	4	4	True	1	CBH40456.1	AAP56953.1	AAC71584.1	AAZ44505.2		Holliday junction DNA helicase ruvB
+OG00092	4	4	True	1	CBH40461.1	AAP56432.1	AAC71648.1	AAZ44194.1		30S ribosomal protein S15
+OG00093	4	3	False	0.667	CBH40463.1,CBH40955.1	AAP56596.1		AAZ44463.2		Glycerol ABC transporter, ATP bindingcomponent
+OG00094	4	4	True	0.667	CBH40469.1	AAP56962.1	AAC71311.1	AAZ44728.1		50S ribosomal protein L9
+OG00095	4	4	True	1	CBH40470.1	AAP56961.1	AAC71312.2	AAZ44727.1		Replicative DNA helicase
+OG00096	4	4	True	1	CBH40471.1	AAP56839.2	AAC71364.1	AAZ44726.1		Hemolysin related protein
+OG00097	4	4	True	1	CBH40487.1	AAP56873.1	AAC71288.1	AAZ44145.2		30S ribosomal protein S2
+OG00098	4	4	True	1	CBH40488.1	AAP56438.2	AAC72454.1	AAZ44146.1		Elongation factor Ts (EF Ts)
+OG00099	4	4	True	1	CBH40491.1	AAP56836.1	AAC71497.2	AAZ44172.1		NADH oxidase
+OG00100	4	4	True	1	CBH40494.1	AAP56740.2	AAC71470.1	AAZ44149.1		DNA primase
+OG00101	4	4	True	1	CBH40495.1	AAP56741.2	AAC71471.1	AAZ44148.2		glycyl-tRNA synthetase
+OG00102	4	4	True	0.833	CBH40497.1	AAP56568.1	AAC71510.1	AAZ44444.1		Alkylphosphonate ABC transporter,substrate binding protein, predicted lipoprotein
+OG00103	4	4	True	1	CBH40498.1	AAP56569.1	AAC71511.1	AAZ44445.1		ABC transporter, ATP binding protein
+OG00104	4	4	True	1	CBH40499.1	AAP56570.1	AAC71512.1	AAZ44446.1		Alkylphosphonate ABC transporter, permeaseprotein
+OG00105	4	4	True	1	CBH40501.1	AAP56381.1	AAC71290.1	AAZ44176.1		Preprotein translocase SecA subunit
+OG00106	4	4	True	1	CBH40503.1	AAP56984.1	AAC71340.1	AAZ44366.2		DNA topoisomerase I
+OG00107	4	4	True	1	CBH40506.1	AAP56963.1	AAC71310.1	AAZ44376.2		30S ribosomal protein S18
+OG00108	4	4	True	1	CBH40507.1	AAP56810.1	AAC71321.1	AAZ44687.2		conserved hypothetical protein
+OG00109	4	4	True	1	CBH40510.1	AAP57050.2	AAC71474.1	AAZ44349.2		DNA ligase
+OG00110	4	2	False	0.5	CBH40527.1,CBH40708.1,CBH40900.1			AAZ44330.2		CDS17
+OG00111	4	3	False	0.5	CBH40537.1	AAP57060.2		AAZ44698.2,AAZ44705.2		conserved hypothetical protein
+OG00112	4	4	True	1	CBH40552.1	AAP56730.2	AAC71464.1	AAZ44502.2		ATP dependent helicase
+OG00113	4	4	True	1	CBH40555.1	AAP56589.2	AAC71331.1	AAZ44500.1		asparaginyl-tRNA synthetase
+OG00114	4	4	True	1	CBH40558.1	AAP56807.1	AAC71323.2	AAZ44571.2		conserved hypothetical protein
+OG00115	4	4	True	1	CBH40561.1	AAP56861.1	AAC71242.1	AAZ44511.1		Elongation factor P (EF P)
+OG00116	4	4	True	0.833	CBH40565.1	AAP56367.2	AAC71286.1	AAZ44713.1		Conserved hypothetical protein
+OG00117	4	4	True	1	CBH40568.1	AAP56584.2	AAC71484.1	AAZ44663.1		Foramidopyrimidine DNA glycosylase
+OG00118	4	4	True	1	CBH40569.1	AAP56986.2	AAC71329.1	AAZ44618.1		glucose-6-phosphate isomerase
+OG00119	4	4	True	1	CBH40572.1	AAP56855.1	AAC71635.1	AAZ44333.1		Enolase
+OG00120	4	4	True	1	CBH40573.1	AAP56576.2	AAC72471.1	AAZ44610.1		Elongation factor Tu (EF Tu)
+OG00121	4	4	True	0.667	CBH40575.1	AAP56558.2	AAC71426.1	AAZ44624.2		Conserved hypothetical protein
+OG00122	4	4	True	1	CBH40576.1	AAP56815.2	AAC71262.1	AAZ44719.1		O sialoglycoprotein endopeptidase(Glycoprotease)
+OG00123	4	4	True	0.667	CBH40578.1	AAP56894.1	AAC71347.1	AAZ44675.2		PtsG
+OG00124	4	4	True	1	CBH40592.1	AAP56897.2	AAC71344.1	AAZ44674.2		tryptophanyl-tRNA synthetase
+OG00125	4	4	True	1	CBH40593.1	AAP56525.1	AAC71602.1	AAZ44673.1		threonyl-tRNA synthetase
+OG00126	4	4	True	1	CBH40599.1	AAP56650.2	AAC71633.1	AAZ44137.2		ATP synthase A chain
+OG00127	4	4	True	1	CBH40600.1	AAP56651.1	AAC71632.1	AAZ44138.1		ATP synthase C chain
+OG00128	4	4	True	0.667	CBH40601.1	AAP56652.2	AAC71631.1	AAZ44139.2		ATP synthase B chain
+OG00129	4	4	True	1	CBH40602.1	AAP56653.1	AAC71630.1	AAZ44140.2		ATP synthase delta subunit
+OG00130	4	4	True	1	CBH40603.1	AAP56654.1	AAC71629.1	AAZ44141.2		ATP synthase alpha chain
+OG00131	4	4	True	1	CBH40604.1	AAP56655.1	AAC71628.1	AAZ44142.1		ATP synthase gamma chain
+OG00132	4	4	True	1	CBH40605.1	AAP56656.1	AAC71627.1	AAZ44143.1		ATP synthase beta chain
+OG00133	4	4	True	1	CBH40622.1	AAP56724.2	AAC71460.1	AAZ44611.2		Heat shock ATP dependent protease
+OG00134	4	4	True	1	CBH40623.1	AAP56783.1	AAC71488.1	AAZ44730.1		leucyl-tRNA synthetase
+OG00135	4	4	True	0.667	CBH40624.1	AAP56624.2	AAC71586.1	AAZ44612.1		Conserved hypothetical protein
+OG00136	4	4	True	1	CBH40625.1	AAP56646.2	AAC71246.1	AAZ44613.1		Uracil phosphoribosyltransferase
+OG00137	4	4	True	1	CBH40633.1	AAP56750.2	AAC71443.1	AAZ44491.1		S adenosyl methyltransferase
+OG00138	4	4	True	1	CBH40634.1	AAP56751.2	AAC71442.2	AAZ44490.1		Protein MraZ
+OG00139	4	4	True	1	CBH40635.1	AAP56782.2	AAC71545.1	AAZ44634.1		Potassium uptake protein KtrA
+OG00140	4	4	True	1	CBH40636.1	AAP56838.2	AAC71544.1	AAZ44635.1		Potassium uptake protein KtrB
+OG00141	4	4	True	1	CBH40640.1	AAP56388.2	AAC71291.1	AAZ44731.2		excinuclease ABC subunit B
+OG00142	4	4	True	1	CBH40641.1	AAP56437.2	AAC71645.1	AAZ44182.2		UvrABC system protein A
+OG00143	4	4	True	1	CBH40644.1	AAP57012.1	AAC71240.1	AAZ44375.1		GTP-binding protein YchF
+OG00144	4	4	True	1	CBH40646.1	AAP56375.2	AAC72478.1	AAZ44345.1		hypoxanthine phosphoribosyltransferase
+OG00145	4	4	True	1	CBH40647.1	AAP56542.1	AAC71504.1	AAZ44750.1		Transcription elongation factor greA
+OG00146	4	4	True	1	CBH40651.1	AAP56473.1	AAC71518.1	AAZ44289.2		conserved hypothetical protein
+OG00147	4	4	True	1	CBH40652.1	AAP56472.2	AAC71513.1	AAZ44288.2		alanyl-tRNA synthetase
+OG00148	4	4	True	1	CBH40653.1	AAP56470.1	AAC71516.1	AAZ44514.1		TRNA(5 methylaminomethyl 2 thiouridylate) methyltransferase
+OG00149	4	4	True	1	CBH40672.1	AAP56520.1	AAC71520.1	AAZ44740.1		P115 Like (Mycoplasma hyorhinis) ABCtransporter ATP Binding Protein
+OG00150	4	4	True	1	CBH40679.1	AAP56387.2	AAC71409.2	AAZ44100.2		Conserved hypothetical protein (MgpA like)
+OG00151	4	4	True	1	CBH40681.1	AAP56365.2	AAC71254.1	AAZ44443.1		glycerol kinase
+OG00152	4	4	True	1	CBH40682.1	AAP56364.2	AAC71249.1	AAZ44442.1		Glycerol facilitator factor
+OG00153	4	4	True	1	CBH40683.1	AAP56535.1	AAC71252.1	AAZ44326.2		aspartyl-tRNA synthetase
+OG00154	4	4	True	1	CBH40684.1	AAP56534.2	AAC71251.1	AAZ44325.1		histidyl-tRNA synthetase
+OG00155	4	4	True	1	CBH40689.1	AAP56643.2	AAC71644.1	AAZ44734.1		50S ribosomal protein L13
+OG00156	4	4	True	1	CBH40690.1	AAP56644.2	AAC71643.1	AAZ44733.1		30S ribosomal protein S9
+OG00157	4	4	True	1	CBH40694.1	AAP56588.2	AAC71289.1	AAZ44351.2		cation-transporting P-type ATPase
+OG00158	4	4	True	1	CBH40726.1	AAP56379.2	AAC71257.1	AAZ44695.1		phosphocarrier protein HPr
+OG00159	4	4	True	1	CBH40732.1	AAP56707.2	AAC71414.1	AAZ44213.2		translation initiation factor IF-3
+OG00160	4	4	True	1	CBH40733.1	AAP56708.2	AAC71415.1	AAZ44212.2		50S ribosomal protein L35
+OG00161	4	4	True	1	CBH40734.1	AAP56709.1	AAC71416.1	AAZ44211.1		50S ribosomal protein L20
+OG00162	4	4	True	0.833	CBH40735.1	AAP56445.2	AAC71358.1	AAZ44676.2		ATP binding protein
+OG00163	4	4	True	1	CBH40738.1	AAP56903.2	AAC71355.1	AAZ44163.1		GTP-binding protein LepA
+OG00164	4	4	True	0.667	CBH40739.1	AAP56528.2	AAC71581.1	AAZ44664.1		Conserved hypothetical protein
+OG00165	4	4	True	1	CBH40745.1	AAP56362.2	AAC71605.1	AAZ44106.1		arginyl-tRNA synthetase
+OG00166	4	4	True	1	CBH40747.1	AAP56423.1	AAC72480.1	AAZ44224.1		L-lactate dehydrogenase
+OG00167	4	4	True	1	CBH40753.1	AAP56992.2	AAC71278.2	AAZ44223.2		Hexosephosphate transport protein
+OG00168	4	4	True	1	CBH40755.1	AAP56720.1	AAC71456.1	AAZ44152.1		Endonuclease IV
+OG00169	4	4	True	1	CBH40758.1	AAP56705.2	AAC71424.1	AAZ44156.1		UvrABC system protein C
+OG00170	4	4	True	1	CBH40760.1	AAP56382.2	AAC71481.1	AAZ44451.2		P80, predicted lipoprotein
+OG00171	4	4	True	1	CBH40762.1	AAP56384.2	AAC71406.1	AAZ44453.2		ABC transporter ATP binding protein
+OG00172	4	4	True	1	CBH40763.1	AAP56385.2	AAC71407.1	AAZ44454.2		ABC transporter permease protein
+OG00173	4	4	True	1	CBH40764.1	AAP56386.1	AAC71408.2	AAZ44455.2		ABC transporter permease protein
+OG00174	4	4	True	1	CBH40767.1	AAP56800.2	AAC71611.1	AAZ44131.1		GTP binding protein
+OG00175	4	4	True	1	CBH40769.1	AAP56936.2	AAC71265.2	AAZ44174.1		Purine nucleoside phosphorylase (Inosinephosphorylase)
+OG00176	4	4	True	1	CBH40770.1	AAP56934.1	AAC71267.1	AAZ44173.1		Thymidine phosphorylase (TDRPASE)
+OG00177	4	4	True	1	CBH40771.1	AAP56935.2	AAC71266.1	AAZ44614.1		deoxyribose-phosphate aldolase
+OG00178	4	4	True	1	CBH40772.1	AAP56931.1	AAC72452.1	AAZ44193.1		Triosephosphate isomerase
+OG00179	4	4	True	1	CBH40776.1	AAP56928.1	AAC71399.1	AAZ44347.1		ABC transporter ATP binding protein
+OG00180	4	4	True	1	CBH40777.1	AAP56929.1	AAC71398.1	AAZ44346.1		ABC transporter ATP binding protein
+OG00181	4	4	True	1	CBH40778.1	AAP56977.2	AAC71397.1	AAZ44254.1		50S ribosomal protein L17
+OG00182	4	4	True	1	CBH40779.1	AAP56978.1	AAC71396.1	AAZ44255.1		DNA directed RNA polymerase alpha chain (RNAPalpha subunit) (Transcriptase alpha chain) (RNApolymerase alpha subunit)
+OG00183	4	4	True	1	CBH40780.1	AAP56979.1	AAC71395.2	AAZ44256.1		30S ribosomal protein S11
+OG00184	4	4	True	1	CBH40781.1	AAP56980.1	AAC71394.1	AAZ44257.1		30S ribosomal protein S13
+OG00185	4	4	True	1	CBH40782.1	AAP56982.1	AAC71391.1	AAZ44259.2		translation initiation factor IF-1
+OG00186	4	4	True	1	CBH40783.1	AAP56422.1	AAC71390.1	AAZ44260.1		Methionine aminopeptidase (MAP)
+OG00187	4	4	True	1	CBH40784.1	AAP56421.2	AAC71389.1	AAZ44261.1		adenylate kinase
+OG00188	4	4	True	1	CBH40785.1	AAP56420.1	AAC71388.1	AAZ44262.1		Preprotein translocase SecY subunit
+OG00189	4	4	True	1	CBH40798.1	AAP56419.2	AAC71387.1	AAZ44263.2		50S ribosomal protein L15
+OG00190	4	4	True	1	CBH40799.1	AAP56418.2	AAC71386.1	AAZ44264.1		30S ribosomal protein S5
+OG00191	4	4	True	1	CBH40800.1	AAP56417.1	AAC71385.1	AAZ44265.2		50S ribosomal protein L18
+OG00192	4	4	True	1	CBH40801.1	AAP56416.1	AAC71384.1	AAZ44266.1		50S ribosomal protein L6
+OG00193	4	4	True	1	CBH40802.1	AAP56415.1	AAC71383.1	AAZ44267.1		30S ribosomal protein S8
+OG00194	4	4	True	1	CBH40803.1	AAP56414.2	AAC71382.1	AAZ44268.1		30S ribosomal protein S14
+OG00195	4	4	True	1	CBH40804.1	AAP56413.2	AAC71381.1	AAZ44269.2		50S ribosomal protein L5
+OG00196	4	4	True	1	CBH40805.1	AAP56412.1	AAC71380.1	AAZ44270.1		50S ribosomal protein L24
+OG00197	4	4	True	1	CBH40806.1	AAP56411.2	AAC71379.1	AAZ44271.1		50S ribosomal protein L14
+OG00198	4	4	True	1	CBH40807.1	AAP56410.1	AAC71378.1	AAZ44272.2		30S ribosomal protein S17
+OG00199	4	4	True	1	CBH40809.1	AAP56408.1	AAC71376.1	AAZ44274.1		50S ribosomal protein L16
+OG00200	4	4	True	1	CBH40810.1	AAP56407.2	AAC71375.1	AAZ44275.2		30S ribosomal protein S3
+OG00201	4	4	True	1	CBH40811.1	AAP56406.1	AAC71374.1	AAZ44276.2		50S ribosomal protein L22
+OG00202	4	4	True	1	CBH40812.1	AAP56405.1	AAC71373.1	AAZ44277.1		30S ribosomal protein S19
+OG00203	4	4	True	1	CBH40813.1	AAP56404.1	AAC71372.1	AAZ44278.1		50S ribosomal protein L2
+OG00204	4	4	True	0.667	CBH40814.1	AAP56403.2	AAC71371.1	AAZ44279.1		50S ribosomal protein L23
+OG00205	4	4	True	1	CBH40815.1	AAP56402.2	AAC71370.1	AAZ44280.2		50S ribosomal protein L4
+OG00206	4	4	True	1	CBH40816.1	AAP56401.1	AAC71369.1	AAZ44281.1		50S ribosomal protein L3
+OG00207	4	4	True	1	CBH40817.1	AAP56400.2	AAC71368.1	AAZ44282.1		30S ribosomal protein S10
+OG00208	4	4	True	1	CBH40819.1	AAP56492.2	AAC71577.1	AAZ44144.1		Putative recombinase protein
+OG00209	4	4	True	1	CBH40820.1	AAP56822.1	AAC71564.1	AAZ44129.2		RecA protein
+OG00210	4	4	True	1	CBH40821.1	AAP56728.2	AAC71466.1	AAZ44533.2		conserved hypothetical protein
+OG00211	4	4	True	1	CBH40824.1	AAP56719.1	AAC71455.1	AAZ44220.1		50S ribosomal protein L27
+OG00212	4	4	True	1	CBH40825.1	AAP56717.2	AAC71453.1	AAZ44219.1		50S ribosomal protein L21
+OG00213	4	4	True	1	CBH40829.1	AAP56704.1	AAC71423.1	AAZ44104.1		Heat inducible transcription repressor hrcA
+OG00214	4	4	True	1	CBH40830.1	AAP56486.2	AAC71477.1	AAZ44539.1		50S ribosomal protein L31
+OG00215	4	4	True	1	CBH40831.1	AAP56885.1	AAC71533.1	AAZ44661.1		30S ribosomal protein S4
+OG00216	4	4	True	1	CBH40833.1	AAP57073.1	AAC71220.1	AAZ44615.2		DNA gyrase subunit A
+OG00217	4	4	True	1	CBH40847.1	AAP57063.1	AAC72482.1	AAZ44228.2		glutamyl-tRNA synthetase
+OG00218	4	4	True	1	CBH40849.1	AAP56814.2	AAC71263.1	AAZ44534.2		S-adenosylmethionine synthetase
+OG00219	4	4	True	1	CBH40851.1	AAP56638.1	AAC71264.1	AAZ44147.1		signal recognition particle protein
+OG00220	4	4	True	1	CBH40855.1	AAP56662.1	AAC71522.2	AAZ44573.1		Phosphoglycerate kinase
+OG00221	4	4	True	1	CBH40862.1	AAP56882.2	AAC71307.1	AAZ44165.2		Elongation factor G
+OG00222	4	4	True	1	CBH40863.1	AAP56883.1	AAC71306.1	AAZ44166.1		30S ribosomal protein S7
+OG00223	4	4	True	1	CBH40864.1	AAP56884.2	AAC71305.1	AAZ44167.1		30S ribosomal protein S12
+OG00224	4	4	True	1	CBH40883.1	AAP56920.1	AAC71560.1	AAZ44678.2		conserved hypothetical protein
+OG00225	4	4	True	1	CBH40887.1	AAP56564.1	AAC71565.2	AAZ44701.1		DNA directed RNA polymerase beta' chain
+OG00226	4	4	True	1	CBH40888.1	AAP56563.2	AAC71566.1	AAZ44702.1		DNA directed RNA polymerase beta chain
+OG00227	4	4	True	1	CBH40917.1	AAP56497.1	AAC71588.1	AAZ44703.1		50S ribosomal protein L7/L12
+OG00228	4	4	True	1	CBH40918.1	AAP56496.1	AAC71587.1	AAZ44704.1		50S ribosomal protein L10
+OG00229	4	4	True	1	CBH40920.1	AAP56425.2	AAC71353.1	AAZ44294.2		lysyl-tRNA synthetase
+OG00230	4	4	True	1	CBH40921.1	AAP56851.1	AAC71600.1	AAZ44234.1		conserved hypothetical protein
+OG00231	4	4	True	1	CBH40923.1	AAP56842.1	AAC71580.1	AAZ44192.2		ClpB
+OG00232	4	4	True	1	CBH40924.1	AAP56976.2	AAC72466.2	AAZ44369.1		30S ribosomal protein S16
+OG00233	4	4	True	1	CBH40925.1	AAP56975.1	AAC72465.1	AAZ44368.1		tRNA (guanine-N1)-methyltransferase
+OG00234	4	4	True	1	CBH40926.1	AAP56974.2	AAC72464.1	AAZ44367.1		50S ribosomal protein L19
+OG00235	4	4	True	1	CBH40929.1	AAP56430.2	AAC72450.1	AAZ44555.1		phosphoenolpyruvate-protein phosphotransferase
+OG00236	4	4	True	1	CBH40958.1	AAP56483.2	AAC71556.1	AAZ44557.1		conserved hypothetical protein
+OG00237	4	4	True	1	CBH40973.1	AAP56559.2	AAC71427.1	AAZ44541.2		Ribosomal large subunit pseudouridine synthaseD
+OG00238	4	4	True	1	CBH40976.1	AAP56667.2	AAC71572.1	AAZ44548.1		tRNA (guanine-N(7)-)-methyltransferase
+OG00239	4	4	True	1	CBH40979.1	AAP56433.2	AAC71647.1	AAZ44103.2		conserved hypothetical protein
+OG00240	4	4	True	1	CBH40981.1	AAP56877.1	AAC71273.1	AAZ44344.2		Conserved hypothetical protein
+OG00241	4	4	True	1	CBH40983.1	AAP57071.2	AAC71222.1	AAZ44342.2		Thymidylate kinase
+OG00242	4	4	True	0.667	CBH40985.1	AAP56950.2	AAC71351.1	AAZ44340.2		conserved hypothetical protein
+OG00243	4	4	True	1	CBH40988.1	AAP56930.1	AAC72451.2	AAZ44679.1		2,3 bisphosphoglycerate independentphosphoglycerate mutase
+OG00244	4	4	True	1	CBH40992.1	AAP56590.2	AAC71332.1	AAZ44364.2		CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase
+OG00245	4	4	True	1	CBH40996.1	AAP56539.1	AAC71498.1	AAZ44202.2		Adenine phosphoribosyltransferase
+OG00246	4	4	True	1	CBH40997.1	AAP56465.1	AAC71360.1	AAZ44669.1		translation initiation factor IF-2
+OG00247	4	4	True	0.833	CBH40999.1	AAP56463.2	AAC71359.1	AAZ44670.2		Transcription elongation protein NusA
+OG00248	4	4	True	1	CBH41001.1	AAP57013.2	AAC71250.1	AAZ44694.1		Thymidine kinase
+OG00249	4	4	True	1	CBH41002.1	AAP56803.2	AAC71619.1	AAZ44547.2		cytosol aminopeptidase
+OG00250	4	4	True	1	CBH41025.1	AAP56370.2	AAC71357.1	AAZ44183.2		Conserved hypothetical protein
+OG00251	4	4	True	1	CBH41029.1	AAP56956.2	AAC71318.1	AAZ44119.1		Aspartyl/glutamyl tRNA(Asn/Gln)amidotransferase subunit
+OG00252	4	4	True	1	CBH41030.1	AAP56957.1	AAC71317.1	AAZ44118.2		Glutamyl tRNA(GLN) amidotransferase subunit A
+OG00253	4	4	True	0.5	CBH41032.1	AAP56847.1	AAC71597.1	AAZ44109.1		Ribosomal large subunit pseudouridine synthaseC
+OG00254	4	4	True	1	CBH41033.1	AAP56752.1	AAC71433.1	AAZ44717.2		Segregation and condensation protein B
+OG00255	4	4	True	0.5	CBH41034.1	AAP56753.2	AAC71432.1	AAZ44716.2		Segregation and condensation protein A
+OG00256	4	4	True	0.667	CBH41035.1	AAP56754.2	AAC71431.1	AAZ44715.1		1-acyl-sn-glycerol-3-phosphate acyltransferase
+OG00257	4	4	True	1	CBH41037.1	AAP56508.2	AAC71553.1	AAZ44160.2		GTP binding protein engA
+OG00258	4	4	True	1	CBH41038.1	AAP56509.2	AAC71554.1	AAZ44159.1		cytidylate kinase
+OG00259	4	4	True	1	CBH41042.1	AAP56500.2	AAC71235.1	AAZ44158.1		Heat shock protein DNAJ (activation of DNAK)
+OG00260	4	4	True	0.833	CBH41043.1	AAP56466.2	AAC71361.1	AAZ44668.1		ribosome-binding factor A
+OG00261	4	4	True	1	CBH41044.1	AAP56639.2	AAC72475.2	AAZ44153.1		tyrosyl-tRNA synthetase
+OG00262	4	4	True	1	CBH41049.1	AAP56487.2	AAC71478.1	AAZ44226.1		Peptide chain release factor 1
+OG00263	4	4	True	1	CBH41051.1	AAP57074.1	AAC71219.1	AAZ44198.1		DNA gyrase subunit B
+OG00264	4	4	True	0.833	CBH41052.1	AAP56983.2	AAC71342.1	AAZ44468.1		thioredoxin
+OG00265	4	4	True	1	CBH41053.1	AAP56793.2	AAC71276.1	AAZ44352.1		SsrA-binding protein
+OG00266	4	4	True	1	CBH41059.1	AAP56376.2	AAC72477.1	AAZ44293.2		Cell division protein ftsH homolog
+OG00267	4	4	True	1	CBH41060.1	AAP57017.1	AAC71302.1	AAZ44292.2		Conserved hypothetical protein
+OG00268	4	4	True	1	CBH41061.1	AAP57016.2	AAC71301.1	AAZ44291.1		peptidyl-tRNA hydrolase
+OG00269	3	3	True	1	CBH40254.1	AAP56840.2	AAC71490.1			Deoxyguanosine kinase
+OG00270	3	3	True	1	CBH40269.1	AAP56867.2		AAZ44302.2		Oligopeptide ABC transporter, ATP binding protein (OppF)
+OG00271	3	3	True	1	CBH40270.1	AAP56868.1		AAZ44301.2		Oligopeptide ABC transporter, ATP binding protein (OppD)
+OG00272	3	3	True	1	CBH40271.1	AAP56869.2		AAZ44300.2		Oligopeptide ABC transporter, permease protein(OppC)
+OG00273	3	3	True	1	CBH40273.1	AAP56871.2		AAZ44304.2		Oligopeptide ABC transporter, substrate bindingprotein (OppA), predicted lipoprotein
+OG00274	3	3	True	1	CBH40278.1	ADB96894.1	AAC71272.1			50S ribosomal protein L33
+OG00275	3	3	True	1	CBH40293.1	AAP56922.2	AAC71559.1			EpsG
+OG00276	3	3	True	1	CBH40323.1	AAP56848.1		AAZ44231.2		rRNA methylase
+OG00277	3	3	True	1	CBH40327.1	AAP57066.2	AAC71303.1			HPr kinase/phosphorylase
+OG00278	3	3	True	1	CBH40359.1	AAP56760.1		AAZ44415.1		Conserved hypothetical protein
+OG00279	3	3	True	1	CBH40361.1		AAC71402.1	AAZ44608.2		oligoendopeptidase F
+OG00280	3	3	True	1	CBH40368.1	AAP56850.2	AAC71599.1			Thiamine biosynthesis protein thiI
+OG00281	3	3	True	1	CBH40373.1	AAP57064.2	AAC71229.2			FolD bifunctional protein(Methylenetetrahydrofolate Dehydrogenase; Methenyltetrahydrofolate cyclohydrolase)
+OG00282	3	3	True	1	CBH40409.1	AAP56991.2	AAC71324.2			peptide deformylase
+OG00283	3	3	True	1	CBH40413.1	AAP56898.2		AAZ44560.1		Conserved hypothetical protein
+OG00284	3	3	True	1	CBH40414.1	AAP56757.2		AAZ44677.2		Ribonuclease HII (RNase HII)
+OG00285	3	3	True	1	CBH40440.1	AAP56989.2	AAC71326.1			Protein phosphatase
+OG00286	3	3	True	1	CBH40441.1	AAP56988.2	AAC71327.2			Serine/threonine protein kinase
+OG00287	3	3	True	1	CBH40451.1	AAP56537.1		AAZ44363.2		CTP synthase
+OG00288	3	3	True	1	CBH40454.1	AAP56556.1		AAZ44462.1		Conserved hypothetical protein, predictedlipoprotein
+OG00289	3	3	True	1	CBH40458.1	AAP56469.2		AAZ44359.1		tRNA pseudouridine synthase B
+OG00290	3	3	True	1	CBH40464.1	AAP56597.1		AAZ44464.2		Glycerol ABC transporter, permease component
+OG00291	3	3	True	1	CBH40492.1	AAP56737.1		AAZ44151.1		Conserved hypothetical protein
+OG00292	3	3	True	0.667	CBH40493.1	AAP56739.2	AAC71469.1			DNA directed RNA polymerase sigma factor(Sigma A)
+OG00293	3	3	True	0.667	CBH40504.1	AAP56965.1	AAC71308.1			30S ribosomal protein S6
+OG00294	3	3	True	1	CBH40541.1	AAP57001.2		AAZ44566.2		conserved hypothetical protein
+OG00295	3	3	True	1	CBH40542.1	AAP57002.1		AAZ44565.2		conserved hypothetical protein
+OG00296	3	3	True	1	CBH40545.1	AAP57006.1		AAZ44562.1		ATP synthase alpha chain
+OG00297	3	3	True	1	CBH40546.1	AAP57007.2		AAZ44561.1		ATP synthase beta chain
+OG00298	3	3	True	0.667	CBH40563.1	AAP56716.1		AAZ44712.2		ABC transporter ATP binding protein
+OG00299	3	3	True	1	CBH40621.1	AAP56736.2	AAC71467.1			Conserved hypothetical protein
+OG00300	3	3	True	0.667	CBH40631.1		AAC71445.1	AAZ44492.2		Cell division protein ftsZ
+OG00301	3	3	True	1	CBH40673.1		AAC71594.1	AAZ44497.1		ribonuclease III
+OG00302	3	3	True	1	CBH40674.1	AAP56844.1	AAC71595.1			Fatty acid/phospholipid synthesis protein(PlsX)
+OG00303	3	3	True	1	CBH40675.1	AAP56845.2	AAC71596.1			Conserved hypothetical protein
+OG00304	3	3	True	1	CBH40685.1	AAP56893.2		AAZ44201.1		Conserved hypothetical protein
+OG00305	3	3	True	0.667	CBH40686.1	AAP56489.1		AAZ44732.1		Conserved hypothetical protein
+OG00306	3	3	True	1	CBH40717.1	AAP56452.2		AAZ44553.1		ABC transporter, permease protein
+OG00307	3	3	True	1	CBH40718.1	AAP56453.2		AAZ44552.2		ABC transporter, ATP binding protein
+OG00308	3	3	True	1	CBH40721.1	AAP56456.2		AAZ44550.1		conserved hypothetical protein
+OG00309	3	3	True	1	CBH40722.1	AAP56932.2	AAC71269.1			Phosphomannomutase
+OG00310	3	3	True	1	CBH40725.1	AAP56874.2		AAZ44538.1		Acyl carrier protein phosphodiesterase
+OG00311	3	3	True	1	CBH40775.1		AAC71524.1	AAZ44348.1		ABC transporter permease protein
+OG00312	3	3	True	0.667	CBH40844.1	AAP56729.2	AAC71465.1			5 formyltetrahydrofolate cyclo ligase
+OG00313	3	3	True	1	CBH40860.1	AAP56363.2		AAZ44665.1		Hypothetical protein, predicted lipoprotein
+OG00314	3	3	True	1	CBH40868.1	AAP56356.2	AAC71231.1			ABC transporter, ATP binding protein
+OG00315	3	3	True	1	CBH40927.1	AAP56479.2	AAC71592.1			methionyl-tRNA formyltransferase
+OG00316	3	3	True	1	CBH40953.1	AAP56598.1		AAZ44465.2		Glycerol ABC transporter, permease component
+OG00317	3	3	True	1	CBH40957.1	AAP56428.1		AAZ44181.2		Conserved hypothetical protein
+OG00318	3	3	True	1	CBH40959.1		AAC71610.1	AAZ44556.1		NH(3) dependent NAD(+) synthetase
+OG00319	3	3	True	1	CBH40965.1	AAP56585.2	AAC71486.1			Conserved hypothetical protein
+OG00320	3	3	True	1	CBH40966.1	AAP56706.2		AAZ44466.2		Conserved hypothetical protein
+OG00321	3	3	True	1	CBH40968.1	AAP56612.2		AAZ44581.2		Hypothetical protein MAGa7660
+OG00322	3	3	True	1	CBH40969.1	AAP56611.2		AAZ44582.1		Conserved hypothetical protein
+OG00323	3	3	True	1	CBH40984.1	AAP56949.2		AAZ44341.1		Recombination protein RecR
+OG00324	3	3	True	0.667	CBH40986.1	AAP56951.2	AAC71650.2			DNA polymerase III subunit gamma and TAU
+OG00325	3	3	True	1	CBH41036.1	AAP56755.2	AAC71438.1			Holo [acyl carrier protein]synthase
+OG00326	3	3	True	1	CBH41046.1	AAP56660.2	AAC71550.1			Conserved hypothetical protein
+OG00327	3	3	True	1	CBH41048.1	AAP56488.2		AAZ44227.2		Protoporphirogen oxidase HEMK
+OG00328	3	3	True	1		AAP56366.2	AAC71255.1	AAZ44672.2		glycerol 3-P oxidase
+OG00329	3	3	True	1		AAP56383.1	AAC71405.1	AAZ44452.1		nuclease-like lipoprotein
+OG00330	3	3	True	1		AAP56393.1	AAC71452.1	AAZ44306.2		Ribonucleotide-diphosphate reductase subunit alpha
+OG00331	3	3	True	1		AAP56394.2	AAC71451.1	AAZ44307.1		Ribonucleotide reductase stimulatory protein NrdI
+OG00332	3	3	True	1		AAP56395.1	AAC71450.1	AAZ44308.2		Ribonucleoside-diphosphate reductase subunit beta
+OG00333	3	3	True	0.667		AAP56480.2	AAC71593.1	AAZ44506.2		conserved hypothetical protein
+OG00334	3	3	True	1		AAP56484.2	AAC71287.1	AAZ44659.2		PTS system glucose-specific IIABC component
+OG00335	3	3	True	1		AAP56543.1	AAC71446.1	AAZ44171.1		putative amino acid permease
+OG00336	3	3	True	0.667		AAP56809.2	ABC59632.1	ABO93469.1		putative preprotein translocase subunit SecG
+OG00337	3	3	True	1		AAP56826.2	AAC72468.1	AAZ44616.1		Peptide methionine sulfoxide reductase B msrB
+OG00338	3	3	True	1		AAP56830.2	AAC71434.1	AAZ44199.1		6-phosphofructokinase
+OG00339	3	3	True	1		AAP56981.1	AAC71393.1	AAZ44258.1		50S ribosomal protein L36
+OG00340	3	3	True	1		AAP57018.2	AAC71279.1	AAZ44575.1		PTS system, fructose-specific IIABC component
+OG00341	2	2	True	1	CBH40242.1			AAZ44391.1		NADH dependent flavin oxidoreductase
+OG00342	2	2	True	1	CBH40244.1			AAZ44392.1		Lipoate protein ligase A
+OG00343	2	2	True	1	CBH40245.1			AAZ44393.2		Conserved hypothetical protein
+OG00344	2	2	True	1	CBH40246.1			AAZ44394.1		Glycine cleavage system H protein
+OG00345	2	2	True	1	CBH40249.1			AAZ44690.2		Conserved hypothetical protein, predicted lipoprotein, P48
+OG00346	2	2	True	1	CBH40263.1	AAP56602.1				Hydrolase of the HAD superfamily
+OG00347	2	2	True	1	CBH40279.1			AAZ44721.2		Hypothetical protein MAGa0440
+OG00348	2	2	True	1	CBH40286.1	AAP56633.2				Glycerol 3 phosphate dehydrogenase [NAD(P)+]
+OG00349	2	2	True	1	CBH40296.1			AAZ44757.1		Conserved hypothetical protein
+OG00350	2	2	True	1	CBH40298.1			AAZ44336.1		Esterase/lipase
+OG00351	2	2	True	1	CBH40299.1			AAZ44569.2		Hypothetical protein MAGa0660
+OG00352	2	2	True	1	CBH40300.1	AAP56966.2				Aspartate ammonia ligase (AsnA)
+OG00353	2	2	True	1	CBH40302.1	AAP56876.1				ATPase, AAA family
+OG00354	2	2	True	1	CBH40307.1		AAC71236.1			Proline iminopeptidase (Pip)
+OG00355	2	2	True	1	CBH40312.1			AAZ44253.2		Ribosomal large subunit pseudouridine synthaseB
+OG00356	2	2	True	1	CBH40314.1			AAZ44107.1		Hypothetical protein MAGa0830
+OG00357	2	2	True	1	CBH40340.1			AAZ44588.1		Conserved hypothetical protein, predicted lipoprotein
+OG00358	2	2	True	1	CBH40365.1			AAZ44627.2		Conserved hypothetical protein
+OG00359	2	2	True	1	CBH40387.1			AAZ44398.1		Conserved hypothetical protein
+OG00360	2	2	True	1	CBH40389.1			AAZ44509.2		Type III restriction modification system:Methylase
+OG00361	2	2	True	1	CBH40405.1			AAZ44098.2		Conserved hypothetical protein
+OG00362	2	2	True	1	CBH40408.1			AAZ44241.1		DNA methylase
+OG00363	2	2	True	1	CBH40424.1			AAZ44328.1		30S ribosomal protein S20
+OG00364	2	2	True	1	CBH40431.1			AAZ44187.2		Thiol peroxidase
+OG00365	2	2	True	1	CBH40436.1			AAZ44494.2		DNA methylase
+OG00366	2	2	True	1	CBH40449.1	AAP57031.1				AAA family ATPase
+OG00367	2	2	True	1	CBH40450.1	AAP57030.1				Conserved hypothetical protein
+OG00368	2	2	True	1	CBH40453.1			AAZ44121.2		Lipoprotein signal peptidase (SPASE II)
+OG00369	2	2	True	1	CBH40457.1			AAZ44324.1		Protein export membrane protein
+OG00370	2	2	True	1	CBH40459.1			AAZ44360.2		Conserved hypothetical protein
+OG00371	2	2	True	1	CBH40460.1			AAZ44361.2		Riboflavin biosynthesis protein
+OG00372	2	2	True	1	CBH40462.1		AAC71569.1			Esterase/lipase
+OG00373	2	2	True	1	CBH40466.1	AAP56595.2				Conserved hypothetical protein, predictedlipoprotein
+OG00374	2	2	True	1	CBH40468.1			AAZ44729.1		Conserved hypothetical protein
+OG00375	2	2	True	1	CBH40480.1	AAP56614.1				DNA recombination protein
+OG00376	2	2	True	1	CBH40490.1			AAZ44186.1		Conserved hypothetical protein
+OG00377	2	2	True	1	CBH40508.1			AAZ44248.1		Phosphopentomutase
+OG00378	2	2	True	1	CBH40511.1	AAP57044.2				Putative transmembrane protein
+OG00379	2	2	True	1	CBH40543.1	AAP57003.2				Conserved hypothetical protein
+OG00380	2	2	True	1	CBH40559.1			AAZ44570.2		Mg2+ transport protein (MGTE)
+OG00381	2	2	True	1	CBH40574.1			AAZ44700.1		Conserved hypothetical protein
+OG00382	2	2	True	1	CBH40591.1			AAZ44513.2		Conserved hypothetical protein
+OG00383	2	2	True	1	CBH40608.1			AAZ44699.1		Cytosine specific methyltransferase
+OG00384	2	2	True	1	CBH40626.1			AAZ44377.1		Single strand binding protein(Helix destabilizing protein)
+OG00385	2	2	True	1	CBH40628.1			AAZ44287.1		Conserved hypothetical protein
+OG00386	2	2	True	1	CBH40656.1			AAZ44655.2		Conserved Hypothetical protein
+OG00387	2	2	True	1	CBH40669.1			AAZ44332.1		DNA processing protein (Smf)
+OG00388	2	2	True	1	CBH40670.1			AAZ44295.1		Hydrolase
+OG00389	2	2	True	1	CBH40677.1			AAZ44242.1		Conserved hypothetical protein
+OG00390	2	2	True	1	CBH40678.1			AAZ44099.1		Conserved hypothetical protein (MgpA like)
+OG00391	2	2	True	1	CBH40688.1			AAZ44449.2		Conserved hypothetical protein
+OG00392	2	2	True	1	CBH40692.1		AAC72473.1			UTP glucose 1 phosphate uridyltransferase
+OG00393	2	2	True	1	CBH40720.1	AAP56455.2				Conserved hypothetical protein
+OG00394	2	2	True	1	CBH40723.1			AAZ44496.1		Conserved hypothetical protein
+OG00395	2	2	True	1	CBH40724.1			AAZ44249.2		Transcription termination factor (NusB)
+OG00396	2	2	True	1	CBH40730.1			AAZ44350.1		Conserved hypothetical protein
+OG00397	2	2	True	1	CBH40737.1			AAZ44130.2		LicA
+OG00398	2	2	True	1	CBH40751.1	AAP56759.1				Transmembrane protein
+OG00399	2	2	True	1	CBH40752.1	AAP56758.1				Conserved hypothetical protein, predictedlipoprotein
+OG00400	2	2	True	1	CBH40822.1			AAZ44217.1		Aminopeptidase
+OG00401	2	2	True	1	CBH40827.1	AAP56892.2				Large conductance mechanosensitive channel
+OG00402	2	2	True	1	CBH40834.1	AAP57033.2				Type I R/M system specificity subunit
+OG00403	2	2	True	1	CBH40835.1	AAP57032.2				Modification (Methylase) protein of type Irestriction modification system
+OG00404	2	2	True	1	CBH40839.1	AAP57035.1				HsdR, Restriction modification enzyme subunitR
+OG00405	2	2	True	1	CBH40840.1	AAP57034.2				Type I R/M system specificity subunit
+OG00406	2	2	True	1	CBH40854.1			AAZ44493.1		Conserved hypothetical protein
+OG00407	2	2	True	1	CBH40861.1			AAZ44714.2		5'Nucleotidase, predicted lipoprotein
+OG00408	2	2	True	1	CBH40866.1			AAZ44297.1		ABC transporter ATP Binding Protein
+OG00409	2	2	True	1	CBH40869.1		AAC71230.1			ABC transporter, ATP binding protein
+OG00410	2	2	True	1	CBH40919.1			AAZ44215.2		Hypothetical protein, predicted lipoprotein
+OG00411	2	2	True	1	CBH40931.1			AAZ44518.2		Conserved hypothetical protein
+OG00412	2	2	True	1	CBH40932.1			AAZ44520.1		Sugar isomerase SGAE
+OG00413	2	2	True	1	CBH40933.1			AAZ44521.2		Hexulose 6 phosphate isomerase (HUMPI)
+OG00414	2	2	True	1	CBH40934.1			AAZ44522.1		Hexulose 6 phosphate synthase (HUMPS)
+OG00415	2	2	True	1	CBH40935.1			AAZ44458.1		Pentitol phosphotransferase enzyme II, Acomponent
+OG00416	2	2	True	1	CBH40936.1			AAZ44459.1		Pentitol phosphotransferase enzyme II, Bcomponent
+OG00417	2	2	True	1	CBH40937.1			AAZ44460.1		Transport protein SGAT
+OG00418	2	2	True	1	CBH40938.1			AAZ44461.1		Conserved hypothetical protein
+OG00419	2	2	True	1	CBH40964.1			AAZ44433.2		Conserved hypothetical protein
+OG00420	2	2	True	1	CBH40974.1			AAZ44233.1		Chromate transport protein
+OG00421	2	2	True	1	CBH40975.1			AAZ44232.2		Chromate transport protein
+OG00422	2	2	True	1	CBH40993.1			AAZ44620.1		Phosphatidate cytidylyltransferase
+OG00423	2	2	True	1	CBH41003.1			AAZ44752.1		Conserved hypothetical protein
+OG00424	2	2	True	1	CBH41031.1			AAZ44117.2		Conserved hypothetical protein
+OG00425	2	2	True	1	CBH41058.1			AAZ44536.2		ABC transporter permease protein
+OG00426	2	2	True	1		AAP56351.2	AAC72491.1			ParA/Soj family protein
+OG00427	2	2	True	1		AAP56359.1	AAC72484.1			putative inner membrane protein translocase component YidC
+OG00428	2	2	True	1		AAP56371.1	AAC71282.1			ABC transporter permease
+OG00429	2	2	True	1		AAP56374.2	AAC72479.1			2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase
+OG00430	2	2	True	1		AAP56389.1	AAC71640.1			ABC-type phosphate transport system periplasmic phosphate binding protein
+OG00431	2	2	True	1		AAP56390.2	AAC71639.1			ABC-type phosphate transport system permease pstC/pstA
+OG00432	2	2	True	1		AAP56391.2	AAC71638.1			ABC-type phosphate transport system ATP-binding protein pstB
+OG00433	2	2	True	1		AAP56392.2	AAC71637.1			Phosphate transport system protein PhoU
+OG00434	2	2	True	1		AAP56396.1	AAC71448.1			Thymidylate synthase
+OG00435	2	2	True	1		AAP56399.1	AAC71352.1			conserved hypothetical membrane protein
+OG00436	2	2	True	1		AAP56431.2	AAC72449.1			sigma factor-like protein
+OG00437	2	2	True	1		AAP56441.2	AAC72458.2			Phosphatidate cytidylyltransferase
+OG00438	2	2	True	1		AAP56449.2		AAZ44179.2		Subtilisin-like serine protease domain protein
+OG00439	2	2	True	1		AAP56464.1	ABC59633.1			putative YlxR protein
+OG00440	2	2	True	1		AAP56477.2	AAC71590.1			30S ribosomal protein S20
+OG00441	2	2	True	1		AAP56478.2	AAC71591.1			conserved hypothetical protein
+OG00442	2	2	True	1		AAP56481.1		AAZ44327.1		conserved beta-galactosidase-like protein
+OG00443	2	2	True	1		AAP56485.2		AAZ44310.1		glyceraldehyde-3-phosphate dehydrogenase (NADP)
+OG00444	2	2	True	1		AAP56517.2	AAC71573.1			unique hypothetical lipoprotein
+OG00445	2	2	True	1		AAP56523.1	AAC71604.1			conserved hypothetical protein
+OG00446	2	2	True	1		AAP56524.2	AAC71603.1			single-stranded DNA binding protein
+OG00447	2	2	True	1		AAP56526.2	AAC71601.1			conserved hypothetical protein
+OG00448	2	2	True	1		AAP56529.2	AAC71540.1			cytadhesin protein MGC2
+OG00449	2	2	True	1		AAP56536.2	AAC71500.1			Guanosine polyphosphate pyrophosphohydrolases/synthetase
+OG00450	2	2	True	1		AAP56538.2	AAC71499.1			conserved hypothetical membrane protein
+OG00451	2	2	True	1		AAP56544.2		AAZ44540.2		DNA-binding ferritin-like protein
+OG00452	2	2	True	1		AAP56560.1	AAC71428.1			Lipoprotein signal peptidase
+OG00453	2	2	True	1		AAP56565.2	AAC71293.1			conserved hypothetical protein
+OG00454	2	2	True	1		AAP56573.1	AAC71507.1			conserved hypothetical protein
+OG00455	2	2	True	1		AAP56574.2	AAC71508.1			conserved hypothetical protein
+OG00456	2	2	True	1		AAP56575.2	AAC71509.1			Acyl carrier protein
+OG00457	2	2	True	1		AAP56577.2	AAC72470.2			DegV-like protein
+OG00458	2	2	True	1		AAP56586.2	AAC71574.1			putative replication initiation/membrane attachment protein DnaB
+OG00459	2	2	True	1		AAP56594.1	AAC71503.1			conserved hypothetical protein
+OG00460	2	2	True	1		AAP56607.2		AAZ44116.2		putative signal peptidase I
+OG00461	2	2	True	1		AAP56610.2		AAZ44583.2		Asparaginyl-tRNA synthetase
+OG00462	2	2	True	1		AAP56617.2	AAC71567.1			flavodoxin-like protein
+OG00463	2	2	True	1		AAP56621.1	AAC71485.1			HAD superfamily hydrolase Cof
+OG00464	2	2	True	1		AAP56626.1		AAZ44725.2		putative metal-dependent hydrolase
+OG00465	2	2	True	1		AAP56637.2	AAC72474.1			organic hydroperoxide resistance protein
+OG00466	2	2	True	1		AAP56647.2	AAC71623.1			conserved hypothetical protein
+OG00467	2	2	True	1		AAP56657.1	AAC71626.1			ATP synthase F1 epsilon chain
+OG00468	2	2	True	1		AAP56663.1		AAZ44441.1		Amino acid permease
+OG00469	2	2	True	1		AAP56664.2	AAC71429.1			conserved hypothetical protein
+OG00470	2	2	True	1		AAP56665.1	ABC59631.1			30S ribosomal protein S21
+OG00471	2	2	True	1		AAP56671.1	AAC71437.1			cytadherence-associated protein Hlp2
+OG00472	2	2	True	1		AAP56718.2	AAC71454.1			conserved hypothetical protein
+OG00473	2	2	True	1		AAP56721.2	AAC71457.1			putative inorganic ion uptake regulation protein
+OG00474	2	2	True	1		AAP56722.2	AAC71458.1			conserved hypothetical protein
+OG00475	2	2	True	1		AAP56734.2	AAC71463.1			conserved hypothetical protein
+OG00476	2	2	True	1		AAP56738.2	AAC71468.1			putative SAM-dependent methyltransferase
+OG00477	2	2	True	1		AAP56766.1		AAZ44558.2		5'-methylthioadenosine/S-adenosylhomocysteine nucleosidase Pfs
+OG00478	2	2	True	1		AAP56798.1	AAC71609.1			uridine kinase
+OG00479	2	2	True	1		AAP56801.2	AAC71616.1			conserved hypothetical membrane protein
+OG00480	2	2	True	1		AAP56812.1	AAC71319.1			putative transcriptional regulator
+OG00481	2	2	True	1		AAP56816.2	AAC71261.1			putative ABC-type spermidine/putrescine-binding periplasmic transport protein potD
+OG00482	2	2	True	1		AAP56827.2	AAC71620.2			60 kDa chaperonin Cpn60
+OG00483	2	2	True	1		AAP56828.1	AAC71621.1			10 kDa chaperonin GroES/Hsp10/Cpn10
+OG00484	2	2	True	1		AAP56849.1	AAC71598.1			phosphodiesterase
+OG00485	2	2	True	1		AAP56854.2	AAC71530.1			SrmB-like ATP-dependent RNA helicase
+OG00486	2	2	True	1		AAP56858.1	AAC71244.1			conserved hypothetical membrane protein
+OG00487	2	2	True	1		AAP56872.2		AAZ44303.2		conserved hypothetical protein
+OG00488	2	2	True	1		AAP56879.2	AAC72448.1			Osmotically inducible protein C (OsmC)-like protein
+OG00489	2	2	True	1		AAP56890.1	AAC71528.1			conserved hypothetical membrane protein
+OG00490	2	2	True	1		AAP56895.1	AAC71346.1			inorganic polyphosphate/ATP-NAD kinase
+OG00491	2	2	True	1		AAP56896.2	AAC71345.1			Regulatory protein spx
+OG00492	2	2	True	1		AAP56904.1	AAC72472.1			conserved hypothetical protein, DUF1600 family
+OG00493	2	2	True	1		AAP56908.2	AAC71531.2			conserved hypothetical lipoprotein
+OG00494	2	2	True	1		AAP56909.1	AAC71535.1			conserved hypothetical membrane protein
+OG00495	2	2	True	1		AAP56915.1	AAC71536.1			conserved hypothetical membrane protein
+OG00496	2	2	True	1		AAP56917.2	AAC71538.1			conserved hypothetical membrane protein
+OG00497	2	2	True	1		AAP56924.2	AAC71274.1			small primase-like protein
+OG00498	2	2	True	1		AAP56926.2	AAC71401.1			tRNA pseudouridine synthase A
+OG00499	2	2	True	1		AAP56927.1	AAC71400.1			ABC-type cobalt transport permease protein
+OG00500	2	2	True	1		AAP56948.1	AAC71256.1			macrophage-activating lipoprotein-like protein
+OG00501	2	2	True	1		AAP56955.1	AAC71625.1			conserved hypothetical protein
+OG00502	2	2	True	1		AAP56958.2	AAC71316.1			Aspartyl/glutamyl-tRNA amidotransferase subunit C-like protein
+OG00503	2	2	True	1		AAP56967.2	AAC71253.1			putative nicotinate phosphoribosyltransferase
+OG00504	2	2	True	1		AAP56998.2	AAC71271.1			preprotein translocase subunit SecE
+OG00505	2	2	True	1		AAP57009.2		AAZ44697.2		conserved hypothetical lipoprotein
+OG00506	2	2	True	1		AAP57010.2	AAC71238.1			DNA-directed RNA polymerase subunit delta (RpoE)
+OG00507	2	2	True	1		AAP57020.1		AAZ44577.2		mannose-6-phosphate isomerase (phosphomannose isomerase)
+OG00508	2	2	True	1		AAP57022.2		AAZ44421.2		Subtilisin-like serine protease domain protein
+OG00509	2	2	True	1		AAP57051.2	AAC71636.1			Peptide methionine sulfoxide reductase msrA
+OG00510	2	2	True	1		AAP57052.2	AAC71234.2			SNF2 family helicase
+OG00511	2	2	True	1		AAP57054.1		AAZ44523.2		unique hypothetical protein
+OG00512	2	2	True	1		AAP57062.1	AAC72481.2			putative metal-dependent phosphohydrolase
+OG00513	2	2	True	1		AAP57070.2	AAC71223.1			DNA polymerase III subunit delta'
+OG00514	2	2	True	1		AAP57075.2	AAC71218.2			DnaJ-like molecular chaperone
+OG00515	2	2	True	1			AAC71280.2	AAZ44311.1		1-phosphofructokinase, putative
+OG00516	2	2	True	1			AAC71404.1	AAZ44450.2		lipoprotein, putative
+OG00517	2	2	True	1			AAC71419.1	AAZ44105.2		co-chaperone GrpE
+OG00518	2	2	True	1			AAC71514.1	AAZ44386.1		glycerophosphoryl diester phosphodiesterase family protein
+OG00519	2	2	True	1			AAC71515.1	AAZ44385.1		major facilitator superfamily protein, putative
+OG00520	1	1	True	1	CBH40240.1					Esterase/lipase
+OG00521	1	1	True	1	CBH40243.1					Lipoate protein ligase A
+OG00522	1	1	True	1	CBH40247.1					Conserved hypothetical protein
+OG00523	1	1	True	1	CBH40248.1					Hypothetical protein MAGa0130
+OG00524	1	1	True	1	CBH40250.1					Hypothetical protein MAGa0150
+OG00525	1	1	True	1	CBH40255.1					Deoxyguanosine kinase
+OG00526	1	1	True	1	CBH40256.1					Conserved hypothetical protein, predicted lipoprotein
+OG00527	1	1	True	1	CBH40257.1					Hypothetical protein, predicted lipoprotein, DUF285 family
+OG00528	1	1	True	1	CBH40258.1					Conserved hypothetical protein, DUF285 family
+OG00529	1	1	True	1	CBH40259.1					Transposase
+OG00530	1	1	True	1	CBH40260.1					Hypothetical protein, predicted lipoprotein, DUF285 family
+OG00531	1	1	True	1	CBH40261.1					Conserved hypothetical protein YeiN
+OG00532	1	1	True	1	CBH40262.1					Conserved hypothetical protein YeiC
+OG00533	1	1	True	1	CBH40264.1					Conserved hypothetical protein
+OG00534	1	1	True	1	CBH40265.1					Hypothetical ABC transporter, ATP binding protein
+OG00535	1	1	True	1	CBH40266.1					Hypothetical protein MAGa0310
+OG00536	1	1	True	1	CBH40267.1					Hypothetical protein MAGa0320
+OG00537	1	1	True	1	CBH40268.1					Hypothetical protein MAGa0330
+OG00538	1	1	True	1	CBH40274.1					Conserved hypothetical protein
+OG00539	1	1	True	1	CBH40277.1					Hypothetical protein MAGa0420
+OG00540	1	1	True	1	CBH40281.1					Conserved Hypothetical protein
+OG00541	1	1	True	1	CBH40284.1					Conserved hypothetical protein
+OG00542	1	1	True	1	CBH40285.1					Conserved hypothetical protein
+OG00543	1	1	True	1	CBH40290.1					Hypothetical protein MAGa0570
+OG00544	1	1	True	1	CBH40313.1					Hypothetical protein, predicted lipoprotein
+OG00545	1	1	True	1	CBH40316.1					Nuclease
+OG00546	1	1	True	1	CBH40319.1					Hypothetical protein MAGa0880
+OG00547	1	1	True	1	CBH40320.1					Hypothetical protein MAGa0890
+OG00548	1	1	True	1	CBH40321.1					Hypothetical protein MAGa0900
+OG00549	1	1	True	1	CBH40324.1					Hypothetical protein MAGa0930
+OG00550	1	1	True	1	CBH40326.1					Hypothetical protein MAGa0950
+OG00551	1	1	True	1	CBH40330.1					Hypothetical protein MAGa0990
+OG00552	1	1	True	1	CBH40333.1					Hypothetical protein MAGa1020
+OG00553	1	1	True	1	CBH40338.1					Conserved hypothetical protein
+OG00554	1	1	True	1	CBH40339.1					Transposase
+OG00555	1	1	True	1	CBH40345.1					Hypothetical protein, predicted lipoprotein
+OG00556	1	1	True	1	CBH40346.1					Hypothetical protein MAGa1150
+OG00557	1	1	True	1	CBH40348.1					Hypothetical protein, predicted lipoprotein
+OG00558	1	1	True	1	CBH40351.1					Conserved hypothetical protein
+OG00559	1	1	True	1	CBH40357.1					Hypothetical protein MAGa1260
+OG00560	1	1	True	1	CBH40358.1					Hypothetical protein MAGa1270
+OG00561	1	1	True	1	CBH40360.1					Phosphoketolase
+OG00562	1	1	True	1	CBH40367.1					Conserved hypothetical protein
+OG00563	1	1	True	1	CBH40369.1					Hypothetical protein MAGa1380
+OG00564	1	1	True	1	CBH40370.1					Conserved hypothetical protein, DUF285 family
+OG00565	1	1	True	1	CBH40371.1					Conserved hypothetical protein
+OG00566	1	1	True	1	CBH40376.1					Phosphopantetheine adenylyltransferase(Pantetheine phosphate adenylyltransferase) (PPAT)(Dephospho CoA pyrophosphorylase)
+OG00567	1	1	True	1	CBH40378.1					Hypothetical protein MAGa1470
+OG00568	1	1	True	1	CBH40380.1					Conserved hypothetical protein, predictedlipoprotein
+OG00569	1	1	True	1	CBH40382.1					Glucose inhibited division protein
+OG00570	1	1	True	1	CBH40383.1					unnamed protein product
+OG00571	1	1	True	1	CBH40384.1					D lactate dehydrogenase
+OG00572	1	1	True	1	CBH40385.1					Esterase/lipase
+OG00573	1	1	True	1	CBH40386.1					Hypothetical protein, predicted lipoprotein
+OG00574	1	1	True	1	CBH40388.1					Type III restriction modification system:Methylase
+OG00575	1	1	True	1	CBH40390.1					IS30 like protein
+OG00576	1	1	True	1	CBH40392.1					Hypothetical protein, predicted lipoprotein
+OG00577	1	1	True	1	CBH40393.1					Conserved hypothetical protein, P48 like
+OG00578	1	1	True	1	CBH40394.1					Hypothetical protein, predicted lipoprotein
+OG00579	1	1	True	1	CBH40395.1					ABC transporter, ATP binding protein
+OG00580	1	1	True	1	CBH40396.1					Conserved hypothetical protein, predictedmembrane protein
+OG00581	1	1	True	1	CBH40399.1					Conserved hypothetical protein, predictedlipoprotein
+OG00582	1	1	True	1	CBH40400.1					Hypothetical protein MAGa1690
+OG00583	1	1	True	1	CBH40401.1					Hypothetical protein MAGa1700
+OG00584	1	1	True	1	CBH40402.1					Hypothetical protein MAGa1710
+OG00585	1	1	True	1	CBH40403.1					Hypothetical protein MAGa1720
+OG00586	1	1	True	1	CBH40407.1					Hypothetical protein MAGa1760
+OG00587	1	1	True	1	CBH40410.1					Hypothetical protein MAGa1790
+OG00588	1	1	True	1	CBH40415.1					Hypothetical protein MAGa1850
+OG00589	1	1	True	1	CBH40418.1					Hypothetical protein, predicted lipoprotein
+OG00590	1	1	True	1	CBH40420.1					Hypothetical protein, predicted lipoprotein
+OG00591	1	1	True	1	CBH40421.1					Ribonuclease
+OG00592	1	1	True	1	CBH40425.1					Hypothetical protein MAGa1960
+OG00593	1	1	True	1	CBH40426.1					Conserved hypothetical protein
+OG00594	1	1	True	1	CBH40427.1					Hypothetical protein, predicted lipoprotein
+OG00595	1	1	True	1	CBH40429.1					Hypothetical protein, predicted lipoprotein
+OG00596	1	1	True	1	CBH40432.1					Conserved hypothetical protein
+OG00597	1	1	True	1	CBH40434.1					Hypothetical protein MAGa2050
+OG00598	1	1	True	1	CBH40438.1					Hypothetical protein MAGa2090
+OG00599	1	1	True	1	CBH40444.1					Pseudogene of Exodeoxyribonuclease V alphachain(RecD) (C terminal part)
+OG00600	1	1	True	1	CBH40445.1					Transposase
+OG00601	1	1	True	1	CBH40446.1					Pseudogene of Exodeoxyribonuclease V alphachain(RecD) (C terminal part)
+OG00602	1	1	True	1	CBH40447.1					Pseudogene of Exodeoxyribonuclease V alphachain(RecD) (N terminal part)
+OG00603	1	1	True	1	CBH40448.1					Conserved hypothetical protein
+OG00604	1	1	True	1	CBH40465.1					Glycerol ABC transporter, permease component
+OG00605	1	1	True	1	CBH40467.1					Hypothetical protein, predicted lipoprotein
+OG00606	1	1	True	1	CBH40472.1					Hypothetical protein, predicted lipoprotein
+OG00607	1	1	True	1	CBH40473.1					P40, predicted lipoprotein
+OG00608	1	1	True	1	CBH40474.1					Hypothetical protein, predicted lipoprotein
+OG00609	1	1	True	1	CBH40475.1					Conserved hypothetical protein, predictedlipoprotein, DUF285 family
+OG00610	1	1	True	1	CBH40476.1					Hypothetical protein MAGa2610
+OG00611	1	1	True	1	CBH40477.1					Hypothetical protein, predicted lipoprotein
+OG00612	1	1	True	1	CBH40478.1					NADH oxidase (NOXASE)
+OG00613	1	1	True	1	CBH40479.1					Proton/glutamate symporter
+OG00614	1	1	True	1	CBH40481.1					Hypothetical protein MAGa2660
+OG00615	1	1	True	1	CBH40482.1					Hypothetical protein, predicted lipoprotein
+OG00616	1	1	True	1	CBH40483.1					Hypothetical protein, predicted lipoprotein
+OG00617	1	1	True	1	CBH40484.1					Hypothetical protein, Vpma like, predictedlipoprotein
+OG00618	1	1	True	1	CBH40485.1					Adenine specific DNA methyltransferase
+OG00619	1	1	True	1	CBH40486.1					Type II restriction endonuclease
+OG00620	1	1	True	1	CBH40489.1					Hypothetical protein, predicted lipoprotein
+OG00621	1	1	True	1	CBH40496.1					Hypothetical protein MAGa2810
+OG00622	1	1	True	1	CBH40500.1					Conserved hypothetical protein
+OG00623	1	1	True	1	CBH40502.1					Alcohol dehydrogenase
+OG00624	1	1	True	1	CBH40505.1					Single stranded DNA binding protein
+OG00625	1	1	True	1	CBH40509.1					Hypothetical protein MAGa2940
+OG00626	1	1	True	1	CBH40513.1					CDS1
+OG00627	1	1	True	1	CBH40514.1					CDSA
+OG00628	1	1	True	1	CBH40515.1					CDS12
+OG00629	1	1	True	1	CBH40516.1					CDS11
+OG00630	1	1	True	1	CBH40517.1					CDSB
+OG00631	1	1	True	1	CBH40518.1					CDSC
+OG00632	1	1	True	1	CBH40519.1					CDSD
+OG00633	1	1	True	1	CBH40520.1					CDS5
+OG00634	1	1	True	1	CBH40521.1					CDS7
+OG00635	1	1	True	1	CBH40522.1					CDS13
+OG00636	1	1	True	1	CBH40523.1					CDS15
+OG00637	1	1	True	1	CBH40524.1					CDS16 N terminal part
+OG00638	1	1	True	1	CBH40525.1					C treminal part of CDS16 Previouslycharacterized CDS (tr Q1IH56); Marenda M., Barbe V.,Gourgues G., Mangenot S., Sagne E., Citti C., A newintegrative conjugative element occurs in Mycoplasmaagalactiae as chromosomal and free circular forms. J.Bacteriol. 188:4137 4141(2006).)
+OG00639	1	1	True	1	CBH40526.1					CDS27
+OG00640	1	1	True	1	CBH40528.1					CDS19
+OG00641	1	1	True	1	CBH40529.1					CDSE
+OG00642	1	1	True	1	CBH40530.1					CDS14
+OG00643	1	1	True	1	CBH40532.1					Hypothetical protein MAGa3180
+OG00644	1	1	True	1	CBH40533.1					CDSG
+OG00645	1	1	True	1	CBH40534.1					CDSH
+OG00646	1	1	True	1	CBH40535.1					unnamed protein product
+OG00647	1	1	True	1	CBH40536.1					CDS22
+OG00648	1	1	True	1	CBH40538.1					Putative transmembrane protein
+OG00649	1	1	True	1	CBH40540.1					Conserved hypothetical protein, predictedtransmembrane protein
+OG00650	1	1	True	1	CBH40544.1					Putative transmembrane protein
+OG00651	1	1	True	1	CBH40547.1					Hypothetical protein, predicted lipoprotein
+OG00652	1	1	True	1	CBH40548.1					Hypothetical protein MAGa3340
+OG00653	1	1	True	1	CBH40549.1					Conserved hypothetical protein, predictedlipoprotein
+OG00654	1	1	True	1	CBH40550.1					Conserved hypothetical protein
+OG00655	1	1	True	1	CBH40551.1					Conserved hypothetical protein
+OG00656	1	1	True	1	CBH40553.1					Conserved hypothetical protein
+OG00657	1	1	True	1	CBH40554.1					Glycosyltransferase
+OG00658	1	1	True	1	CBH40556.1					Hypothetical protein MAGa3420
+OG00659	1	1	True	1	CBH40557.1					Hypothetical protein MAGa3430
+OG00660	1	1	True	1	CBH40560.1					Hypothetical protein MAGa3460
+OG00661	1	1	True	1	CBH40562.1					Hypothetical protein MAGa3480
+OG00662	1	1	True	1	CBH40564.1					ABC transporter ATP binding protein
+OG00663	1	1	True	1	CBH40566.1					Peptide methionine sulfoxide reductase
+OG00664	1	1	True	1	CBH40567.1					Hypothetical protein MAGa3540
+OG00665	1	1	True	1	CBH40570.1					Glucose 6 phosphate isomerase
+OG00666	1	1	True	1	CBH40571.1					30S ribosomal protein S1
+OG00667	1	1	True	1	CBH40577.1					Conserved hypothetical protein, predictedlipoprotein
+OG00668	1	1	True	1	CBH40579.1					Conserved hypothetical protein
+OG00669	1	1	True	1	CBH40580.1					unnamed protein product
+OG00670	1	1	True	1	CBH40581.1					Hypothetical protein MAGa3680
+OG00671	1	1	True	1	CBH40582.1					Conserved hypothetical protein, truncated inC terminal
+OG00672	1	1	True	1	CBH40583.1					Transposase
+OG00673	1	1	True	1	CBH40584.1					unnamed protein product
+OG00674	1	1	True	1	CBH40585.1					Hypothetical protein, truncated in N terminal
+OG00675	1	1	True	1	CBH40586.1					Hypothetical protein, predicted lipoprotein
+OG00676	1	1	True	1	CBH40587.1					Hypothetical protein MAGa3740
+OG00677	1	1	True	1	CBH40588.1					Pseudogene of Transposase
+OG00678	1	1	True	1	CBH40590.1					Conserved hypothetical protein, DUF285 family
+OG00679	1	1	True	1	CBH40594.1					Hypothetical protein MAGa3810
+OG00680	1	1	True	1	CBH40595.1					Hypothetical protein, predicted lipoprotein
+OG00681	1	1	True	1	CBH40596.1					P30, predicted lipoprotein
+OG00682	1	1	True	1	CBH40597.1					Hypothetical protein MAGa3840
+OG00683	1	1	True	1	CBH40598.1					Conserved hypothetical protein
+OG00684	1	1	True	1	CBH40606.1					ATP synthase epsilon chain
+OG00685	1	1	True	1	CBH40607.1					Hypothetical protein MAGa3940
+OG00686	1	1	True	1	CBH40609.1					Transposase
+OG00687	1	1	True	1	CBH40610.1					Type II site specific deoxyribonuclease,sau96I like
+OG00688	1	1	True	1	CBH40611.1					Hypothetical protein, predicted lipoprotein
+OG00689	1	1	True	1	CBH40612.1					Hypothetical protein, predicted lipoprotein
+OG00690	1	1	True	1	CBH40613.1					CDS22
+OG00691	1	1	True	1	CBH40614.1					Hypothetical protein MAGa4010
+OG00692	1	1	True	1	CBH40615.1					Hypothetical protein MAGa4020
+OG00693	1	1	True	1	CBH40616.1					Transposase
+OG00694	1	1	True	1	CBH40617.1					Conserved hypothetical protein, truncated inC terminal
+OG00695	1	1	True	1	CBH40618.1					Hypothetical protein MAGa4050
+OG00696	1	1	True	1	CBH40619.1					Hypothetical protein MAGa4060
+OG00697	1	1	True	1	CBH40620.1					Hypothetical protein MAGa4070
+OG00698	1	1	True	1	CBH40627.1					Endopeptidase O
+OG00699	1	1	True	1	CBH40629.1					Glycine cleavage system H protein
+OG00700	1	1	True	1	CBH40630.1					Hypothetical protein MAGa4170
+OG00701	1	1	True	1	CBH40632.1					Conserved hypothetical protein
+OG00702	1	1	True	1	CBH40637.1					Hypothetical protein MAGa4240
+OG00703	1	1	True	1	CBH40638.1					Modification methylase Bsp6I
+OG00704	1	1	True	1	CBH40639.1					Type II restriction enzyme Bsp6I
+OG00705	1	1	True	1	CBH40642.1					Conserved hypothetical protein
+OG00706	1	1	True	1	CBH40643.1					Hypothetical protein MAGa4300
+OG00707	1	1	True	1	CBH40645.1					Hypothetical protein MAGa4330
+OG00708	1	1	True	1	CBH40648.1					Oxidoreductase
+OG00709	1	1	True	1	CBH40649.1					Conserved hypothetical protein
+OG00710	1	1	True	1	CBH40650.1					Conserved hypothetical protein
+OG00711	1	1	True	1	CBH40654.1					Purine nucleoside phosphorylase (Inosinephosphorylase) (PNP)
+OG00712	1	1	True	1	CBH40655.1					Hypothetical protein MAGa4430
+OG00713	1	1	True	1	CBH40657.1					Conserved hypothetical protein, DUF285 family
+OG00714	1	1	True	1	CBH40658.1					Hypothetical protein, predicted lipoprotein
+OG00715	1	1	True	1	CBH40659.1					Pseudogene of CPG DNA methylase (N terminalpart)
+OG00716	1	1	True	1	CBH40661.1					Conserved hypothetical protein
+OG00717	1	1	True	1	CBH40662.1					Hypothetical protein, predicated lipoprotein
+OG00718	1	1	True	1	CBH40663.1					Alcohol dehydrogenase
+OG00719	1	1	True	1	CBH40664.1					Hypothetical protein, predicted lipoprotein
+OG00720	1	1	True	1	CBH40665.1					Hypothetical protein, DUF285 family
+OG00721	1	1	True	1	CBH40666.1					Conserved hypothetical protein, predictedlipoprotein, DUF285 family
+OG00722	1	1	True	1	CBH40667.1					Hypothetical protein, predicted lipoprotein
+OG00723	1	1	True	1	CBH40668.1					Alcohol dehydrogenase
+OG00724	1	1	True	1	CBH40676.1					Hypothetical protein MAGa4640
+OG00725	1	1	True	1	CBH40680.1					Conserved hypothetical protein, predictedlipoprotein
+OG00726	1	1	True	1	CBH40687.1					Hypothetical protein MAGa4750
+OG00727	1	1	True	1	CBH40691.1					Conserved hypothetical protein
+OG00728	1	1	True	1	CBH40693.1					Transposase
+OG00729	1	1	True	1	CBH40695.1					CDS1
+OG00730	1	1	True	1	CBH40696.1					CDSA
+OG00731	1	1	True	1	CBH40697.1					CDS12
+OG00732	1	1	True	1	CBH40698.1					CDS11
+OG00733	1	1	True	1	CBH40699.1					CDSB
+OG00734	1	1	True	1	CBH40700.1					CDSC
+OG00735	1	1	True	1	CBH40701.1					CDSD
+OG00736	1	1	True	1	CBH40702.1					CDS5
+OG00737	1	1	True	1	CBH40703.1					CDS7
+OG00738	1	1	True	1	CBH40704.1					CDS13
+OG00739	1	1	True	1	CBH40705.1					CDS15
+OG00740	1	1	True	1	CBH40706.1					CDS16
+OG00741	1	1	True	1	CBH40709.1					CDS19
+OG00742	1	1	True	1	CBH40710.1					CDSE
+OG00743	1	1	True	1	CBH40711.1					CDS14
+OG00744	1	1	True	1	CBH40713.1					Hypothetical protein MAGa5030
+OG00745	1	1	True	1	CBH40714.1					CDSG
+OG00746	1	1	True	1	CBH40715.1					CDSH
+OG00747	1	1	True	1	CBH40716.1					CDS22
+OG00748	1	1	True	1	CBH40719.1					Conserved hypothetical protein
+OG00749	1	1	True	1	CBH40727.1					Oligopeptide transport system permease protein(OppB)
+OG00750	1	1	True	1	CBH40728.1					Conserved hypothetical protein
+OG00751	1	1	True	1	CBH40729.1					Conserved hypothetical protein, predictedlipoprotein
+OG00752	1	1	True	1	CBH40731.1					Hypothetical protein, predicted lipoprotein
+OG00753	1	1	True	1	CBH40736.1					Hypothetical protein MAGa5260
+OG00754	1	1	True	1	CBH40740.1					NADPH flavin oxidoreductase
+OG00755	1	1	True	1	CBH40742.1					unnamed protein product
+OG00756	1	1	True	1	CBH40743.1					Transposase
+OG00757	1	1	True	1	CBH40744.1					Pseudogene of Polysaccharide synthase(C terminal part)
+OG00758	1	1	True	1	CBH40746.1					Malate permease
+OG00759	1	1	True	1	CBH40748.1					Hypothetical protein MAGa5380
+OG00760	1	1	True	1	CBH40750.1					Acetate kinase (Acetokinase)
+OG00761	1	1	True	1	CBH40756.1					Hypothetical protein MAGa5460
+OG00762	1	1	True	1	CBH40757.1					Thioredoxin (TRX)
+OG00763	1	1	True	1	CBH40759.1					Hypothetical protein, predicted lipoprotein
+OG00764	1	1	True	1	CBH40761.1					Conserved hypothetical protein, predictedlipoprotein
+OG00765	1	1	True	1	CBH40765.1					Hypothetical protein MAGa5550
+OG00766	1	1	True	1	CBH40766.1					Hypothetical protein, predicted lipoprotein
+OG00767	1	1	True	1	CBH40768.1					Conserved hypothetical protein
+OG00768	1	1	True	1	CBH40773.1					Hypothetical protein, predicted lipoprotein
+OG00769	1	1	True	1	CBH40774.1					IS30 like protein
+OG00770	1	1	True	1	CBH40786.1					Transposase
+OG00771	1	1	True	1	CBH40787.1					Variable surface lipoprotein A (VpmaA)
+OG00772	1	1	True	1	CBH40788.1					Variable surface lipoprotein B (VpmaB)
+OG00773	1	1	True	1	CBH40789.1					Variable surface lipoprotein C (VpmaC)
+OG00774	1	1	True	1	CBH40790.1					Variable surface lipoprotein D1 (VpmaD1)
+OG00775	1	1	True	1	CBH40791.1					Variable surface lipoprotein E (VpmaE)
+OG00776	1	1	True	1	CBH40792.1					Variable surface lipoprotein F1 (VpmaF1)
+OG00777	1	1	True	1	CBH40793.1					Variable surface lipoprotein D2 (VpmaD2)
+OG00778	1	1	True	1	CBH40794.1					Integrase recombinase
+OG00779	1	1	True	1	CBH40795.1					Transposase
+OG00780	1	1	True	1	CBH40796.1					Hypothetical protein MAGa5900
+OG00781	1	1	True	1	CBH40797.1					Hypothetical protein MAGa5910
+OG00782	1	1	True	1	CBH40808.1					50S ribosomal protein L29
+OG00783	1	1	True	1	CBH40823.1					16S rRNA uridine 516 pseudouridylate synthaseand related pseudouridylate synthase
+OG00784	1	1	True	1	CBH40826.1					Conserved hypothetical protein
+OG00785	1	1	True	1	CBH40828.1					Heat shock protein GrpE (activation of DnaK)
+OG00786	1	1	True	1	CBH40832.1					Hypothetical protein MAGa6260
+OG00787	1	1	True	1	CBH40836.1					Conserved hypothetical protein
+OG00788	1	1	True	1	CBH40837.1					Type I R/M system specificity subunit
+OG00789	1	1	True	1	CBH40838.1					Phage family integrase
+OG00790	1	1	True	1	CBH40841.1					Modification (Methylase) protein of type Irestriction modification system HsdM
+OG00791	1	1	True	1	CBH40842.1					Hypothetical protein, predicted lipoprotein
+OG00792	1	1	True	1	CBH40843.1					unnamed protein product
+OG00793	1	1	True	1	CBH40845.1					Conserved hypothetical protein
+OG00794	1	1	True	1	CBH40846.1					Hypothetical protein, predicted lipoprotein
+OG00795	1	1	True	1	CBH40848.1					Conserved hypothetical protein
+OG00796	1	1	True	1	CBH40850.1					Conserved hypothetical protein
+OG00797	1	1	True	1	CBH40852.1					Acetyltransferase
+OG00798	1	1	True	1	CBH40853.1					Hypothetical protein MAGa6470
+OG00799	1	1	True	1	CBH40856.1					Hypothetical protein MAGa6510
+OG00800	1	1	True	1	CBH40857.1					Hypothetical protein MAGa6520
+OG00801	1	1	True	1	CBH40858.1					Hypothetical protein MAGa6530
+OG00802	1	1	True	1	CBH40859.1					Aminopeptidase
+OG00803	1	1	True	1	CBH40865.1					Conserved hypothetical protein
+OG00804	1	1	True	1	CBH40867.1					Hypothetical protein MAGa6620
+OG00805	1	1	True	1	CBH40870.1					Hypothetical protein, predicted lipoprotein
+OG00806	1	1	True	1	CBH40871.1					Hypothetical protein MAGa6680
+OG00807	1	1	True	1	CBH40872.1					Hypothetical protein MAGa6690
+OG00808	1	1	True	1	CBH40873.1					Hypothetical protein MAGa6700
+OG00809	1	1	True	1	CBH40874.1					Hypothetical protein MAGa6710
+OG00810	1	1	True	1	CBH40875.1					Hypothetical product, predicted lipoprotein
+OG00811	1	1	True	1	CBH40876.1					Hypothetical protein, predicted lipoprotein
+OG00812	1	1	True	1	CBH40877.1					Hypothetical protein MAGa6740
+OG00813	1	1	True	1	CBH40878.1					Hypothetical protein, predicted lipoprotein
+OG00814	1	1	True	1	CBH40879.1					Hypothetical protein MAGa6760
+OG00815	1	1	True	1	CBH40880.1					Hypothetical protein, predicted lipoprotein
+OG00816	1	1	True	1	CBH40881.1					Hypothetical protein, predicted lipoprotein
+OG00817	1	1	True	1	CBH40882.1					Hypothetical protein MAGa6790
+OG00818	1	1	True	1	CBH40884.1					Aminopeptidase
+OG00819	1	1	True	1	CBH40885.1					Hypothetical protein, predicted lipoprotein
+OG00820	1	1	True	1	CBH40886.1					Conserved hypothetical protein
+OG00821	1	1	True	1	CBH40889.1					Hypothetical protein, predicted lipoprotein
+OG00822	1	1	True	1	CBH40890.1					Hypothetical protein MAGa6870
+OG00823	1	1	True	1	CBH40891.1					CDS22
+OG00824	1	1	True	1	CBH40892.1					unnamed protein product
+OG00825	1	1	True	1	CBH40893.1					CDSH
+OG00826	1	1	True	1	CBH40894.1					CDSG
+OG00827	1	1	True	1	CBH40895.1					Hypothetical protein MAGa6920
+OG00828	1	1	True	1	CBH40897.1					CDS14
+OG00829	1	1	True	1	CBH40898.1					CDSE
+OG00830	1	1	True	1	CBH40899.1					CDS19
+OG00831	1	1	True	1	CBH40901.1					CDS27
+OG00832	1	1	True	1	CBH40902.1					CDS16
+OG00833	1	1	True	1	CBH40903.1					CDS15
+OG00834	1	1	True	1	CBH40904.1					CDS13
+OG00835	1	1	True	1	CBH40905.1					CDS7
+OG00836	1	1	True	1	CBH40906.1					CDS5
+OG00837	1	1	True	1	CBH40907.1					CDSD
+OG00838	1	1	True	1	CBH40908.1					CDSC
+OG00839	1	1	True	1	CBH40909.1					CDSB
+OG00840	1	1	True	1	CBH40910.1					CDS11
+OG00841	1	1	True	1	CBH40911.1					CDS12
+OG00842	1	1	True	1	CBH40912.1					CDSA
+OG00843	1	1	True	1	CBH40913.1					CDS1
+OG00844	1	1	True	1	CBH40914.1					Pseudogene of Transposase
+OG00845	1	1	True	1	CBH40915.1					unnamed protein product
+OG00846	1	1	True	1	CBH40916.1					Hypothetical protein, predicted lipoprotein
+OG00847	1	1	True	1	CBH40922.1					Conserved hypothetical protein
+OG00848	1	1	True	1	CBH40928.1					Conserved hypothetical protein
+OG00849	1	1	True	1	CBH40930.1					Transcriptional regulator
+OG00850	1	1	True	1	CBH40940.1					Conserved hypothetical protein
+OG00851	1	1	True	1	CBH40941.1					Hypothetical protein MAGa7380
+OG00852	1	1	True	1	CBH40942.1					Hypothetical protein MAGa7390
+OG00853	1	1	True	1	CBH40943.1					Putative prophage protein (ps3)
+OG00854	1	1	True	1	CBH40944.1					Conserved hypothetical protein
+OG00855	1	1	True	1	CBH40945.1					IS30 like protein
+OG00856	1	1	True	1	CBH40946.1					Hypothetical protein, predicted lipoprotein
+OG00857	1	1	True	1	CBH40947.1					Hypothetical protein, predicted lipoprotein
+OG00858	1	1	True	1	CBH40949.1					Conserved hypothetical protein, Fic proteinfamily
+OG00859	1	1	True	1	CBH40950.1					Hypothetical protein, predicted lipoprotein, DUF285 family
+OG00860	1	1	True	1	CBH40951.1					Hypothetical protein MAGa7480
+OG00861	1	1	True	1	CBH40952.1					Conserved hypothetical protein, predictedlipoprotein
+OG00862	1	1	True	1	CBH40954.1					Glycerol transporter subunit B
+OG00863	1	1	True	1	CBH40956.1					Conserved hypothetical protein
+OG00864	1	1	True	1	CBH40960.1					ICEF IA ORF9 ortholog
+OG00865	1	1	True	1	CBH40961.1					Esterase/lipase
+OG00866	1	1	True	1	CBH40962.1					Hypothetical RNA methyltransferase
+OG00867	1	1	True	1	CBH40963.1					Putative DNA helicase
+OG00868	1	1	True	1	CBH40967.1					Modification methylase
+OG00869	1	1	True	1	CBH40970.1					Hypothetical protein MAGa7680
+OG00870	1	1	True	1	CBH40971.1					Ribonuclease H II
+OG00871	1	1	True	1	CBH40972.1					Conserved hypothetical protein
+OG00872	1	1	True	1	CBH40977.1					Conserved hypothetical protein
+OG00873	1	1	True	1	CBH40978.1					Conserved hypothetical protein
+OG00874	1	1	True	1	CBH40980.1					Hypothetical protein MAGa7780
+OG00875	1	1	True	1	CBH40982.1					DNA polymerase III subunit
+OG00876	1	1	True	1	CBH40987.1					Hypothetical protein MAGa7850
+OG00877	1	1	True	1	CBH40990.1					Hypothetical protein MAGa7880
+OG00878	1	1	True	1	CBH40991.1					Conserved hypothetical protein
+OG00879	1	1	True	1	CBH40994.1					Transposase
+OG00880	1	1	True	1	CBH40995.1					Conserved hypothetical protein
+OG00881	1	1	True	1	CBH40998.1					Conserved hypothetical protein
+OG00882	1	1	True	1	CBH41000.1					Conserved hypothetical protein
+OG00883	1	1	True	1	CBH41004.1					Hypothetical protein MAGa8030
+OG00884	1	1	True	1	CBH41005.1					Variable surface lipoprotein G (VpmaG)
+OG00885	1	1	True	1	CBH41006.1					Variable surface lipoprotein F2 (VpmaF2)
+OG00886	1	1	True	1	CBH41007.1					Variable surface lipoprotein X (VpmaX)
+OG00887	1	1	True	1	CBH41008.1					Variable surface lipoprotein W (VpmaW)
+OG00888	1	1	True	1	CBH41009.1					Variable surface lipoprotein C (VpmaC)
+OG00889	1	1	True	1	CBH41010.1					Variable surface lipoprotein E (VpmaE)
+OG00890	1	1	True	1	CBH41011.1					Variable surface lipoprotein B (VpmaB)
+OG00891	1	1	True	1	CBH41012.1					Variable surface lipoprotein A (VpmaA)
+OG00892	1	1	True	1	CBH41013.1					Variable surface lipoprotein D2 (VpmaD2)
+OG00893	1	1	True	1	CBH41014.1					Conserved hypothetical protein
+OG00894	1	1	True	1	CBH41015.1					Conserved hypothetical protein
+OG00895	1	1	True	1	CBH41016.1					Variable surface lipoprotein H (VpmaH)
+OG00896	1	1	True	1	CBH41017.1					Variable surface lipoprotein I (VpmaI)
+OG00897	1	1	True	1	CBH41018.1					Variable surface lipoprotein F1 (VpmaF1)
+OG00898	1	1	True	1	CBH41019.1					Variable surface lipoprotein J (VpmaJ)
+OG00899	1	1	True	1	CBH41020.1					Variable surface lipoprotein K (vpmaK)
+OG00900	1	1	True	1	CBH41021.1					Variable surface lipoprotein L (VpmaL)
+OG00901	1	1	True	1	CBH41022.1					Variable surface lipoprotein D1 (VpmaD1)
+OG00902	1	1	True	1	CBH41023.1					Integrase recombinase
+OG00903	1	1	True	1	CBH41024.1					Transposase
+OG00904	1	1	True	1	CBH41026.1					Hypothetical protein, predicted lipoprotein
+OG00905	1	1	True	1	CBH41027.1					Conserved hypothetical protein
+OG00906	1	1	True	1	CBH41028.1					Hypothetical protein, predicted lipoprotein
+OG00907	1	1	True	1	CBH41039.1					Hypothetical protein MAGa8390
+OG00908	1	1	True	1	CBH41040.1					Conserved hypothetical protein, predictedlipoprotein, DUF285 family
+OG00909	1	1	True	1	CBH41041.1					unnamed protein product
+OG00910	1	1	True	1	CBH41045.1					Hypothetical protein MAGa8470
+OG00911	1	1	True	1	CBH41047.1					Acyl carrier protein homolog
+OG00912	1	1	True	1	CBH41054.1					Conserved hypothetical protein
+OG00913	1	1	True	1	CBH41055.1					Hypothetical protein MAGa8580
+OG00914	1	1	True	1	CBH41056.1					Cation transporting P ATPase
+OG00915	1	1	True	1	CBH41062.1					Exodeoxyribonuclease V alpha chain
+OG00916	1	1	True	1		AAP56352.2				unique hypothetical protein
+OG00917	1	1	True	1		AAP56354.2				ABC transporter component domain protein
+OG00918	1	1	True	1		AAP56355.2				ABC-type multidrug/protein/lipid (MdlB-like) transport system component domain protein
+OG00919	1	1	True	1		AAP56361.1				diphosphocytidyl-2C-methyl-D-erythritol 2-phosphate synthase
+OG00920	1	1	True	1		AAP56368.1				ferritin-like protein
+OG00921	1	1	True	1		AAP56369.1				GMP synthase PP-ATPase domain protein
+OG00922	1	1	True	1		AAP56373.2				unique hypothetical lipoprotein
+OG00923	1	1	True	1		AAP56377.2				dihydroxyacetone kinase family protein, ADP-binding subunit dhaL
+OG00924	1	1	True	1		AAP56378.2				unique hypothetical protein
+OG00925	1	1	True	1		AAP56397.2				Bifunctional protein including dihydrofolate reductase and deoxycytidylate deaminase family domains
+OG00926	1	1	True	1		AAP56398.2				unique hypothetical protein
+OG00927	1	1	True	1		AAP56409.2				50S ribosomal protein L29
+OG00928	1	1	True	1		AAP56424.2				hypothetical protein MGA_0754
+OG00929	1	1	True	1		AAP56426.1				DnaJ-like molecular chaperone
+OG00930	1	1	True	1		AAP56427.1				conserved hypothetical protein
+OG00931	1	1	True	1		AAP56429.1				unique hypothetical protein
+OG00932	1	1	True	1		AAP56434.2				DNA translocase ftsK
+OG00933	1	1	True	1		AAP56435.1				thioredoxin
+OG00934	1	1	True	1		AAP56436.1				conserved hypothetical protein
+OG00935	1	1	True	1		AAP56442.1				1-deoxy-D-xylulose 5-phosphate reductoisomerase
+OG00936	1	1	True	1		AAP56443.2				predicted protease
+OG00937	1	1	True	1		AAP56446.1				unique hypothetical membrane protein
+OG00938	1	1	True	1		AAP56447.1				Subtilisin-like serine protease
+OG00939	1	1	True	1		AAP56448.2				unique hypothetical membrane protein
+OG00940	1	1	True	1		AAP56450.2				Subtilisin-like serine protease domain protein
+OG00941	1	1	True	1		AAP56454.1				conserved hypothetical lipoprotein
+OG00942	1	1	True	1		AAP56457.1				unique hypothetical lipoprotein
+OG00943	1	1	True	1		AAP56458.2				unique hypothetical protein
+OG00944	1	1	True	1		AAP56460.2				Subtilisin-like serine protease
+OG00945	1	1	True	1		AAP56461.2				unique hypothetical membrane protein
+OG00946	1	1	True	1		AAP56462.2				unique hypothetical membrane domain protein
+OG00947	1	1	True	1		AAP56467.1				conserved hypothetical lipodomain protein
+OG00948	1	1	True	1		AAP56468.2				conserved hypothetical protein
+OG00949	1	1	True	1		AAP56471.1				acetyl-CoA hydrolase
+OG00950	1	1	True	1		AAP56474.1				SAM-dependent methyltransferase
+OG00951	1	1	True	1		AAP56475.1				collagenase/U32-family protease
+OG00952	1	1	True	1		AAP56476.2				collagenase/U32-family protease
+OG00953	1	1	True	1		AAP56482.1				unique hypothetical protein
+OG00954	1	1	True	1		AAP56491.1				unique hypothetical protein
+OG00955	1	1	True	1		AAP56494.2				conserved hypothetical protein
+OG00956	1	1	True	1		AAP56495.2				unique hypothetical protein
+OG00957	1	1	True	1		AAP56499.2				unique hypothetical protein
+OG00958	1	1	True	1		AAP56501.1				unique hypothetical lipoprotein
+OG00959	1	1	True	1		AAP56503.2				methionyl-tRNA synthetase (MetRS) domain protein
+OG00960	1	1	True	1		AAP56504.1				unique hypothetical lipoprotein
+OG00961	1	1	True	1		AAP56505.1				conserved hypothetical domain protein
+OG00962	1	1	True	1		AAP56506.2				unique hypothetical protein
+OG00963	1	1	True	1		AAP56510.2				unique hypothetical protein
+OG00964	1	1	True	1		AAP56512.2				Subtilisin-like serine protease
+OG00965	1	1	True	1		AAP56513.1				unique hypothetical membrane protein
+OG00966	1	1	True	1		AAP56514.2				unique hypothetical membrane domain protein
+OG00967	1	1	True	1		AAP56515.2				putative transposase
+OG00968	1	1	True	1		AAP56516.2				unique hypothetical membrane domain protein
+OG00969	1	1	True	1		AAP56518.1				tRNA delta(2)-isopentenylpyrophosphate transferase
+OG00970	1	1	True	1		AAP56519.1				coproporphyrinogen III oxidase
+OG00971	1	1	True	1		AAP56522.2				conserved hypothetical protein
+OG00972	1	1	True	1		AAP56527.2				cytadherence-associated protein Hlp3
+OG00973	1	1	True	1		AAP56530.2				cytadhesin protein GapA
+OG00974	1	1	True	1		AAP56531.1				cytadherence related molecule A (CrmA)
+OG00975	1	1	True	1		AAP56532.1				cytadherence related molecule B (CrmB)
+OG00976	1	1	True	1		AAP56533.2				cytadherence related molecule C (CrmC)
+OG00977	1	1	True	1		AAP56540.1				conserved hypothetical membrane protein
+OG00978	1	1	True	1		AAP56541.1				conserved hypothetical protein
+OG00979	1	1	True	1		AAP56545.1				VlhA.4.01 variable lipoprotein family protein
+OG00980	1	1	True	1		AAP56546.2				VlhA.4.02 variable lipoprotein family protein
+OG00981	1	1	True	1		AAP56547.1				VlhA.4.04 variable lipoprotein family protein
+OG00982	1	1	True	1		AAP56548.2				VlhA.4.05 variable lipoprotein family protein
+OG00983	1	1	True	1		AAP56549.1				VlhA.4.06 variable lipoprotein family protein
+OG00984	1	1	True	1		AAP56550.1				VlhA.4.07 variable lipoprotein family protein
+OG00985	1	1	True	1		AAP56551.1				VlhA.4.08 variable lipoprotein family protein
+OG00986	1	1	True	1		AAP56552.1				VlhA.4.09 variable lipoprotein family protein
+OG00987	1	1	True	1		AAP56553.1				VlhA.4.10 variable lipoprotein family protein
+OG00988	1	1	True	1		AAP56554.1				VlhA.4.11 variable lipoprotein family protein
+OG00989	1	1	True	1		AAP56555.1				VlhA.4.12 variable lipoprotein family protein
+OG00990	1	1	True	1		AAP56557.1				deoxyuridine 5'-triphosphate nucleotidohydrolase
+OG00991	1	1	True	1		AAP56561.1				glutamine amidotransferase-domain protein
+OG00992	1	1	True	1		AAP56566.2				conserved hypothetical protein
+OG00993	1	1	True	1		AAP56567.1				unique hypothetical domain protein
+OG00994	1	1	True	1		AAP56572.2				conserved hypothetical protein
+OG00995	1	1	True	1		AAP56578.2				tRNA-binding domain protein
+OG00996	1	1	True	1		AAP56580.2				unique hypothetical membrane protein
+OG00997	1	1	True	1		AAP56581.2				conserved hypothetical protein
+OG00998	1	1	True	1		AAP56587.1				conserved hypothetical protein
+OG00999	1	1	True	1		AAP56591.1				unique hypothetical protein
+OG01000	1	1	True	1		AAP56592.1				2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+OG01001	1	1	True	1		AAP56593.2				unique hypothetical protein
+OG01002	1	1	True	1		AAP56599.2				conserved hypothetical lipoprotein
+OG01003	1	1	True	1		AAP56600.2				Deoxyribose-phosphate aldolase domain protein
+OG01004	1	1	True	1		AAP56601.1				putative transposase
+OG01005	1	1	True	1		AAP56603.2				conserved hypothetical protein
+OG01006	1	1	True	1		AAP56604.2				conserved hypothetical protein
+OG01007	1	1	True	1		AAP56606.2				ABC transporter permease domain protein
+OG01008	1	1	True	1		AAP56608.1				Elongation factor G domain protein
+OG01009	1	1	True	1		AAP56613.2				putative transposase domain protein
+OG01010	1	1	True	1		AAP56615.2				putative transposase domain protein
+OG01011	1	1	True	1		AAP56618.1				unique hypothetical protein
+OG01012	1	1	True	1		AAP56619.2				unique hypothetical domain protein
+OG01013	1	1	True	1		AAP56620.1				unique hypothetical protein
+OG01014	1	1	True	1		AAP56622.1				cytadherence-related molecule (crmB)-like protein N-terminal domain protein
+OG01015	1	1	True	1		AAP56623.2				cytadherence-related molecule (crmB)-like protein C-terminal domain protein
+OG01016	1	1	True	1		AAP56627.1				SufC-like ABC transporter ATP-binding protein
+OG01017	1	1	True	1		AAP56628.2				SufB-like domain protein
+OG01018	1	1	True	1		AAP56631.1				SufB-like protein
+OG01019	1	1	True	1		AAP56632.1				DnaJ-like molecular chaperone
+OG01020	1	1	True	1		AAP56634.1				dnaJ-domain molecular chaperone
+OG01021	1	1	True	1		AAP56635.2				ABC-type multidrug-like transport system ATP-binding protein
+OG01022	1	1	True	1		AAP56636.2				putative ABC-type multidrug transport system permease component
+OG01023	1	1	True	1		AAP56642.2				Papain family protease
+OG01024	1	1	True	1		AAP56645.1				4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase
+OG01025	1	1	True	1		AAP56649.1				putative ATP synthase protein I
+OG01026	1	1	True	1		AAP56658.2				conserved hypothetical protein
+OG01027	1	1	True	1		AAP56659.1				conserved hypothetical protein
+OG01028	1	1	True	1		AAP56666.1				unique hypothetical protein
+OG01029	1	1	True	1		AAP56670.2				Pneumoniae-like protein A (plpA)
+OG01030	1	1	True	1		AAP56672.2				putative cytadherence-associated protein
+OG01031	1	1	True	1		AAP56673.2				unique hypothetical protein
+OG01032	1	1	True	1		AAP56674.2				unique hypothetical protein
+OG01033	1	1	True	1		AAP56676.2				unique hypothetical protein
+OG01034	1	1	True	1		AAP56677.2				unique hypothetical protein
+OG01035	1	1	True	1		AAP56678.2				unique hypothetical protein
+OG01036	1	1	True	1		AAP56679.2				Arginine deiminase
+OG01037	1	1	True	1		AAP56680.1				Thioredoxin reductase
+OG01038	1	1	True	1		AAP56681.1				conserved hypothetical protein
+OG01039	1	1	True	1		AAP56682.2				conserved hypothetical protein
+OG01040	1	1	True	1		AAP56684.1				cytadherence-associated molecular chaperone TopJ
+OG01041	1	1	True	1		AAP56685.1				Molecular chaperone GrpE (Heat shock protein-70 cofactor)
+OG01042	1	1	True	1		AAP56686.2				VlhA.5.01 variable lipoprotein family domain protein
+OG01043	1	1	True	1		AAP56687.1				VlhA.5.02 variable lipoprotein family protein
+OG01044	1	1	True	1		AAP56688.1				VlhA.5.03 variable lipoprotein family protein
+OG01045	1	1	True	1		AAP56689.1				VlhA.5.04 variable lipoprotein family protein
+OG01046	1	1	True	1		AAP56690.1				VlhA.5.05 variable lipoprotein family protein
+OG01047	1	1	True	1		AAP56691.1				VlhA.5.06 variable lipoprotein family protein
+OG01048	1	1	True	1		AAP56692.1				VlhA.5.07 variable lipoprotein family protein
+OG01049	1	1	True	1		AAP56693.1				VlhA.5.08 variable lipoprotein family protein
+OG01050	1	1	True	1		AAP56694.1				VlhA.5.09 variable lipoprotein family protein
+OG01051	1	1	True	1		AAP56695.1				VlhA.5.10 variable lipoprotein family protein N-terminal domain protein
+OG01052	1	1	True	1		AAP56696.1				VlhA.5.11 variable lipoprotein family protein
+OG01053	1	1	True	1		AAP56697.1				VlhA.5.12 variable lipoprotein family protein
+OG01054	1	1	True	1		AAP56698.2				Ribonuclease HIII-domain protein
+OG01055	1	1	True	1		AAP56699.1				VlhA.5.13 variable lipoprotein family protein
+OG01056	1	1	True	1		AAP56700.1				putative beta-phosphoglucomutase (beta-PGM)
+OG01057	1	1	True	1		AAP56701.2				putative maltose phosphorylase domain protein
+OG01058	1	1	True	1		AAP56702.2				1-deoxy-D-xylulose-5-phosphate synthase
+OG01059	1	1	True	1		AAP56710.2				putative dUTPase
+OG01060	1	1	True	1		AAP56713.2				PTS system mannitol-specific (MtlA)-like IIB domain protein
+OG01061	1	1	True	1		AAP56714.2				ABC transporter ATP-binding protein N-terminal domain protein
+OG01062	1	1	True	1		AAP56715.2				ABC transporter ATP-binding protein C-terminal domain protein
+OG01063	1	1	True	1		AAP56725.2				putative ABC-type transport system permease component
+OG01064	1	1	True	1		AAP56726.2				ABC-type transport system ATP-binding protein
+OG01065	1	1	True	1		AAP56727.2				MaoC-like dehydratase
+OG01066	1	1	True	1		AAP56731.2				conserved hypothetical protein
+OG01067	1	1	True	1		AAP56732.2				putative glycosyl-transferase
+OG01068	1	1	True	1		AAP56733.2				conserved hypothetical protein
+OG01069	1	1	True	1		AAP56735.2				conserved hypothetical protein
+OG01070	1	1	True	1		AAP56742.1				putative recombinational DNA repair protein RecO
+OG01071	1	1	True	1		AAP56745.2				unique hypothetical protein
+OG01072	1	1	True	1		AAP56747.2				unique hypothetical protein
+OG01073	1	1	True	1		AAP56748.2				cell division GTPase FtsZ
+OG01074	1	1	True	1		AAP56749.1				conserved hypothetical protein
+OG01075	1	1	True	1		AAP56756.2				conserved hypothetical protein
+OG01076	1	1	True	1		AAP56761.2				conserved hypothetical protein
+OG01077	1	1	True	1		AAP56762.2				hypothetical membrane domain protein
+OG01078	1	1	True	1		AAP56763.2				hypothetical membrane domain protein
+OG01079	1	1	True	1		AAP56764.2				hypothetical membrane domain protein
+OG01080	1	1	True	1		AAP56765.1				hypothetical membrane domain protein
+OG01081	1	1	True	1		AAP56768.2				putative GTPase
+OG01082	1	1	True	1		AAP56772.2				unique hypothetical protein
+OG01083	1	1	True	1		AAP56773.1				VlhA.1.02 variable lipoprotein family protein
+OG01084	1	1	True	1		AAP56774.1				VlhA.1.03 variable lipoprotein family protein
+OG01085	1	1	True	1		AAP56775.1				VlhA.1.04 variable lipoprotein family protein
+OG01086	1	1	True	1		AAP56776.2				VlhA.1.05 variable lipoprotein family protein
+OG01087	1	1	True	1		AAP56777.2				putative transposase domain protein
+OG01088	1	1	True	1		AAP56778.1				VlhA.1.06 variable lipoprotein family protein
+OG01089	1	1	True	1		AAP56779.1				VlhA.1.07 variable lipoprotein family protein
+OG01090	1	1	True	1		AAP56780.1				unique hypothetical protein
+OG01091	1	1	True	1		AAP56781.2				unique hypothetical protein
+OG01092	1	1	True	1		AAP56784.2				putative phospholipid-binding protein
+OG01093	1	1	True	1		AAP56785.2				putative phospholipid-binding protein
+OG01094	1	1	True	1		AAP56786.2				aldo/keto reductase family protein
+OG01095	1	1	True	1		AAP56787.2				unique hypothetical protein
+OG01096	1	1	True	1		AAP56788.2				unique hypothetical protein
+OG01097	1	1	True	1		AAP56789.2				unique hypothetical protein
+OG01098	1	1	True	1		AAP56791.2				Aminopeptidase C
+OG01099	1	1	True	1		AAP56792.2				Aminopeptidase C
+OG01100	1	1	True	1		AAP56794.2				conserved hypothetical protein
+OG01101	1	1	True	1		AAP56797.2				arginine deiminase
+OG01102	1	1	True	1		AAP56799.2				unique hypothetical protein
+OG01103	1	1	True	1		AAP56802.1				unique hypothetical protein
+OG01104	1	1	True	1		AAP56804.2				permease
+OG01105	1	1	True	1		AAP56805.2				VlhA.2.01 variable lipoprotein family protein
+OG01106	1	1	True	1		AAP56806.2				VlhA.2.02 variable lipoprotein family protein
+OG01107	1	1	True	1		AAP56813.2				unique hypothetical protein
+OG01108	1	1	True	1		AAP56820.1				unique hypothetical protein
+OG01109	1	1	True	1		AAP56821.2				2',3'-cyclic-nucleotide 2'-phosphodiesterase
+OG01110	1	1	True	1		AAP56823.2				putative transposase
+OG01111	1	1	True	1		AAP56824.2				putative transposase
+OG01112	1	1	True	1		AAP56825.2				putative transposase domain protein
+OG01113	1	1	True	1		AAP56841.2				Deoxynucleoside kinase
+OG01114	1	1	True	1		AAP56843.2				Ribonuclease 3 (Ribonuclease III)
+OG01115	1	1	True	1		AAP56846.1				unique hypothetical protein
+OG01116	1	1	True	1		AAP56852.2				unique hypothetical protein
+OG01117	1	1	True	1		AAP56853.1				putative cytadherence-associated protein
+OG01118	1	1	True	1		AAP56856.1				unique hypothetical membrane protein
+OG01119	1	1	True	1		AAP56859.2				putative transcription termination factor N utilization substance protein B (NusB)
+OG01120	1	1	True	1		AAP56860.1				unique hypothetical protein
+OG01121	1	1	True	1		AAP56862.2				conserved hypothetical protein
+OG01122	1	1	True	1		AAP56866.2				conserved hypothetical lipoprotein
+OG01123	1	1	True	1		AAP56875.2				unique hypothetical protein
+OG01124	1	1	True	1		AAP56878.2				unique hypothetical domain protein
+OG01125	1	1	True	1		AAP56881.1				unique hypothetical protein
+OG01126	1	1	True	1		AAP56886.2				unique hypothetical lipoprotein
+OG01127	1	1	True	1		AAP56887.2				unique hypothetical protein
+OG01128	1	1	True	1		AAP56888.1				conserved hypothetical lipoprotein
+OG01129	1	1	True	1		AAP56891.2				ion channel-like protein
+OG01130	1	1	True	1		AAP56900.1				unique hypothetical protein
+OG01131	1	1	True	1		AAP56901.2				putative cytadherence-associated protein
+OG01132	1	1	True	1		AAP56902.2				putative permease
+OG01133	1	1	True	1		AAP56905.1				conserved hypothetical protein, DUF1600 family
+OG01134	1	1	True	1		AAP56906.1				conserved hypothetical protein, DUF1600 family
+OG01135	1	1	True	1		AAP56907.2				conserved hypothetical lipoprotein
+OG01136	1	1	True	1		AAP56910.1				unique hypothetical protein
+OG01137	1	1	True	1		AAP56911.2				sialidase
+OG01138	1	1	True	1		AAP56912.2				glyceraldehyde 3-P dehydrogenase domain protein
+OG01139	1	1	True	1		AAP56913.2				conserved hypothetical lipoprotein
+OG01140	1	1	True	1		AAP56914.2				conserved hypothetical membrane protein
+OG01141	1	1	True	1		AAP56916.2				putative DNA polymerase III delta subunit
+OG01142	1	1	True	1		AAP56921.2				transketolase
+OG01143	1	1	True	1		AAP56940.2				VlhA.3.02 variable lipoprotein family protein
+OG01144	1	1	True	1		AAP56941.1				VlhA.3.03 variable lipoprotein family protein
+OG01145	1	1	True	1		AAP56942.1				VlhA.3.04 variable lipoprotein family protein
+OG01146	1	1	True	1		AAP56943.1				VlhA.3.05 variable lipoprotein family protein
+OG01147	1	1	True	1		AAP56944.1				VlhA.3.06 variable lipoprotein family protein
+OG01148	1	1	True	1		AAP56945.1				VlhA.3.07 variable lipoprotein family protein
+OG01149	1	1	True	1		AAP56946.1				VlhA.3.08 variable lipoprotein family protein
+OG01150	1	1	True	1		AAP56947.1				VlhA.3.09 variable lipoprotein family protein
+OG01151	1	1	True	1		AAP56952.1				unique hypothetical protein
+OG01152	1	1	True	1		AAP56960.2				conserved hypothetical lipoprotein
+OG01153	1	1	True	1		AAP56964.1				Single-stranded DNA-binding protein
+OG01154	1	1	True	1		AAP56968.1				putative esterase/lipase
+OG01155	1	1	True	1		AAP56969.2				conserved hypothetical protein
+OG01156	1	1	True	1		AAP56995.2				unique hypothetical protein
+OG01157	1	1	True	1		AAP56996.1				unique hypothetical protein
+OG01158	1	1	True	1		AAP56999.1				putative transposase
+OG01159	1	1	True	1		AAP57000.1				conserved hypothetical protein
+OG01160	1	1	True	1		AAP57004.2				conserved hypothetical domain protein
+OG01161	1	1	True	1		AAP57005.2				conserved hypothetical domain protein
+OG01162	1	1	True	1		AAP57008.2				conserved hypothetical protein
+OG01163	1	1	True	1		AAP57019.2				hypothetical protein MGA_0512
+OG01164	1	1	True	1		AAP57021.2				unique hypothetical protein
+OG01165	1	1	True	1		AAP57023.2				Subtilisin-like serine protease domain protein
+OG01166	1	1	True	1		AAP57024.2				Csn1 family CRISPR-associated protein
+OG01167	1	1	True	1		AAP57025.2				CRISPR-associated protein Cas1
+OG01168	1	1	True	1		AAP57026.2				CRISPR-associated protein Cas2
+OG01169	1	1	True	1		AAP57027.2				conserved hypothetical protein
+OG01170	1	1	True	1		AAP57036.1				unique hypothetical protein
+OG01171	1	1	True	1		AAP57037.1				unique hypothetical protein
+OG01172	1	1	True	1		AAP57038.2				unique hypothetical protein
+OG01173	1	1	True	1		AAP57040.2				conserved hypothetical lipoprotein
+OG01174	1	1	True	1		AAP57041.2				major surface antigen P75
+OG01175	1	1	True	1		AAP57042.1				unique hypothetical protein
+OG01176	1	1	True	1		AAP57043.1				unique hypothetical protein
+OG01177	1	1	True	1		AAP57048.2				unique hypothetical protein
+OG01178	1	1	True	1		AAP57049.2				unique hypothetical protein
+OG01179	1	1	True	1		AAP57053.1				unique hypothetical protein
+OG01180	1	1	True	1		AAP57055.2				conserved hypothetical domain protein
+OG01181	1	1	True	1		AAP57057.2				conserved hypothetical domain protein
+OG01182	1	1	True	1		AAP57058.2				conserved hypothetical domain protein
+OG01183	1	1	True	1		AAP57059.1				conserved hypothetical protein
+OG01184	1	1	True	1		AAP57061.2				NAD-dependent aldehyde dehydrogenase
+OG01185	1	1	True	1		AAP57067.2				unique hypothetical protein
+OG01186	1	1	True	1		ADB96852.1				unique hypothetical domain protein
+OG01187	1	1	True	1		ADB96853.1				conserved hypothetical lipodomain protein
+OG01188	1	1	True	1		ADB96854.1				hypothetical protein MGA_1335
+OG01189	1	1	True	1		ADB96855.1				DnaJ-like molecular chaperone domain protein
+OG01190	1	1	True	1		ADB96856.1				DnaJ-like molecular chaperone domain protein
+OG01191	1	1	True	1		ADB96857.1				VlhA.4.03 variable lipoprotein family protein N-terminal domain protein
+OG01192	1	1	True	1		ADB96858.1				VlhA.4.03 variable lipoprotein family proteinC-terminal domain protein
+OG01193	1	1	True	1		ADB96859.1				VlhA.4.07.1 variable lipoprotein family protein
+OG01194	1	1	True	1		ADB96860.1				VlhA.4.07.2 variable lipoprotein family protein N-terminal domain protein
+OG01195	1	1	True	1		ADB96861.1				VlhA.4.07.2 variable lipoprotein family protein C-terminal domain protein
+OG01196	1	1	True	1		ADB96862.1				VlhA.4.07.3 variable lipoprotein family protein
+OG01197	1	1	True	1		ADB96863.1				VlhA.4.07.4 variable lipoprotein family protein
+OG01198	1	1	True	1		ADB96864.1				VlhA.4.07.5 variable lipoprotein family protein
+OG01199	1	1	True	1		ADB96865.1				VlhA.4.07.6 variable lipoprotein family protein
+OG01200	1	1	True	1		ADB96866.1				unique hypothetical protein
+OG01201	1	1	True	1		ADB96867.1				restriction modification methylase domain protein
+OG01202	1	1	True	1		ADB96868.1				restriction endonuclease-like domain protein
+OG01203	1	1	True	1		ADB96869.1				unique hypothetical domain protein
+OG01204	1	1	True	1		ADB96870.1				putative transposase domain protein
+OG01205	1	1	True	1		ADB96871.1				unique hypothetical domain protein
+OG01206	1	1	True	1		ADB96872.1				flavodoxin fldA
+OG01207	1	1	True	1		ADB96873.1				VlhA.5.01 variable lipoprotein family domain protein
+OG01208	1	1	True	1		ADB96874.1				VlhA.5.01 variable lipoprotein family domain protein
+OG01209	1	1	True	1		ADB96875.1				VlhA.5.10 variable lipoprotein family protein C-terminal domain protein
+OG01210	1	1	True	1		ADB96876.1				hypothetical domain protein
+OG01211	1	1	True	1		ADB96877.1				hypothetical domain protein
+OG01212	1	1	True	1		ADB96878.1				hypothetical domain protein
+OG01213	1	1	True	1		ADB96879.1				VlhA.1.01 variable lipoprotein family protein
+OG01214	1	1	True	1		ADB96880.1				VlhA variable lipoprotein family protein C-terminal domain protein
+OG01215	1	1	True	1		ADB96881.1				VlhA1.08 variable lipoprotein family protein C-terminal domain protein
+OG01216	1	1	True	1		ADB96882.1				VlhA1.08 variable lipoprotein family protein N-terminal domain protein
+OG01217	1	1	True	1		ADB96883.1				ABC-type dipeptide/oligopeptide/nickel transport system permease protein (DppB/OppB) domain protein
+OG01218	1	1	True	1		ADB96884.1				ABC-type dipeptide/oligopeptide/nickel transport system permease protein (DppB/OppB) domain protein
+OG01219	1	1	True	1		ADB96885.1				unique hypothetical protein
+OG01220	1	1	True	1		ADB96886.1				phase-variant protein A (pvpA) domain protein
+OG01221	1	1	True	1		ADB96887.1				phase-variant protein A (pvpA) domain protein
+OG01222	1	1	True	1		ADB96888.1				hypothetical lipoprotein
+OG01223	1	1	True	1		ADB96889.1				unique hypothetical protein
+OG01224	1	1	True	1		ADB96890.1				unique hypothetical protein
+OG01225	1	1	True	1		ADB96891.1				VlhA.3.0.1 variable lipoprotein family domain protein
+OG01226	1	1	True	1		ADB96892.1				VlhA.3.0.1 variable lipoprotein family domain protein
+OG01227	1	1	True	1		ADB96893.1				hypothetical protein MGA_1354
+OG01228	1	1	True	1		ADB96895.1				conserved hypothetical protein domain protein
+OG01229	1	1	True	1		ADB96896.1				unique hypothetical protein
+OG01230	1	1	True	1		ADB96897.1				conserved hypothetical domain protein
+OG01231	1	1	True	1		ADB96898.1				conserved hypothetical domain protein
+OG01232	1	1	True	1		ADB96899.1				conserved hypothetical domain protein
+OG01233	1	1	True	1			AAC71226.1			DNA primase-related protein
+OG01234	1	1	True	1			AAC71227.1			conserved hypothetical protein
+OG01235	1	1	True	1			AAC71228.1			alpha-L-glutamate ligases, RimK family, putative
+OG01236	1	1	True	1			AAC71241.1			glycosyl transferase, group 2 family protein
+OG01237	1	1	True	1			AAC71243.1			transcription termination/antitermination protein NusB
+OG01238	1	1	True	1			AAC71248.1			conserved hypothetical protein
+OG01239	1	1	True	1			AAC71277.1			glycosyl transferase, group 2 family protein
+OG01240	1	1	True	1			AAC71281.1			conserved hypothetical protein
+OG01241	1	1	True	1			AAC71285.1			lipoprotein, putative
+OG01242	1	1	True	1			AAC71292.1			conserved hypothetical protein
+OG01243	1	1	True	1			AAC71294.1			conserved hypothetical protein
+OG01244	1	1	True	1			AAC71309.1			single-strand binding protein family
+OG01245	1	1	True	1			AAC71313.1			lipoprotein, putative
+OG01246	1	1	True	1			AAC71314.1			conserved hypothetical protein
+OG01247	1	1	True	1			AAC71333.1			competence/damage-inducible protein CinA domain protein
+OG01248	1	1	True	1			AAC71334.1			conserved hypothetical protein
+OG01249	1	1	True	1			AAC71335.1			conserved hypothetical protein
+OG01250	1	1	True	1			AAC71336.1			UDP-glucose 4-epimerase
+OG01251	1	1	True	1			AAC71341.1			conserved hypothetical protein
+OG01252	1	1	True	1			AAC71348.1			uncharacterized domain HDIG
+OG01253	1	1	True	1			AAC71350.2			membrane protein, putative
+OG01254	1	1	True	1			AAC71354.1			UDP-galactopyranose mutase
+OG01255	1	1	True	1			AAC71362.1			conserved hypothetical protein
+OG01256	1	1	True	1			AAC71363.1			riboflavin biosynthesis protein RibF
+OG01257	1	1	True	1			AAC71365.2			membrane protein, putative
+OG01258	1	1	True	1			AAC71367.1			lipoprotein, putative
+OG01259	1	1	True	1			AAC71377.1			ribosomal protein L29
+OG01260	1	1	True	1			AAC71392.2			conserved hypothetical protein
+OG01261	1	1	True	1			AAC71403.1			adenine-specific DNA modification methylase
+OG01262	1	1	True	1			AAC71410.1			MgPa adhesin
+OG01263	1	1	True	1			AAC71411.2			P110 protein
+OG01264	1	1	True	1			AAC71418.1			DnaJ domain protein
+OG01265	1	1	True	1			AAC71420.1			conserved hypothetical protein
+OG01266	1	1	True	1			AAC71425.1			Ser/Thr protein phosphatase family protein
+OG01267	1	1	True	1			AAC71430.1			conserved hypothetical protein
+OG01268	1	1	True	1			AAC71436.1			proline-rich P65 protein
+OG01269	1	1	True	1			AAC71439.1			conserved hypothetical protein
+OG01270	1	1	True	1			AAC71440.1			hypothetical protein MG_219
+OG01271	1	1	True	1			AAC71441.2			conserved hypothetical protein
+OG01272	1	1	True	1			AAC71444.1			conserved hypothetical protein
+OG01273	1	1	True	1			AAC71447.2			amino acid-polyamine-organocation (APC) permease family protein
+OG01274	1	1	True	1			AAC71449.1			dihydrofolate reductase
+OG01275	1	1	True	1			AAC71462.1			conserved hypothetical protein
+OG01276	1	1	True	1			AAC71475.1			conserved hypothetical protein
+OG01277	1	1	True	1			AAC71476.1			conserved hypothetical protein
+OG01278	1	1	True	1			AAC71479.1			modification methylase, HemK family
+OG01279	1	1	True	1			AAC71480.2			conserved hypothetical protein
+OG01280	1	1	True	1			AAC71489.1			conserved hypothetical protein
+OG01281	1	1	True	1			AAC71491.1			conserved hypothetical protein
+OG01282	1	1	True	1			AAC71501.1			expressed protein of unknown function
+OG01283	1	1	True	1			AAC71502.2			conserved hypothetical protein
+OG01284	1	1	True	1			AAC71506.1			conserved hypothetical protein
+OG01285	1	1	True	1			AAC71517.1			conserved hypothetical protein
+OG01286	1	1	True	1			AAC71525.1			metal ion ABC transporter, ATP-binding protein, putative
+OG01287	1	1	True	1			AAC71526.2			metal ion ABC transporter, ATP binding protein, putative
+OG01288	1	1	True	1			AAC71529.1			lipoprotein, putative
+OG01289	1	1	True	1			AAC71534.1			HMW1 cytadherence accessory protein
+OG01290	1	1	True	1			AAC71537.1			DNA polymerase III, delta subunit, putative
+OG01291	1	1	True	1			AAC71539.1			HMW3 cytadherence accessory protein
+OG01292	1	1	True	1			AAC71541.1			conserved hypothetical protein
+OG01293	1	1	True	1			AAC71542.1			membrane protein, putative
+OG01294	1	1	True	1			AAC71543.1			lipoprotein, putative
+OG01295	1	1	True	1			AAC71548.1			conserved hypothetical protein
+OG01296	1	1	True	1			AAC71552.1			conserved hypothetical protein
+OG01297	1	1	True	1			AAC71555.1			conserved hypothetical protein
+OG01298	1	1	True	1			AAC71563.2			lipoprotein, putative
+OG01299	1	1	True	1			AAC71568.1			conserved hypothetical protein
+OG01300	1	1	True	1			AAC71575.1			expressed protein of unknown function
+OG01301	1	1	True	1			AAC71579.1			conserved hypothetical protein
+OG01302	1	1	True	1			AAC71608.1			conserved hypothetical protein
+OG01303	1	1	True	1			AAC71612.1			glycerophosphoryl diester phosphodiesterase family protein
+OG01304	1	1	True	1			AAC71613.1			P200 protein
+OG01305	1	1	True	1			AAC71617.1			conserved hypothetical protein
+OG01306	1	1	True	1			AAC71634.2			conserved hypothetical protein
+OG01307	1	1	True	1			AAC71641.1			conserved hypothetical protein
+OG01308	1	1	True	1			AAC71646.1			conserved hypothetical protein
+OG01309	1	1	True	1			AAC72446.1			ATP-dependent RNA helicase, DEAD/DEAH box family
+OG01310	1	1	True	1			AAC72457.1			type I restriction modification DNA specificity domain protein
+OG01311	1	1	True	1			AAC72459.1			lipoprotein, putative
+OG01312	1	1	True	1			AAC72460.1			lipoprotein, putative
+OG01313	1	1	True	1			AAC72461.1			conserved hypothetical protein
+OG01314	1	1	True	1			AAC72476.1			conserved hypothetical protein
+OG01315	1	1	True	1			AAC72488.1			ABC transporter, permease protein
+OG01316	1	1	True	1			AAC72489.1			ABC transporter, ATP-binding protein
+OG01317	1	1	True	1			ABC59634.1			conserved hypothetical protein
+OG01318	1	1	True	1				AAZ44101.2		hypothetical protein MHJ_0007
+OG01319	1	1	True	1				AAZ44110.2		hypothetical protein MHJ_0016
+OG01320	1	1	True	1				AAZ44111.2		hypothetical protein MHJ_0017
+OG01321	1	1	True	1				AAZ44112.1		putative ABC transporter ATP-binding protein
+OG01322	1	1	True	1				AAZ44113.1		putative ABC transporter ATP-binding protein
+OG01323	1	1	True	1				AAZ44114.1		putative ABC transporter ATP-binding protein
+OG01324	1	1	True	1				AAZ44115.2		hypothetical protein MHJ_0021
+OG01325	1	1	True	1				AAZ44120.2		hypothetical protein MHJ_0026
+OG01326	1	1	True	1				AAZ44126.1		hypothetical protein MHJ_0032
+OG01327	1	1	True	1				AAZ44128.2		cardiolipin synthetase
+OG01328	1	1	True	1				AAZ44132.2		hypothetical protein MHJ_0038
+OG01329	1	1	True	1				AAZ44133.1		hypothetical protein MHJ_0039
+OG01330	1	1	True	1				AAZ44134.2		hypothetical protein MHJ_0040
+OG01331	1	1	True	1				AAZ44136.1		hypothetical protein MHJ_0042
+OG01332	1	1	True	1				AAZ44150.2		DNA-directed RNA polymerase sigma factor
+OG01333	1	1	True	1				AAZ44154.2		conserved hypothetical protein
+OG01334	1	1	True	1				AAZ44155.2		conserved hypothetical protein
+OG01335	1	1	True	1				AAZ44162.1		conserved hypothetical protein
+OG01336	1	1	True	1				AAZ44164.2		hypothetical protein MHJ_0070
+OG01337	1	1	True	1				AAZ44168.1		hypothetical protein MHJ_0074
+OG01338	1	1	True	1				AAZ44169.2		conserved hypothetical protein
+OG01339	1	1	True	1				AAZ44170.2		conserved hypothetical protein
+OG01340	1	1	True	1				AAZ44175.2		hypothetical protein MHJ_0081
+OG01341	1	1	True	1				AAZ44178.2		hypothetical protein MHJ_0084
+OG01342	1	1	True	1				AAZ44180.2		hypothetical protein MHJ_0086
+OG01343	1	1	True	1				AAZ44184.2		hypothetical protein MHJ_0090
+OG01344	1	1	True	1				AAZ44190.1		putative outer membrane protein - P95
+OG01345	1	1	True	1				AAZ44191.2		hypothetical protein MHJ_0097
+OG01346	1	1	True	1				AAZ44195.1		hypothetical protein MHJ_0103
+OG01347	1	1	True	1				AAZ44196.1		putative protein P102 - copy 2
+OG01348	1	1	True	1				AAZ44197.1		putative protein P97 - copy 2
+OG01349	1	1	True	1				AAZ44200.1		hypothetical protein MHJ_0108
+OG01350	1	1	True	1				AAZ44205.1		conserved hypothetical protein
+OG01351	1	1	True	1				AAZ44206.1		hypothetical protein MHJ_0114
+OG01352	1	1	True	1				AAZ44207.2		hypothetical protein MHJ_0681
+OG01353	1	1	True	1				AAZ44208.1		conserved hypothetical protein
+OG01354	1	1	True	1				AAZ44209.2		hypothetical protein MHJ_0117
+OG01355	1	1	True	1				AAZ44216.1		hypothetical protein MHJ_0124
+OG01356	1	1	True	1				AAZ44225.2		conserved hypothetical protein
+OG01357	1	1	True	1				AAZ44229.2		hypothetical protein MHJ_0138
+OG01358	1	1	True	1				AAZ44235.1		conserved hypothetical protein
+OG01359	1	1	True	1				AAZ44237.2		hypothetical protein MHJ_0682
+OG01360	1	1	True	1				AAZ44246.2		hypothetical protein MHJ_0155
+OG01361	1	1	True	1				AAZ44250.1		haemolysin
+OG01362	1	1	True	1				AAZ44273.2		50S ribosomal protein L29
+OG01363	1	1	True	1				AAZ44284.1		hypothetical protein MHJ_0193
+OG01364	1	1	True	1				AAZ44285.1		putative protein P97 - copy 1
+OG01365	1	1	True	1				AAZ44286.1		putative protein P102 - copy 1
+OG01366	1	1	True	1				AAZ44290.1		hypothetical protein MHJ_0199
+OG01367	1	1	True	1				AAZ44298.2		hypothetical protein MHJ_0207
+OG01368	1	1	True	1				AAZ44305.2		hypothetical protein MHJ_0214
+OG01369	1	1	True	1				AAZ44312.2		myo-inositol catabolism protein
+OG01370	1	1	True	1				AAZ44313.2		putative myo-inositol 2-dehydrogenase
+OG01371	1	1	True	1				AAZ44314.1		myo-inositol catabolism protein
+OG01372	1	1	True	1				AAZ44315.2		myo-inositol catabolism protein
+OG01373	1	1	True	1				AAZ44316.2		ribose ABC transport ATP-binding protein
+OG01374	1	1	True	1				AAZ44317.2		putative ribose ABC transporter
+OG01375	1	1	True	1				AAZ44318.1		periplasmic sugar-binding protein
+OG01376	1	1	True	1				AAZ44319.1		putative myo-inositol 2-dehydrogenase
+OG01377	1	1	True	1				AAZ44320.1		hypothetical protein MHJ_0229
+OG01378	1	1	True	1				AAZ44321.2		conserved hypothetical protein
+OG01379	1	1	True	1				AAZ44322.2		hypothetical protein MHJ_0231
+OG01380	1	1	True	1				AAZ44323.2		hypothetical protein MHJ_0232
+OG01381	1	1	True	1				AAZ44329.2		putative conserved hypothetical protein
+OG01382	1	1	True	1				AAZ44331.1		hypothetical protein MHJ_0240
+OG01383	1	1	True	1				AAZ44338.2		hypothetical protein MHJ_0247
+OG01384	1	1	True	1				AAZ44339.2		DNA polymerase III gamma and tau subunit
+OG01385	1	1	True	1				AAZ44343.2		putative DNA polymerase III delta subunit
+OG01386	1	1	True	1				AAZ44353.2		putative nuclease, lipoprotein
+OG01387	1	1	True	1				AAZ44354.2		putative P102-like protein
+OG01388	1	1	True	1				AAZ44355.2		putative P97-like protein
+OG01389	1	1	True	1				AAZ44362.2		putative transcriptional regulator
+OG01390	1	1	True	1				AAZ44365.1		hypothetical protein MHJ_0274
+OG01391	1	1	True	1				AAZ44370.1		hypothetical protein MHJ_0279
+OG01392	1	1	True	1				AAZ44371.2		putative ABC transporter ATP-binding protein
+OG01393	1	1	True	1				AAZ44372.2		hypothetical protein MHJ_0281
+OG01394	1	1	True	1				AAZ44373.2		hypothetical protein MHJ_0282
+OG01395	1	1	True	1				AAZ44374.2		conserved hypothetical protein
+OG01396	1	1	True	1				AAZ44378.1		30S ribosomal protein S6
+OG01397	1	1	True	1				AAZ44379.1		hypothetical protein MHJ_0288
+OG01398	1	1	True	1				AAZ44380.2		hypothetical protein MHJ_0289
+OG01399	1	1	True	1				AAZ44381.1		hypothetical protein MHJ_0290
+OG01400	1	1	True	1				AAZ44382.2		hypothetical protein MHJ_0291
+OG01401	1	1	True	1				AAZ44383.2		hypothetical protein MHJ_0685
+OG01402	1	1	True	1				AAZ44384.2		hypothetical protein MHJ_0293
+OG01403	1	1	True	1				AAZ44387.1		putative ABC transporter ATP-binding protein
+OG01404	1	1	True	1				AAZ44388.2		putative ABC transporter ATP-binding protein
+OG01405	1	1	True	1				AAZ44389.2		hypothetical protein MHJ_0299
+OG01406	1	1	True	1				AAZ44390.2		conserved hypothetical protein
+OG01407	1	1	True	1				AAZ44395.1		hypothetical protein MHJ_0305
+OG01408	1	1	True	1				AAZ44396.1		putative ABC transporter ATP-binding protein
+OG01409	1	1	True	1				AAZ44397.1		putative ABC transporter ATP-binding protein
+OG01410	1	1	True	1				AAZ44399.1		putative ISMHp1 transposase
+OG01411	1	1	True	1				AAZ44400.2		hypothetical protein MHJ_0311
+OG01412	1	1	True	1				AAZ44401.2		hypothetical protein MHJ_0312
+OG01413	1	1	True	1				AAZ44402.2		conserved hypothetical protein
+OG01414	1	1	True	1				AAZ44403.2		hypothetical protein MHJ_0314
+OG01415	1	1	True	1				AAZ44404.2		hypothetical protein MHJ_0315
+OG01416	1	1	True	1				AAZ44405.2		hypothetical protein MHJ_0316
+OG01417	1	1	True	1				AAZ44406.2		hypothetical protein MHJ_0317
+OG01418	1	1	True	1				AAZ44407.2		hypothetical protein MHJ_0318
+OG01419	1	1	True	1				AAZ44408.2		conserved hypothetical protein
+OG01420	1	1	True	1				AAZ44409.2		hypothetical protein MHJ_0320
+OG01421	1	1	True	1				AAZ44410.1		hypothetical protein MHJ_0321
+OG01422	1	1	True	1				AAZ44411.1		hypothetical protein MHJ_0322
+OG01423	1	1	True	1				AAZ44412.2		hypothetical protein MHJ_0687
+OG01424	1	1	True	1				AAZ44413.1		conserved hypothetical protein
+OG01425	1	1	True	1				AAZ44414.2		hypothetical protein MHJ_0325
+OG01426	1	1	True	1				AAZ44416.2		hypothetical protein MHJ_0327
+OG01427	1	1	True	1				AAZ44417.1		hypothetical protein MHJ_0328
+OG01428	1	1	True	1				AAZ44419.2		hypothetical protein MHJ_0330
+OG01429	1	1	True	1				AAZ44420.2		hypothetical protein MHJ_0331
+OG01430	1	1	True	1				AAZ44422.1		putative ABC transporter ATP-binding protein
+OG01431	1	1	True	1				AAZ44423.2		hypothetical protein MHJ_0334
+OG01432	1	1	True	1				AAZ44424.1		hypothetical protein MHJ_0335
+OG01433	1	1	True	1				AAZ44425.1		hypothetical protein MHJ_0337
+OG01434	1	1	True	1				AAZ44426.2		hypothetical protein MHJ_0689
+OG01435	1	1	True	1				AAZ44427.2		hypothetical protein MHJ_0339
+OG01436	1	1	True	1				AAZ44428.2		hypothetical protein MHJ_0340
+OG01437	1	1	True	1				AAZ44429.2		conserved hypothetical protein
+OG01438	1	1	True	1				AAZ44430.2		hypothetical protein MHJ_0342
+OG01439	1	1	True	1				AAZ44431.2		hypothetical protein MHJ_0343
+OG01440	1	1	True	1				AAZ44432.2		hypothetical protein MHJ_0344
+OG01441	1	1	True	1				AAZ44435.2		hypothetical protein MHJ_0347
+OG01442	1	1	True	1				AAZ44436.1		putative P60-like lipoprotein
+OG01443	1	1	True	1				AAZ44438.2		hypothetical protein MHJ_0350
+OG01444	1	1	True	1				AAZ44439.2		hypothetical protein MHJ_0351
+OG01445	1	1	True	1				AAZ44440.1		hypothetical protein MHJ_0352
+OG01446	1	1	True	1				AAZ44447.1		hypothetical protein MHJ_0359
+OG01447	1	1	True	1				AAZ44448.2		conserved hypothetical protein
+OG01448	1	1	True	1				AAZ44456.1		putative Lppt protein
+OG01449	1	1	True	1				AAZ44457.1		conserved hypothetical protein
+OG01450	1	1	True	1				AAZ44467.1		putative ABC transporter ATP-binding protein
+OG01451	1	1	True	1				AAZ44470.1		putative type III restriction-modification system: methylase
+OG01452	1	1	True	1				AAZ44471.1		conserved hypothetical protein
+OG01453	1	1	True	1				AAZ44472.1		putative transposase
+OG01454	1	1	True	1				AAZ44475.1		hypothetical protein MHJ_0388
+OG01455	1	1	True	1				AAZ44476.2		hypothetical protein MHJ_0389
+OG01456	1	1	True	1				AAZ44477.1		putative transposase
+OG01457	1	1	True	1				AAZ44480.1		hypothetical protein MHJ_0393
+OG01458	1	1	True	1				AAZ44481.2		hypothetical protein MHJ_0394
+OG01459	1	1	True	1				AAZ44482.1		hypothetical protein MHJ_0395
+OG01460	1	1	True	1				AAZ44483.1		hypothetical protein MHJ_0396
+OG01461	1	1	True	1				AAZ44484.2		hypothetical protein MHJ_0397
+OG01462	1	1	True	1				AAZ44485.2		conserved hypothetical protein
+OG01463	1	1	True	1				AAZ44487.2		conserved hypothetical protein
+OG01464	1	1	True	1				AAZ44488.2		hypothetical protein MHJ_0402
+OG01465	1	1	True	1				AAZ44489.1		hypothetical protein MHJ_0403
+OG01466	1	1	True	1				AAZ44498.2		hypothetical protein MHJ_0412
+OG01467	1	1	True	1				AAZ44499.2		hypothetical protein MHJ_0413
+OG01468	1	1	True	1				AAZ44501.2		hypothetical protein MHJ_0415
+OG01469	1	1	True	1				AAZ44503.1		hypothetical protein MHJ_0417
+OG01470	1	1	True	1				AAZ44507.1		hypothetical protein MHJ_0421
+OG01471	1	1	True	1				AAZ44508.1		hypothetical protein MHJ_0422
+OG01472	1	1	True	1				AAZ44510.1		hypothetical protein MHJ_0424
+OG01473	1	1	True	1				AAZ44515.2		conserved hypothetical protein
+OG01474	1	1	True	1				AAZ44516.2		hypothetical protein MHJ_0430
+OG01475	1	1	True	1				AAZ44517.1		hypothetical protein MHJ_0431
+OG01476	1	1	True	1				AAZ44524.2		hypothetical protein MHJ_0438
+OG01477	1	1	True	1				AAZ44525.1		putative transposase
+OG01478	1	1	True	1				AAZ44526.2		hypothetical protein MHJ_0440
+OG01479	1	1	True	1				AAZ44527.2		hypothetical protein MHJ_0441
+OG01480	1	1	True	1				AAZ44528.2		hypothetical protein MHJ_0442
+OG01481	1	1	True	1				AAZ44529.1		hypothetical protein MHJ_0443
+OG01482	1	1	True	1				AAZ44530.2		hypothetical protein MHJ_0444
+OG01483	1	1	True	1				AAZ44531.2		hypothetical protein MHJ_0445
+OG01484	1	1	True	1				AAZ44537.1		acyl carrier protein phosphodiesterase
+OG01485	1	1	True	1				AAZ44544.1		hypothetical protein MHJ_0458
+OG01486	1	1	True	1				AAZ44545.2		hypothetical protein MHJ_0459
+OG01487	1	1	True	1				AAZ44546.2		hypothetical protein MHJ_0460
+OG01488	1	1	True	1				AAZ44549.2		hypothetical protein MHJ_0463
+OG01489	1	1	True	1				AAZ44551.2		conserved hypothetical protein
+OG01490	1	1	True	1				AAZ44554.2		conserved hypothetical protein
+OG01491	1	1	True	1				AAZ44563.2		conserved hypothetical protein
+OG01492	1	1	True	1				AAZ44564.1		hypothetical protein MHJ_0478
+OG01493	1	1	True	1				AAZ44567.2		hypothetical protein MHJ_0481
+OG01494	1	1	True	1				AAZ44572.2		hypothetical protein MHJ_0486
+OG01495	1	1	True	1				AAZ44574.1		hypothetical protein MHJ_0488
+OG01496	1	1	True	1				AAZ44576.2		hypothetical protein MHJ_0490
+OG01497	1	1	True	1				AAZ44579.1		putative P216 surface protein
+OG01498	1	1	True	1				AAZ44580.1		putative p76 membrane protein precursor
+OG01499	1	1	True	1				AAZ44593.1		hypothetical protein MHJ_0507
+OG01500	1	1	True	1				AAZ44594.1		hypothetical protein MHJ_0508
+OG01501	1	1	True	1				AAZ44595.2		hypothetical protein MHJ_0509
+OG01502	1	1	True	1				AAZ44596.1		hypothetical protein MHJ_0510
+OG01503	1	1	True	1				AAZ44597.1		putative 46K surface antigen precursor
+OG01504	1	1	True	1				AAZ44598.2		xylose ABC transporter ATP-binding protein
+OG01505	1	1	True	1				AAZ44599.1		xylose ABC transporter permease protein
+OG01506	1	1	True	1				AAZ44600.2		hypothetical protein MHJ_0514
+OG01507	1	1	True	1				AAZ44601.2		glucokinase
+OG01508	1	1	True	1				AAZ44602.2		hypothetical protein MHJ_0516
+OG01509	1	1	True	1				AAZ44604.2		hypothetical protein MHJ_0518
+OG01510	1	1	True	1				AAZ44605.2		hypothetical protein MHJ_0519
+OG01511	1	1	True	1				AAZ44606.2		hypothetical protein MHJ_0520
+OG01512	1	1	True	1				AAZ44607.2		hypothetical protein MHJ_0693
+OG01513	1	1	True	1				AAZ44609.2		conserved hypothetical protein
+OG01514	1	1	True	1				AAZ44617.2		hypothetical protein MHJ_0531
+OG01515	1	1	True	1				AAZ44623.2		hypothetical protein MHJ_0537
+OG01516	1	1	True	1				AAZ44625.1		putative ISMHp1 transposase
+OG01517	1	1	True	1				AAZ44626.2		conserved hypothetical protein
+OG01518	1	1	True	1				AAZ44632.2		hypothetical protein MHJ_0546
+OG01519	1	1	True	1				AAZ44633.1		hypothetical protein MHJ_0547
+OG01520	1	1	True	1				AAZ44637.2		conserved hypothetical protein
+OG01521	1	1	True	1				AAZ44638.1		PTS system mannitol-specific component IIA
+OG01522	1	1	True	1				AAZ44639.2		mannitol-1-phosphate 5-dehyrogenase
+OG01523	1	1	True	1				AAZ44640.1		PTS system, mannitol-specific IIBC component
+OG01524	1	1	True	1				AAZ44641.2		conserved hypothetical protein
+OG01525	1	1	True	1				AAZ44642.1		putative PTS system enzyme IIC component
+OG01526	1	1	True	1				AAZ44643.1		putative PTS system galactitol-specific enzyme IIB component
+OG01527	1	1	True	1				AAZ44644.2		putative PTS system enzyme IIA component
+OG01528	1	1	True	1				AAZ44645.2		hypothetical protein MHJ_0559
+OG01529	1	1	True	1				AAZ44646.1		putative d-ribulose-5-phosphate 3 epimerase
+OG01530	1	1	True	1				AAZ44647.2		hypothetical protein MHJ_0561
+OG01531	1	1	True	1				AAZ44648.1		hypothetical protein MHJ_0562
+OG01532	1	1	True	1				AAZ44650.2		hypothetical protein MHJ_0565
+OG01533	1	1	True	1				AAZ44651.1		hypothetical protein MHJ_0566
+OG01534	1	1	True	1				AAZ44652.2		conserved hypothetical protein
+OG01535	1	1	True	1				AAZ44653.2		conserved hypothetical protein
+OG01536	1	1	True	1				AAZ44654.2		hypothetical protein MHJ_0570
+OG01537	1	1	True	1				AAZ44656.1		dihydrolipoamide dehydrogenase
+OG01538	1	1	True	1				AAZ44657.2		N-acetylglucosamine-6-phosphate deacetylase
+OG01539	1	1	True	1				AAZ44658.2		fructose-bisphosphate aldolase
+OG01540	1	1	True	1				AAZ44660.1		glucosamine-6-phosphate isomerase
+OG01541	1	1	True	1				AAZ44671.2		pullulanase
+OG01542	1	1	True	1				AAZ44680.2		hypothetical protein MHJ_0596
+OG01543	1	1	True	1				AAZ44681.2		hypothetical protein MHJ_0597
+OG01544	1	1	True	1				AAZ44682.2		hypothetical protein MHJ_0598
+OG01545	1	1	True	1				AAZ44683.1		hypothetical protein MHJ_0599
+OG01546	1	1	True	1				AAZ44684.2		hypothetical protein MHJ_0600
+OG01547	1	1	True	1				AAZ44685.1		hypothetical protein MHJ_0601
+OG01548	1	1	True	1				AAZ44686.2		hypothetical protein MHJ_0602
+OG01549	1	1	True	1				AAZ44688.2		conserved hypothetical protein
+OG01550	1	1	True	1				AAZ44696.2		conserved hypothetical protein
+OG01551	1	1	True	1				AAZ44707.1		DNA adenine methylase
+OG01552	1	1	True	1				AAZ44708.2		putative ABC transporter ATP-binding - Pr1
+OG01553	1	1	True	1				AAZ44709.1		putative ABC transporter ATP-binding protein - Pr2
+OG01554	1	1	True	1				AAZ44710.1		conserved hypothetical protein
+OG01555	1	1	True	1				AAZ44711.2		putative ABC transporter ATP-binding - Pr1-like protein
+OG01556	1	1	True	1				AAZ44718.2		conserved hypothetical protein
+OG01557	1	1	True	1				AAZ44722.1		hypothetical protein MHJ_0639
+OG01558	1	1	True	1				AAZ44739.1		putative prolipoprotein p65
+OG01559	1	1	True	1				AAZ44743.2		hypothetical protein MHJ_0660
+OG01560	1	1	True	1				AAZ44744.2		conserved hypothetical protein
+OG01561	1	1	True	1				AAZ44745.2		hypothetical protein MHJ_0662
+OG01562	1	1	True	1				AAZ44746.1		putative adhesin like-protein P146
+OG01563	1	1	True	1				AAZ44747.1		putative ABC transporter ATP-binding - Pr1
+OG01564	1	1	True	1				AAZ44749.1		hypothetical protein MHJ_0666
+OG01565	1	1	True	1				AAZ44751.2		conserved hypothetical protein
+OG01566	1	1	True	1				AAZ44753.1		hypothetical protein MHJ_0670
+OG01567	1	1	True	1				AAZ44755.2		hypothetical protein MHJ_0672
+OG01568	1	1	True	1				AAZ44756.2		hypothetical protein MHJ_0673
+OG01569	1	1	True	1				ABO93470.1		conserved hypothetical protein
+OG01570	1	1	True	1				ABO93471.1		hypothetical protein MHJ_0679
+OG01571	1	1	True	1				ABO93472.1		hypothetical protein MHJ_0680
+OG01572	1	1	True	1				ABO93473.1		conserved hypothetical protein
+OG01573	1	1	True	1				ABO93474.1		conserved hypothetical protein
+OG01574	1	1	True	1				ABO93475.1		conserved hypothetical protein
+OG01575	1	1	True	1				ABO93476.1		hypothetical protein MHJ_0688
+OG01576	1	1	True	1				ABO93477.1		hypothetical protein MHJ_0690
+OG01577	1	1	True	1				ABO93478.1		hypothetical protein MHJ_0691
+OG01578	1	1	True	1				ABO93479.1		hypothetical protein MHJ_0692
+OG01579	1	1	True	1				ABO93480.1		hypothetical protein MHJ_0694
+OG01580	1	1	True	1				ABO93481.1		hypothetical protein MHJ_0695
+OG01581	1	1	True	1				ABO93482.1		hypothetical protein MHJ_0696
+OG01582	1	1	True	1				ABO93483.1		hypothetical protein MHJ_0697
+OG01583	1	1	True	1				ABO93484.1		conserved hypothetical protein
+OG01584	1	1	True	1				ABO93485.1		hypothetical protein MHJ_0699

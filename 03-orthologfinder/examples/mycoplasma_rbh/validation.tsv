@@ -1,0 +1,373 @@
+a	b	label_a	label_b	similarity	agreement
+AAC71565.2	AAP56564.1	dna directed rna polymerase beta subunit	dna directed rna polymerase subunit beta rnap subunit beta	1.0	match
+AAC71566.1	AAP56563.2	dna directed rna polymerase beta subunit	dna directed rna polymerase subunit beta rnap subunit beta	1.0	match
+AAC71645.1	AAP56437.2	excinuclease abc a subunit	excinuclease abc subunit a uvra	1.0	match
+AAC71307.1	AAP56882.2	translation elongation factor g	elongation factor g	1.0	match
+AAC71290.1	AAP56381.1	preprotein translocase seca subunit	protein translocase subunit seca	1.0	match
+AAC71220.1	AAP57073.1	dna gyrase a subunit	dna gyrase subunit a	1.0	match
+AAC71358.1	AAP56445.2		helicase superfamily protein		unlabelled
+AAC71452.1	AAP56393.1	ribonucleoside diphosphate reductase alpha chain	ribonucleotide diphosphate reductase subunit alpha	0.75	match
+AAC71527.1	AAP56889.2	chaperone protein dnak	chaperone protein dnak heat shock protein 70	1.0	match
+AAC71219.1	AAP57074.1	dna gyrase b subunit	dna gyrase subunit b	1.0	match
+AAC71247.1	AAP56444.2	dna polymerase iii alpha subunit gram positive type	dna polymerase iii alpha subunit polc gram positive type	1.0	match
+AAC71513.1	AAP56472.2	alanyl trna synthetase	alanyl trna synthetase	1.0	match
+AAC71460.1	AAP56724.2	atp dependent protease la	atp dependent lon protease	0.75	match
+AAC71520.1	AAP56520.1	chromosome segregation protein smc	chromosome segregation atpase smc	1.0	match
+AAC71580.1	AAP56842.1	atp dependent clp protease atpase subunit	chaperone protein clpb	0.0	mismatch
+AAC71355.1	AAP56903.2	gtp binding protein lepa	gtp binding protein lepa	1.0	match
+AAC71570.2	AAP56669.2	isoleucyl trna synthetase	isoleucyl trna synthetase	1.0	match
+AAC71488.1	AAP56783.1	leucyl trna synthetase	leucyl trna synthetase	1.0	match
+AAC71282.1	AAP56371.1	abc transporter permease protein	abc transporter permease	1.0	match
+AAC72477.1	AAP56376.2	atp dependent metalloprotease ftsh	cell division protease ftsh like protein	0.25	mismatch
+AAC71627.1	AAP56656.1	atp synthase f1 beta subunit	atp synthase f1 subunit beta	1.0	match
+AAC71291.1	AAP56388.2	excinuclease abc b subunit	excinuclease abc subunit b	1.0	match
+AAC71357.1	AAP56370.2	metallo beta lactamase superfamily protein	hydrolase	0.0	mismatch
+AAC72471.1	AAP56576.2	translation elongation factor tu	translation longation factor tu ef tu	1.0	match
+AAC71421.1	AAP56770.2	dna topoisomerase iv b subunit	dna topoisomerase iv subunit b	1.0	match
+AAC71629.1	AAP56654.1	atp synthase f1 alpha subunit	atp synthase f1 subunit alpha	1.0	match
+AAC71557.1	AAP56918.2	valyl trna synthetase	valyl trna synthetase	1.0	match
+AAC71254.1	AAP56365.2	glycerol kinase	glycerol kinase glpk	1.0	match
+AAC71606.1	AAP56993.2	glucose inhibited division protein a	trna uridine 5 carboxymethylaminomethyl modification enzyme mnmg glucose inhibited division protein a	1.0	match
+AAC71360.1	AAP56465.1	translation initiation factor if 2	translation initiation factor if 2	1.0	match
+AAC71287.1	AAP56484.2	pts system glucose specific iiabc component	pts system glucose specific iiabc component	1.0	match
+AAC71289.1	AAP56588.2	atpase p type transporting had superfamily subfamily ic	cation transporting p type atpase	0.75	match
+AAC72451.2	AAP56930.1	2 3 bisphosphoglycerate independent phosphoglycerate mutase	phosphoglyceromutase	0.0	mismatch
+AAC71620.2	AAP56827.2	chaperonin groel	60 kda chaperonin cpn60	0.5	match
+AAC71340.1	AAP56984.1	dna topoisomerase i	dna topoisomerase 1	1.0	match
+AAC71635.1	AAP56855.1	enolase	enolase	1.0	match
+AAC72450.1	AAP56430.2	phosphoenolpyruvate protein phosphotransferase	phosphoenolpyruvate protein kinase	0.5	match
+AAC71422.1	AAP56769.2	dna topoisomerase iv a subunit	dna topoisomerase iv subunit a	1.0	match
+AAC71413.1	AAP56712.2	phenylalanyl trna synthetase beta subunit	phenylalanyl trna synthetase beta chain	1.0	match
+AAC71353.1	AAP56425.2	lysyl trna synthetase	lysyl trna synthetase	1.0	match
+AAC71337.1	AAP56939.2	abc transporter atp binding protein	abc type transport system atp binding protein	0.75	match
+AAC71388.1	AAP56420.1	preprotein translocase secy subunit	preprotein translocase subunit secy	1.0	match
+AAC71450.1	AAP56395.1	ribonucleoside diphosphate reductase beta chain	ribonucleoside diphosphate reductase subunit beta	1.0	match
+AAC71435.1	AAP56829.1	pyruvate kinase	pyruvate kinase	1.0	match
+AAC71474.1	AAP57050.2	dna ligase nad dependent	dna ligase	1.0	match
+AAC71258.1	AAP56819.2	spermidine putrescine abc transporter atp binding protein	abc type spermidine putrescine import atp binding protein pota	0.8333333333333334	match
+AAC71602.1	AAP56525.1	threonyl trna synthetase	threonyl trna synthetase	1.0	match
+AAC71611.1	AAP56800.2	gtpase1 obg	gtpase obge	0.0	mismatch
+AAC71252.1	AAP56535.1	aspartyl trna synthetase	aspartyl trna synthetase	1.0	match
+AAC71264.1	AAP56638.1	signal recognition particle protein	signal recognition particle protein ffh	1.0	match
+AAC71496.1	AAP56835.1	pyruvate dehydrogenase component e1 alpha subunit	pyruvate dehydrogenase e1 component alpha subunit	1.0	match
+AAC71553.1	AAP56508.2	gtp binding protein enga	gtpase enga	0.5	match
+AAC72482.1	AAP57063.1	glutamyl trna synthetase	glutamyl trna synthetase glutamate trna ligase glurs	1.0	match
+AAC71406.1	AAP56384.2	abc transporter atp binding protein	abc type sn glycerol 3 phosphate transport system atp binding protein	0.75	match
+AAC71497.2	AAP56836.1	nadh oxidase	nadh oxidase	1.0	match
+AAC71469.1	AAP56739.2	rna polymerase sigma factor rpod	rna polymerase sigma factor rpod sigma a	1.0	match
+AAC71482.1	AAP56582.1	dna polymerase iii alpha subunit	dna polymerase iii alpha subunit	1.0	match
+AAC71500.1	AAP56536.2	gtp pyrophosphokinase	guanosine polyphosphate pyrophosphohydrolases synthetase	0.0	mismatch
+AAC71253.1	AAP56967.2	nicotinate phosphoribosyltransferase naprtase family	nicotinate phosphoribosyltransferase	1.0	match
+AAC71331.1	AAP56589.2	asparaginyl trna synthetase	asparaginyl trna synthetase	1.0	match
+AAC71622.1	AAP56640.2	serine hydroxymethyltransferase	serine hydroxymethyltransferase	1.0	match
+AAC71523.1	AAP56661.1	glyceraldehyde 3 phosphate dehydrogenase type i	glyceraldehyde 3 p dehydrogenase	0.75	match
+AAC71234.2	AAP57052.2	helicase snf2 family	snf2 family helicase	1.0	match
+AAC71297.1	AAP56864.2	oligopeptide abc transporter atp binding protein	abc type dipeptide oligopeptide nickel transport system atp binding protein dppd oppd	0.8	match
+AAC71495.1	AAP56834.2	pyruvate dehydrogenase component e1 beta subunit	pyruvate dehydrogenase e1 component beta subunit	1.0	match
+AAC71471.1	AAP56741.2	glycyl trna synthetase	glycyl trna synthetase	1.0	match
+AAC71493.1	AAP56832.1	dihydrolipoamide dehydrogenase	dihydrolipoamide dehydrogenase e3 component of pyruvate dehydrogenase complex	1.0	match
+AAC71647.1	AAP56433.2		hydrolase		unlabelled
+AAC71522.2	AAP56662.1	phosphoglycerate kinase	phosphoglycerate kinase	1.0	match
+AAC71582.1	AAP56837.2	acetate kinase	acetate kinase	1.0	match
+AAC72484.1	AAP56359.1	membrane protein	inner membrane protein translocase component yidc	1.0	match
+AAC71478.1	AAP56487.2	peptide chain release factor 1	peptide chain release factor 1	1.0	match
+AAC71639.1	AAP56390.2	phosphate abc transporter permease protein psta	abc type phosphate transport system permease pstc psta	0.8	match
+AAC71237.1	AAP56507.1	methionyl trna synthetase	methionyl trna synthetase	1.0	match
+AAC71322.1	AAP56808.2	ribonuclease r	exoribonuclease r vacb	0.5	match
+AAC71619.1	AAP56803.2	cytosol aminopeptidase	cytosol aminopeptidase	1.0	match
+AAC71372.1	AAP56404.1	ribosomal protein l2	50s ribosomal protein l2	1.0	match
+AAC71544.1	AAP56838.2	potassium uptake protein trkh family	cation transport protein	0.0	mismatch
+AAC71221.1	AAP57072.2	seryl trna synthetase	seryl trna synthetase	1.0	match
+AAC71298.1	AAP56863.2	oligopeptide abc transporter atp binding protein	abc type dipeptide oligopeptide nickel transport atp binding protein	0.8	match
+AAC71267.1	AAP56934.1	pyrimidine nucleoside phosphorylase	thymidine phosphorylase	0.5	match
+AAC71598.1	AAP56849.1	dhh family protein	phosphodiesterase	0.0	mismatch
+AAC71329.1	AAP56986.2	glucose 6 phosphate isomerase	glucose 6 phosphate isomerase	1.0	match
+AAC71317.1	AAP56957.1	glutamyl trna gln and or aspartyl trna asn amidotransferase a subunit	glutamyl trna gln amidotransferase subunit a	1.0	match
+AAC71269.1	AAP56932.2	phosphoglucomutase phosphomannomutase	phosphomannomutase	1.0	match
+AAC71318.1	AAP56956.2	glutamyl trna gln and or aspartyl trna asn amidotransferase b subunit	aspartyl glutamyl trna	1.0	match
+AAC71463.1	AAP56734.2				unlabelled
+AAC71448.1	AAP56396.1	thymidylate synthase	thymidylate synthase	1.0	match
+AAC71596.1	AAP56845.2	dak2 phosphatase domain protein	dihydroxyacetone kinase like protein	0.0	mismatch
+AAC71546.1	AAP56795.2	metallopeptidase family m24 aminopeptidase	xaa pro aminopeptidase	0.3333333333333333	mismatch
+AAC71239.1	AAP57011.2	fructose 1 6 bisphosphate aldolase class ii	fructose bisphosphate aldolase	1.0	match
+AAC71263.1	AAP56814.2	s adenosylmethionine synthetase	s adenosylmethionine synthetase	1.0	match
+AAC71275.2	AAP56925.2	ribose phosphate pyrophosphokinase	ribose phosphate pyrophosphokinase	1.0	match
+AAC71519.1	AAP56521.2	signal recognition particle docking protein ftsy	signal recognition particle receptor ftsy	0.8	match
+AAC71235.1	AAP56500.2	chaperone protein dnaj	dnaj like molecular chaperone	1.0	match
+AAC71409.2	AAP56387.2	phosphoesterase dhh subfamily 1	exopolyphosphatase related protein	0.0	mismatch
+AAC71531.2	AAP56908.2	lipoprotein			unlabelled
+AAC71240.1	AAP57012.1	gtp binding protein ychf	ychf subfamily translation associated gtpase	0.3333333333333333	mismatch
+AAC71284.1	AAP56380.2	transketolase	transketolase	1.0	match
+AAC71521.1	AAP56971.2	phosphate acetyltransferase	phosphate acetyltransferase	1.0	match
+AAC71473.1	AAP57029.2	cysteinyl trna synthetase	cysteinyl trna synthetase	1.0	match
+AAC71408.2	AAP56386.1	abc transporter permease protein	abc type sn glycerol 3 phosphate transport system permease protein ugpe	0.6666666666666666	match
+AAC71499.1	AAP56538.2	membrane protein			unlabelled
+AAC71638.1	AAP56391.2	phosphate abc transporter atp binding protein	abc type phosphate transport system atp binding protein pstb	0.8	match
+AAC71481.1	AAP56382.2	lipoprotein	mycoplasma specific lipoprotein a	1.0	match
+AAC71595.1	AAP56844.1	fatty acid phospholipid synthesis protein plsx	fatty acid phospholipid synthesis protein plsx	1.0	match
+AAC71412.1	AAP56711.2	phenylalanyl trna synthetase alpha subunit	phenylalanyl trna synthetase alpha chain	1.0	match
+AAC71283.1	AAP56372.1	abc transporter atp binding protein	abc transporter atp binding protein	1.0	match
+AAC71399.1	AAP56928.1	metal ion abc transporter atp binding protein	abc type cobalt transport atp binding protein	0.6	match
+AAC71224.1	AAP57069.2	trna modification gtpase trme	trna modification gtpase mnme	0.75	match
+AAC72491.1	AAP56351.2	cobq cobb mind para nucleotide binding domain	para soj family protein	0.5	match
+AAC71255.1	AAP56366.2	fad dependent glycerol 3 phosphate dehydrogenase	glycerol 3 p oxidase	0.5	match
+AAC71398.1	AAP56929.1	metal ion abc transporter atp binding protein	abc type cobalt transport atp binding protein	0.6	match
+AAC71407.1	AAP56385.2	abc transporter permease protein	abc type sn glycerol 3 phosphate transport system permease protein ugpa	0.6666666666666666	match
+AAC71423.1	AAP56704.1	heat inducible transcription repressor hrca	heat inducible transcription repressor hrca	1.0	match
+AAC71424.1	AAP56705.2	excinuclease abc c subunit	uvrabc system protein c protein uvrc excinuclease abc subunit c	1.0	match
+AAC72467.1	AAP56579.2	membrane protein			unlabelled
+AAC71396.1	AAP56978.1	dna directed rna polymerase alpha subunit	dna directed rna polymerase subunit alpha rpoa	1.0	match
+AAC71494.1	AAP56833.1	dihydrolipoamide acetyltransferase	dihydrolipoamide acetyltransferase e2 component of pyruvate dehydrogenase complex	1.0	match
+AAC71375.1	AAP56407.2	ribosomal protein s3	30s ribosomal protein s3	1.0	match
+AAC71564.1	AAP56822.1	reca protein recombinase a	reca recombinase a	1.0	match
+AAC72463.1	AAP56973.1	membrane protein			unlabelled
+AAC71505.1	AAP56571.1	prolyl trna synthetase	prolyl trna synthetase	1.0	match
+AAC71231.1	AAP56356.2	abc transporter atp binding permease protein	abc type multidrug protein lipid mdlb like transport system component	0.2	mismatch
+AAC71605.1	AAP56362.2	arginyl trna synthetase	arginyl trna synthetase	1.0	match
+AAC71466.1	AAP56728.2	ser thr protein phosphatase family protein			unlabelled
+AAC71492.1	AAP56831.1	lipoyltransferase lipoate protein ligase	lipoate protein ligase a	0.6666666666666666	match
+AAC71516.1	AAP56470.1	trna 5 methylaminomethyl 2 thiouridylate methyltransferase	trifunctional protein ribf trmu fad synthetase riboflavin kinase trna specific 2 thiouridylase	0.3333333333333333	mismatch
+AAC71599.1	AAP56850.2	thiamine biosynthesis trna modification protein thii	thiamine biosynthesis protein thii	1.0	match
+AAC71344.1	AAP56897.2	tryptophanyl trna synthetase	tryptophanyl trna synthetase	1.0	match
+AAC71484.1	AAP56584.2	formamidopyrimidine dna glycosylase	formamidopyrimidine dna glycosylase	1.0	match
+AAC71584.1	AAP56953.1	holliday junction dna helicase ruvb	holliday junction atp dependent dna helicase ruvb	1.0	match
+AAC71650.2	AAP56951.2	dna polymerase iii subunit gamma and tau	dna polymerase iii subunits gamma and tau	1.0	match
+AAC71300.1	AAP57015.1	ribosomal protein l1	50s ribosomal protein l1	1.0	match
+AAC71561.1	AAP56629.2	aminotransferase class v	cysteine desulfurase	0.0	mismatch
+AAC71251.1	AAP56534.2	histidyl trna synthetase	histidyl trna synthetase	1.0	match
+AAC71338.1	AAP56938.1	abc transporter permease protein	abc type transport system permease	0.6666666666666666	match
+AAC71265.2	AAP56936.2	purine nucleoside phosphorylase	purine nucleoside phosphorylase deod type	1.0	match
+AAC71320.1	AAP56811.2	thioredoxin disulfide reductase	thioredoxin reductase	1.0	match
+AAC71261.1	AAP56816.2	spermidine putrescine abc transporter spermidine putrescine binding protein	abc type spermidine putrescine binding periplasmic transport protein potd	0.8	match
+AAC71400.1	AAP56927.1	metal ion abc transporter permease protein	abc type cobalt transport permease protein	0.5	match
+AAC71262.1	AAP56815.2	metalloendopeptidase glycoprotease family	o silalo glycoprotein endopeptidase	0.0	mismatch
+AAC71600.1	AAP56851.1				unlabelled
+AAC71327.2	AAP56988.2	serine threonine protein kinase	serine threonine protein kinase	1.0	match
+AAC71512.1	AAP56570.1	phosphonate abc transporter permease protein p69	abc type high affinity transport system permease hatc	0.4	mismatch
+AAC71256.1	AAP56948.1	lipoprotein	macrophage activating lipoprotein like protein	1.0	match
+AAC71510.1	AAP56568.1	phosphonate abc transporter substrate binding protein p37	abc type high affinity transport system protein hata	0.2	mismatch
+AAC71296.1	AAP56865.1	oligopeptide abc transporter permease protein oppc	abc type dipeptide oligopeptide nickel transport system permease protein dppc oppc	0.8	match
+AAC71266.1	AAP56935.2	deoxyribose phosphate aldolase	deoxyribose phosphate aldolase	1.0	match
+AAC71303.1	AAP57066.2	hpr ser kinase phosphatase	hpr kinase phosphorylase	0.6666666666666666	match
+AAC72481.2	AAP57062.1	hd domain protein	metal dependent phosphohydrolase	0.0	mismatch
+AAC72454.1	AAP56438.2	translation elongation factor ts	elongation factor ts ef ts	0.75	match
+AAC71464.1	AAP56730.2	uvrd rep helicase	dna helicase ii	0.3333333333333333	mismatch
+AAC71369.1	AAP56401.1	ribosomal protein l3	50s ribosomal protein l3	1.0	match
+AAC71533.1	AAP56885.1	ribosomal protein s4	30s ribosomal protein s4	1.0	match
+AAC71339.1	AAP56937.2	abc transporter permease protein	abc type transport system permease	0.6666666666666666	match
+AAC71556.1	AAP56483.2				unlabelled
+AAC71364.1	AAP56839.2		tlyc like protein		unlabelled
+AAC71427.1	AAP56559.2	pseudouridine synthase rlua family	pseudouridine synthase	1.0	match
+AAC71260.1	AAP56817.2	spermidine putrescine abc transporter permease protein	abc type spermidine putrescine transport system permease component ii	0.8	match
+AAC72465.1	AAP56975.1	trna guanine n1 methyltransferase	trna guanine n 1 methyltransferase	0.75	match
+AAC71592.1	AAP56479.2	methionyl trna formyltransferase	methionyl trna formyltransferase	1.0	match
+AAC71640.1	AAP56389.1	phosphate abc transporter substrate binding protein	abc type phosphate transport system periplasmic phosphate binding protein	0.6	match
+AAC71376.1	AAP56408.1	ribosomal protein l16	50s ribosomal protein l16	1.0	match
+AAC71306.1	AAP56883.1	ribosomal protein s7	30s ribosomal protein s7	1.0	match
+AAC71434.1	AAP56830.2	6 phosphofructokinase	6 phosphofructokinase	1.0	match
+AAC71304.1	AAP57065.1	prolipoprotein diacylglyceryl transferase	prolipoprotein diacylglyceryl transferase	1.0	match
+AAC71218.2	AAP57075.2	dnaj domain protein	dnaj like molecular chaperone	1.0	match
+AAC71278.2	AAP56992.2	mycoplasma mfs transporter	major facilitator superfamily transporter	0.3333333333333333	mismatch
+AAC71316.1	AAP56958.2	glutamyl trna gln and or aspartyl trna asn amidotransferase c subunit	aspartyl glutamyl trna amidotransferase subunit c like protein	1.0	match
+AAC71381.1	AAP56413.2	ribosomal protein l5	50s ribosomal protein l5	1.0	match
+AAC71288.1	AAP56873.1	ribosomal protein s2	30s ribosomal protein s2	1.0	match
+AAC71305.1	AAP56884.2	ribosomal protein s12	30s ribosomal protein s12	1.0	match
+AAC71456.1	AAP56720.1	apurinic endonuclease apn1	endonuclease 4	0.5	match
+AAC71386.1	AAP56418.2	ribosomal protein s5	30s ribosomal protein s5	1.0	match
+AAC71279.1	AAP57018.2	pts system fructose specific iiabc component	pts system fructose specific enzyme eiiabc component	0.75	match
+AAC71359.1	AAP56463.2	transcription termination factor nusa	transcription elongation factor nusa	0.75	match
+AAC71384.1	AAP56416.1	ribosomal protein l6	50s ribosomal protein l6	1.0	match
+AAC71242.1	AAP56861.1	translation elongation factor p	elongation factor p	1.0	match
+AAC71443.1	AAP56750.2	s adenosyl methyltransferase mraw	s adenosyl l methionine dependent methyltransferase mraw	1.0	match
+AAC71467.1	AAP56736.2	membrane protein			unlabelled
+AAC71472.1	AAP57028.1	rna methyltransferase trmh family group 3	spou rrna methylase family protein	0.0	mismatch
+AAC71593.1	AAP56480.2				unlabelled
+AAC72468.1	AAP56826.2	methionine r sulfoxide reductase	peptide methionine sulfoxide reductase b msrb	0.75	match
+AAC71576.1	AAP56625.2	inorganic pyrophosphatase	inorganic pyrophosphatase	1.0	match
+AAC71461.2	AAP56767.2	nicotinamide nucleotide adenylyltransferase conserved hypothetical protein	nicotinate nucleotide adenylyltransferase	0.6666666666666666	match
+AAC71246.1	AAP56646.2	uracil phosphoribosyltransferase	uracil phosphoribosyltransferase	1.0	match
+AAC71644.1	AAP56643.2	ribosomal protein l13	ribosomal protein l13	1.0	match
+AAC72452.1	AAP56931.1	triosephosphate isomerase	triosephosphate isomerase	1.0	match
+AAC71483.1	AAP56583.2	5 3 exonuclease	5 3 exonuclease	1.0	match
+AAC72475.2	AAP56639.2	tyrosyl trna synthetase	tyrosyl trna synthetase	1.0	match
+AAC71324.2	AAP56991.2	peptide deformylase	peptide deformylase	1.0	match
+AAC71459.1	AAP56723.2	trigger factor	trigger factor	1.0	match
+AAC71390.1	AAP56422.1	methionine aminopeptidase type i	methionine aminopeptidase map	0.6666666666666666	match
+AAC71225.1	AAP57068.2	deoxyribonuclease tatd family	tatd like metal dependent hydrolase	0.5	match
+AAC71323.2	AAP56807.1				unlabelled
+AAC71545.1	AAP56782.2	potassium uptake protein trka family	trk system potassium uptake proteintrka	0.6666666666666666	match
+AAC71302.1	AAP57017.1	trna ile lysidine synthetase	trna ile lysidine synthase	0.75	match
+AAC71299.1	AAP57014.1	ribosomal protein l11	50s ribosomal protein l11	1.0	match
+AAC72483.1	AAP56360.2	dimethyladenosine transferase	dimethyladenosine transferase	1.0	match
+AAC71259.1	AAP56818.2	spermidine putrescine abc transporter permease protein	abc type spermidine putrescine transport system permease component i	0.8	match
+AAC71550.1	AAP56660.2	degv family protein	degv like protein	1.0	match
+AAC71250.1	AAP57013.2	thymidine kinase	thymidine kinase	1.0	match
+AAC71433.1	AAP56752.1	segregation and condensation protein b	segregation and condensation protein b	1.0	match
+AAC72470.2	AAP56577.2	degv family protein	degv like protein	1.0	match
+AAC71379.1	AAP56411.2	ribosomal protein l14	50s ribosomal protein l14	1.0	match
+AAC71628.1	AAP56655.1	atp synthase f1 gamma subunit	atp synthase f1 gamma chain	1.0	match
+AAC71370.1	AAP56402.2	ribosomal protein l4 l1 family	50s ribosomal protein l4	0.6666666666666666	match
+AAC71431.1	AAP56754.2	1 acyl sn glycerol 3 phosphate acyltransferase	1 acyl sn glycerol 3 phosphate acyltransferase	1.0	match
+AAC71273.1	AAP56877.1	tetrapyrrole corrin porphyrin methylase protein	methyl transferase	0.0	mismatch
+AAC71312.2	AAP56961.1	replicative dna helicase	replicative dna helicase	1.0	match
+AAC71394.1	AAP56980.1	ribosomal protein s13	30s ribosomal protein s13	1.0	match
+AAC71633.1	AAP56650.2	atp synthase f0 a subunit	atp synthase f0 a chain	1.0	match
+AAC71383.1	AAP56415.1	ribosomal protein s8	30s ribosomal protein s8	1.0	match
+AAC71470.1	AAP56740.2	dna primase	dna primase	1.0	match
+AAC71581.1	AAP56528.2	choline ethanolamine kinase	choline kinase	1.0	match
+AAC72462.1	AAP56972.2	gtp binding conserved hypothetical protein	ribosomal biogenesis gtpase	0.0	mismatch
+AAC72490.1	AAP56353.1	chromosomal replication initiator protein dnaa	chromosomal replication initiator protein dnaa	1.0	match
+AAC71636.1	AAP57051.2	methionine s sulfoxide reductase	peptide methionine sulfoxide reductase msra	0.75	match
+AAC71530.1	AAP56854.2	atp dependent rna helicase dead deah box family	srmb like atp dependent rna helicase	0.8	match
+AAC71401.1	AAP56926.2	trna pseudouridine synthase a	trna pseudouridine synthase a	1.0	match
+AAC71585.1	AAP56923.2	impb mucb samb family protein	dna polymerase iv	0.0	mismatch
+AAC72478.1	AAP56375.2	hypoxanthine phosphoribosyltransferase	hypoxanthine guanine phosphoribosyltransferase hpt	1.0	match
+AAC71387.1	AAP56419.2	ribosomal protein l15	50s ribosomal protein l15	1.0	match
+AAC72480.1	AAP56423.1	l lactate dehydrogenase malate dehydrogenase	l lactate dehydrogenase	1.0	match
+AAC71330.1	AAP56985.2	ribulose phosphate 3 epimerase	ribulose phosphate 3 epimerase	1.0	match
+AAC71604.1	AAP56523.1				unlabelled
+AAC72455.1	AAP56439.2	uridylate kinase	uridylate kinase	1.0	match
+AAC71528.1	AAP56890.1	membrane protein			unlabelled
+AAC71643.1	AAP56644.2	ribosomal protein s9	30s ribosomal protein s9	1.0	match
+AAC71551.1	AAP56683.1	hydrolase alpha beta fold family	esterase lipase	0.0	mismatch
+AAC71558.1	AAP56919.2	gtp binding protein engb	gtpase engb	0.5	match
+AAC71609.1	AAP56798.1	uridine kinase	uridine kinase	1.0	match
+AAC71325.1	AAP56990.1	guanylate kinase	guanylate kinase	1.0	match
+AAC71346.1	AAP56895.1	inorganic polyphosphate atp nad kinase	inorganic polyphosphate atp nad kinase	1.0	match
+AAC71446.1	AAP56543.1	amino acid polyamine organocation apc permease family protein	amino acid permease	1.0	match
+AAC71326.1	AAP56989.2	protein phosphatase 2c	pp2c like serine threonine protein phosphatase	0.5	match
+AAC71374.1	AAP56406.1	ribosomal protein l22	50s ribosomal protein l22	1.0	match
+AAC71498.1	AAP56539.1	adenine phosphoribosyltransferase	adenine phosphoribosyltransferase	1.0	match
+AAC71504.1	AAP56542.1	transcription elongation factor grea	transcription elongation factor grea transcript cleavage factor grea	1.0	match
+AAC71554.1	AAP56509.2	cytidylate kinase	cytidylate kinase	1.0	match
+AAC71414.1	AAP56707.2	translation initiation factor if 3	translation initiation factor if 3	1.0	match
+AAC72464.1	AAP56974.2	ribosomal protein l19	50s ribosomal protein l19	1.0	match
+AAC71451.1	AAP56394.2	nrdi protein	ribonucleotide reductase stimulatory protein nrdi	1.0	match
+AAC71511.1	AAP56569.1	phosphonate abc transporter atp binding protein	abc type high affinity transport system atpase hatb	0.2	mismatch
+AAC72456.1	AAP56440.2	ribosome recycling factor	ribosome recycling factor rrf ribosome releasing factor	1.0	match
+AAC71571.1	AAP56668.2	rna methyltransferase trmh family group 2	spou class rrna methylase	0.0	mismatch
+AAC71618.1	AAP56746.2	abc transporter atp binding permease protein	abc type bacteriocin lantibiotic exporter	0.25	mismatch
+AAC71432.1	AAP56753.2	segregation and condensation protein a	bifunctional protein including segregation and condensation protein a and dihydrofolate reductase	1.0	match
+AAC71328.1	AAP56987.1	ribosome small subunit dependent gtpase a	ribosome biogenesis gtpase rsga	0.5	match
+AAC71249.1	AAP56364.2	glycerol uptake facilitator	glycerol uptake facilitator protein glpf	1.0	match
+AAC71597.1	AAP56847.1	pseudouridine synthase rlua family	rna pseudouridine synthase	0.6666666666666666	match
+AAC71624.1	AAP56490.2	ribose 5 phosphate isomerase b	ribose 5 phosphate isomerase	1.0	match
+AAC71349.1	AAP56857.1	hit domain protein	histidine triad hit hydrolase like protein	1.0	match
+AAC71397.1	AAP56977.2	ribosomal protein l17	50s ribosomal protein l17	1.0	match
+AAC71373.1	AAP56405.1	ribosomal protein s19	30s ribosomal protein s19	1.0	match
+AAC71416.1	AAP56709.1	ribosomal protein l20	50s ribosomal protein l20	1.0	match
+AAC71532.1	AAP56562.1	hydrolase alpha beta fold family	esterase lipase	0.0	mismatch
+AAC71586.1	AAP56624.2	membrane protein			unlabelled
+AAC71301.1	AAP57016.2	peptidyl trna hydrolase	peptidyl trna hydrolase	1.0	match
+AAC71395.2	AAP56979.1	ribosomal protein s11	30s ribosomal protein s11	1.0	match
+AAC71270.1	AAP56997.2	transcription antitermination protein nusg	transcription termination factor nusg	0.6666666666666666	match
+AAC71637.1	AAP56392.2	phosphate transport system regulatory protein phou	phosphate transport system protein phou	1.0	match
+AAC72458.2	AAP56441.2	phosphatidate cytidylyltransferase	phosphatidate cytidylyltransferase	1.0	match
+AAC71426.1	AAP56558.2	glycoprotease family protein	protease like protein	0.0	mismatch
+AAC71587.1	AAP56496.1	ribosomal protein l10	50s ribosomal protein l10	1.0	match
+AAC71222.1	AAP57071.2	thymidylate kinase	thymidylate kinase	1.0	match
+AAC71229.2	AAP57064.2	methylenetetrahydrofolate dehydrogenase methylenetetrahydrofolate cyclohydrolase	bifunctional protein fold includes methylenetetrahydrofolate dehydrogenase methenyltetrahydrofolate cyclohydrolase	1.0	match
+AAC71274.1	AAP56924.2	small primase like protein	small primase like protein	1.0	match
+AAC71577.1	AAP56492.2	recombination protein u	holliday junction resolvase recu recombination protein u like protein	1.0	match
+AAC71485.1	AAP56621.1	cof like hydrolase	had superfamily hydrolase cof	1.0	match
+AAC71389.1	AAP56421.2	adenylate kinase	adenylate kinase	1.0	match
+AAC71437.1	AAP56671.1	hmw2 cytadherence accessory protein	cytadherence associated protein hlp2	0.3333333333333333	mismatch
+AAC71276.1	AAP56793.2	ssra binding protein	ssra binding protein	1.0	match
+AAC71572.1	AAP56667.2	trna guanine n 7 methyltransferase	trna guanine n 7 methyltransferase	1.0	match
+AAC71332.1	AAP56590.2	cdp diacylglycerol glycerol 3 phosphate 3 phosphatidyltransferase	cdp diacylglycerol glycerol 3 phosphate 3 phosphatidyltransferase	1.0	match
+AAC71591.1	AAP56478.2				unlabelled
+AAC71442.2	AAP56751.2	mraz protein	cell division protein mraz	1.0	match
+AAC71368.1	AAP56400.2	ribosomal protein s10	30s ribosomal protein s10	1.0	match
+AAC71623.1	AAP56647.2	lipoprotein			unlabelled
+AAC71455.1	AAP56719.1	ribosomal protein l27	50s ribosomal protein l27	1.0	match
+AAC72472.1	AAP56904.1	membrane protein			unlabelled
+AAC72487.1	AAP56605.1	abc transporter atp binding protein	abc transporter atpase component	0.6666666666666666	match
+AAC71631.1	AAP56652.2	atp synthase f0 b subunit	atp synthase b chain	1.0	match
+AAC71385.1	AAP56417.1	ribosomal protein l18	50s ribosomal protein l18	1.0	match
+AAC71371.1	AAP56403.2	ribosomal protein l23	50s ribosomal protein l23	1.0	match
+AAC71453.1	AAP56717.2	ribosomal protein l21	50s ribosomal protein l21	1.0	match
+AAC71345.1	AAP56896.2	spx subfamily protein	regulatory protein spx	1.0	match
+AAC71378.1	AAP56410.1	ribosomal protein s17	30s ribosomal protein s17	1.0	match
+AAC71429.1	AAP56664.2				unlabelled
+AAC71583.2	AAP56954.1	holliday junction dna helicase	holliday junction atp dependent dna helicase ruva	1.0	match
+AAC71315.1	AAP56959.1	uracil dna glycosylase	uracil dna glycosylase	1.0	match
+AAC71535.1	AAP56909.1	membrane protein			unlabelled
+AAC71352.1	AAP56399.1	membrane protein			unlabelled
+AAC72466.2	AAP56976.2	ribosomal protein s16	30s ribosomal protein s16	1.0	match
+AAC71295.1	AAP56870.1	oligopeptide abc transporter permease protein oppb	abc type dipeptide oligopeptide nickel transport system permease protein dppb oppb	0.8	match
+AAC71614.1	AAP56743.1	gtp binding protein era	gtp binding protein era	1.0	match
+AAC71380.1	AAP56412.1	ribosomal protein l24	50s ribosomal protein l24	1.0	match
+AAC71603.1	AAP56524.2		single stranded dna binding protein		unlabelled
+AAC71588.1	AAP56497.1	ribosomal protein l7 l12	50s ribosomal protein l7 l12	1.0	match
+AAC71648.1	AAP56432.1	ribosomal protein s15	30s ribosomal protein s15	1.0	match
+AAC71428.1	AAP56560.1	signal peptidase ii	lipoprotein signal peptidase	0.6666666666666666	match
+AAC71405.1	AAP56383.1	staphylococcal nuclease homologue	nuclease like lipoprotein	0.5	match
+AAC71560.1	AAP56920.1				unlabelled
+AAC72474.1	AAP56637.2	osmc like protein	organic hydroperoxide resistance protein	0.0	mismatch
+AAC71293.1	AAP56565.2	116 kda surface antigen			unlabelled
+AAC71630.1	AAP56653.1	atp synthase f1 delta subunit	atp synthase f1 delta chain	1.0	match
+AAC71238.1	AAP57010.2	dna directed rna polymerase delta subunit	dna directed rna polymerase subunit delta rpoe	1.0	match
+AAC71308.1	AAP56965.1	ribosomal protein s6	30s ribosomal protein s6	1.0	match
+AAC71268.1	AAP56933.2	cytidine deaminase	cytidine deaminase	1.0	match
+AAC71342.1	AAP56983.2	thioredoxin	thioredoxin	1.0	match
+AAC71382.1	AAP56414.2	ribosomal protein s14	30s ribosomal protein s14 type z	1.0	match
+AAC71477.1	AAP56486.2	ribosomal protein l31	50s ribosomal protein l31 type b	1.0	match
+AAC71607.1	AAP56994.1	methyltransferase gidb	ribosomal rna small subunit methyltransferase g glucose inhibited division protein b	0.5	match
+AAC71589.1	AAP56498.1	ribosomal protein l32	50s ribosomal protein l32	1.0	match
+AAC71310.1	AAP56963.1	ribosomal protein s18	30s ribosomal protein s18	1.0	match
+ABC59632.1	AAP56809.2		preprotein translocase subunit secg		unlabelled
+AAC71547.1	AAP56796.1	ribosomal protein l33	50s ribosomal protein l33 1	1.0	match
+AAC71343.1	AAP56899.2	cof like hydrolase	had superfamily hydrolase cof	1.0	match
+AAC71540.1	AAP56529.2	p32 adhesin	cytadhesin protein mgc2	0.0	mismatch
+AAC71391.1	AAP56982.1	translation initiation factor if 1	translation initiation factor if 1	1.0	match
+AAC71615.2	AAP56744.2		metalloprotease ybey		unlabelled
+AAC71415.1	AAP56708.2	ribosomal protein l35	50s ribosomal protein l35	1.0	match
+AAC71321.1	AAP56810.1				unlabelled
+AAC71621.1	AAP56828.1	chaperonin 10 kda groes	10 kda chaperonin groes hsp10 cpn10	1.0	match
+AAC71438.1	AAP56755.2	holo acyl carrier protein synthase	holo acyl carrier protein synthase	1.0	match
+AAC71573.1	AAP56517.2	lipoprotein	unique hypothetical lipoprotein	1.0	match
+AAC71626.1	AAP56657.1	atp synthase f1 epsilon subunit	atp synthase f1 epsilon chain	1.0	match
+AAC71223.1	AAP57070.2	dna polymerase iii delta prime subunit	dna polymerase iii subunit delta	1.0	match
+AAC71244.1	AAP56858.1				unlabelled
+AAC71503.1	AAP56594.1				unlabelled
+AAC71490.1	AAP56840.2		deoxynucleoside kinase		unlabelled
+AAC71257.1	AAP56379.2	phosphocarrier protein hpr	phosphocarrier protein hpr	1.0	match
+AAC71486.1	AAP56585.2	dephospho coa kinase	dephospho coa kinase	1.0	match
+AAC71567.1	AAP56617.2	nadph dependent fmn reductase domain protein	flavodoxin like protein	0.0	mismatch
+AAC71311.1	AAP56962.1	ribosomal protein l9	50s ribosomal protein l9	1.0	match
+AAC71468.1	AAP56738.2		sam dependent methyltransferase		unlabelled
+AAC71508.1	AAP56574.2				unlabelled
+AAC71319.1	AAP56812.1		transcriptional regulator		unlabelled
+AAC72448.1	AAP56879.2	osmc like protein	osmotically inducible protein c osmc like protein	1.0	match
+AAC71217.2	AAP57076.2	dna polymerase iii beta subunit	dna polymerase iii beta subunit dnan	1.0	match
+AAC71245.1	AAP56511.2	dj 1 pfpi family protein	glutamine amidotransferase domain protein	0.0	mismatch
+AAC71458.1	AAP56722.2				unlabelled
+AAC71454.1	AAP56718.2				unlabelled
+AAC71509.1	AAP56575.2	acyl carrier protein	acyl carrier protein	1.0	match
+AAC71632.1	AAP56651.1	atp synthase f0 c subunit	atp synthase c chain	1.0	match
+AAC71351.1	AAP56950.2				unlabelled
+AAC72447.1	AAP56880.2	ribosomal protein l28	50s ribosomal protein l28	1.0	match
+ABC59631.1	AAP56665.1	30s ribosomal protein s21	30s ribosomal protein s21	1.0	match
+AAC71538.1	AAP56917.2	comec rec2 related protein			unlabelled
+AAC71361.1	AAP56466.2	ribosome binding factor a	ribosome binding factor a	1.0	match
+AAC72486.1	AAP56357.1	ribosomal protein l34	50s ribosomal protein l34	1.0	match
+AAC71457.1	AAP56721.2		inorganic ion uptake regulation protein		unlabelled
+AAC71625.1	AAP56955.1				unlabelled
+AAC71578.1	AAP56493.1	dna binding protein hu	histone like dna binding superfamily protein hima hu integration host factor	1.0	match
+AAC71272.1	ADB96894.1	ribosomal protein l33 type 2	50s ribosomal protein l33	0.6666666666666666	match
+AAC71574.1	AAP56586.2		replication initiation membrane attachment protein dnab		unlabelled
+AAC72449.1	AAP56431.2	luxr bacterial regulatory protein	sigma factor like protein	0.0	mismatch
+AAC71271.1	AAP56998.2	preprotein translocase sece subunit	preprotein translocase subunit sece	1.0	match
+AAC71590.1	AAP56477.2	ribosomal protein s20	30s ribosomal protein s20	1.0	match
+AAC71507.1	AAP56573.1				unlabelled
+AAC71347.1	AAP56894.1		pts system glucose specific enzyme iib ptsg		unlabelled
+AAC71559.1	AAP56922.2	glycosyl transferase group 2 family protein	glycosyl transferase	1.0	match
+AAC71616.1	AAP56801.2				unlabelled
+AAC71601.1	AAP56526.2				unlabelled
+AAC71562.1	AAP56630.1		nifu like protein		unlabelled
+AAC71518.1	AAP56473.1		holliday junction resolvase		unlabelled
+AAC71393.1	AAP56981.1	ribosomal protein l36	50s ribosomal protein l36	1.0	match
+ABC59633.1	AAP56464.1		ylxr protein		unlabelled
+AAC71536.1	AAP56915.1				unlabelled
+AAC72485.1	AAP56358.2	ribonuclease p protein component	ribonuclease p protein component	1.0	match
+AAC72479.1	AAP56374.2		2 c methyl d erythritol 2 4 cyclodiphosphate synthase		unlabelled

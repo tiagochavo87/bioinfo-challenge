@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orthologfinder"
+version = "0.1.0"
+description = "Orthologs between proteomes by Reciprocal Best Hits (BLAST+ native or Docker, DIAMOND), with filters, statistics, figures and validation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["biopython>=1.81", "numpy>=1.24", "pandas>=2.0", "matplotlib>=3.7", "networkx>=3.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+orthologfinder = "orthologfinder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

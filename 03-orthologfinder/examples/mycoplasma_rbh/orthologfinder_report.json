@@ -1,0 +1,85 @@
+{
+  "summary": {
+    "proteins": {
+      "M_genitalium": 476,
+      "M_gallisepticum": 763
+    },
+    "hits_after_filters": {
+      "M_genitalium->M_gallisepticum": 569,
+      "M_gallisepticum->M_genitalium": 578
+    },
+    "rbh_pairs": 372,
+    "rbh_unique": 372,
+    "rbh_tied": 0,
+    "status": {
+      "M_genitalium": {
+        "RBH": 372,
+        "best hit not reciprocal": 18,
+        "no hit": 86
+      },
+      "M_gallisepticum": {
+        "RBH": 372,
+        "best hit not reciprocal": 39,
+        "no hit": 352
+      }
+    },
+    "fraction_with_ortholog": {
+      "M_genitalium": 0.7815126050420168,
+      "M_gallisepticum": 0.4875491480996068
+    },
+    "rbh_identity": {
+      "median": 44.902,
+      "mean": 46.4414435483871
+    },
+    "gene_order_spearman": -0.26120143883047353,
+    "validation": {
+      "key": "product",
+      "rbh_pairs": 372,
+      "labelled_pairs": 321,
+      "match": 284,
+      "mismatch": 37,
+      "precision": 0.8847352024922118,
+      "shared_labels": 89,
+      "recovered_labels": 87,
+      "recall": 0.9775280898876404,
+      "missed_labels": [
+        "5 formyltetrahydrofolate cyclo ligase",
+        "dna polymerase iii delta subunit"
+      ]
+    }
+  },
+  "meta": {
+    "tool": "orthologfinder 0.1.0",
+    "command": "orthologfinder rbh data/mycoplasma/M_genitalium.faa.gz data/mycoplasma/M_gallisepticum.faa.gz --hits-dir data/hits -o examples/mycoplasma_rbh",
+    "python": "3.13.18",
+    "biopython": "1.88",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "search": "precomputed tabular hits (M_genitalium__vs__M_gallisepticum.tsv.gz, M_gallisepticum__vs__M_genitalium.tsv.gz)",
+    "parameters": {
+      "evalue": 1e-05,
+      "min_identity": 0.0,
+      "min_coverage": 0.5,
+      "tie_tolerance": 0.0,
+      "search_evalue": 0.001,
+      "max_targets": 50,
+      "sensitive": true
+    },
+    "inputs": [
+      {
+        "name": "M_genitalium",
+        "file": "M_genitalium.faa.gz",
+        "format": "fasta",
+        "proteins": 476,
+        "sha256": "5c974cd96e4394fb87ea79cad04c513b96fed4af13f8c7f0650bc0a7359172dd"
+      },
+      {
+        "name": "M_gallisepticum",
+        "file": "M_gallisepticum.faa.gz",
+        "format": "fasta",
+        "proteins": 763,
+        "sha256": "887c06ff4ac82da8baa07b293460d3307c9e51d2c0efa3733f5c7cb7ac8a935c"
+      }
+    ]
+  }
+}

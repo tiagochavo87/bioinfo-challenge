@@ -1,0 +1,58 @@
+id	gene	product	best_hit	best_hit_gene	best_pident	best_bitscore	its_best_hit	its_best_hit_gene	direction
+AAC71404.1		lipoprotein, putative	AAP56382.2		30.36	266	AAC71481.1		M_genitalium→M_gallisepticum
+AAC72453.1		membrane protein, putative	AAP56973.1		29.45	223	AAC72463.1		M_genitalium→M_gallisepticum
+AAC72489.1		ABC transporter, ATP-binding protein	AAP56372.1		42.6	221	AAC71283.1		M_genitalium→M_gallisepticum
+AAC71563.2		lipoprotein, putative	AAP56907.2		23.72	219	AAC71531.2		M_genitalium→M_gallisepticum
+AAC72488.1		ABC transporter, permease protein	AAP56371.1		21.92	192	AAC71282.1		M_genitalium→M_gallisepticum
+AAC71529.1		lipoprotein, putative	AAP56907.2		24.09	172	AAC71531.2		M_genitalium→M_gallisepticum
+AAC72446.1		ATP-dependent RNA helicase, DEAD/DEAH box family	AAP56854.2		31.94	159	AAC71530.1		M_genitalium→M_gallisepticum
+AAC71526.2		metal ion ABC transporter, ATP binding protein, putative	AAP56929.1		33.94	155	AAC71398.1		M_genitalium→M_gallisepticum
+AAC71230.1		ABC transporter, ATP-binding/permease protein	AAP56716.1		26.02	154	AAC71231.1		M_genitalium→M_gallisepticum
+AAC71447.2		amino acid-polyamine-organocation (APC) permease family protein	AAP56543.1		27.77	134	AAC71446.1		M_genitalium→M_gallisepticum
+AAC71525.1		metal ion ABC transporter, ATP-binding protein, putative	AAP56928.1		32.2	125	AAC71399.1		M_genitalium→M_gallisepticum
+AAC71543.1		lipoprotein, putative	AAP56866.2		25.62	112			M_genitalium→M_gallisepticum
+AAC71285.1		lipoprotein, putative	AAP56647.2		24.64	108	AAC71623.1		M_genitalium→M_gallisepticum
+AAC71286.1		lipoprotein, putative	AAP56647.2		27.32	104	AAC71623.1		M_genitalium→M_gallisepticum
+AAC71462.1		conserved hypothetical protein	AAP56733.2		23.78	99	AAC71463.1		M_genitalium→M_gallisepticum
+AAC71569.1		hydrolase, alpha/beta fold family	AAP56683.1		32.76	93.2	AAC71551.1		M_genitalium→M_gallisepticum
+AAC71487.1		Cof-like hydrolase	AAP56621.1		25.4	60.1	AAC71485.1		M_genitalium→M_gallisepticum
+AAC71350.2		membrane protein, putative	AAP56905.1		27.84	54.3	AAC72472.1		M_genitalium→M_gallisepticum
+AAP56907.2		conserved hypothetical lipoprotein	AAC71531.2		28.69	349	AAP56908.2		M_gallisepticum→M_genitalium
+AAP57007.2		F0F1 ATP synthase subunit beta	AAC71627.1		38.68	327	AAP56656.1		M_gallisepticum→M_genitalium
+AAP56716.1		ABC-type multidrug transport system permease/ATP-binding protein	AAC71231.1		30.15	238	AAP56356.2		M_gallisepticum→M_genitalium
+AAP57006.1		F0F1 ATP synthase subunit alpha	AAC71629.1		42.28	238	AAP56654.1		M_gallisepticum→M_genitalium
+AAP56868.1		ABC-type dipeptide/oligopeptide/nickel transport system ATP-binding protein (DppD/OppD)	AAC71297.1		37.54	237	AAP56864.2		M_gallisepticum→M_genitalium
+AAP56912.2		glyceraldehyde 3-P dehydrogenase domain protein	AAC71523.1		63.07	223	AAP56661.1		M_gallisepticum→M_genitalium
+AAP56596.1		ABC-type sugar transport system ATP-binding protein	AAC71406.1		25.05	142	AAP56384.2		M_gallisepticum→M_genitalium
+AAP56867.2		ABC-type dipeptide/oligopeptide/nickel transport ATP-binding protein DppF	AAC71297.1		30.06	136	AAP56864.2		M_gallisepticum→M_genitalium
+AAP56733.2		conserved hypothetical protein	AAC71463.1		24.58	135	AAP56734.2		M_gallisepticum→M_genitalium
+AAP56635.2		ABC-type multidrug-like transport system ATP-binding protein	AAC71398.1		34.45	123	AAP56929.1		M_gallisepticum→M_genitalium
+AAP56914.2		conserved hypothetical membrane protein	AAC71535.1		31.38	108	AAP56909.1		M_gallisepticum→M_genitalium
+AAP56502.2		conserved hypothetical membrane protein	AAC72467.1		20.81	102	AAP56579.2		M_gallisepticum→M_genitalium
+AAP56905.1		conserved hypothetical protein, DUF1600 family	AAC72472.1		30.65	102	AAP56904.1		M_gallisepticum→M_genitalium
+AAP56505.1		conserved hypothetical domain protein	AAC72467.1		21.91	98.6	AAP56579.2		M_gallisepticum→M_genitalium
+AAP56355.2		ABC-type multidrug/protein/lipid (MdlB-like) transport system component domain protein	AAC71230.1		28.44	97.4	AAP56716.1		M_gallisepticum→M_genitalium
+AAP56726.2		ABC-type transport system ATP-binding protein	AAC71399.1		30.34	95.1	AAP56928.1		M_gallisepticum→M_genitalium
+AAP56610.2		Asparaginyl-tRNA synthetase	AAC71331.1		25.28	90.5	AAP56589.2		M_gallisepticum→M_genitalium
+AAP56906.1		conserved hypothetical protein, DUF1600 family	AAC72472.1		31.86	88.6	AAP56904.1		M_gallisepticum→M_genitalium
+AAP56566.2		conserved hypothetical protein	AAC71293.1		23.19	84.3	AAP56565.2		M_gallisepticum→M_genitalium
+AAP56453.2		ABC-type multidrug-like transport system ATP-binding protein	AAC71399.1		25.1	83.6	AAP56928.1		M_gallisepticum→M_genitalium
+AAP56869.2		ABC-type dipeptide/oligopeptide/nickel transport system permease protein (DppC/OppC)	AAC71296.1		29.36	82.8	AAP56865.1		M_gallisepticum→M_genitalium
+AAP56968.1		putative esterase/lipase	AAC71569.1		29.34	78.2	AAP56683.1		M_gallisepticum→M_genitalium
+AAP56841.2		Deoxynucleoside kinase	AAC71490.1		30.59	74.7	AAP56840.2		M_gallisepticum→M_genitalium
+AAP56598.1		ABC-type sugar transport system permease protein	AAC71408.2		26.39	68.9	AAP56386.1		M_gallisepticum→M_genitalium
+AAP56888.1		conserved hypothetical lipoprotein	AAC71286.1		27.51	67.8	AAP56647.2		M_gallisepticum→M_genitalium
+AAP56848.1		SpoU rRNA methylase family protein	AAC71472.1		31.54	67	AAP57028.1		M_gallisepticum→M_genitalium
+AAP56921.2		transketolase	AAC71284.1		21.29	61.2	AAP56380.2		M_gallisepticum→M_genitalium
+AAP56898.2		HAD superfamily hydrolase Cof	AAC71487.1		25.18	58.2	AAP56621.1		M_gallisepticum→M_genitalium
+AAP56561.1		glutamine amidotransferase-domain protein	AAC71245.1		28.7	56.6	AAP56511.2		M_gallisepticum→M_genitalium
+AAP56597.1		ABC-type sugar transport system permease protein	AAC71407.1		22.49	54.3	AAP56385.2		M_gallisepticum→M_genitalium
+AAP56627.1		SufC-like ABC transporter ATP-binding protein	AAC71511.1		26.77	47.8	AAP56569.1		M_gallisepticum→M_genitalium
+AAP57009.2		conserved hypothetical lipoprotein	AAC71286.1		23.2	47.8	AAP56647.2		M_gallisepticum→M_genitalium
+AAP56970.1		HAD superfamily hydrolase Cof	AAC71487.1		24.72	47.8	AAP56621.1		M_gallisepticum→M_genitalium
+AAP56680.1		Thioredoxin reductase	AAC71320.1		24.23	46.6	AAP56811.2		M_gallisepticum→M_genitalium
+AAP56715.2		ABC transporter ATP-binding protein C-terminal domain protein	AAC71511.1		28.06	44.3	AAP56569.1		M_gallisepticum→M_genitalium
+AAP56875.2		unique hypothetical protein	AAC71502.2		21.67	42.4			M_gallisepticum→M_genitalium
+AAP56541.1		conserved hypothetical protein	AAC71541.1		24.7	42			M_gallisepticum→M_genitalium
+AAP56435.1		thioredoxin	AAC71342.1		27.84	38.9	AAP56983.2		M_gallisepticum→M_genitalium
+AAP56494.2		conserved hypothetical protein	AAC71579.1		22.31	37.7			M_gallisepticum→M_genitalium

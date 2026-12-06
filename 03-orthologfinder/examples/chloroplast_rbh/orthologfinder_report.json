@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "proteins": {
+      "A_thaliana": 85,
+      "N_tabacum": 98
+    },
+    "hits_after_filters": {
+      "A_thaliana->N_tabacum": 107,
+      "N_tabacum->A_thaliana": 105
+    },
+    "rbh_pairs": 97,
+    "rbh_unique": 73,
+    "rbh_tied": 24,
+    "status": {
+      "A_thaliana": {
+        "RBH": 85,
+        "best hit not reciprocal": 0,
+        "no hit": 0
+      },
+      "N_tabacum": {
+        "RBH": 85,
+        "best hit not reciprocal": 0,
+        "no hit": 13
+      }
+    },
+    "fraction_with_ortholog": {
+      "A_thaliana": 1.0,
+      "N_tabacum": 0.8673469387755102
+    },
+    "rbh_identity": {
+      "median": 93.939,
+      "mean": 91.27630927835052
+    },
+    "gene_order_spearman": 0.9631105499881638,
+    "validation": {
+      "key": "gene",
+      "rbh_pairs": 97,
+      "labelled_pairs": 96,
+      "match": 96,
+      "mismatch": 0,
+      "precision": 1.0,
+      "shared_labels": 78,
+      "recovered_labels": 78,
+      "recall": 1.0,
+      "missed_labels": []
+    }
+  },
+  "meta": {
+    "tool": "orthologfinder 0.1.0",
+    "command": "orthologfinder rbh data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --hits-dir data/hits -o examples/chloroplast_rbh",
+    "python": "3.13.18",
+    "biopython": "1.88",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "search": "precomputed tabular hits (A_thaliana__vs__N_tabacum.tsv.gz, N_tabacum__vs__A_thaliana.tsv.gz)",
+    "parameters": {
+      "evalue": 1e-05,
+      "min_identity": 0.0,
+      "min_coverage": 0.5,
+      "tie_tolerance": 0.0,
+      "search_evalue": 0.001,
+      "max_targets": 50,
+      "sensitive": true
+    },
+    "inputs": [
+      {
+        "name": "A_thaliana",
+        "file": "A_thaliana.gb",
+        "format": "genbank",
+        "proteins": 85,
+        "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480"
+      },
+      {
+        "name": "N_tabacum",
+        "file": "N_tabacum.gb",
+        "format": "genbank",
+        "proteins": 98,
+        "sha256": "25c5b39fd25d702c0a390fe5e7480eda0ccc1e4d6d7c388445b4686049412a24"
+      }
+    ]
+  }
+}

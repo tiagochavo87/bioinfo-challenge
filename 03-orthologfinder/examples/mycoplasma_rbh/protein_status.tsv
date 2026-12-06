@@ -1,0 +1,1240 @@
+proteome	id	gene	status	best_hit	best_pident	best_bitscore	n_best
+M_genitalium	AAC71217.2		RBH	AAP57076.2	25.45	73.9	1
+M_genitalium	AAC71218.2		RBH	AAP57075.2	44.75	240	1
+M_genitalium	AAC71219.1		RBH	AAP57074.1	64.55	887	1
+M_genitalium	AAC71220.1		RBH	AAP57073.1	60.34	1016	1
+M_genitalium	AAC71221.1		RBH	AAP57072.2	49.29	411	1
+M_genitalium	AAC71222.1		RBH	AAP57071.2	39.68	136	1
+M_genitalium	AAC71223.1		RBH	AAP57070.2	32.53	79.3	1
+M_genitalium	AAC71224.1		RBH	AAP57069.2	44.4	346	1
+M_genitalium	AAC71225.1		RBH	AAP57068.2	42.02	202	1
+M_genitalium	AAC71226.1		no hit				
+M_genitalium	AAC71227.1		no hit				
+M_genitalium	AAC71228.1		no hit				
+M_genitalium	AAC71229.2		RBH	AAP57064.2	30.25	134	1
+M_genitalium	AAC71230.1		best hit not reciprocal	AAP56716.1	26.02	154	1
+M_genitalium	AAC71231.1		RBH	AAP56356.2	34.31	297	1
+M_genitalium	AAC71234.2		RBH	AAP57052.2	35.53	457	1
+M_genitalium	AAC71235.1		RBH	AAP56500.2	47.58	360	1
+M_genitalium	AAC71236.1		no hit				
+M_genitalium	AAC71237.1		RBH	AAP56507.1	42.46	429	1
+M_genitalium	AAC71238.1		RBH	AAP57010.2	39.85	92.4	1
+M_genitalium	AAC71239.1		RBH	AAP57011.2	63.76	371	1
+M_genitalium	AAC71240.1		RBH	AAP57012.1	52.15	358	1
+M_genitalium	AAC71241.1		no hit				
+M_genitalium	AAC71242.1		RBH	AAP56861.1	59.26	225	1
+M_genitalium	AAC71243.1		no hit				
+M_genitalium	AAC71244.1		RBH	AAP56858.1	28.02	94.7	1
+M_genitalium	AAC71245.1		RBH	AAP56511.2	29.45	71.6	1
+M_genitalium	AAC71246.1		RBH	AAP56646.2	48.53	211	1
+M_genitalium	AAC71247.1		RBH	AAP56444.2	36.83	874	1
+M_genitalium	AAC71248.1		no hit				
+M_genitalium	AAC71249.1		RBH	AAP56364.2	38.19	150	1
+M_genitalium	AAC71250.1		RBH	AAP57013.2	45.41	194	1
+M_genitalium	AAC71251.1		RBH	AAP56534.2	40.35	284	1
+M_genitalium	AAC71252.1		RBH	AAP56535.1	46.58	494	1
+M_genitalium	AAC71253.1		RBH	AAP56967.2	51.55	476	1
+M_genitalium	AAC71254.1		RBH	AAP56365.2	62.94	668	1
+M_genitalium	AAC71255.1		RBH	AAP56366.2	47.51	329	1
+M_genitalium	AAC71256.1		RBH	AAP56948.1	39.26	267	1
+M_genitalium	AAC71257.1		RBH	AAP56379.2	42.05	77.4	1
+M_genitalium	AAC71258.1		RBH	AAP56819.2	47.76	517	1
+M_genitalium	AAC71259.1		RBH	AAP56818.2	40.66	196	1
+M_genitalium	AAC71260.1		RBH	AAP56817.2	49.25	248	1
+M_genitalium	AAC71261.1		RBH	AAP56816.2	34.91	273	1
+M_genitalium	AAC71262.1		RBH	AAP56815.2	47.63	270	1
+M_genitalium	AAC71263.1		RBH	AAP56814.2	51.35	362	1
+M_genitalium	AAC71264.1		RBH	AAP56638.1	56.4	493	1
+M_genitalium	AAC71265.2		RBH	AAP56936.2	60.76	292	1
+M_genitalium	AAC71266.1		RBH	AAP56935.2	58.99	261	1
+M_genitalium	AAC71267.1		RBH	AAP56934.1	49.4	405	1
+M_genitalium	AAC71268.1		RBH	AAP56933.2	38.17	91.3	1
+M_genitalium	AAC71269.1		RBH	AAP56932.2	40.04	393	1
+M_genitalium	AAC71270.1		RBH	AAP56997.2	40.2	139	1
+M_genitalium	AAC71271.1		RBH	AAP56998.2	35.78	56.6	1
+M_genitalium	AAC71272.1		RBH	ADB96894.1	55.32	58.5	1
+M_genitalium	AAC71281.1		no hit				
+M_genitalium	AAC71273.1		RBH	AAP56877.1	37.5	187	1
+M_genitalium	AAC71274.1		RBH	AAP56924.2	48.23	160	1
+M_genitalium	AAC71275.2		RBH	AAP56925.2	58.7	361	1
+M_genitalium	AAC71276.1		RBH	AAP56793.2	47.86	131	1
+M_genitalium	AAC71277.1		no hit				
+M_genitalium	AAC71278.2		RBH	AAP56992.2	33.7	237	1
+M_genitalium	AAC71279.1		RBH	AAP57018.2	30.19	229	1
+M_genitalium	AAC71280.2		no hit				
+M_genitalium	AAC71282.1		RBH	AAP56371.1	35.88	808	1
+M_genitalium	AAC71283.1		RBH	AAP56372.1	49.29	339	1
+M_genitalium	AAC71284.1		RBH	AAP56380.2	34.66	356	1
+M_genitalium	AAC71285.1		best hit not reciprocal	AAP56647.2	24.64	108	1
+M_genitalium	AAC71286.1		best hit not reciprocal	AAP56647.2	27.32	104	1
+M_genitalium	AAC71287.1		RBH	AAP56484.2	43.01	638	1
+M_genitalium	AAC71288.1		RBH	AAP56873.1	46.51	236	1
+M_genitalium	AAC71289.1		RBH	AAP56588.2	40.39	620	1
+M_genitalium	AAC71290.1		RBH	AAP56381.1	62.64	1030	1
+M_genitalium	AAC71291.1		RBH	AAP56388.2	54.03	725	1
+M_genitalium	AAC71292.1		no hit				
+M_genitalium	AAC71293.1		RBH	AAP56565.2	22.28	99.4	1
+M_genitalium	AAC71294.1		no hit				
+M_genitalium	AAC71295.1		RBH	AAP56870.1	31.68	102	1
+M_genitalium	AAC71296.1		RBH	AAP56865.1	44.12	263	1
+M_genitalium	AAC71297.1		RBH	AAP56864.2	54.22	457	1
+M_genitalium	AAC71298.1		RBH	AAP56863.2	35.25	406	1
+M_genitalium	AAC71299.1		RBH	AAP57014.1	72.79	198	1
+M_genitalium	AAC71300.1		RBH	AAP57015.1	64.59	286	1
+M_genitalium	AAC71301.1		RBH	AAP57016.2	41.62	142	1
+M_genitalium	AAC71302.1		RBH	AAP57017.1	37.86	200	1
+M_genitalium	AAC71303.1		RBH	AAP57066.2	43.43	261	1
+M_genitalium	AAC71304.1		RBH	AAP57065.1	42.82	241	1
+M_genitalium	AAC71305.1		RBH	AAP56884.2	85.29	236	1
+M_genitalium	AAC71306.1		RBH	AAP56883.1	72.08	242	1
+M_genitalium	AAC71307.1		RBH	AAP56882.2	76.27	1122	1
+M_genitalium	AAC71308.1		RBH	AAP56965.1	37.35	92.4	1
+M_genitalium	AAC71309.1		no hit				
+M_genitalium	AAC71310.1		RBH	AAP56963.1	42.31	87.8	1
+M_genitalium	AAC71311.1		RBH	AAP56962.1	33.33	75.5	1
+M_genitalium	AAC71312.2		RBH	AAP56961.1	39.24	187	1
+M_genitalium	AAC71313.1		no hit				
+M_genitalium	AAC71314.1		no hit				
+M_genitalium	AAC71315.1		RBH	AAP56959.1	33.76	104	1
+M_genitalium	AAC71316.1		RBH	AAP56958.2	31.59	237	1
+M_genitalium	AAC71317.1		RBH	AAP56957.1	46.91	397	1
+M_genitalium	AAC71318.1		RBH	AAP56956.2	46.78	392	1
+M_genitalium	AAC71319.1		RBH	AAP56812.1	32.13	74.7	1
+M_genitalium	AAC71320.1		RBH	AAP56811.2	48.16	293	1
+M_genitalium	AAC71321.1		RBH	AAP56810.1	25.51	82.4	1
+M_genitalium	ABC59632.1		RBH	AAP56809.2	70.17	87.8	1
+M_genitalium	AAC71322.1		RBH	AAP56808.2	35.96	425	1
+M_genitalium	AAC71323.2		RBH	AAP56807.1	66.67	202	1
+M_genitalium	AAC71324.2		RBH	AAP56991.2	52.17	204	1
+M_genitalium	AAC71325.1		RBH	AAP56990.1	47.28	163	1
+M_genitalium	AAC71326.1		RBH	AAP56989.2	37.05	161	1
+M_genitalium	AAC71327.2		RBH	AAP56988.2	38.8	268	1
+M_genitalium	AAC71328.1		RBH	AAP56987.1	38.55	151	1
+M_genitalium	AAC71329.1		RBH	AAP56986.2	47.66	398	1
+M_genitalium	AAC71330.1		RBH	AAP56985.2	43.6	169	1
+M_genitalium	AAC71331.1		RBH	AAP56589.2	49.56	470	1
+M_genitalium	AAC71332.1		RBH	AAP56590.2	46.3	130	1
+M_genitalium	AAC71333.1		no hit				
+M_genitalium	AAC71334.1		no hit				
+M_genitalium	AAC71335.1		no hit				
+M_genitalium	AAC71336.1		no hit				
+M_genitalium	AAC71337.1		RBH	AAP56939.2	52.99	559	1
+M_genitalium	AAC71338.1		RBH	AAP56938.1	38.87	282	1
+M_genitalium	AAC71339.1		RBH	AAP56937.2	48.23	252	1
+M_genitalium	AAC71340.1		RBH	AAP56984.1	46.65	610	1
+M_genitalium	AAC71341.1		no hit				
+M_genitalium	AAC71342.1		RBH	AAP56983.2	41.76	90.9	1
+M_genitalium	AAC71343.1		RBH	AAP56899.2	29.67	105	1
+M_genitalium	AAC71344.1		RBH	AAP56897.2	46.42	291	1
+M_genitalium	AAC71345.1		RBH	AAP56896.2	46.4	121	1
+M_genitalium	AAC71346.1		RBH	AAP56895.1	34.11	163	1
+M_genitalium	AAC71347.1		RBH	AAP56894.1	31.82	53.9	1
+M_genitalium	AAC71348.1		no hit				
+M_genitalium	AAC71349.1		RBH	AAP56857.1	52.63	148	1
+M_genitalium	AAC71350.2		best hit not reciprocal	AAP56905.1	27.84	54.3	1
+M_genitalium	AAC71351.1		RBH	AAP56950.2	37.62	68.2	1
+M_genitalium	AAC71352.1		RBH	AAP56399.1	36.17	103	1
+M_genitalium	AAC71353.1		RBH	AAP56425.2	54.38	563	1
+M_genitalium	AAC71354.1		no hit				
+M_genitalium	AAC71355.1		RBH	AAP56903.2	64.61	821	1
+M_genitalium	AAC71357.1		RBH	AAP56370.2	61.27	724	1
+M_genitalium	AAC71358.1		RBH	AAP56445.2	45.3	966	1
+M_genitalium	AAC71359.1		RBH	AAP56463.2	33.26	229	1
+M_genitalium	ABC59633.1		RBH	AAP56464.1	33.71	45.1	1
+M_genitalium	AAC71360.1		RBH	AAP56465.1	55.24	649	1
+M_genitalium	AAC71361.1		RBH	AAP56466.2	32.43	63.9	1
+M_genitalium	AAC71362.1		no hit				
+M_genitalium	AAC71363.1		no hit				
+M_genitalium	AAC71364.1		RBH	AAP56839.2	37.53	250	1
+M_genitalium	AAC71365.2		no hit				
+M_genitalium	AAC71366.1		no hit				
+M_genitalium	AAC71367.1		no hit				
+M_genitalium	AAC71392.2		no hit				
+M_genitalium	AAC71368.1		RBH	AAP56400.2	64.21	122	1
+M_genitalium	AAC71369.1		RBH	AAP56401.1	57.66	254	1
+M_genitalium	AAC71370.1		RBH	AAP56402.2	48.57	189	1
+M_genitalium	AAC71371.1		RBH	AAP56403.2	51.96	113	1
+M_genitalium	AAC71372.1		RBH	AAP56404.1	72.5	421	1
+M_genitalium	AAC71373.1		RBH	AAP56405.1	79.31	147	1
+M_genitalium	AAC71374.1		RBH	AAP56406.1	60.29	163	1
+M_genitalium	AAC71375.1		RBH	AAP56407.2	65.04	316	1
+M_genitalium	AAC71376.1		RBH	AAP56408.1	86.67	243	1
+M_genitalium	AAC71377.1		no hit				
+M_genitalium	AAC71378.1		RBH	AAP56410.1	70.24	110	1
+M_genitalium	AAC71379.1		RBH	AAP56411.2	75	190	1
+M_genitalium	AAC71380.1		RBH	AAP56412.1	52.78	101	1
+M_genitalium	AAC71381.1		RBH	AAP56413.2	63.28	237	1
+M_genitalium	AAC71382.1		RBH	AAP56414.2	68.85	89.4	1
+M_genitalium	AAC71383.1		RBH	AAP56415.1	64.39	184	1
+M_genitalium	AAC71384.1		RBH	AAP56416.1	63.59	227	1
+M_genitalium	AAC71385.1		RBH	AAP56417.1	58.26	114	1
+M_genitalium	AAC71386.1		RBH	AAP56418.2	65.29	231	1
+M_genitalium	AAC71387.1		RBH	AAP56419.2	59.73	172	1
+M_genitalium	AAC71388.1		RBH	AAP56420.1	66.14	550	1
+M_genitalium	AAC71389.1		RBH	AAP56421.2	34.29	132	1
+M_genitalium	AAC71390.1		RBH	AAP56422.1	42.69	203	1
+M_genitalium	AAC71391.1		RBH	AAP56982.1	56.52	84.3	1
+M_genitalium	AAC71393.1		RBH	AAP56981.1	81.08	46.2	1
+M_genitalium	AAC71394.1		RBH	AAP56980.1	73.39	187	1
+M_genitalium	AAC71395.2		RBH	AAP56979.1	57.02	140	1
+M_genitalium	AAC71396.1		RBH	AAP56978.1	48.45	322	1
+M_genitalium	AAC71397.1		RBH	AAP56977.2	60.83	148	1
+M_genitalium	AAC71398.1		RBH	AAP56929.1	59.93	328	1
+M_genitalium	AAC71399.1		RBH	AAP56928.1	55	338	1
+M_genitalium	AAC71400.1		RBH	AAP56927.1	40.83	283	1
+M_genitalium	AAC71401.1		RBH	AAP56926.2	41.77	178	1
+M_genitalium	AAC71402.1		no hit				
+M_genitalium	AAC71403.1		no hit				
+M_genitalium	AAC71404.1		best hit not reciprocal	AAP56382.2	30.36	266	1
+M_genitalium	AAC71405.1		RBH	AAP56383.1	32.84	99	1
+M_genitalium	AAC71406.1		RBH	AAP56384.2	45.36	486	1
+M_genitalium	AAC71407.1		RBH	AAP56385.2	53.21	351	1
+M_genitalium	AAC71408.2		RBH	AAP56386.1	52.91	347	1
+M_genitalium	AAC71409.2		RBH	AAP56387.2	53.94	360	1
+M_genitalium	AAC71410.1		no hit				
+M_genitalium	AAC71411.2		no hit				
+M_genitalium	AAC71412.1		RBH	AAP56711.2	48.81	346	1
+M_genitalium	AAC71413.1		RBH	AAP56712.2	39.6	575	1
+M_genitalium	AAC71414.1		RBH	AAP56707.2	46.63	157	1
+M_genitalium	AAC71415.1		RBH	AAP56708.2	72.88	82.8	1
+M_genitalium	AAC71416.1		RBH	AAP56709.1	64.29	147	1
+M_genitalium	AAC71418.1		no hit				
+M_genitalium	AAC71419.1		no hit				
+M_genitalium	AAC71420.1		no hit				
+M_genitalium	AAC71421.1		RBH	AAP56770.2	52.61	684	1
+M_genitalium	AAC71422.1		RBH	AAP56769.2	45.84	581	1
+M_genitalium	AAC71423.1		RBH	AAP56704.1	49.7	326	1
+M_genitalium	AAC71424.1		RBH	AAP56705.2	35.52	326	1
+M_genitalium	AAC71425.1		no hit				
+M_genitalium	AAC71426.1		RBH	AAP56558.2	35.23	137	1
+M_genitalium	AAC71427.1		RBH	AAP56559.2	45.45	269	1
+M_genitalium	AAC71428.1		RBH	AAP56560.1	35.87	99.8	1
+M_genitalium	AAC71429.1		RBH	AAP56664.2	35.33	108	1
+M_genitalium	ABC59631.1		RBH	AAP56665.1	63.46	67.4	1
+M_genitalium	AAC71430.1		no hit				
+M_genitalium	AAC71438.1		RBH	AAP56755.2	40.71	81.6	1
+M_genitalium	AAC71431.1		RBH	AAP56754.2	40.95	188	1
+M_genitalium	AAC71432.1		RBH	AAP56753.2	27.71	152	1
+M_genitalium	AAC71433.1		RBH	AAP56752.1	48.95	192	1
+M_genitalium	AAC71434.1		RBH	AAP56830.2	41.56	242	1
+M_genitalium	AAC71435.1		RBH	AAP56829.1	54.34	532	1
+M_genitalium	AAC71436.1		no hit				
+M_genitalium	AAC71437.1		RBH	AAP56671.1	23.68	133	1
+M_genitalium	AAC71439.1		no hit				
+M_genitalium	AAC71440.1		no hit				
+M_genitalium	AAC71441.2		no hit				
+M_genitalium	AAC71442.2		RBH	AAP56751.2	45	125	1
+M_genitalium	AAC71443.1		RBH	AAP56750.2	42.44	225	1
+M_genitalium	AAC71444.1		no hit				
+M_genitalium	AAC71445.1		no hit				
+M_genitalium	AAC71446.1		RBH	AAP56543.1	28.1	170	1
+M_genitalium	AAC71447.2		best hit not reciprocal	AAP56543.1	27.77	134	1
+M_genitalium	AAC71448.1		RBH	AAP56396.1	64.01	385	1
+M_genitalium	AAC71449.1		no hit				
+M_genitalium	AAC71450.1		RBH	AAP56395.1	73.96	550	1
+M_genitalium	AAC71451.1		RBH	AAP56394.2	54.41	156	1
+M_genitalium	AAC71452.1		RBH	AAP56393.1	62.62	944	1
+M_genitalium	AAC71453.1		RBH	AAP56717.2	54.55	113	1
+M_genitalium	AAC71454.1		RBH	AAP56718.2	35.05	70.1	1
+M_genitalium	AAC71455.1		RBH	AAP56719.1	62.77	120	1
+M_genitalium	AAC71456.1		RBH	AAP56720.1	43.51	236	1
+M_genitalium	AAC71457.1		RBH	AAP56721.2	30.56	62.4	1
+M_genitalium	AAC71458.1		RBH	AAP56722.2	24.89	70.5	1
+M_genitalium	AAC71459.1		RBH	AAP56723.2	30.02	204	1
+M_genitalium	AAC71460.1		RBH	AAP56724.2	53.97	846	1
+M_genitalium	AAC71461.2		RBH	AAP56767.2	38.04	216	1
+M_genitalium	AAC71462.1		best hit not reciprocal	AAP56733.2	23.78	99	1
+M_genitalium	AAC71463.1		RBH	AAP56734.2	39.35	390	1
+M_genitalium	AAC71464.1		RBH	AAP56730.2	31.1	255	1
+M_genitalium	AAC71465.1		no hit				
+M_genitalium	AAC71466.1		RBH	AAP56728.2	53.09	296	1
+M_genitalium	AAC71467.1		RBH	AAP56736.2	49.58	225	1
+M_genitalium	AAC71468.1		RBH	AAP56738.2	32.2	75.5	1
+M_genitalium	AAC71469.1		RBH	AAP56739.2	59.33	479	1
+M_genitalium	AAC71470.1		RBH	AAP56740.2	32.82	184	1
+M_genitalium	AAC71471.1		RBH	AAP56741.2	50.44	460	1
+M_genitalium	AAC71472.1		RBH	AAP57028.1	50.41	223	1
+M_genitalium	AAC71473.1		RBH	AAP57029.2	41.67	348	1
+M_genitalium	AAC71474.1		RBH	AAP57050.2	41.67	526	1
+M_genitalium	AAC71475.1		no hit				
+M_genitalium	AAC71480.2		no hit				
+M_genitalium	AAC71476.1		no hit				
+M_genitalium	AAC71477.1		RBH	AAP56486.2	49.46	89.4	1
+M_genitalium	AAC71478.1		RBH	AAP56487.2	58.19	434	1
+M_genitalium	AAC71479.1		no hit				
+M_genitalium	AAC71481.1		RBH	AAP56382.2	31.8	358	1
+M_genitalium	AAC71482.1		RBH	AAP56582.1	36.72	478	1
+M_genitalium	AAC71483.1		RBH	AAP56583.2	40.84	206	1
+M_genitalium	AAC71484.1		RBH	AAP56584.2	52.73	291	1
+M_genitalium	AAC71485.1		RBH	AAP56621.1	31.67	133	1
+M_genitalium	AAC71486.1		RBH	AAP56585.2	31.35	77	1
+M_genitalium	AAC71487.1		best hit not reciprocal	AAP56621.1	25.4	60.1	1
+M_genitalium	AAC71488.1		RBH	AAP56783.1	50.31	795	1
+M_genitalium	AAC71489.1		no hit				
+M_genitalium	AAC71490.1		RBH	AAP56840.2	27.55	77.8	1
+M_genitalium	AAC71491.1		no hit				
+M_genitalium	AAC71492.1		RBH	AAP56831.1	46.93	294	1
+M_genitalium	AAC71493.1		RBH	AAP56832.1	51.63	465	1
+M_genitalium	AAC71494.1		RBH	AAP56833.1	44.98	317	1
+M_genitalium	AAC71495.1		RBH	AAP56834.2	68.73	466	1
+M_genitalium	AAC71496.1		RBH	AAP56835.1	63.13	493	1
+M_genitalium	AAC71497.2		RBH	AAP56836.1	49.79	484	1
+M_genitalium	AAC71498.1		RBH	AAP56539.1	49.71	159	1
+M_genitalium	AAC71499.1		RBH	AAP56538.2	30.68	346	1
+M_genitalium	AAC71500.1		RBH	AAP56536.2	38.64	477	1
+M_genitalium	AAC71501.1		no hit				
+M_genitalium	AAC71502.2		no hit				
+M_genitalium	AAC71503.1		RBH	AAP56594.1	25.65	78.6	1
+M_genitalium	AAC71504.1		RBH	AAP56542.1	53.9	159	1
+M_genitalium	AAC71505.1		RBH	AAP56571.1	35.71	308	1
+M_genitalium	AAC71506.1		no hit				
+M_genitalium	AAC71507.1		RBH	AAP56573.1	22.89	54.3	1
+M_genitalium	AAC71508.1		RBH	AAP56574.2	30.21	75.1	1
+M_genitalium	AAC71509.1		RBH	AAP56575.2	50	68.6	1
+M_genitalium	AAC71510.1		RBH	AAP56568.1	42.21	265	1
+M_genitalium	AAC71511.1		RBH	AAP56569.1	38.15	165	1
+M_genitalium	AAC71512.1		RBH	AAP56570.1	34.21	268	1
+M_genitalium	AAC71518.1		RBH	AAP56473.1	29.2	47	1
+M_genitalium	AAC71513.1		RBH	AAP56472.2	49.11	869	1
+M_genitalium	AAC71514.1		no hit				
+M_genitalium	AAC71515.1		no hit				
+M_genitalium	AAC71516.1		RBH	AAP56470.1	44.81	294	1
+M_genitalium	AAC71517.1		no hit				
+M_genitalium	AAC71519.1		RBH	AAP56521.2	53.8	371	1
+M_genitalium	AAC71520.1		RBH	AAP56520.1	46.73	836	1
+M_genitalium	AAC71521.1		RBH	AAP56971.2	53.73	356	1
+M_genitalium	AAC71522.2		RBH	AAP56662.1	54.94	438	1
+M_genitalium	AAC71523.1		RBH	AAP56661.1	65.05	459	1
+M_genitalium	AAC71524.1		no hit				
+M_genitalium	AAC71525.1		best hit not reciprocal	AAP56928.1	32.2	125	1
+M_genitalium	AAC71526.2		best hit not reciprocal	AAP56929.1	33.94	155	1
+M_genitalium	AAC71527.1		RBH	AAP56889.2	79.97	947	1
+M_genitalium	AAC71528.1		RBH	AAP56890.1	29.25	165	1
+M_genitalium	AAC71529.1		best hit not reciprocal	AAP56907.2	24.09	172	1
+M_genitalium	AAC71530.1		RBH	AAP56854.2	33.25	192	1
+M_genitalium	AAC71531.2		RBH	AAP56908.2	28.81	370	1
+M_genitalium	AAC71532.1		RBH	AAP56562.1	34.96	145	1
+M_genitalium	AAC71533.1		RBH	AAP56885.1	58.74	254	1
+M_genitalium	AAC71534.1		no hit				
+M_genitalium	AAC71535.1		RBH	AAP56909.1	31.94	124	1
+M_genitalium	AAC71536.1		RBH	AAP56915.1	24.79	44.3	1
+M_genitalium	AAC71537.1		no hit				
+M_genitalium	AAC71538.1		RBH	AAP56917.2	27.83	65.5	1
+M_genitalium	AAC71539.1		no hit				
+M_genitalium	AAC71540.1		RBH	AAP56529.2	29.86	97.1	1
+M_genitalium	AAC71541.1		no hit				
+M_genitalium	AAC71542.1		no hit				
+M_genitalium	AAC71543.1		best hit not reciprocal	AAP56866.2	25.62	112	1
+M_genitalium	AAC71544.1		RBH	AAP56838.2	41.1	412	1
+M_genitalium	AAC71545.1		RBH	AAP56782.2	43.89	202	1
+M_genitalium	AAC71548.1		no hit				
+M_genitalium	AAC71546.1		RBH	AAP56795.2	53.41	378	1
+M_genitalium	AAC71547.1		RBH	AAP56796.1	75.47	87	1
+M_genitalium	AAC71550.1		RBH	AAP56660.2	38.51	195	1
+M_genitalium	AAC71551.1		RBH	AAP56683.1	36.4	164	1
+M_genitalium	AAC71552.1		no hit				
+M_genitalium	AAC71553.1		RBH	AAP56508.2	56.43	488	1
+M_genitalium	AAC71554.1		RBH	AAP56509.2	43.28	158	1
+M_genitalium	AAC71555.1		no hit				
+M_genitalium	AAC71556.1		RBH	AAP56483.2	56.84	251	1
+M_genitalium	AAC71557.1		RBH	AAP56918.2	43.66	671	1
+M_genitalium	AAC71558.1		RBH	AAP56919.2	44.81	164	1
+M_genitalium	AAC71560.1		RBH	AAP56920.1	66.15	98.2	1
+M_genitalium	AAC71559.1		RBH	AAP56922.2	24.75	55.8	1
+M_genitalium	AAC71561.1		RBH	AAP56629.2	43	295	1
+M_genitalium	AAC71562.1		RBH	AAP56630.1	29.32	49.3	1
+M_genitalium	AAC71563.2		best hit not reciprocal	AAP56907.2	23.72	219	1
+M_genitalium	AAC71564.1		RBH	AAP56822.1	47.2	311	1
+M_genitalium	AAC71565.2		RBH	AAP56564.1	62.51	1648	1
+M_genitalium	AAC71566.1		RBH	AAP56563.2	56.69	1621	1
+M_genitalium	AAC71567.1		RBH	AAP56617.2	33.77	76.6	1
+M_genitalium	AAC71568.1		no hit				
+M_genitalium	AAC71569.1		best hit not reciprocal	AAP56683.1	32.76	93.2	1
+M_genitalium	AAC71570.2		RBH	AAP56669.2	45.99	825	1
+M_genitalium	AAC71571.1		RBH	AAP56668.2	43.12	154	1
+M_genitalium	AAC71572.1		RBH	AAP56667.2	39.44	135	1
+M_genitalium	AAC71573.1		RBH	AAP56517.2	29.18	81.3	1
+M_genitalium	AAC71574.1		RBH	AAP56586.2	20.66	58.5	1
+M_genitalium	AAC71575.1		no hit				
+M_genitalium	AAC71586.1		RBH	AAP56624.2	40.76	145	1
+M_genitalium	AAC71576.1		RBH	AAP56625.2	57.06	217	1
+M_genitalium	AAC71577.1		RBH	AAP56492.2	40.12	134	1
+M_genitalium	AAC71578.1		RBH	AAP56493.1	41.24	70.9	1
+M_genitalium	AAC71579.1		no hit				
+M_genitalium	AAC71580.1		RBH	AAP56842.1	58.25	837	1
+M_genitalium	AAC71581.1		RBH	AAP56528.2	38.66	183	1
+M_genitalium	AAC71582.1		RBH	AAP56837.2	54.92	438	1
+M_genitalium	AAC71583.2		RBH	AAP56954.1	32.46	106	1
+M_genitalium	AAC71584.1		RBH	AAP56953.1	47.87	306	1
+M_genitalium	AAC71585.1		RBH	AAP56923.2	32.29	174	1
+M_genitalium	AAC71587.1		RBH	AAP56496.1	42.67	137	1
+M_genitalium	AAC71588.1		RBH	AAP56497.1	51.64	100	1
+M_genitalium	AAC71589.1		RBH	AAP56498.1	75	88.2	1
+M_genitalium	AAC71590.1		RBH	AAP56477.2	50.69	55.1	1
+M_genitalium	AAC71591.1		RBH	AAP56478.2	41.67	147	1
+M_genitalium	AAC71592.1		RBH	AAP56479.2	41.67	247	1
+M_genitalium	AAC71593.1		RBH	AAP56480.2	33.99	219	1
+M_genitalium	AAC71594.1		no hit				
+M_genitalium	AAC71595.1		RBH	AAP56844.1	53.27	345	1
+M_genitalium	AAC71596.1		RBH	AAP56845.2	38.2	379	1
+M_genitalium	AAC71597.1		RBH	AAP56847.1	32.69	149	1
+M_genitalium	AAC71598.1		RBH	AAP56849.1	60.85	405	1
+M_genitalium	AAC71599.1		RBH	AAP56850.2	38.3	292	1
+M_genitalium	AAC71600.1		RBH	AAP56851.1	48.52	270	1
+M_genitalium	AAC71601.1		RBH	AAP56526.2	21.33	59.7	1
+M_genitalium	AAC71602.1		RBH	AAP56525.1	45.85	512	1
+M_genitalium	AAC71603.1		RBH	AAP56524.2	53.85	101	1
+M_genitalium	AAC71604.1		RBH	AAP56523.1	44.87	166	1
+M_genitalium	AAC71605.1		RBH	AAP56362.2	35.45	297	1
+M_genitalium	AAC71606.1		RBH	AAP56993.2	56.95	669	1
+M_genitalium	AAC71607.1		RBH	AAP56994.1	32.42	89.4	1
+M_genitalium	AAC71608.1		no hit				
+M_genitalium	AAC71609.1		RBH	AAP56798.1	41.21	164	1
+M_genitalium	AAC71610.1		no hit				
+M_genitalium	AAC71611.1		RBH	AAP56800.2	61.98	529	1
+M_genitalium	AAC71616.1		RBH	AAP56801.2	31.43	60.8	1
+M_genitalium	AAC71612.1		no hit				
+M_genitalium	AAC71613.1		no hit				
+M_genitalium	AAC71614.1		RBH	AAP56743.1	30.71	102	1
+M_genitalium	AAC71615.2		RBH	AAP56744.2	37.39	83.6	1
+M_genitalium	AAC71617.1		no hit				
+M_genitalium	AAC71618.1		RBH	AAP56746.2	25.87	167	1
+M_genitalium	AAC71619.1		RBH	AAP56803.2	58.27	424	1
+M_genitalium	AAC71620.2		RBH	AAP56827.2	61.6	613	1
+M_genitalium	AAC71621.1		RBH	AAP56828.1	46.39	82	1
+M_genitalium	AAC71622.1		RBH	AAP56640.2	57.92	466	1
+M_genitalium	AAC71623.1		RBH	AAP56647.2	26.63	122	1
+M_genitalium	AAC71624.1		RBH	AAP56490.2	50.99	149	1
+M_genitalium	AAC71625.1		RBH	AAP56955.1	20.83	71.2	1
+M_genitalium	AAC71626.1		RBH	AAP56657.1	36.92	80.1	1
+M_genitalium	AAC71627.1		RBH	AAP56656.1	78.23	728	1
+M_genitalium	AAC71628.1		RBH	AAP56655.1	37.76	190	1
+M_genitalium	AAC71629.1		RBH	AAP56654.1	63.32	677	1
+M_genitalium	AAC71630.1		RBH	AAP56653.1	34.13	95.5	1
+M_genitalium	AAC71631.1		RBH	AAP56652.2	37.04	115	1
+M_genitalium	AAC71632.1		RBH	AAP56651.1	51.28	68.6	1
+M_genitalium	AAC71633.1		RBH	AAP56650.2	37	185	1
+M_genitalium	AAC71634.2		no hit				
+M_genitalium	AAC71635.1		RBH	AAP56855.1	65.26	598	1
+M_genitalium	AAC71636.1		RBH	AAP57051.2	52.83	181	1
+M_genitalium	AAC71637.1		RBH	AAP56392.2	37.84	139	1
+M_genitalium	AAC71638.1		RBH	AAP56391.2	57.01	346	1
+M_genitalium	AAC71639.1		RBH	AAP56390.2	43.6	440	1
+M_genitalium	AAC71640.1		RBH	AAP56389.1	40.71	247	1
+M_genitalium	AAC71641.1		no hit				
+M_genitalium	ABC59634.1		no hit				
+M_genitalium	AAC71643.1		RBH	AAP56644.2	70.45	181	1
+M_genitalium	AAC71644.1		RBH	AAP56643.2	65.75	207	1
+M_genitalium	AAC71650.2		RBH	AAP56951.2	34.27	296	1
+M_genitalium	AAC71645.1		RBH	AAP56437.2	66.77	1316	1
+M_genitalium	AAC71646.1		no hit				
+M_genitalium	AAC71647.1		RBH	AAP56433.2	42.16	447	1
+M_genitalium	AAC71648.1		RBH	AAP56432.1	64.2	100	1
+M_genitalium	AAC72446.1		best hit not reciprocal	AAP56854.2	31.94	159	1
+M_genitalium	AAC72447.1		RBH	AAP56880.2	56.67	67.8	1
+M_genitalium	AAC72448.1		RBH	AAP56879.2	30.95	77.8	1
+M_genitalium	AAC72449.1		RBH	AAP56431.2	30.52	57	1
+M_genitalium	AAC72450.1		RBH	AAP56430.2	51.72	613	1
+M_genitalium	AAC72451.2		RBH	AAP56930.1	60.52	614	1
+M_genitalium	AAC72452.1		RBH	AAP56931.1	44.86	207	1
+M_genitalium	AAC72453.1		best hit not reciprocal	AAP56973.1	29.45	223	1
+M_genitalium	AAC72454.1		RBH	AAP56438.2	45.3	256	1
+M_genitalium	AAC72455.1		RBH	AAP56439.2	41.7	194	1
+M_genitalium	AAC72456.1		RBH	AAP56440.2	44.13	156	1
+M_genitalium	AAC72458.2		RBH	AAP56441.2	31.44	152	1
+M_genitalium	AAC72457.1		no hit				
+M_genitalium	AAC72459.1		no hit				
+M_genitalium	AAC72460.1		no hit				
+M_genitalium	AAC72461.1		no hit				
+M_genitalium	AAC72462.1		RBH	AAP56972.2	40.15	190	1
+M_genitalium	AAC72463.1		RBH	AAP56973.1	37.62	311	1
+M_genitalium	AAC72464.1		RBH	AAP56974.2	62.39	157	1
+M_genitalium	AAC72465.1		RBH	AAP56975.1	53.45	248	1
+M_genitalium	AAC72466.2		RBH	AAP56976.2	58.14	103	1
+M_genitalium	AAC72467.1		RBH	AAP56579.2	35.78	326	1
+M_genitalium	AAC72468.1		RBH	AAP56826.2	68.03	219	1
+M_genitalium	AAC72470.2		RBH	AAP56577.2	36.18	191	1
+M_genitalium	AAC72471.1		RBH	AAP56576.2	83.25	687	1
+M_genitalium	AAC72472.1		RBH	AAP56904.1	35.2	117	1
+M_genitalium	AAC72473.1		no hit				
+M_genitalium	AAC72474.1		RBH	AAP56637.2	37.14	97.8	1
+M_genitalium	AAC72475.2		RBH	AAP56639.2	31.96	206	1
+M_genitalium	AAC72476.1		no hit				
+M_genitalium	AAC72477.1		RBH	AAP56376.2	57.99	750	1
+M_genitalium	AAC72478.1		RBH	AAP56375.2	48.19	173	1
+M_genitalium	AAC72479.1		RBH	AAP56374.2	24.85	42	1
+M_genitalium	AAC72480.1		RBH	AAP56423.1	32.81	170	1
+M_genitalium	AAC72481.2		RBH	AAP57062.1	40.06	258	1
+M_genitalium	AAC72482.1		RBH	AAP57063.1	49.19	488	1
+M_genitalium	AAC72483.1		RBH	AAP56360.2	41.63	198	1
+M_genitalium	AAC72484.1		RBH	AAP56359.1	57.7	435	1
+M_genitalium	AAC72485.1		RBH	AAP56358.2	29.41	43.5	1
+M_genitalium	AAC72486.1		RBH	AAP56357.1	72.34	63.9	1
+M_genitalium	AAC72487.1		RBH	AAP56605.1	36.17	117	1
+M_genitalium	AAC72488.1		best hit not reciprocal	AAP56371.1	21.92	192	1
+M_genitalium	AAC72489.1		best hit not reciprocal	AAP56372.1	42.6	221	1
+M_genitalium	AAC72490.1		RBH	AAP56353.1	33.14	182	1
+M_genitalium	AAC72491.1		RBH	AAP56351.2	60.3	332	1
+M_gallisepticum	AAP56351.2		RBH	AAC72491.1	60.3	332	1
+M_gallisepticum	AAP56352.2		no hit				
+M_gallisepticum	AAP56353.1		RBH	AAC72490.1	33.14	182	1
+M_gallisepticum	AAP56354.2		no hit				
+M_gallisepticum	AAP56355.2		best hit not reciprocal	AAC71230.1	28.44	97.4	1
+M_gallisepticum	AAP56356.2		RBH	AAC71231.1	34.31	306	1
+M_gallisepticum	AAP56357.1		RBH	AAC72486.1	72.34	63.9	1
+M_gallisepticum	AAP56358.2		RBH	AAC72485.1	29.41	43.5	1
+M_gallisepticum	AAP56359.1		RBH	AAC72484.1	57.7	437	1
+M_gallisepticum	AAP56360.2		RBH	AAC72483.1	41.63	198	1
+M_gallisepticum	AAP56361.1		no hit				
+M_gallisepticum	AAP56362.2		RBH	AAC71605.1	35.45	297	1
+M_gallisepticum	AAP56363.2		no hit				
+M_gallisepticum	AAP56364.2		RBH	AAC71249.1	38.19	150	1
+M_gallisepticum	AAP56365.2		RBH	AAC71254.1	62.94	668	1
+M_gallisepticum	AAP56366.2		RBH	AAC71255.1	47.88	334	1
+M_gallisepticum	AAP56367.2		no hit				
+M_gallisepticum	AAP56368.1		no hit				
+M_gallisepticum	AAP56369.1		no hit				
+M_gallisepticum	AAP56370.2		RBH	AAC71357.1	61.27	699	1
+M_gallisepticum	AAP56371.1		RBH	AAC71282.1	35.88	769	1
+M_gallisepticum	AAP56372.1		RBH	AAC71283.1	49.29	339	1
+M_gallisepticum	AAP56373.2		no hit				
+M_gallisepticum	AAP56374.2		RBH	AAC72479.1	24.85	43.1	1
+M_gallisepticum	AAP56375.2		RBH	AAC72478.1	48.19	173	1
+M_gallisepticum	AAP56376.2		RBH	AAC72477.1	57.62	756	1
+M_gallisepticum	AAP56377.2		no hit				
+M_gallisepticum	AAP56378.2		no hit				
+M_gallisepticum	AAP56379.2		RBH	AAC71257.1	42.05	77.4	1
+M_gallisepticum	AAP56380.2		RBH	AAC71284.1	34.66	356	1
+M_gallisepticum	AAP56381.1		RBH	AAC71290.1	62.64	1030	1
+M_gallisepticum	AAP56382.2		RBH	AAC71481.1	31.59	344	1
+M_gallisepticum	AAP56383.1		RBH	AAC71405.1	32.84	99	1
+M_gallisepticum	AAP56384.2		RBH	AAC71406.1	45.36	491	1
+M_gallisepticum	AAP56385.2		RBH	AAC71407.1	54.57	326	1
+M_gallisepticum	AAP56386.1		RBH	AAC71408.2	52.91	347	1
+M_gallisepticum	AAP56387.2		RBH	AAC71409.2	53.94	360	1
+M_gallisepticum	AAP56388.2		RBH	AAC71291.1	54.03	725	1
+M_gallisepticum	AAP56389.1		RBH	AAC71640.1	40.71	247	1
+M_gallisepticum	AAP56390.2		RBH	AAC71639.1	43.35	430	1
+M_gallisepticum	AAP56391.2		RBH	AAC71638.1	57.01	346	1
+M_gallisepticum	AAP56392.2		RBH	AAC71637.1	37.84	139	1
+M_gallisepticum	AAP56393.1		RBH	AAC71452.1	62.62	944	1
+M_gallisepticum	AAP56394.2		RBH	AAC71451.1	54.41	156	1
+M_gallisepticum	AAP56395.1		RBH	AAC71450.1	73.96	550	1
+M_gallisepticum	AAP56396.1		RBH	AAC71448.1	64.01	385	1
+M_gallisepticum	AAP56397.2		no hit				
+M_gallisepticum	AAP56398.2		no hit				
+M_gallisepticum	AAP56399.1		RBH	AAC71352.1	36.17	103	1
+M_gallisepticum	AAP56400.2		RBH	AAC71368.1	64.21	122	1
+M_gallisepticum	AAP56401.1		RBH	AAC71369.1	57.66	254	1
+M_gallisepticum	AAP56402.2		RBH	AAC71370.1	48.57	189	1
+M_gallisepticum	AAP56403.2		RBH	AAC71371.1	51.96	113	1
+M_gallisepticum	AAP56404.1		RBH	AAC71372.1	72.5	421	1
+M_gallisepticum	AAP56405.1		RBH	AAC71373.1	79.31	147	1
+M_gallisepticum	AAP56406.1		RBH	AAC71374.1	60.61	160	1
+M_gallisepticum	AAP56407.2		RBH	AAC71375.1	65.04	316	1
+M_gallisepticum	AAP56408.1		RBH	AAC71376.1	86.67	243	1
+M_gallisepticum	AAP56409.2		no hit				
+M_gallisepticum	AAP56410.1		RBH	AAC71378.1	70.24	110	1
+M_gallisepticum	AAP56411.2		RBH	AAC71379.1	75	190	1
+M_gallisepticum	AAP56412.1		RBH	AAC71380.1	52.78	101	1
+M_gallisepticum	AAP56413.2		RBH	AAC71381.1	63.28	237	1
+M_gallisepticum	AAP56414.2		RBH	AAC71382.1	68.85	89.4	1
+M_gallisepticum	AAP56415.1		RBH	AAC71383.1	64.39	184	1
+M_gallisepticum	AAP56416.1		RBH	AAC71384.1	63.59	227	1
+M_gallisepticum	AAP56417.1		RBH	AAC71385.1	58.26	138	1
+M_gallisepticum	AAP56418.2		RBH	AAC71386.1	63.28	233	1
+M_gallisepticum	AAP56419.2		RBH	AAC71387.1	59.73	172	1
+M_gallisepticum	AAP56420.1		RBH	AAC71388.1	66.14	553	1
+M_gallisepticum	AAP56421.2		RBH	AAC71389.1	34.29	132	1
+M_gallisepticum	AAP56422.1		RBH	AAC71390.1	42.69	203	1
+M_gallisepticum	AAP56423.1		RBH	AAC72480.1	32.81	170	1
+M_gallisepticum	AAP56424.2		no hit				
+M_gallisepticum	AAP56425.2		RBH	AAC71353.1	54.38	563	1
+M_gallisepticum	AAP56426.1		no hit				
+M_gallisepticum	AAP56427.1		no hit				
+M_gallisepticum	AAP56428.1		no hit				
+M_gallisepticum	AAP56429.1		no hit				
+M_gallisepticum	AAP56430.2		RBH	AAC72450.1	51.72	598	1
+M_gallisepticum	AAP56431.2		RBH	AAC72449.1	30.52	57	1
+M_gallisepticum	AAP56432.1		RBH	AAC71648.1	64.2	100	1
+M_gallisepticum	AAP56433.2		RBH	AAC71647.1	42.16	462	1
+M_gallisepticum	AAP56434.2		no hit				
+M_gallisepticum	AAP56435.1		best hit not reciprocal	AAC71342.1	27.84	38.9	1
+M_gallisepticum	AAP56436.1		no hit				
+M_gallisepticum	AAP56437.2		RBH	AAC71645.1	66.77	1316	1
+M_gallisepticum	AAP56438.2		RBH	AAC72454.1	45.3	256	1
+M_gallisepticum	AAP56439.2		RBH	AAC72455.1	41.7	166	1
+M_gallisepticum	AAP56440.2		RBH	AAC72456.1	44.13	156	1
+M_gallisepticum	AAP56441.2		RBH	AAC72458.2	40.48	139	1
+M_gallisepticum	AAP56442.1		no hit				
+M_gallisepticum	AAP56443.2		no hit				
+M_gallisepticum	AAP56444.2		RBH	AAC71247.1	36.83	889	1
+M_gallisepticum	AAP56445.2		RBH	AAC71358.1	45.3	953	1
+M_gallisepticum	AAP56446.1		no hit				
+M_gallisepticum	AAP56447.1		no hit				
+M_gallisepticum	AAP56448.2		no hit				
+M_gallisepticum	AAP56449.2		no hit				
+M_gallisepticum	AAP56450.2		no hit				
+M_gallisepticum	AAP56452.2		no hit				
+M_gallisepticum	AAP56453.2		best hit not reciprocal	AAC71399.1	25.1	83.6	1
+M_gallisepticum	AAP56454.1		no hit				
+M_gallisepticum	AAP56455.2		no hit				
+M_gallisepticum	AAP56456.2		no hit				
+M_gallisepticum	AAP56457.1		no hit				
+M_gallisepticum	AAP56458.2		no hit				
+M_gallisepticum	AAP56460.2		no hit				
+M_gallisepticum	AAP56461.2		no hit				
+M_gallisepticum	ADB96852.1		no hit				
+M_gallisepticum	AAP56462.2		no hit				
+M_gallisepticum	AAP56463.2		RBH	AAC71359.1	32.41	231	1
+M_gallisepticum	AAP56464.1		RBH	ABC59633.1	33.71	45.1	1
+M_gallisepticum	AAP56465.1		RBH	AAC71360.1	55.24	649	1
+M_gallisepticum	AAP56466.2		RBH	AAC71361.1	32.43	63.9	1
+M_gallisepticum	ADB96853.1		no hit				
+M_gallisepticum	AAP56467.1		no hit				
+M_gallisepticum	AAP56468.2		no hit				
+M_gallisepticum	AAP56469.2		no hit				
+M_gallisepticum	AAP56470.1		RBH	AAC71516.1	44.81	294	1
+M_gallisepticum	AAP56471.1		no hit				
+M_gallisepticum	AAP56472.2		RBH	AAC71513.1	49.11	869	1
+M_gallisepticum	AAP56473.1		RBH	AAC71518.1	29.2	47	1
+M_gallisepticum	AAP56474.1		no hit				
+M_gallisepticum	AAP56475.1		no hit				
+M_gallisepticum	AAP56476.2		no hit				
+M_gallisepticum	AAP56477.2		RBH	AAC71590.1	50.69	57.4	1
+M_gallisepticum	AAP56478.2		RBH	AAC71591.1	43.04	129	1
+M_gallisepticum	AAP56479.2		RBH	AAC71592.1	41.67	252	1
+M_gallisepticum	AAP56480.2		RBH	AAC71593.1	33.99	219	1
+M_gallisepticum	AAP56481.1		no hit				
+M_gallisepticum	AAP56482.1		no hit				
+M_gallisepticum	AAP56483.2		RBH	AAC71556.1	56.84	251	1
+M_gallisepticum	ADB96854.1		no hit				
+M_gallisepticum	AAP56484.2		RBH	AAC71287.1	43.01	652	1
+M_gallisepticum	AAP56485.2		no hit				
+M_gallisepticum	AAP56486.2		RBH	AAC71477.1	49.46	89.4	1
+M_gallisepticum	AAP56487.2		RBH	AAC71478.1	58.19	451	1
+M_gallisepticum	AAP56488.2		no hit				
+M_gallisepticum	AAP56489.1		no hit				
+M_gallisepticum	AAP56490.2		RBH	AAC71624.1	50.99	149	1
+M_gallisepticum	AAP56491.1		no hit				
+M_gallisepticum	AAP56492.2		RBH	AAC71577.1	40.12	134	1
+M_gallisepticum	AAP56493.1		RBH	AAC71578.1	41.24	61.2	1
+M_gallisepticum	AAP56494.2		best hit not reciprocal	AAC71579.1	22.31	37.7	1
+M_gallisepticum	AAP56495.2		no hit				
+M_gallisepticum	AAP56496.1		RBH	AAC71587.1	42.67	137	1
+M_gallisepticum	AAP56497.1		RBH	AAC71588.1	51.64	114	1
+M_gallisepticum	AAP56498.1		RBH	AAC71589.1	75	88.2	1
+M_gallisepticum	AAP56499.2		no hit				
+M_gallisepticum	AAP56500.2		RBH	AAC71235.1	45.96	360	1
+M_gallisepticum	AAP56501.1		no hit				
+M_gallisepticum	AAP56502.2		best hit not reciprocal	AAC72467.1	20.81	102	1
+M_gallisepticum	AAP56503.2		no hit				
+M_gallisepticum	ADB96855.1		no hit				
+M_gallisepticum	ADB96856.1		no hit				
+M_gallisepticum	AAP56504.1		no hit				
+M_gallisepticum	AAP56505.1		best hit not reciprocal	AAC72467.1	21.91	98.6	1
+M_gallisepticum	AAP56506.2		no hit				
+M_gallisepticum	AAP56507.1		RBH	AAC71237.1	42.46	429	1
+M_gallisepticum	AAP56508.2		RBH	AAC71553.1	56.43	503	1
+M_gallisepticum	AAP56509.2		RBH	AAC71554.1	43.28	158	1
+M_gallisepticum	AAP56510.2		no hit				
+M_gallisepticum	AAP56511.2		RBH	AAC71245.1	29.45	71.6	1
+M_gallisepticum	AAP56512.2		no hit				
+M_gallisepticum	AAP56513.1		no hit				
+M_gallisepticum	AAP56514.2		no hit				
+M_gallisepticum	AAP56515.2		no hit				
+M_gallisepticum	AAP56516.2		no hit				
+M_gallisepticum	AAP56517.2		RBH	AAC71573.1	29.18	81.3	1
+M_gallisepticum	AAP56518.1		no hit				
+M_gallisepticum	AAP56519.1		no hit				
+M_gallisepticum	AAP56520.1		RBH	AAC71520.1	46.73	832	1
+M_gallisepticum	AAP56521.2		RBH	AAC71519.1	53.61	361	1
+M_gallisepticum	AAP56522.2		no hit				
+M_gallisepticum	AAP56523.1		RBH	AAC71604.1	44.87	166	1
+M_gallisepticum	AAP56524.2		RBH	AAC71603.1	53.85	101	1
+M_gallisepticum	AAP56525.1		RBH	AAC71602.1	45.85	512	1
+M_gallisepticum	AAP56526.2		RBH	AAC71601.1	22.97	50.8	1
+M_gallisepticum	AAP56527.2		no hit				
+M_gallisepticum	AAP56528.2		RBH	AAC71581.1	38.66	183	1
+M_gallisepticum	AAP56529.2		RBH	AAC71540.1	30.36	85.1	1
+M_gallisepticum	AAP56530.2		no hit				
+M_gallisepticum	AAP56531.1		no hit				
+M_gallisepticum	AAP56532.1		no hit				
+M_gallisepticum	AAP56533.2		no hit				
+M_gallisepticum	AAP56534.2		RBH	AAC71251.1	40.35	284	1
+M_gallisepticum	AAP56535.1		RBH	AAC71252.1	46.58	494	1
+M_gallisepticum	AAP56536.2		RBH	AAC71500.1	38.64	477	1
+M_gallisepticum	AAP56537.1		no hit				
+M_gallisepticum	AAP56538.2		RBH	AAC71499.1	30.78	360	1
+M_gallisepticum	AAP56539.1		RBH	AAC71498.1	49.71	159	1
+M_gallisepticum	AAP56540.1		no hit				
+M_gallisepticum	AAP56541.1		best hit not reciprocal	AAC71541.1	24.7	42	1
+M_gallisepticum	AAP56542.1		RBH	AAC71504.1	53.9	159	1
+M_gallisepticum	AAP56543.1		RBH	AAC71446.1	28.45	162	1
+M_gallisepticum	AAP56544.2		no hit				
+M_gallisepticum	AAP56545.1		no hit				
+M_gallisepticum	AAP56546.2		no hit				
+M_gallisepticum	ADB96857.1		no hit				
+M_gallisepticum	ADB96858.1		no hit				
+M_gallisepticum	AAP56547.1		no hit				
+M_gallisepticum	AAP56548.2		no hit				
+M_gallisepticum	AAP56549.1		no hit				
+M_gallisepticum	AAP56550.1		no hit				
+M_gallisepticum	ADB96859.1		no hit				
+M_gallisepticum	ADB96860.1		no hit				
+M_gallisepticum	ADB96861.1		no hit				
+M_gallisepticum	ADB96862.1		no hit				
+M_gallisepticum	ADB96863.1		no hit				
+M_gallisepticum	ADB96864.1		no hit				
+M_gallisepticum	ADB96865.1		no hit				
+M_gallisepticum	AAP56551.1		no hit				
+M_gallisepticum	AAP56552.1		no hit				
+M_gallisepticum	AAP56553.1		no hit				
+M_gallisepticum	AAP56554.1		no hit				
+M_gallisepticum	AAP56555.1		no hit				
+M_gallisepticum	ADB96866.1		no hit				
+M_gallisepticum	AAP56556.1		no hit				
+M_gallisepticum	AAP56557.1		no hit				
+M_gallisepticum	AAP56558.2		RBH	AAC71426.1	35.23	137	1
+M_gallisepticum	AAP56559.2		RBH	AAC71427.1	44.72	249	1
+M_gallisepticum	AAP56560.1		RBH	AAC71428.1	35.87	99.8	1
+M_gallisepticum	AAP56561.1		best hit not reciprocal	AAC71245.1	28.7	56.6	1
+M_gallisepticum	ADB96867.1		no hit				
+M_gallisepticum	ADB96868.1		no hit				
+M_gallisepticum	AAP56562.1		RBH	AAC71532.1	34.96	145	1
+M_gallisepticum	AAP56563.2		RBH	AAC71566.1	56.84	1612	1
+M_gallisepticum	AAP56564.1		RBH	AAC71565.2	62.34	1640	1
+M_gallisepticum	AAP56565.2		RBH	AAC71293.1	22.28	95.5	1
+M_gallisepticum	AAP56566.2		best hit not reciprocal	AAC71293.1	23.19	84.3	1
+M_gallisepticum	AAP56567.1		no hit				
+M_gallisepticum	ADB96869.1		no hit				
+M_gallisepticum	AAP56568.1		RBH	AAC71510.1	42.08	269	1
+M_gallisepticum	AAP56569.1		RBH	AAC71511.1	38.15	156	1
+M_gallisepticum	AAP56570.1		RBH	AAC71512.1	34.21	268	1
+M_gallisepticum	AAP56571.1		RBH	AAC71505.1	35.71	308	1
+M_gallisepticum	AAP56572.2		no hit				
+M_gallisepticum	AAP56573.1		RBH	AAC71507.1	22.89	54.3	1
+M_gallisepticum	AAP56574.2		RBH	AAC71508.1	30.21	83.2	1
+M_gallisepticum	AAP56575.2		RBH	AAC71509.1	50	68.6	1
+M_gallisepticum	AAP56576.2		RBH	AAC72471.1	83.25	687	1
+M_gallisepticum	AAP56577.2		RBH	AAC72470.2	36.18	191	1
+M_gallisepticum	AAP56578.2		no hit				
+M_gallisepticum	AAP56579.2		RBH	AAC72467.1	35.78	335	1
+M_gallisepticum	AAP56580.2		no hit				
+M_gallisepticum	AAP56581.2		no hit				
+M_gallisepticum	AAP56582.1		RBH	AAC71482.1	36.72	478	1
+M_gallisepticum	AAP56583.2		RBH	AAC71483.1	40.84	206	1
+M_gallisepticum	AAP56584.2		RBH	AAC71484.1	52.73	291	1
+M_gallisepticum	AAP56585.2		RBH	AAC71486.1	31.5	89	1
+M_gallisepticum	AAP56586.2		RBH	AAC71574.1	20.66	58.5	1
+M_gallisepticum	AAP56587.1		no hit				
+M_gallisepticum	AAP56588.2		RBH	AAC71289.1	40.39	614	1
+M_gallisepticum	AAP56589.2		RBH	AAC71331.1	49.56	470	1
+M_gallisepticum	AAP56590.2		RBH	AAC71332.1	39.82	142	1
+M_gallisepticum	AAP56591.1		no hit				
+M_gallisepticum	AAP56592.1		no hit				
+M_gallisepticum	AAP56593.2		no hit				
+M_gallisepticum	AAP56594.1		RBH	AAC71503.1	25.22	82.8	1
+M_gallisepticum	AAP56595.2		no hit				
+M_gallisepticum	AAP56596.1		best hit not reciprocal	AAC71406.1	25.05	142	1
+M_gallisepticum	AAP56597.1		best hit not reciprocal	AAC71407.1	22.49	54.3	1
+M_gallisepticum	AAP56598.1		best hit not reciprocal	AAC71408.2	26.39	68.9	1
+M_gallisepticum	AAP56599.2		no hit				
+M_gallisepticum	AAP56600.2		no hit				
+M_gallisepticum	AAP56601.1		no hit				
+M_gallisepticum	AAP56602.1		no hit				
+M_gallisepticum	AAP56603.2		no hit				
+M_gallisepticum	AAP56604.2		no hit				
+M_gallisepticum	AAP56605.1		RBH	AAC72487.1	36.17	117	1
+M_gallisepticum	AAP56606.2		no hit				
+M_gallisepticum	AAP56607.2		no hit				
+M_gallisepticum	AAP56608.1		no hit				
+M_gallisepticum	AAP56610.2		best hit not reciprocal	AAC71331.1	25.28	90.5	1
+M_gallisepticum	AAP56611.2		no hit				
+M_gallisepticum	AAP56612.2		no hit				
+M_gallisepticum	ADB96870.1		no hit				
+M_gallisepticum	AAP56613.2		no hit				
+M_gallisepticum	AAP56614.1		no hit				
+M_gallisepticum	AAP56615.2		no hit				
+M_gallisepticum	AAP56616.1		no hit				
+M_gallisepticum	AAP56617.2		RBH	AAC71567.1	33.77	76.6	1
+M_gallisepticum	AAP56618.1		no hit				
+M_gallisepticum	AAP56619.2		no hit				
+M_gallisepticum	ADB96871.1		no hit				
+M_gallisepticum	AAP56620.1		no hit				
+M_gallisepticum	AAP56621.1		RBH	AAC71485.1	31.67	133	1
+M_gallisepticum	AAP56622.1		no hit				
+M_gallisepticum	AAP56623.2		no hit				
+M_gallisepticum	AAP56624.2		RBH	AAC71586.1	40.48	150	1
+M_gallisepticum	AAP56625.2		RBH	AAC71576.1	57.06	217	1
+M_gallisepticum	AAP56626.1		no hit				
+M_gallisepticum	AAP56627.1		best hit not reciprocal	AAC71511.1	26.77	47.8	1
+M_gallisepticum	AAP56628.2		no hit				
+M_gallisepticum	AAP56629.2		RBH	AAC71561.1	43.35	285	1
+M_gallisepticum	AAP56630.1		RBH	AAC71562.1	29.32	49.3	1
+M_gallisepticum	AAP56631.1		no hit				
+M_gallisepticum	AAP56632.1		no hit				
+M_gallisepticum	AAP56633.2		no hit				
+M_gallisepticum	AAP56634.1		no hit				
+M_gallisepticum	AAP56635.2		best hit not reciprocal	AAC71398.1	34.45	123	1
+M_gallisepticum	AAP56636.2		no hit				
+M_gallisepticum	AAP56637.2		RBH	AAC72474.1	37.14	97.8	1
+M_gallisepticum	AAP56638.1		RBH	AAC71264.1	56.4	493	1
+M_gallisepticum	AAP56639.2		RBH	AAC72475.2	31.96	206	1
+M_gallisepticum	AAP56640.2		RBH	AAC71622.1	57.92	484	1
+M_gallisepticum	AAP56642.2		no hit				
+M_gallisepticum	AAP56643.2		RBH	AAC71644.1	65.75	207	1
+M_gallisepticum	AAP56644.2		RBH	AAC71643.1	70.45	165	1
+M_gallisepticum	AAP56645.1		no hit				
+M_gallisepticum	AAP56646.2		RBH	AAC71246.1	48.53	211	1
+M_gallisepticum	AAP56647.2		RBH	AAC71623.1	26.63	126	1
+M_gallisepticum	AAP56649.1		no hit				
+M_gallisepticum	AAP56650.2		RBH	AAC71633.1	37	191	1
+M_gallisepticum	AAP56651.1		RBH	AAC71632.1	51.28	81.3	1
+M_gallisepticum	AAP56652.2		RBH	AAC71631.1	37.11	132	1
+M_gallisepticum	AAP56653.1		RBH	AAC71630.1	34.13	95.5	1
+M_gallisepticum	AAP56654.1		RBH	AAC71629.1	63.32	677	1
+M_gallisepticum	AAP56655.1		RBH	AAC71628.1	38.11	198	1
+M_gallisepticum	AAP56656.1		RBH	AAC71627.1	78.23	749	1
+M_gallisepticum	AAP56657.1		RBH	AAC71626.1	36.92	80.1	1
+M_gallisepticum	AAP56658.2		no hit				
+M_gallisepticum	AAP56659.1		no hit				
+M_gallisepticum	AAP56660.2		RBH	AAC71550.1	38.51	195	1
+M_gallisepticum	AAP56661.1		RBH	AAC71523.1	65.05	459	1
+M_gallisepticum	AAP56662.1		RBH	AAC71522.2	54.94	438	1
+M_gallisepticum	AAP56663.1		no hit				
+M_gallisepticum	AAP56664.2		RBH	AAC71429.1	35.33	108	1
+M_gallisepticum	AAP56665.1		RBH	ABC59631.1	63.46	67.4	1
+M_gallisepticum	AAP56666.1		no hit				
+M_gallisepticum	AAP56667.2		RBH	AAC71572.1	39.22	131	1
+M_gallisepticum	AAP56668.2		RBH	AAC71571.1	43.12	154	1
+M_gallisepticum	AAP56669.2		RBH	AAC71570.2	45.99	798	1
+M_gallisepticum	ADB96872.1		no hit				
+M_gallisepticum	AAP56670.2		no hit				
+M_gallisepticum	AAP56671.1		RBH	AAC71437.1	23.68	132	1
+M_gallisepticum	AAP56672.2		no hit				
+M_gallisepticum	AAP56673.2		no hit				
+M_gallisepticum	AAP56674.2		no hit				
+M_gallisepticum	AAP56676.2		no hit				
+M_gallisepticum	AAP56677.2		no hit				
+M_gallisepticum	AAP56678.2		no hit				
+M_gallisepticum	AAP56679.2		no hit				
+M_gallisepticum	AAP56680.1		best hit not reciprocal	AAC71320.1	24.23	46.6	1
+M_gallisepticum	AAP56681.1		no hit				
+M_gallisepticum	AAP56682.2		no hit				
+M_gallisepticum	AAP56683.1		RBH	AAC71551.1	36.4	164	1
+M_gallisepticum	AAP56684.1		no hit				
+M_gallisepticum	AAP56685.1		no hit				
+M_gallisepticum	AAP56686.2		no hit				
+M_gallisepticum	ADB96873.1		no hit				
+M_gallisepticum	ADB96874.1		no hit				
+M_gallisepticum	AAP56687.1		no hit				
+M_gallisepticum	AAP56688.1		no hit				
+M_gallisepticum	AAP56689.1		no hit				
+M_gallisepticum	AAP56690.1		no hit				
+M_gallisepticum	AAP56691.1		no hit				
+M_gallisepticum	AAP56692.1		no hit				
+M_gallisepticum	AAP56693.1		no hit				
+M_gallisepticum	AAP56694.1		no hit				
+M_gallisepticum	AAP56695.1		no hit				
+M_gallisepticum	ADB96875.1		no hit				
+M_gallisepticum	AAP56696.1		no hit				
+M_gallisepticum	AAP56697.1		no hit				
+M_gallisepticum	AAP56698.2		no hit				
+M_gallisepticum	AAP56699.1		no hit				
+M_gallisepticum	AAP56700.1		no hit				
+M_gallisepticum	AAP56701.2		no hit				
+M_gallisepticum	ADB96876.1		no hit				
+M_gallisepticum	ADB96877.1		no hit				
+M_gallisepticum	ADB96878.1		no hit				
+M_gallisepticum	AAP56702.2		no hit				
+M_gallisepticum	AAP56704.1		RBH	AAC71423.1	49.7	326	1
+M_gallisepticum	AAP56705.2		RBH	AAC71424.1	36.03	335	1
+M_gallisepticum	AAP56706.2		no hit				
+M_gallisepticum	AAP56707.2		RBH	AAC71414.1	48.8	182	1
+M_gallisepticum	AAP56708.2		RBH	AAC71415.1	72.88	82.8	1
+M_gallisepticum	AAP56709.1		RBH	AAC71416.1	64.29	147	1
+M_gallisepticum	AAP56710.2		no hit				
+M_gallisepticum	AAP56711.2		RBH	AAC71412.1	50	341	1
+M_gallisepticum	AAP56712.2		RBH	AAC71413.1	39.6	567	1
+M_gallisepticum	AAP56713.2		no hit				
+M_gallisepticum	AAP56714.2		no hit				
+M_gallisepticum	AAP56715.2		best hit not reciprocal	AAC71511.1	28.06	44.3	1
+M_gallisepticum	AAP56716.1		best hit not reciprocal	AAC71231.1	30.15	238	1
+M_gallisepticum	AAP56717.2		RBH	AAC71453.1	54.55	113	1
+M_gallisepticum	AAP56718.2		RBH	AAC71454.1	35.05	70.1	1
+M_gallisepticum	AAP56719.1		RBH	AAC71455.1	62.77	120	1
+M_gallisepticum	AAP56720.1		RBH	AAC71456.1	43.51	236	1
+M_gallisepticum	AAP56721.2		RBH	AAC71457.1	30.56	62.4	1
+M_gallisepticum	AAP56722.2		RBH	AAC71458.1	24.89	70.5	1
+M_gallisepticum	AAP56723.2		RBH	AAC71459.1	30.02	204	1
+M_gallisepticum	AAP56724.2		RBH	AAC71460.1	53.97	842	1
+M_gallisepticum	AAP56725.2		no hit				
+M_gallisepticum	AAP56726.2		best hit not reciprocal	AAC71399.1	30.34	95.1	1
+M_gallisepticum	AAP56727.2		no hit				
+M_gallisepticum	AAP56728.2		RBH	AAC71466.1	53.09	296	1
+M_gallisepticum	AAP56729.2		no hit				
+M_gallisepticum	AAP56730.2		RBH	AAC71464.1	31.1	255	1
+M_gallisepticum	AAP56731.2		no hit				
+M_gallisepticum	AAP56732.2		no hit				
+M_gallisepticum	AAP56733.2		best hit not reciprocal	AAC71463.1	24.58	135	1
+M_gallisepticum	AAP56734.2		RBH	AAC71463.1	39.35	409	1
+M_gallisepticum	AAP56735.2		no hit				
+M_gallisepticum	AAP56736.2		RBH	AAC71467.1	49.58	237	1
+M_gallisepticum	AAP56737.1		no hit				
+M_gallisepticum	AAP56738.2		RBH	AAC71468.1	32.2	75.5	1
+M_gallisepticum	AAP56739.2		RBH	AAC71469.1	59.09	479	1
+M_gallisepticum	AAP56740.2		RBH	AAC71470.1	32.82	184	1
+M_gallisepticum	AAP56741.2		RBH	AAC71471.1	50.44	450	1
+M_gallisepticum	AAP56742.1		no hit				
+M_gallisepticum	AAP56743.1		RBH	AAC71614.1	30.71	102	1
+M_gallisepticum	AAP56744.2		RBH	AAC71615.2	37.39	83.6	1
+M_gallisepticum	AAP56745.2		no hit				
+M_gallisepticum	AAP56746.2		RBH	AAC71618.1	25.87	154	1
+M_gallisepticum	AAP56747.2		no hit				
+M_gallisepticum	AAP56748.2		no hit				
+M_gallisepticum	AAP56749.1		no hit				
+M_gallisepticum	AAP56750.2		RBH	AAC71443.1	42.44	225	1
+M_gallisepticum	AAP56751.2		RBH	AAC71442.2	45	125	1
+M_gallisepticum	AAP56752.1		RBH	AAC71433.1	48.69	193	1
+M_gallisepticum	AAP56753.2		RBH	AAC71432.1	27.71	152	1
+M_gallisepticum	AAP56754.2		RBH	AAC71431.1	40.95	188	1
+M_gallisepticum	AAP56755.2		RBH	AAC71438.1	40.71	81.6	1
+M_gallisepticum	AAP56756.2		no hit				
+M_gallisepticum	AAP56757.2		no hit				
+M_gallisepticum	AAP56758.1		no hit				
+M_gallisepticum	AAP56759.1		no hit				
+M_gallisepticum	AAP56760.1		no hit				
+M_gallisepticum	AAP56761.2		no hit				
+M_gallisepticum	AAP56762.2		no hit				
+M_gallisepticum	AAP56763.2		no hit				
+M_gallisepticum	AAP56764.2		no hit				
+M_gallisepticum	AAP56765.1		no hit				
+M_gallisepticum	AAP56766.1		no hit				
+M_gallisepticum	AAP56767.2		RBH	AAC71461.2	38.04	216	1
+M_gallisepticum	AAP56768.2		no hit				
+M_gallisepticum	AAP56769.2		RBH	AAC71422.1	45.84	595	1
+M_gallisepticum	AAP56770.2		RBH	AAC71421.1	52.61	695	1
+M_gallisepticum	AAP56771.2		no hit				
+M_gallisepticum	AAP56772.2		no hit				
+M_gallisepticum	ADB96879.1		no hit				
+M_gallisepticum	AAP56773.1		no hit				
+M_gallisepticum	AAP56774.1		no hit				
+M_gallisepticum	AAP56775.1		no hit				
+M_gallisepticum	ADB96880.1		no hit				
+M_gallisepticum	AAP56776.2		no hit				
+M_gallisepticum	AAP56777.2		no hit				
+M_gallisepticum	AAP56778.1		no hit				
+M_gallisepticum	AAP56779.1		no hit				
+M_gallisepticum	ADB96881.1		no hit				
+M_gallisepticum	ADB96882.1		no hit				
+M_gallisepticum	AAP56780.1		no hit				
+M_gallisepticum	AAP56781.2		no hit				
+M_gallisepticum	AAP56782.2		RBH	AAC71545.1	43.89	202	1
+M_gallisepticum	AAP56783.1		RBH	AAC71488.1	50.31	795	1
+M_gallisepticum	AAP56784.2		no hit				
+M_gallisepticum	AAP56785.2		no hit				
+M_gallisepticum	AAP56786.2		no hit				
+M_gallisepticum	AAP56787.2		no hit				
+M_gallisepticum	AAP56788.2		no hit				
+M_gallisepticum	AAP56789.2		no hit				
+M_gallisepticum	AAP56791.2		no hit				
+M_gallisepticum	AAP56792.2		no hit				
+M_gallisepticum	AAP56793.2		RBH	AAC71276.1	47.86	131	1
+M_gallisepticum	AAP56794.2		no hit				
+M_gallisepticum	AAP56795.2		RBH	AAC71546.1	53.41	378	1
+M_gallisepticum	AAP56796.1		RBH	AAC71547.1	75.47	87	1
+M_gallisepticum	AAP56797.2		no hit				
+M_gallisepticum	AAP56798.1		RBH	AAC71609.1	41.21	164	1
+M_gallisepticum	AAP56799.2		no hit				
+M_gallisepticum	AAP56800.2		RBH	AAC71611.1	61.98	510	1
+M_gallisepticum	AAP56801.2		RBH	AAC71616.1	31.97	51.6	1
+M_gallisepticum	AAP56802.1		no hit				
+M_gallisepticum	AAP56803.2		RBH	AAC71619.1	58.27	424	1
+M_gallisepticum	AAP56804.2		no hit				
+M_gallisepticum	AAP56805.2		no hit				
+M_gallisepticum	AAP56806.2		no hit				
+M_gallisepticum	AAP56807.1		RBH	AAC71323.2	58.19	221	1
+M_gallisepticum	AAP56808.2		RBH	AAC71322.1	35.96	439	1
+M_gallisepticum	AAP56809.2		RBH	ABC59632.1	68.83	109	1
+M_gallisepticum	AAP56810.1		RBH	AAC71321.1	25.51	82.4	1
+M_gallisepticum	AAP56811.2		RBH	AAC71320.1	48.16	278	1
+M_gallisepticum	AAP56812.1		RBH	AAC71319.1	32.13	74.7	1
+M_gallisepticum	AAP56813.2		no hit				
+M_gallisepticum	AAP56814.2		RBH	AAC71263.1	51.35	362	1
+M_gallisepticum	AAP56815.2		RBH	AAC71262.1	47.63	270	1
+M_gallisepticum	AAP56816.2		RBH	AAC71261.1	34.91	271	1
+M_gallisepticum	AAP56817.2		RBH	AAC71260.1	49.25	263	1
+M_gallisepticum	AAP56818.2		RBH	AAC71259.1	40.66	196	1
+M_gallisepticum	AAP56819.2		RBH	AAC71258.1	47.76	524	1
+M_gallisepticum	AAP56820.1		no hit				
+M_gallisepticum	AAP56821.2		no hit				
+M_gallisepticum	AAP56822.1		RBH	AAC71564.1	47.2	311	1
+M_gallisepticum	AAP56823.2		no hit				
+M_gallisepticum	AAP56824.2		no hit				
+M_gallisepticum	AAP56825.2		no hit				
+M_gallisepticum	AAP56826.2		RBH	AAC72468.1	68.03	219	1
+M_gallisepticum	AAP56827.2		RBH	AAC71620.2	61.6	613	1
+M_gallisepticum	AAP56828.1		RBH	AAC71621.1	46.39	82	1
+M_gallisepticum	AAP56829.1		RBH	AAC71435.1	54.34	532	1
+M_gallisepticum	AAP56830.2		RBH	AAC71434.1	41.56	242	1
+M_gallisepticum	AAP56831.1		RBH	AAC71492.1	46.93	294	1
+M_gallisepticum	AAP56832.1		RBH	AAC71493.1	51.63	450	1
+M_gallisepticum	AAP56833.1		RBH	AAC71494.1	45.43	348	1
+M_gallisepticum	AAP56834.2		RBH	AAC71495.1	68.73	454	1
+M_gallisepticum	AAP56835.1		RBH	AAC71496.1	63.13	493	1
+M_gallisepticum	AAP56836.1		RBH	AAC71497.2	49.79	484	1
+M_gallisepticum	AAP56837.2		RBH	AAC71582.1	54.92	438	1
+M_gallisepticum	AAP56838.2		RBH	AAC71544.1	41.1	412	1
+M_gallisepticum	AAP56839.2		RBH	AAC71364.1	37.53	250	1
+M_gallisepticum	AAP56840.2		RBH	AAC71490.1	27.55	77.8	1
+M_gallisepticum	AAP56841.2		best hit not reciprocal	AAC71490.1	30.59	74.7	1
+M_gallisepticum	AAP56842.1		RBH	AAC71580.1	58.25	826	1
+M_gallisepticum	AAP56843.2		no hit				
+M_gallisepticum	AAP56844.1		RBH	AAC71595.1	53.27	343	1
+M_gallisepticum	AAP56845.2		RBH	AAC71596.1	38.2	379	1
+M_gallisepticum	AAP56846.1		no hit				
+M_gallisepticum	AAP56847.1		RBH	AAC71597.1	32.69	149	1
+M_gallisepticum	AAP56848.1		best hit not reciprocal	AAC71472.1	31.54	67	1
+M_gallisepticum	AAP56849.1		RBH	AAC71598.1	60.85	405	1
+M_gallisepticum	AAP56850.2		RBH	AAC71599.1	38.3	292	1
+M_gallisepticum	AAP56851.1		RBH	AAC71600.1	48.52	270	1
+M_gallisepticum	AAP56852.2		no hit				
+M_gallisepticum	AAP56853.1		no hit				
+M_gallisepticum	AAP56854.2		RBH	AAC71530.1	33.61	180	1
+M_gallisepticum	AAP56855.1		RBH	AAC71635.1	65.26	600	1
+M_gallisepticum	AAP56856.1		no hit				
+M_gallisepticum	AAP56857.1		RBH	AAC71349.1	52.63	148	1
+M_gallisepticum	AAP56858.1		RBH	AAC71244.1	26.47	79	1
+M_gallisepticum	AAP56859.2		no hit				
+M_gallisepticum	AAP56860.1		no hit				
+M_gallisepticum	AAP56861.1		RBH	AAC71242.1	59.26	225	1
+M_gallisepticum	AAP56862.2		no hit				
+M_gallisepticum	AAP56863.2		RBH	AAC71298.1	35.25	410	1
+M_gallisepticum	AAP56864.2		RBH	AAC71297.1	54.22	457	1
+M_gallisepticum	AAP56865.1		RBH	AAC71296.1	44.12	288	1
+M_gallisepticum	ADB96883.1		no hit				
+M_gallisepticum	ADB96884.1		no hit				
+M_gallisepticum	AAP56866.2		no hit				
+M_gallisepticum	ADB96885.1		no hit				
+M_gallisepticum	AAP56867.2		best hit not reciprocal	AAC71297.1	30.06	136	1
+M_gallisepticum	AAP56868.1		best hit not reciprocal	AAC71297.1	37.54	237	1
+M_gallisepticum	AAP56869.2		best hit not reciprocal	AAC71296.1	29.36	82.8	1
+M_gallisepticum	AAP56870.1		RBH	AAC71295.1	31.68	114	1
+M_gallisepticum	AAP56871.2		no hit				
+M_gallisepticum	AAP56872.2		no hit				
+M_gallisepticum	AAP56873.1		RBH	AAC71288.1	46.51	236	1
+M_gallisepticum	AAP56874.2		no hit				
+M_gallisepticum	AAP56875.2		best hit not reciprocal	AAC71502.2	21.67	42.4	1
+M_gallisepticum	AAP56876.1		no hit				
+M_gallisepticum	AAP56877.1		RBH	AAC71273.1	37.5	187	1
+M_gallisepticum	AAP56878.2		no hit				
+M_gallisepticum	AAP56879.2		RBH	AAC72448.1	30.95	74.3	1
+M_gallisepticum	AAP56880.2		RBH	AAC72447.1	56.67	67.8	1
+M_gallisepticum	AAP56881.1		no hit				
+M_gallisepticum	ADB96886.1		no hit				
+M_gallisepticum	ADB96887.1		no hit				
+M_gallisepticum	AAP56882.2		RBH	AAC71307.1	76.27	1122	1
+M_gallisepticum	AAP56883.1		RBH	AAC71306.1	72.08	242	1
+M_gallisepticum	AAP56884.2		RBH	AAC71305.1	85.29	236	1
+M_gallisepticum	AAP56885.1		RBH	AAC71533.1	58.74	254	1
+M_gallisepticum	AAP56886.2		no hit				
+M_gallisepticum	ADB96888.1		no hit				
+M_gallisepticum	ADB96889.1		no hit				
+M_gallisepticum	ADB96890.1		no hit				
+M_gallisepticum	AAP56887.2		no hit				
+M_gallisepticum	AAP56888.1		best hit not reciprocal	AAC71286.1	27.51	67.8	1
+M_gallisepticum	AAP56889.2		RBH	AAC71527.1	79.97	937	1
+M_gallisepticum	AAP56890.1		RBH	AAC71528.1	29.25	165	1
+M_gallisepticum	AAP56891.2		no hit				
+M_gallisepticum	AAP56892.2		no hit				
+M_gallisepticum	AAP56893.2		no hit				
+M_gallisepticum	AAP56894.1		RBH	AAC71347.1	31.82	53.9	1
+M_gallisepticum	AAP56895.1		RBH	AAC71346.1	34.11	163	1
+M_gallisepticum	AAP56896.2		RBH	AAC71345.1	43.48	112	1
+M_gallisepticum	AAP56897.2		RBH	AAC71344.1	46.55	297	1
+M_gallisepticum	AAP56898.2		best hit not reciprocal	AAC71487.1	25.18	58.2	1
+M_gallisepticum	AAP56899.2		RBH	AAC71343.1	27.6	85.1	1
+M_gallisepticum	AAP56900.1		no hit				
+M_gallisepticum	AAP56901.2		no hit				
+M_gallisepticum	AAP56902.2		no hit				
+M_gallisepticum	AAP56903.2		RBH	AAC71355.1	64.61	800	1
+M_gallisepticum	AAP56904.1		RBH	AAC72472.1	35.6	141	1
+M_gallisepticum	AAP56905.1		best hit not reciprocal	AAC72472.1	30.65	102	1
+M_gallisepticum	AAP56906.1		best hit not reciprocal	AAC72472.1	31.86	88.6	1
+M_gallisepticum	AAP56907.2		best hit not reciprocal	AAC71531.2	28.69	349	1
+M_gallisepticum	AAP56908.2		RBH	AAC71531.2	28.16	360	1
+M_gallisepticum	AAP56909.1		RBH	AAC71535.1	31.03	104	1
+M_gallisepticum	AAP56910.1		no hit				
+M_gallisepticum	AAP56911.2		no hit				
+M_gallisepticum	AAP56912.2		best hit not reciprocal	AAC71523.1	63.07	223	1
+M_gallisepticum	AAP56913.2		no hit				
+M_gallisepticum	AAP56914.2		best hit not reciprocal	AAC71535.1	31.38	108	1
+M_gallisepticum	AAP56915.1		RBH	AAC71536.1	24.25	49.7	1
+M_gallisepticum	AAP56916.2		no hit				
+M_gallisepticum	AAP56917.2		RBH	AAC71538.1	27.83	67	1
+M_gallisepticum	AAP56918.2		RBH	AAC71557.1	43.66	671	1
+M_gallisepticum	AAP56919.2		RBH	AAC71558.1	44.81	164	1
+M_gallisepticum	AAP56920.1		RBH	AAC71560.1	66.15	98.2	1
+M_gallisepticum	AAP56921.2		best hit not reciprocal	AAC71284.1	21.29	61.2	1
+M_gallisepticum	AAP56922.2		RBH	AAC71559.1	24.75	52.8	1
+M_gallisepticum	AAP56923.2		RBH	AAC71585.1	32.29	174	1
+M_gallisepticum	AAP56924.2		RBH	AAC71274.1	48.37	134	1
+M_gallisepticum	AAP56925.2		RBH	AAC71275.2	58.7	380	1
+M_gallisepticum	AAP56926.2		RBH	AAC71401.1	41.77	178	1
+M_gallisepticum	AAP56927.1		RBH	AAC71400.1	40.83	271	1
+M_gallisepticum	AAP56928.1		RBH	AAC71399.1	55	338	1
+M_gallisepticum	AAP56929.1		RBH	AAC71398.1	59.93	328	1
+M_gallisepticum	AAP56930.1		RBH	AAC72451.2	60.52	614	1
+M_gallisepticum	AAP56931.1		RBH	AAC72452.1	44.86	207	1
+M_gallisepticum	AAP56932.2		RBH	AAC71269.1	40.04	393	1
+M_gallisepticum	AAP56933.2		RBH	AAC71268.1	38.17	91.3	1
+M_gallisepticum	AAP56934.1		RBH	AAC71267.1	49.4	405	1
+M_gallisepticum	AAP56935.2		RBH	AAC71266.1	58.99	261	1
+M_gallisepticum	AAP56936.2		RBH	AAC71265.2	60.76	278	1
+M_gallisepticum	AAP56937.2		RBH	AAC71339.1	48.23	257	1
+M_gallisepticum	AAP56938.1		RBH	AAC71338.1	42.51	308	1
+M_gallisepticum	AAP56939.2		RBH	AAC71337.1	52.99	559	1
+M_gallisepticum	ADB96891.1		no hit				
+M_gallisepticum	ADB96892.1		no hit				
+M_gallisepticum	AAP56940.2		no hit				
+M_gallisepticum	AAP56941.1		no hit				
+M_gallisepticum	AAP56942.1		no hit				
+M_gallisepticum	AAP56943.1		no hit				
+M_gallisepticum	AAP56944.1		no hit				
+M_gallisepticum	AAP56945.1		no hit				
+M_gallisepticum	AAP56946.1		no hit				
+M_gallisepticum	AAP56947.1		no hit				
+M_gallisepticum	AAP56948.1		RBH	AAC71256.1	39.26	267	1
+M_gallisepticum	AAP56949.2		no hit				
+M_gallisepticum	AAP56950.2		RBH	AAC71351.1	37.62	68.2	1
+M_gallisepticum	AAP56951.2		RBH	AAC71650.2	34.74	288	1
+M_gallisepticum	AAP56952.1		no hit				
+M_gallisepticum	AAP56953.1		RBH	AAC71584.1	47.87	291	1
+M_gallisepticum	AAP56954.1		RBH	AAC71583.2	32.46	106	1
+M_gallisepticum	AAP56955.1		RBH	AAC71625.1	20.53	61.6	1
+M_gallisepticum	AAP56956.2		RBH	AAC71318.1	46.78	392	1
+M_gallisepticum	AAP56957.1		RBH	AAC71317.1	46.91	413	1
+M_gallisepticum	AAP56958.2		RBH	AAC71316.1	31.8	244	1
+M_gallisepticum	AAP56959.1		RBH	AAC71315.1	33.76	105	1
+M_gallisepticum	AAP56960.2		no hit				
+M_gallisepticum	AAP56961.1		RBH	AAC71312.2	39.24	187	1
+M_gallisepticum	AAP56962.1		RBH	AAC71311.1	33.33	75.5	1
+M_gallisepticum	AAP56963.1		RBH	AAC71310.1	42.31	87.8	1
+M_gallisepticum	AAP56964.1		no hit				
+M_gallisepticum	AAP56965.1		RBH	AAC71308.1	37.35	92.4	1
+M_gallisepticum	AAP56966.2		no hit				
+M_gallisepticum	AAP56967.2		RBH	AAC71253.1	51.55	476	1
+M_gallisepticum	AAP56968.1		best hit not reciprocal	AAC71569.1	29.34	78.2	1
+M_gallisepticum	AAP56969.2		no hit				
+M_gallisepticum	AAP56970.1		best hit not reciprocal	AAC71487.1	24.72	47.8	1
+M_gallisepticum	AAP56971.2		RBH	AAC71521.1	53.73	356	1
+M_gallisepticum	AAP56972.2		RBH	AAC72462.1	40.88	183	1
+M_gallisepticum	AAP56973.1		RBH	AAC72463.1	37.62	311	1
+M_gallisepticum	AAP56974.2		RBH	AAC72464.1	62.39	157	1
+M_gallisepticum	AAP56975.1		RBH	AAC72465.1	53.45	248	1
+M_gallisepticum	AAP56976.2		RBH	AAC72466.2	58.14	103	1
+M_gallisepticum	AAP56977.2		RBH	AAC71397.1	60.83	148	1
+M_gallisepticum	AAP56978.1		RBH	AAC71396.1	48.45	319	1
+M_gallisepticum	AAP56979.1		RBH	AAC71395.2	57.02	155	1
+M_gallisepticum	AAP56980.1		RBH	AAC71394.1	73.39	187	1
+M_gallisepticum	AAP56981.1		RBH	AAC71393.1	81.08	63.2	1
+M_gallisepticum	AAP56982.1		RBH	AAC71391.1	56.52	84.3	1
+M_gallisepticum	AAP56983.2		RBH	AAC71342.1	41.76	90.9	1
+M_gallisepticum	AAP56984.1		RBH	AAC71340.1	46.65	611	1
+M_gallisepticum	ADB96893.1		no hit				
+M_gallisepticum	AAP56985.2		RBH	AAC71330.1	43.6	169	1
+M_gallisepticum	AAP56986.2		RBH	AAC71329.1	47.9	404	1
+M_gallisepticum	AAP56987.1		RBH	AAC71328.1	38.55	151	1
+M_gallisepticum	AAP56988.2		RBH	AAC71327.2	38.81	275	1
+M_gallisepticum	AAP56989.2		RBH	AAC71326.1	37.05	161	1
+M_gallisepticum	AAP56990.1		RBH	AAC71325.1	47.28	163	1
+M_gallisepticum	AAP56991.2		RBH	AAC71324.2	52.17	204	1
+M_gallisepticum	AAP56992.2		RBH	AAC71278.2	33.7	237	1
+M_gallisepticum	AAP56993.2		RBH	AAC71606.1	56.95	657	1
+M_gallisepticum	AAP56994.1		RBH	AAC71607.1	32.42	89.4	1
+M_gallisepticum	AAP56995.2		no hit				
+M_gallisepticum	AAP56996.1		no hit				
+M_gallisepticum	AAP56997.2		RBH	AAC71270.1	40.2	139	1
+M_gallisepticum	AAP56998.2		RBH	AAC71271.1	35.78	55.5	1
+M_gallisepticum	ADB96894.1		RBH	AAC71272.1	55.32	58.5	1
+M_gallisepticum	AAP56999.1		no hit				
+M_gallisepticum	AAP57000.1		no hit				
+M_gallisepticum	AAP57001.2		no hit				
+M_gallisepticum	AAP57002.1		no hit				
+M_gallisepticum	AAP57003.2		no hit				
+M_gallisepticum	AAP57004.2		no hit				
+M_gallisepticum	AAP57005.2		no hit				
+M_gallisepticum	AAP57006.1		best hit not reciprocal	AAC71629.1	42.28	238	1
+M_gallisepticum	AAP57007.2		best hit not reciprocal	AAC71627.1	38.68	327	1
+M_gallisepticum	AAP57008.2		no hit				
+M_gallisepticum	AAP57009.2		best hit not reciprocal	AAC71286.1	23.2	47.8	1
+M_gallisepticum	AAP57010.2		RBH	AAC71238.1	39.85	92.4	1
+M_gallisepticum	AAP57011.2		RBH	AAC71239.1	63.76	371	1
+M_gallisepticum	AAP57012.1		RBH	AAC71240.1	52.15	358	1
+M_gallisepticum	AAP57013.2		RBH	AAC71250.1	45.41	194	1
+M_gallisepticum	AAP57014.1		RBH	AAC71299.1	72.79	198	1
+M_gallisepticum	AAP57015.1		RBH	AAC71300.1	62.78	293	1
+M_gallisepticum	AAP57016.2		RBH	AAC71301.1	41.62	142	1
+M_gallisepticum	AAP57017.1		RBH	AAC71302.1	37.86	200	1
+M_gallisepticum	AAP57018.2		RBH	AAC71279.1	30.11	238	1
+M_gallisepticum	AAP57019.2		no hit				
+M_gallisepticum	AAP57020.1		no hit				
+M_gallisepticum	AAP57021.2		no hit				
+M_gallisepticum	AAP57022.2		no hit				
+M_gallisepticum	AAP57023.2		no hit				
+M_gallisepticum	AAP57024.2		no hit				
+M_gallisepticum	AAP57025.2		no hit				
+M_gallisepticum	AAP57026.2		no hit				
+M_gallisepticum	AAP57027.2		no hit				
+M_gallisepticum	AAP57028.1		RBH	AAC71472.1	50.41	223	1
+M_gallisepticum	AAP57029.2		RBH	AAC71473.1	41.67	348	1
+M_gallisepticum	AAP57030.1		no hit				
+M_gallisepticum	AAP57031.1		no hit				
+M_gallisepticum	AAP57032.2		no hit				
+M_gallisepticum	AAP57033.2		no hit				
+M_gallisepticum	AAP57034.2		no hit				
+M_gallisepticum	AAP57035.1		no hit				
+M_gallisepticum	AAP57036.1		no hit				
+M_gallisepticum	AAP57037.1		no hit				
+M_gallisepticum	AAP57038.2		no hit				
+M_gallisepticum	AAP57040.2		no hit				
+M_gallisepticum	AAP57041.2		no hit				
+M_gallisepticum	AAP57042.1		no hit				
+M_gallisepticum	AAP57043.1		no hit				
+M_gallisepticum	AAP57044.2		no hit				
+M_gallisepticum	ADB96895.1		no hit				
+M_gallisepticum	AAP57047.2		no hit				
+M_gallisepticum	AAP57048.2		no hit				
+M_gallisepticum	ADB96896.1		no hit				
+M_gallisepticum	AAP57049.2		no hit				
+M_gallisepticum	AAP57050.2		RBH	AAC71474.1	41.67	526	1
+M_gallisepticum	AAP57051.2		RBH	AAC71636.1	52.83	181	1
+M_gallisepticum	AAP57052.2		RBH	AAC71234.2	35.53	457	1
+M_gallisepticum	AAP57053.1		no hit				
+M_gallisepticum	AAP57054.1		no hit				
+M_gallisepticum	ADB96897.1		no hit				
+M_gallisepticum	ADB96898.1		no hit				
+M_gallisepticum	ADB96899.1		no hit				
+M_gallisepticum	AAP57055.2		no hit				
+M_gallisepticum	AAP57056.2		no hit				
+M_gallisepticum	AAP57057.2		no hit				
+M_gallisepticum	AAP57058.2		no hit				
+M_gallisepticum	AAP57059.1		no hit				
+M_gallisepticum	AAP57060.2		no hit				
+M_gallisepticum	AAP57061.2		no hit				
+M_gallisepticum	AAP57062.1		RBH	AAC72481.2	40.06	258	1
+M_gallisepticum	AAP57063.1		RBH	AAC72482.1	49.19	488	1
+M_gallisepticum	AAP57064.2		RBH	AAC71229.2	30.25	134	1
+M_gallisepticum	AAP57065.1		RBH	AAC71304.1	42.82	249	1
+M_gallisepticum	AAP57066.2		RBH	AAC71303.1	43.43	261	1
+M_gallisepticum	AAP57067.2		no hit				
+M_gallisepticum	AAP57068.2		RBH	AAC71225.1	42.02	202	1
+M_gallisepticum	AAP57069.2		RBH	AAC71224.1	44.4	336	1
+M_gallisepticum	AAP57070.2		RBH	AAC71223.1	29.41	80.9	1
+M_gallisepticum	AAP57071.2		RBH	AAC71222.1	39.68	136	1
+M_gallisepticum	AAP57072.2		RBH	AAC71221.1	49.29	411	1
+M_gallisepticum	AAP57073.1		RBH	AAC71220.1	60.34	1009	1
+M_gallisepticum	AAP57074.1		RBH	AAC71219.1	64.55	887	1
+M_gallisepticum	AAP57075.2		RBH	AAC71218.2	45.99	265	1
+M_gallisepticum	AAP57076.2		RBH	AAC71217.2	25.45	73.9	1
