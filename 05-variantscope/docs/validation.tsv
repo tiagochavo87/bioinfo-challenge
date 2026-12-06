@@ -1,0 +1,41 @@
+dataset	metric	variantscope	reference	reference_tool	match
+phase3_chr22_APOL1_40kb.vcf.gz	records	1421.0	1421.0	bcftools stats	True
+phase3_chr22_APOL1_40kb.vcf.gz	SNV sites	1379.0	1379.0	bcftools stats	True
+phase3_chr22_APOL1_40kb.vcf.gz	multiallelic sites	8.0	8.0	bcftools stats	True
+phase3_chr22_APOL1_40kb.vcf.gz	multiallelic SNV sites	7.0	7.0	bcftools stats	True
+phase3_chr22_APOL1_40kb.vcf.gz	transitions	966.0	966.0	bcftools stats	True
+phase3_chr22_APOL1_40kb.vcf.gz	transversions	420.0	420.0	bcftools stats	True
+phase3_chr22_APOL1_40kb.vcf.gz	indel + other sites	42.0	42.0	bcftools stats	True
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	records	2051.0	2051.0	bcftools stats	True
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	SNV sites	1815.0	1815.0	bcftools stats	True
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	multiallelic sites	0.0	0.0	bcftools stats	True
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	multiallelic SNV sites	0.0	0.0	bcftools stats	True
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	transitions	1213.0	1213.0	bcftools stats	True
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	transversions	602.0	602.0	bcftools stats	True
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	indel + other sites	236.0	236.0	bcftools stats	True
+phase3_chr22_36-38Mb.vcf.gz	records	64287.0	64287.0	bcftools stats	True
+phase3_chr22_36-38Mb.vcf.gz	SNV sites	61954.0	61954.0	bcftools stats	True
+phase3_chr22_36-38Mb.vcf.gz	multiallelic sites	318.0	318.0	bcftools stats	True
+phase3_chr22_36-38Mb.vcf.gz	multiallelic SNV sites	206.0	206.0	bcftools stats	True
+phase3_chr22_36-38Mb.vcf.gz	transitions	44227.0	44227.0	bcftools stats	True
+phase3_chr22_36-38Mb.vcf.gz	transversions	17935.0	17935.0	bcftools stats	True
+phase3_chr22_36-38Mb.vcf.gz	indel + other sites	2366.0	2366.0	bcftools stats	True
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	records	96254.0	96254.0	bcftools stats	True
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	SNV sites	82215.0	82215.0	bcftools stats	True
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	multiallelic sites	0.0	0.0	bcftools stats	True
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	multiallelic SNV sites	0.0	0.0	bcftools stats	True
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	transitions	56732.0	56732.0	bcftools stats	True
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	transversions	25483.0	25483.0	bcftools stats	True
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	indel + other sites	14039.0	14039.0	bcftools stats	True
+phase3_chr22_APOL1_40kb.vcf.gz	Hudson Fst AFR-EUR	0.150324	0.150324	scikit-allel	True
+phase3_chr22_APOL1_40kb.vcf.gz	Hudson Fst EAS-EUR	0.113882	0.113882	scikit-allel	True
+phase3_chr22_APOL1_40kb.vcf.gz	Hudson Fst AFR-EAS	0.216497	0.216497	scikit-allel	True
+phase3_chr22_APOL1_40kb.vcf.gz	π per kb AFR	0.997148	0.997148	scikit-allel	True
+phase3_chr22_APOL1_40kb.vcf.gz	π per kb EUR	1.138575	1.138575	scikit-allel	True
+phase3_chr22_APOL1_40kb.vcf.gz	Tajima's D EUR	-0.579452	-0.579452	scikit-allel	True
+phase3_chr22_36-38Mb.vcf.gz	Hudson Fst AFR-EUR	0.143406	0.143406	scikit-allel	True
+phase3_chr22_36-38Mb.vcf.gz	Hudson Fst EAS-EUR	0.106536	0.106536	scikit-allel	True
+phase3_chr22_36-38Mb.vcf.gz	Hudson Fst AFR-EAS	0.198396	0.198396	scikit-allel	True
+phase3_chr22_36-38Mb.vcf.gz	π per kb AFR	1.211637	1.211637	scikit-allel	True
+phase3_chr22_36-38Mb.vcf.gz	π per kb EUR	0.892405	0.892405	scikit-allel	True
+phase3_chr22_36-38Mb.vcf.gz	Tajima's D EUR	-0.836182	-0.836182	scikit-allel	True

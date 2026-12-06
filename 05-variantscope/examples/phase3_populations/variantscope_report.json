@@ -1,0 +1,715 @@
+{
+  "summary": {
+    "records": 40675,
+    "alleles": 40951,
+    "snv_sites": 38493,
+    "indel_sites": 2175,
+    "mnp_alleles": 0,
+    "snv_alleles": 38641,
+    "insertions": 931,
+    "deletions": 1345,
+    "complex": 2,
+    "sv_alleles": 32,
+    "star_alleles": 0,
+    "multiallelic_sites": 313,
+    "multiallelic_snv_sites": 204,
+    "positions_with_several_records": 52,
+    "ts": 27619,
+    "tv": 11022,
+    "ts_tv": 2.50580656868082
+  },
+  "funnel": {
+    "records read": 64287,
+    "no ALT allele in the selected samples": 23612,
+    "kept": 40675
+  },
+  "filters_seen": {
+    "PASS": 64287
+  },
+  "groups": [
+    {
+      "group": "CEU",
+      "samples": 99,
+      "segregating_alleles": 11530,
+      "private_alleles": 1907,
+      "singletons": 2880,
+      "common_alleles_5pct": 5592,
+      "ts_tv": 2.4691029900332224,
+      "pi_per_kb": 0.8758021720531879,
+      "mean_het_per_sample": 2019.2727272727273,
+      "mean_nonref_sites": 3152.989898989899,
+      "median_F": 0.01171541176921549
+    },
+    {
+      "group": "CHB",
+      "samples": 103,
+      "segregating_alleles": 9674,
+      "private_alleles": 2420,
+      "singletons": 2872,
+      "common_alleles_5pct": 4792,
+      "ts_tv": 2.5211097708082026,
+      "pi_per_kb": 0.7054031753949968,
+      "mean_het_per_sample": 1672.1650485436894,
+      "mean_nonref_sites": 3002.640776699029,
+      "median_F": -0.003698887530275159
+    },
+    {
+      "group": "FIN",
+      "samples": 99,
+      "segregating_alleles": 9800,
+      "private_alleles": 988,
+      "singletons": 1550,
+      "common_alleles_5pct": 5724,
+      "ts_tv": 2.4952076677316293,
+      "pi_per_kb": 0.8870384247290739,
+      "mean_het_per_sample": 2058.89898989899,
+      "mean_nonref_sites": 3216.3838383838383,
+      "median_F": -0.015777109552939234
+    },
+    {
+      "group": "GIH",
+      "samples": 103,
+      "segregating_alleles": 11458,
+      "private_alleles": 3035,
+      "singletons": 3164,
+      "common_alleles_5pct": 5334,
+      "ts_tv": 2.4342061650646336,
+      "pi_per_kb": 0.8489172814054042,
+      "mean_het_per_sample": 1942.2427184466019,
+      "mean_nonref_sites": 3146.009708737864,
+      "median_F": 0.011077501419776536
+    },
+    {
+      "group": "GWD",
+      "samples": 113,
+      "segregating_alleles": 18414,
+      "private_alleles": 2952,
+      "singletons": 4104,
+      "common_alleles_5pct": 8177,
+      "ts_tv": 2.4561871537040836,
+      "pi_per_kb": 1.189025072446375,
+      "mean_het_per_sample": 2730.097345132743,
+      "mean_nonref_sites": 4264.3185840707965,
+      "median_F": 0.0071364095681815684
+    },
+    {
+      "group": "JPT",
+      "samples": 104,
+      "segregating_alleles": 9312,
+      "private_alleles": 2000,
+      "singletons": 2401,
+      "common_alleles_5pct": 4961,
+      "ts_tv": 2.435907970419063,
+      "pi_per_kb": 0.7215844695082156,
+      "mean_het_per_sample": 1671.6826923076924,
+      "mean_nonref_sites": 2998.798076923077,
+      "median_F": 0.008076935724104447
+    },
+    {
+      "group": "LWK",
+      "samples": 99,
+      "segregating_alleles": 18622,
+      "private_alleles": 3328,
+      "singletons": 3672,
+      "common_alleles_5pct": 8507,
+      "ts_tv": 2.4783319705641866,
+      "pi_per_kb": 1.2290051345967246,
+      "mean_het_per_sample": 2858.191919191919,
+      "mean_nonref_sites": 4338.232323232323,
+      "median_F": -0.01469146325479111
+    },
+    {
+      "group": "PEL",
+      "samples": 85,
+      "segregating_alleles": 10794,
+      "private_alleles": 1577,
+      "singletons": 3902,
+      "common_alleles_5pct": 4448,
+      "ts_tv": 2.4446017699115044,
+      "pi_per_kb": 0.7185451105613903,
+      "mean_het_per_sample": 1652.5764705882352,
+      "mean_nonref_sites": 2905.1882352941175,
+      "median_F": 0.04805181757328456
+    },
+    {
+      "group": "YRI",
+      "samples": 108,
+      "segregating_alleles": 17547,
+      "private_alleles": 2062,
+      "singletons": 3328,
+      "common_alleles_5pct": 8332,
+      "ts_tv": 2.406696523779057,
+      "pi_per_kb": 1.1959668204043048,
+      "mean_het_per_sample": 2753.564814814815,
+      "mean_nonref_sites": 4322.407407407408,
+      "median_F": -0.01865722334437774
+    }
+  ],
+  "fst": [
+    {
+      "group_1": "CEU",
+      "group_2": "CHB",
+      "fst_hudson": 0.10924280063853925,
+      "sites": 14141
+    },
+    {
+      "group_1": "CEU",
+      "group_2": "FIN",
+      "fst_hudson": 0.006294694508651808,
+      "sites": 11755
+    },
+    {
+      "group_1": "CEU",
+      "group_2": "GIH",
+      "fst_hudson": 0.043963878834572284,
+      "sites": 13904
+    },
+    {
+      "group_1": "CEU",
+      "group_2": "GWD",
+      "fst_hudson": 0.17131538292999055,
+      "sites": 20590
+    },
+    {
+      "group_1": "CEU",
+      "group_2": "JPT",
+      "fst_hudson": 0.10758648997953114,
+      "sites": 13707
+    },
+    {
+      "group_1": "CEU",
+      "group_2": "LWK",
+      "fst_hudson": 0.15149680125819387,
+      "sites": 20810
+    },
+    {
+      "group_1": "CEU",
+      "group_2": "PEL",
+      "fst_hudson": 0.08436643007132781,
+      "sites": 13401
+    },
+    {
+      "group_1": "CEU",
+      "group_2": "YRI",
+      "fst_hudson": 0.1711340656545361,
+      "sites": 20091
+    },
+    {
+      "group_1": "CHB",
+      "group_2": "FIN",
+      "fst_hudson": 0.10163341760364601,
+      "sites": 12419
+    },
+    {
+      "group_1": "CHB",
+      "group_2": "GIH",
+      "fst_hudson": 0.06571306496922481,
+      "sites": 13964
+    },
+    {
+      "group_1": "CHB",
+      "group_2": "GWD",
+      "fst_hudson": 0.21899851309650936,
+      "sites": 20538
+    },
+    {
+      "group_1": "CHB",
+      "group_2": "JPT",
+      "fst_hudson": 0.011107372998793656,
+      "sites": 11060
+    },
+    {
+      "group_1": "CHB",
+      "group_2": "LWK",
+      "fst_hudson": 0.20541082111863904,
+      "sites": 20698
+    },
+    {
+      "group_1": "CHB",
+      "group_2": "PEL",
+      "fst_hudson": 0.16305175412816578,
+      "sites": 13461
+    },
+    {
+      "group_1": "CHB",
+      "group_2": "YRI",
+      "fst_hudson": 0.21367568131068215,
+      "sites": 19846
+    },
+    {
+      "group_1": "FIN",
+      "group_2": "GIH",
+      "fst_hudson": 0.041157266125644985,
+      "sites": 12457
+    },
+    {
+      "group_1": "FIN",
+      "group_2": "GWD",
+      "fst_hudson": 0.16485751051355474,
+      "sites": 19524
+    },
+    {
+      "group_1": "FIN",
+      "group_2": "JPT",
+      "fst_hudson": 0.0974212467294736,
+      "sites": 12047
+    },
+    {
+      "group_1": "FIN",
+      "group_2": "LWK",
+      "fst_hudson": 0.14669740673105205,
+      "sites": 19746
+    },
+    {
+      "group_1": "FIN",
+      "group_2": "PEL",
+      "fst_hudson": 0.08173311504733766,
+      "sites": 12188
+    },
+    {
+      "group_1": "FIN",
+      "group_2": "YRI",
+      "fst_hudson": 0.1637955667954172,
+      "sites": 18998
+    },
+    {
+      "group_1": "GIH",
+      "group_2": "GWD",
+      "fst_hudson": 0.16383436799777057,
+      "sites": 20943
+    },
+    {
+      "group_1": "GIH",
+      "group_2": "JPT",
+      "fst_hudson": 0.06592851671994071,
+      "sites": 13535
+    },
+    {
+      "group_1": "GIH",
+      "group_2": "LWK",
+      "fst_hudson": 0.14638916437529426,
+      "sites": 21151
+    },
+    {
+      "group_1": "GIH",
+      "group_2": "PEL",
+      "fst_hudson": 0.11846684853498762,
+      "sites": 13858
+    },
+    {
+      "group_1": "GIH",
+      "group_2": "YRI",
+      "fst_hudson": 0.16045781288383243,
+      "sites": 20381
+    },
+    {
+      "group_1": "GWD",
+      "group_2": "JPT",
+      "fst_hudson": 0.2188259183528491,
+      "sites": 20109
+    },
+    {
+      "group_1": "GWD",
+      "group_2": "LWK",
+      "fst_hudson": 0.016453969829643932,
+      "sites": 21296
+    },
+    {
+      "group_1": "GWD",
+      "group_2": "PEL",
+      "fst_hudson": 0.23404276530308976,
+      "sites": 19375
+    },
+    {
+      "group_1": "GWD",
+      "group_2": "YRI",
+      "fst_hudson": 0.010494025516602034,
+      "sites": 19806
+    },
+    {
+      "group_1": "JPT",
+      "group_2": "LWK",
+      "fst_hudson": 0.20506735137150325,
+      "sites": 20230
+    },
+    {
+      "group_1": "JPT",
+      "group_2": "PEL",
+      "fst_hudson": 0.1571489181021628,
+      "sites": 13058
+    },
+    {
+      "group_1": "JPT",
+      "group_2": "YRI",
+      "fst_hudson": 0.21296486223692426,
+      "sites": 19377
+    },
+    {
+      "group_1": "LWK",
+      "group_2": "PEL",
+      "fst_hudson": 0.2152242917925967,
+      "sites": 19629
+    },
+    {
+      "group_1": "LWK",
+      "group_2": "YRI",
+      "fst_hudson": 0.014976191800382968,
+      "sites": 20155
+    },
+    {
+      "group_1": "PEL",
+      "group_2": "YRI",
+      "fst_hudson": 0.2345805528871191,
+      "sites": 18789
+    }
+  ],
+  "top_differentiated": [
+    {
+      "chrom": "22",
+      "pos": 37004171,
+      "id": "rs5756259",
+      "ref": "C",
+      "alt": "T",
+      "type": "SNV",
+      "AF": 0.5799561883899234,
+      "AF_CEU": 0.7121212121212122,
+      "AF_CHB": 0.9805825242718447,
+      "AF_FIN": 0.7474747474747475,
+      "AF_GIH": 0.7087378640776699,
+      "AF_GWD": 0.11946902654867257,
+      "AF_JPT": 0.9567307692307693,
+      "AF_LWK": 0.06060606060606061,
+      "AF_PEL": 0.8823529411764706,
+      "AF_YRI": 0.1574074074074074,
+      "max_af_group": "CHB",
+      "min_af_group": "LWK",
+      "delta_af": 0.9199764636657841
+    },
+    {
+      "chrom": "22",
+      "pos": 37342378,
+      "id": "rs131848",
+      "ref": "A",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.4715224534501643,
+      "AF_CEU": 0.24242424242424243,
+      "AF_CHB": 0.05825242718446602,
+      "AF_FIN": 0.21212121212121213,
+      "AF_GIH": 0.4174757281553398,
+      "AF_GWD": 0.9026548672566371,
+      "AF_JPT": 0.13942307692307693,
+      "AF_LWK": 0.9747474747474747,
+      "AF_PEL": 0.24705882352941178,
+      "AF_YRI": 0.9490740740740741,
+      "max_af_group": "LWK",
+      "min_af_group": "CHB",
+      "delta_af": 0.9164950475630087
+    },
+    {
+      "chrom": "22",
+      "pos": 36615183,
+      "id": "rs132753",
+      "ref": "T",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.33515881708652795,
+      "AF_CEU": 0.21717171717171718,
+      "AF_CHB": 0.8786407766990292,
+      "AF_FIN": 0.25252525252525254,
+      "AF_GIH": 0.46601941747572817,
+      "AF_GWD": 0.017699115044247787,
+      "AF_JPT": 0.9038461538461539,
+      "AF_LWK": 0.0,
+      "AF_PEL": 0.29411764705882354,
+      "AF_YRI": 0.0,
+      "max_af_group": "JPT",
+      "min_af_group": "LWK",
+      "delta_af": 0.9038461538461539
+    },
+    {
+      "chrom": "22",
+      "pos": 36919447,
+      "id": "rs2076084",
+      "ref": "C",
+      "alt": "T",
+      "type": "SNV",
+      "AF": 0.45454545454545453,
+      "AF_CEU": 0.21717171717171718,
+      "AF_CHB": 0.12135922330097088,
+      "AF_FIN": 0.2727272727272727,
+      "AF_GIH": 0.32038834951456313,
+      "AF_GWD": 0.9026548672566371,
+      "AF_JPT": 0.20673076923076922,
+      "AF_LWK": 0.8787878787878788,
+      "AF_PEL": 0.07058823529411765,
+      "AF_YRI": 0.9675925925925926,
+      "max_af_group": "YRI",
+      "min_af_group": "PEL",
+      "delta_af": 0.8970043572984749
+    },
+    {
+      "chrom": "22",
+      "pos": 36556964,
+      "id": "rs916334",
+      "ref": "C",
+      "alt": "T",
+      "type": "SNV",
+      "AF": 0.41511500547645125,
+      "AF_CEU": 0.3787878787878788,
+      "AF_CHB": 0.9029126213592233,
+      "AF_FIN": 0.3939393939393939,
+      "AF_GIH": 0.4077669902912621,
+      "AF_GWD": 0.022123893805309734,
+      "AF_JPT": 0.8461538461538461,
+      "AF_LWK": 0.050505050505050504,
+      "AF_PEL": 0.8294117647058824,
+      "AF_YRI": 0.013888888888888888,
+      "max_af_group": "CHB",
+      "min_af_group": "YRI",
+      "delta_af": 0.8890237324703345
+    },
+    {
+      "chrom": "22",
+      "pos": 36542131,
+      "id": "rs132630",
+      "ref": "C",
+      "alt": "A",
+      "type": "SNV",
+      "AF": 0.36911281489594744,
+      "AF_CEU": 0.29292929292929293,
+      "AF_CHB": 0.883495145631068,
+      "AF_FIN": 0.3333333333333333,
+      "AF_GIH": 0.3106796116504854,
+      "AF_GWD": 0.008849557522123894,
+      "AF_JPT": 0.7836538461538461,
+      "AF_LWK": 0.005050505050505051,
+      "AF_PEL": 0.8117647058823529,
+      "AF_YRI": 0.0,
+      "max_af_group": "CHB",
+      "min_af_group": "YRI",
+      "delta_af": 0.883495145631068
+    },
+    {
+      "chrom": "22",
+      "pos": 36553181,
+      "id": "rs132649",
+      "ref": "A",
+      "alt": "G",
+      "type": "SNV",
+      "AF": 0.3877327491785323,
+      "AF_CEU": 0.3333333333333333,
+      "AF_CHB": 0.8786407766990292,
+      "AF_FIN": 0.37373737373737376,
+      "AF_GIH": 0.3883495145631068,
+      "AF_GWD": 0.01327433628318584,
+      "AF_JPT": 0.7884615384615384,
+      "AF_LWK": 0.0,
+      "AF_PEL": 0.8235294117647058,
+      "AF_YRI": 0.0,
+      "max_af_group": "CHB",
+      "min_af_group": "LWK",
+      "delta_af": 0.8786407766990292
+    },
+    {
+      "chrom": "22",
+      "pos": 37569796,
+      "id": "rs5756534",
+      "ref": "G",
+      "alt": "T",
+      "type": "SNV",
+      "AF": 0.6746987951807228,
+      "AF_CEU": 0.9090909090909091,
+      "AF_CHB": 0.9951456310679612,
+      "AF_FIN": 0.8080808080808081,
+      "AF_GIH": 0.8883495145631068,
+      "AF_GWD": 0.12389380530973451,
+      "AF_JPT": 1.0,
+      "AF_LWK": 0.20707070707070707,
+      "AF_PEL": 0.9705882352941176,
+      "AF_YRI": 0.28703703703703703,
+      "max_af_group": "JPT",
+      "min_af_group": "GWD",
+      "delta_af": 0.8761061946902655
+    },
+    {
+      "chrom": "22",
+      "pos": 36557500,
+      "id": "rs132654",
+      "ref": "C",
+      "alt": "T",
+      "type": "SNV",
+      "AF": 0.4112814895947426,
+      "AF_CEU": 0.37373737373737376,
+      "AF_CHB": 0.8883495145631068,
+      "AF_FIN": 0.3888888888888889,
+      "AF_GIH": 0.4077669902912621,
+      "AF_GWD": 0.022123893805309734,
+      "AF_JPT": 0.8365384615384616,
+      "AF_LWK": 0.050505050505050504,
+      "AF_PEL": 0.8294117647058824,
+      "AF_YRI": 0.013888888888888888,
+      "max_af_group": "CHB",
+      "min_af_group": "YRI",
+      "delta_af": 0.874460625674218
+    },
+    {
+      "chrom": "22",
+      "pos": 37171611,
+      "id": "rs2009667",
+      "ref": "A",
+      "alt": "G",
+      "type": "SNV",
+      "AF": 0.41073384446878425,
+      "AF_CEU": 0.6060606060606061,
+      "AF_CHB": 0.8883495145631068,
+      "AF_FIN": 0.5454545454545454,
+      "AF_GIH": 0.45145631067961167,
+      "AF_GWD": 0.04424778761061947,
+      "AF_JPT": 0.7692307692307693,
+      "AF_LWK": 0.015151515151515152,
+      "AF_PEL": 0.40588235294117647,
+      "AF_YRI": 0.018518518518518517,
+      "max_af_group": "CHB",
+      "min_af_group": "LWK",
+      "delta_af": 0.8731979994115917
+    }
+  ],
+  "pca_variance": [
+    0.16597484291195375,
+    0.04538886960883832,
+    0.027664834316211247,
+    0.023646739759498273
+  ],
+  "tstv_by_filter": [],
+  "focus": [
+    {
+      "chrom": "22",
+      "pos": 36661906,
+      "id": "rs73885319",
+      "ref": "A",
+      "alt": "G",
+      "type": "SNV",
+      "filter": "PASS",
+      "AF": 0.08050383351588171,
+      "AF_CEU": 0.0,
+      "AF_CHB": 0.0,
+      "AF_FIN": 0.0,
+      "AF_GIH": 0.0,
+      "AF_GWD": 0.24336283185840707,
+      "AF_JPT": 0.0,
+      "AF_LWK": 0.05555555555555555,
+      "AF_PEL": 0.0,
+      "AF_YRI": 0.375
+    },
+    {
+      "chrom": "22",
+      "pos": 36662034,
+      "id": "rs60910145",
+      "ref": "T",
+      "alt": "G",
+      "type": "SNV",
+      "filter": "PASS",
+      "AF": 0.08050383351588171,
+      "AF_CEU": 0.0,
+      "AF_CHB": 0.0,
+      "AF_FIN": 0.0,
+      "AF_GIH": 0.0,
+      "AF_GWD": 0.24336283185840707,
+      "AF_JPT": 0.0,
+      "AF_LWK": 0.05555555555555555,
+      "AF_PEL": 0.0,
+      "AF_YRI": 0.375
+    },
+    {
+      "chrom": "22",
+      "pos": 36662041,
+      "id": "rs143830837",
+      "ref": "AATAATT",
+      "alt": "A",
+      "type": "DEL",
+      "filter": "PASS",
+      "AF": 0.04326396495071194,
+      "AF_CEU": 0.0,
+      "AF_CHB": 0.0,
+      "AF_FIN": 0.0,
+      "AF_GIH": 0.0,
+      "AF_GWD": 0.19469026548672566,
+      "AF_JPT": 0.0,
+      "AF_LWK": 0.09090909090909091,
+      "AF_PEL": 0.0,
+      "AF_YRI": 0.0787037037037037
+    }
+  ],
+  "info_checks": [],
+  "spectrum": [
+    {
+      "class": "C>A",
+      "count": 3510,
+      "fraction": 0.09083615848451126
+    },
+    {
+      "class": "C>G",
+      "count": 3437,
+      "fraction": 0.08894697342201288
+    },
+    {
+      "class": "C>T",
+      "count": 19133,
+      "fraction": 0.49514764110659665
+    },
+    {
+      "class": "T>A",
+      "count": 1889,
+      "fraction": 0.048885898398074584
+    },
+    {
+      "class": "T>C",
+      "count": 8486,
+      "fraction": 0.2196112937035791
+    },
+    {
+      "class": "T>G",
+      "count": 2186,
+      "fraction": 0.05657203488522554
+    }
+  ],
+  "region": "22:36,000,047-37,999,990",
+  "samples": 913,
+  "meta": {
+    "input": "data/large/phase3_chr22_36-38Mb.vcf.gz",
+    "sha256": "684a0c6c7223e3b7c4c070973c83fbbf79ba2f6eb6e1cf4ea7933bad03a0eaa9",
+    "filters": {},
+    "panel": "data/1000g_phase3.panel",
+    "panel_sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+    "group_by": "population",
+    "reference": null,
+    "window_bp": 50000,
+    "command": "variantscope stats data/large/phase3_chr22_36-38Mb.vcf.gz --panel data/1000g_phase3.panel --group-by population --groups YRI,LWK,GWD,CEU,FIN,CHB,JPT,GIH,PEL --highlight APOL1:36649117-36663577 --focus rs73885319,rs60910145,rs143830837 --name 1000 Genomes phase 3, chr22 36-38 Mb, 9 populations -o examples/phase3_populations",
+    "versions": {
+      "variantscope": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2"
+    },
+    "argv": [
+      "stats",
+      "data/large/phase3_chr22_36-38Mb.vcf.gz",
+      "--panel",
+      "data/1000g_phase3.panel",
+      "--group-by",
+      "population",
+      "--groups",
+      "YRI,LWK,GWD,CEU,FIN,CHB,JPT,GIH,PEL",
+      "--highlight",
+      "APOL1:36649117-36663577",
+      "--focus",
+      "rs73885319,rs60910145,rs143830837",
+      "--name",
+      "1000 Genomes phase 3, chr22 36-38 Mb, 9 populations",
+      "-o",
+      "examples/phase3_populations"
+    ]
+  }
+}

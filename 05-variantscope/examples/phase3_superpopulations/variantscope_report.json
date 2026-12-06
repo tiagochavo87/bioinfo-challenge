@@ -1,0 +1,484 @@
+{
+  "summary": {
+    "records": 64116,
+    "alleles": 64462,
+    "snv_sites": 61783,
+    "indel_sites": 2324,
+    "mnp_alleles": 0,
+    "snv_alleles": 61991,
+    "insertions": 969,
+    "deletions": 1458,
+    "complex": 2,
+    "sv_alleles": 42,
+    "star_alleles": 0,
+    "multiallelic_sites": 318,
+    "multiallelic_snv_sites": 206,
+    "positions_with_several_records": 73,
+    "ts": 44123,
+    "tv": 17868,
+    "ts_tv": 2.4693866129393327
+  },
+  "funnel": {
+    "records read": 64287,
+    "no ALT allele in the selected samples": 171,
+    "kept": 64116
+  },
+  "filters_seen": {
+    "PASS": 64287
+  },
+  "groups": [
+    {
+      "group": "AFR",
+      "samples": 661,
+      "segregating_alleles": 32771,
+      "private_alleles": 14658,
+      "singletons": 9674,
+      "common_alleles_5pct": 8249,
+      "ts_tv": 2.510672297682913,
+      "pi_per_kb": 1.2116370185358631,
+      "mean_het_per_sample": 2762.1633888048414,
+      "mean_nonref_sites": 4262.332829046899,
+      "median_F": -0.0003910523189059936
+    },
+    {
+      "group": "AMR",
+      "samples": 347,
+      "segregating_alleles": 22128,
+      "private_alleles": 4008,
+      "singletons": 7602,
+      "common_alleles_5pct": 5525,
+      "ts_tv": 2.474380726162199,
+      "pi_per_kb": 0.8901247829497959,
+      "mean_het_per_sample": 1997.7982708933719,
+      "mean_nonref_sites": 3180.351585014409,
+      "median_F": 0.028271948039054084
+    },
+    {
+      "group": "EAS",
+      "samples": 504,
+      "segregating_alleles": 18789,
+      "private_alleles": 9001,
+      "singletons": 8189,
+      "common_alleles_5pct": 4855,
+      "ts_tv": 2.495520605216006,
+      "pi_per_kb": 0.7061826791420114,
+      "mean_het_per_sample": 1631.482142857143,
+      "mean_nonref_sites": 2977.876984126984,
+      "median_F": 0.01046079144760535
+    },
+    {
+      "group": "EUR",
+      "samples": 503,
+      "segregating_alleles": 20247,
+      "private_alleles": 5465,
+      "singletons": 7740,
+      "common_alleles_5pct": 5692,
+      "ts_tv": 2.499256229081443,
+      "pi_per_kb": 0.8924048217690147,
+      "mean_het_per_sample": 2047.648111332008,
+      "mean_nonref_sites": 3207.1411530815108,
+      "median_F": 0.004334921986246357
+    },
+    {
+      "group": "SAS",
+      "samples": 489,
+      "segregating_alleles": 21388,
+      "private_alleles": 8621,
+      "singletons": 8003,
+      "common_alleles_5pct": 5419,
+      "ts_tv": 2.5673746207388897,
+      "pi_per_kb": 0.8557657152782013,
+      "mean_het_per_sample": 1940.357873210634,
+      "mean_nonref_sites": 3162.4621676891616,
+      "median_F": 0.018466128670773577
+    }
+  ],
+  "fst": [
+    {
+      "group_1": "AFR",
+      "group_2": "AMR",
+      "fst_hudson": 0.14364002417453192,
+      "sites": 36733
+    },
+    {
+      "group_1": "AFR",
+      "group_2": "EAS",
+      "fst_hudson": 0.19839582261450125,
+      "sites": 41107
+    },
+    {
+      "group_1": "AFR",
+      "group_2": "EUR",
+      "fst_hudson": 0.14340639855061255,
+      "sites": 38561
+    },
+    {
+      "group_1": "AFR",
+      "group_2": "SAS",
+      "fst_hudson": 0.1445698848324284,
+      "sites": 41728
+    },
+    {
+      "group_1": "AMR",
+      "group_2": "EAS",
+      "fst_hudson": 0.10584402834482969,
+      "sites": 31220
+    },
+    {
+      "group_1": "AMR",
+      "group_2": "EUR",
+      "fst_hudson": 0.019139547632970783,
+      "sites": 27689
+    },
+    {
+      "group_1": "AMR",
+      "group_2": "SAS",
+      "fst_hudson": 0.04917638228157538,
+      "sites": 31380
+    },
+    {
+      "group_1": "EAS",
+      "group_2": "EUR",
+      "fst_hudson": 0.10653553477297933,
+      "sites": 29690
+    },
+    {
+      "group_1": "EAS",
+      "group_2": "SAS",
+      "fst_hudson": 0.053514073034387294,
+      "sites": 29908
+    },
+    {
+      "group_1": "EUR",
+      "group_2": "SAS",
+      "fst_hudson": 0.04232479718551202,
+      "sites": 29568
+    }
+  ],
+  "top_differentiated": [
+    {
+      "chrom": "22",
+      "pos": 36615183,
+      "id": "rs132753",
+      "ref": "T",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.35483226837060705,
+      "AF_AFR": 0.024962178517397883,
+      "AF_AMR": 0.2896253602305475,
+      "AF_EAS": 0.8849206349206349,
+      "AF_EUR": 0.22465208747514911,
+      "AF_SAS": 0.434560327198364,
+      "max_af_group": "EAS",
+      "min_af_group": "AFR",
+      "delta_af": 0.859958456403237
+    },
+    {
+      "chrom": "22",
+      "pos": 36633564,
+      "id": "rs916263",
+      "ref": "T",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.6505591054313099,
+      "AF_AFR": 0.9757942511346445,
+      "AF_AMR": 0.7046109510086456,
+      "AF_EAS": 0.13095238095238096,
+      "AF_EUR": 0.7723658051689861,
+      "AF_SAS": 0.5828220858895705,
+      "max_af_group": "AFR",
+      "min_af_group": "EAS",
+      "delta_af": 0.8448418701822635
+    },
+    {
+      "chrom": "22",
+      "pos": 36633836,
+      "id": "rs916264",
+      "ref": "A",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.6511581469648562,
+      "AF_AFR": 0.9757942511346445,
+      "AF_AMR": 0.707492795389049,
+      "AF_EAS": 0.13194444444444445,
+      "AF_EUR": 0.7723658051689861,
+      "AF_SAS": 0.5828220858895705,
+      "max_af_group": "AFR",
+      "min_af_group": "EAS",
+      "delta_af": 0.8438498066902
+    },
+    {
+      "chrom": "22",
+      "pos": 36634217,
+      "id": "rs762965",
+      "ref": "T",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.6521565495207667,
+      "AF_AFR": 0.9750378214826021,
+      "AF_AMR": 0.7089337175792507,
+      "AF_EAS": 0.1378968253968254,
+      "AF_EUR": 0.7733598409542743,
+      "AF_SAS": 0.5807770961145194,
+      "max_af_group": "AFR",
+      "min_af_group": "EAS",
+      "delta_af": 0.8371409960857767
+    },
+    {
+      "chrom": "22",
+      "pos": 37342378,
+      "id": "rs131848",
+      "ref": "A",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.4402955271565495,
+      "AF_AFR": 0.9084720121028744,
+      "AF_AMR": 0.31412103746397696,
+      "AF_EAS": 0.07341269841269842,
+      "AF_EUR": 0.2624254473161034,
+      "AF_SAS": 0.45807770961145194,
+      "max_af_group": "AFR",
+      "min_af_group": "EAS",
+      "delta_af": 0.835059313690176
+    },
+    {
+      "chrom": "22",
+      "pos": 36593238,
+      "id": "rs132709",
+      "ref": "A",
+      "alt": "T",
+      "type": "SNV",
+      "AF": 0.5325479233226837,
+      "AF_AFR": 0.05370650529500756,
+      "AF_AMR": 0.5994236311239193,
+      "AF_EAS": 0.8809523809523809,
+      "AF_EUR": 0.5596421471172962,
+      "AF_SAS": 0.745398773006135,
+      "max_af_group": "EAS",
+      "min_af_group": "AFR",
+      "delta_af": 0.8272458756573734
+    },
+    {
+      "chrom": "22",
+      "pos": 36542131,
+      "id": "rs132630",
+      "ref": "C",
+      "alt": "A",
+      "type": "SNV",
+      "AF": 0.3959664536741214,
+      "AF_AFR": 0.02118003025718608,
+      "AF_AMR": 0.531700288184438,
+      "AF_EAS": 0.8303571428571429,
+      "AF_EUR": 0.29025844930417494,
+      "AF_SAS": 0.467280163599182,
+      "max_af_group": "EAS",
+      "min_af_group": "AFR",
+      "delta_af": 0.8091771125999568
+    },
+    {
+      "chrom": "22",
+      "pos": 36603014,
+      "id": "rs132741",
+      "ref": "A",
+      "alt": "C",
+      "type": "SNV",
+      "AF": 0.5453274760383386,
+      "AF_AFR": 0.11119515885022693,
+      "AF_AMR": 0.537463976945245,
+      "AF_EAS": 0.9196428571428571,
+      "AF_EUR": 0.5556660039761432,
+      "AF_SAS": 0.7413087934560327,
+      "max_af_group": "EAS",
+      "min_af_group": "AFR",
+      "delta_af": 0.8084476982926302
+    },
+    {
+      "chrom": "22",
+      "pos": 36553181,
+      "id": "rs132649",
+      "ref": "A",
+      "alt": "G",
+      "type": "SNV",
+      "AF": 0.420926517571885,
+      "AF_AFR": 0.024205748865355523,
+      "AF_AMR": 0.5605187319884726,
+      "AF_EAS": 0.8273809523809523,
+      "AF_EUR": 0.3359840954274354,
+      "AF_SAS": 0.5265848670756647,
+      "max_af_group": "EAS",
+      "min_af_group": "AFR",
+      "delta_af": 0.8031752035155968
+    },
+    {
+      "chrom": "22",
+      "pos": 36605725,
+      "id": "rs132748",
+      "ref": "A",
+      "alt": "G",
+      "type": "SNV",
+      "AF": 0.564297124600639,
+      "AF_AFR": 0.1459909228441755,
+      "AF_AMR": 0.5576368876080692,
+      "AF_EAS": 0.9474206349206349,
+      "AF_EUR": 0.5646123260437376,
+      "AF_SAS": 0.7392638036809815,
+      "max_af_group": "EAS",
+      "min_af_group": "AFR",
+      "delta_af": 0.8014297120764594
+    }
+  ],
+  "pca_variance": [
+    0.14419093332737465,
+    0.048880104777939665,
+    0.021476181504745253,
+    0.01767019468999511
+  ],
+  "tstv_by_filter": [],
+  "focus": [
+    {
+      "chrom": "22",
+      "pos": 36661906,
+      "id": "rs73885319",
+      "ref": "A",
+      "alt": "G",
+      "type": "SNV",
+      "filter": "PASS",
+      "AF": 0.0696884984025559,
+      "AF_AFR": 0.2594553706505295,
+      "AF_AMR": 0.008645533141210375,
+      "AF_EAS": 0.0,
+      "AF_EUR": 0.0,
+      "AF_SAS": 0.0
+    },
+    {
+      "chrom": "22",
+      "pos": 36662034,
+      "id": "rs60910145",
+      "ref": "T",
+      "alt": "G",
+      "type": "SNV",
+      "filter": "PASS",
+      "AF": 0.0694888178913738,
+      "AF_AFR": 0.2586989409984871,
+      "AF_AMR": 0.008645533141210375,
+      "AF_EAS": 0.0,
+      "AF_EUR": 0.0,
+      "AF_SAS": 0.0
+    },
+    {
+      "chrom": "22",
+      "pos": 36662041,
+      "id": "rs143830837",
+      "ref": "AATAATT",
+      "alt": "A",
+      "type": "DEL",
+      "filter": "PASS",
+      "AF": 0.03514376996805112,
+      "AF_AFR": 0.12859304084720122,
+      "AF_AMR": 0.008645533141210375,
+      "AF_EAS": 0.0,
+      "AF_EUR": 0.0,
+      "AF_SAS": 0.0
+    }
+  ],
+  "info_checks": [
+    {
+      "tag": "AF",
+      "alleles": 64462,
+      "max_abs_diff": 4.984025559207073e-07
+    },
+    {
+      "tag": "AFR_AF",
+      "alleles": 64462,
+      "max_abs_diff": 4.992435703488063e-05
+    },
+    {
+      "tag": "AMR_AF",
+      "alleles": 64462,
+      "max_abs_diff": 4.985590778106008e-05
+    },
+    {
+      "tag": "EAS_AF",
+      "alleles": 64462,
+      "max_abs_diff": 4.920634920635436e-05
+    },
+    {
+      "tag": "EUR_AF",
+      "alleles": 64462,
+      "max_abs_diff": 4.99005964215149e-05
+    },
+    {
+      "tag": "SAS_AF",
+      "alleles": 64462,
+      "max_abs_diff": 4.98977505112852e-05
+    }
+  ],
+  "spectrum": [
+    {
+      "class": "C>A",
+      "count": 5775,
+      "fraction": 0.09315868432514397
+    },
+    {
+      "class": "C>G",
+      "count": 5556,
+      "fraction": 0.0896259134390476
+    },
+    {
+      "class": "C>T",
+      "count": 30641,
+      "fraction": 0.4942814279492184
+    },
+    {
+      "class": "T>A",
+      "count": 3116,
+      "fraction": 0.050265361100804956
+    },
+    {
+      "class": "T>C",
+      "count": 13482,
+      "fraction": 0.21748318304269976
+    },
+    {
+      "class": "T>G",
+      "count": 3421,
+      "fraction": 0.05518543014308529
+    }
+  ],
+  "region": "22:36,000,047-37,999,998",
+  "samples": 2504,
+  "meta": {
+    "input": "data/large/phase3_chr22_36-38Mb.vcf.gz",
+    "sha256": "684a0c6c7223e3b7c4c070973c83fbbf79ba2f6eb6e1cf4ea7933bad03a0eaa9",
+    "filters": {},
+    "panel": "data/1000g_phase3.panel",
+    "panel_sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+    "group_by": "superpopulation",
+    "reference": null,
+    "window_bp": 50000,
+    "command": "variantscope stats data/large/phase3_chr22_36-38Mb.vcf.gz --panel data/1000g_phase3.panel --highlight APOL1:36649117-36663577 --highlight MYH9:36677327-36784063 --focus rs73885319,rs60910145,rs143830837 --name 1000 Genomes phase 3, chr22 36-38 Mb -o examples/phase3_superpopulations",
+    "versions": {
+      "variantscope": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2"
+    },
+    "argv": [
+      "stats",
+      "data/large/phase3_chr22_36-38Mb.vcf.gz",
+      "--panel",
+      "data/1000g_phase3.panel",
+      "--highlight",
+      "APOL1:36649117-36663577",
+      "--highlight",
+      "MYH9:36677327-36784063",
+      "--focus",
+      "rs73885319,rs60910145,rs143830837",
+      "--name",
+      "1000 Genomes phase 3, chr22 36-38 Mb",
+      "-o",
+      "examples/phase3_superpopulations"
+    ]
+  }
+}

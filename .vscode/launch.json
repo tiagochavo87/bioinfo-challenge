@@ -127,6 +127,38 @@
         "${workspaceFolder}/04-evorate/results/${fileBasenameNoExtension}"
       ],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "VariantScope: APOL1 slice (committed data)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "variantscope",
+      "cwd": "${workspaceFolder}/05-variantscope",
+      "args": [
+        "stats",
+        "data/phase3_chr22_APOL1_40kb.vcf.gz",
+        "--panel",
+        "data/1000g_phase3.panel",
+        "--focus",
+        "rs73885319",
+        "-o",
+        "results/apol1_small"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "VariantScope: VCF open in editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "variantscope",
+      "cwd": "${workspaceFolder}/05-variantscope",
+      "args": [
+        "stats",
+        "${file}",
+        "-o",
+        "${workspaceFolder}/05-variantscope/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
     }
   ]
 }

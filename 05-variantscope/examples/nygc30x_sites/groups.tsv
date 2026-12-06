@@ -1,0 +1,6 @@
+group	samples	segregating_alleles	private_alleles	singletons	common_alleles_5pct	ts_tv	pi_per_kb	mean_het_per_sample	mean_nonref_sites	median_F
+AFR	0	47434	22085	12169	9878	2.15941	1.26265			
+AMR	0	31609	6707	7613	6452	2.05982	0.921624			
+EAS	0	29089	13661	11268	5659	2.01768	0.74488			
+EUR	0	30299	8831	9586	6667	2.06051	0.927159			
+SAS	0	32791	13703	10919	6285	2.11559	0.894556			

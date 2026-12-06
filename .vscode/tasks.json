@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope"
       },
       "problemMatcher": []
     },
@@ -135,6 +135,51 @@
       "problemMatcher": []
     },
     {
+      "label": "VariantScope: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 05-variantscope/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 05-variantscope/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "VariantScope: download 1000 Genomes chr22 slices",
+      "type": "shell",
+      "command": "../.venv/bin/python scripts/fetch_1000g.py",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\python scripts/fetch_1000g.py"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/05-variantscope"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "VariantScope: APOL1 region, 2,504 genomes",
+      "type": "shell",
+      "command": "../.venv/bin/variantscope stats data/large/phase3_chr22_36-38Mb.vcf.gz --panel data/1000g_phase3.panel --highlight APOL1:36649117-36663577 --focus rs73885319,rs143830837 -o results/phase3",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\variantscope stats data/large/phase3_chr22_36-38Mb.vcf.gz --panel data/1000g_phase3.panel --highlight APOL1:36649117-36663577 --focus rs73885319,rs143830837 -o results/phase3"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/05-variantscope"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "VariantScope: run on open VCF",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/variantscope stats \"${file}\" -o \"results/${fileBasenameNoExtension}\"",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\variantscope stats \"${file}\" -o \"results/${fileBasenameNoExtension}\""
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/05-variantscope"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -143,7 +188,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },
