@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare"
       },
       "problemMatcher": []
     },
@@ -14,24 +14,58 @@
       "label": "GenoQC: tests",
       "type": "shell",
       "command": ".venv/bin/pytest 01-genoqc/tests -q",
-      "windows": { "command": ".venv\\Scripts\\pytest 01-genoqc/tests -q" },
-      "group": { "kind": "test", "isDefault": true },
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 01-genoqc/tests -q"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
       "problemMatcher": []
     },
     {
       "label": "GenoQC: chloroplast report",
       "type": "shell",
       "command": "../.venv/bin/genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast",
-      "windows": { "command": "..\\.venv\\Scripts\\genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast" },
-      "options": { "cwd": "${workspaceFolder}/01-genoqc" },
+      "windows": {
+        "command": "..\\.venv\\Scripts\\genoqc data/NC_000932.gb -o examples/arabidopsis_chloroplast"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/01-genoqc"
+      },
       "problemMatcher": []
     },
     {
       "label": "GenoQC: run on open file",
       "type": "shell",
       "command": "${workspaceFolder}/.venv/bin/genoqc \"${file}\" -o \"results/${fileBasenameNoExtension}\"",
-      "windows": { "command": "${workspaceFolder}\\.venv\\Scripts\\genoqc \"${file}\" -o \"results/${fileBasenameNoExtension}\"" },
-      "options": { "cwd": "${workspaceFolder}/01-genoqc" },
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\genoqc \"${file}\" -o \"results/${fileBasenameNoExtension}\""
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/01-genoqc"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PhyloCompare: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 02-phylocompare/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 02-phylocompare/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PhyloCompare: ML vs NJ tanglegram",
+      "type": "shell",
+      "command": "../.venv/bin/phylocompare compare data/pythonidae_ml.nex data/gene_trees/concatenated_nj.nwk -o results/ml_vs_nj --outgroup Candoia_aspera",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\phylocompare compare data/pythonidae_ml.nex data/gene_trees/concatenated_nj.nwk -o results/ml_vs_nj --outgroup Candoia_aspera"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/02-phylocompare"
+      },
       "problemMatcher": []
     },
     {
@@ -41,9 +75,9 @@
       "problemMatcher": []
     },
     {
-      "label": "Docker: GenoQC tests",
+      "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },

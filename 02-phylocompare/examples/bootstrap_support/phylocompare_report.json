@@ -1,0 +1,1410 @@
+{
+  "n_trees": 1001,
+  "taxa": [
+    "Antaresia_childreni",
+    "Antaresia_maculosa",
+    "Antaresia_melanocephalus",
+    "Antaresia_perthensis",
+    "Antaresia_ramsayi",
+    "Antaresia_stimsoni",
+    "Apodora_papuana",
+    "Bothrochilus_boa",
+    "Candoia_aspera",
+    "Liasis_albertisii",
+    "Liasis_fuscus",
+    "Liasis_mackloti",
+    "Liasis_olivaceus",
+    "Loxocemus_bicolor",
+    "Morelia_amethistina",
+    "Morelia_boeleni",
+    "Morelia_bredli",
+    "Morelia_carinata",
+    "Morelia_clastolepis",
+    "Morelia_kinghorni",
+    "Morelia_nauta",
+    "Morelia_oenpelliensis",
+    "Morelia_spilota",
+    "Morelia_tracyae",
+    "Morelia_viridisN",
+    "Morelia_viridisS",
+    "Python_curtus",
+    "Python_molurus",
+    "Python_regius",
+    "Python_reticulatus",
+    "Python_sebae",
+    "Python_timoriensis",
+    "Xenopeltis_unicolor"
+  ],
+  "consensus_newick": "(((((((((((Python_molurus:0,Python_sebae:0)0.99:0,Python_curtus:0)0.86:0,Python_regius:0)1.00:0,(Candoia_aspera:0,Loxocemus_bicolor:0,Xenopeltis_unicolor:0)0.97:0)0.94:0,(Python_reticulatus:0,Python_timoriensis:0)1.00:0)0.99:0,(((Apodora_papuana:0,Liasis_olivaceus:0)0.64:0,(Liasis_fuscus:0,Liasis_mackloti:0)1.00:0)0.94:0,(Antaresia_melanocephalus:0,Antaresia_ramsayi:0)1.00:0)0.86:0,(Bothrochilus_boa:0,Liasis_albertisii:0)1.00:0,Morelia_boeleni:0)0.60:0,((((((Morelia_kinghorni:0,Morelia_nauta:0)0.51:0,Morelia_clastolepis:0)0.98:0,Morelia_amethistina:0)0.74:0,Morelia_tracyae:0)1.00:0,Morelia_oenpelliensis:0)0.56:0,(Morelia_bredli:0,Morelia_spilota:0)1.00:0)1.00:0)0.92:0,((Morelia_viridisN:0,Morelia_viridisS:0)1.00:0,Morelia_carinata:0)0.91:0)0.98:0,Antaresia_maculosa:0)0.87:0,Antaresia_perthensis:0)1.00:0,Antaresia_childreni:0,Antaresia_stimsoni:0):0;",
+  "n_consensus_splits": 27,
+  "n_distinct_splits": 167,
+  "mean_rf_to_consensus": 8.508491508491508,
+  "reference": {
+    "label": "pythonidae_ml",
+    "n_splits": 30,
+    "mean_support": 0.8414918414918415,
+    "splits_below_0.5": 3,
+    "splits_at_1.0": 8,
+    "rf_to_consensus": 3,
+    "support": [
+      {
+        "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}",
+        "support": 0.2368
+      },
+      {
+        "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+        "support": 0.3307
+      },
+      {
+        "split": "{Candoia_aspera, Xenopeltis_unicolor}",
+        "support": 0.4316
+      },
+      {
+        "split": "{Morelia_kinghorni, Morelia_nauta}",
+        "support": 0.5115
+      },
+      {
+        "split": "{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_tracyae}",
+        "support": 0.5624
+      },
+      {
+        "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}",
+        "support": 0.5964
+      },
+      {
+        "split": "{Apodora_papuana, Liasis_olivaceus}",
+        "support": 0.6424
+      },
+      {
+        "split": "{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}",
+        "support": 0.7373
+      },
+      {
+        "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+        "support": 0.8611
+      },
+      {
+        "split": "{Python_curtus, Python_molurus, Python_sebae}",
+        "support": 0.8641
+      },
+      {
+        "split": "{Antaresia_childreni, Antaresia_perthensis, Antaresia_stimsoni}",
+        "support": 0.8651
+      },
+      {
+        "split": "{Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+        "support": 0.9061
+      },
+      {
+        "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+        "support": 0.9201
+      },
+      {
+        "split": "{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}",
+        "support": 0.9371
+      },
+      {
+        "split": "{Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+        "support": 0.9411
+      },
+      {
+        "split": "{Candoia_aspera, Loxocemus_bicolor, Xenopeltis_unicolor}",
+        "support": 0.969
+      },
+      {
+        "split": "{Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}",
+        "support": 0.976
+      },
+      {
+        "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni}",
+        "support": 0.977
+      },
+      {
+        "split": "{Python_molurus, Python_sebae}",
+        "support": 0.992
+      },
+      {
+        "split": "{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+        "support": 0.993
+      },
+      {
+        "split": "{Python_curtus, Python_molurus, Python_regius, Python_sebae}",
+        "support": 0.997
+      },
+      {
+        "split": "{Antaresia_childreni, Antaresia_stimsoni}",
+        "support": 0.997
+      },
+      {
+        "split": "{Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+        "support": 1.0
+      },
+      {
+        "split": "{Morelia_bredli, Morelia_spilota}",
+        "support": 1.0
+      },
+      {
+        "split": "{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_tracyae}",
+        "support": 1.0
+      },
+      {
+        "split": "{Morelia_viridisN, Morelia_viridisS}",
+        "support": 1.0
+      },
+      {
+        "split": "{Liasis_fuscus, Liasis_mackloti}",
+        "support": 1.0
+      },
+      {
+        "split": "{Antaresia_melanocephalus, Antaresia_ramsayi}",
+        "support": 1.0
+      },
+      {
+        "split": "{Bothrochilus_boa, Liasis_albertisii}",
+        "support": 1.0
+      },
+      {
+        "split": "{Python_reticulatus, Python_timoriensis}",
+        "support": 1.0
+      }
+    ]
+  },
+  "genus_monophyly": [
+    {
+      "genus": "Antaresia",
+      "n_taxa": 6,
+      "trees_monophyletic": 0,
+      "fraction": 0.0
+    },
+    {
+      "genus": "Liasis",
+      "n_taxa": 4,
+      "trees_monophyletic": 0,
+      "fraction": 0.0
+    },
+    {
+      "genus": "Morelia",
+      "n_taxa": 12,
+      "trees_monophyletic": 0,
+      "fraction": 0.0
+    },
+    {
+      "genus": "Python",
+      "n_taxa": 6,
+      "trees_monophyletic": 9,
+      "fraction": 0.009
+    }
+  ],
+  "pruned": {},
+  "split_frequencies": [
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi}",
+      "size": 2,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii}",
+      "size": 2,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Liasis_fuscus, Liasis_mackloti}",
+      "size": 2,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_bredli, Morelia_spilota}",
+      "size": 2,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_tracyae}",
+      "size": 5,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 8,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_viridisN, Morelia_viridisS}",
+      "size": 2,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_reticulatus, Python_timoriensis}",
+      "size": 2,
+      "count": 1001,
+      "frequency": 1.0,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_curtus, Python_molurus, Python_regius, Python_sebae}",
+      "size": 4,
+      "count": 998,
+      "frequency": 0.997,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_stimsoni}",
+      "size": 2,
+      "count": 998,
+      "frequency": 0.997,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 9,
+      "count": 994,
+      "frequency": 0.993,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_molurus, Python_sebae}",
+      "size": 2,
+      "count": 993,
+      "frequency": 0.992,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni}",
+      "size": 4,
+      "count": 978,
+      "frequency": 0.977,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}",
+      "size": 3,
+      "count": 977,
+      "frequency": 0.976,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Xenopeltis_unicolor}",
+      "size": 3,
+      "count": 970,
+      "frequency": 0.969,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+      "size": 4,
+      "count": 942,
+      "frequency": 0.9411,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}",
+      "size": 7,
+      "count": 938,
+      "frequency": 0.9371,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 7,
+      "count": 921,
+      "frequency": 0.9201,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 3,
+      "count": 907,
+      "frequency": 0.9061,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_perthensis, Antaresia_stimsoni}",
+      "size": 3,
+      "count": 866,
+      "frequency": 0.8651,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_curtus, Python_molurus, Python_sebae}",
+      "size": 3,
+      "count": 865,
+      "frequency": 0.8641,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+      "size": 6,
+      "count": 862,
+      "frequency": 0.8611,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}",
+      "size": 4,
+      "count": 738,
+      "frequency": 0.7373,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Liasis_olivaceus}",
+      "size": 2,
+      "count": 643,
+      "frequency": 0.6424,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}",
+      "size": 15,
+      "count": 597,
+      "frequency": 0.5964,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_tracyae}",
+      "size": 6,
+      "count": 563,
+      "frequency": 0.5624,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_kinghorni, Morelia_nauta}",
+      "size": 2,
+      "count": 512,
+      "frequency": 0.5115,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_clastolepis, Morelia_kinghorni}",
+      "size": 2,
+      "count": 480,
+      "frequency": 0.4795,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Xenopeltis_unicolor}",
+      "size": 2,
+      "count": 432,
+      "frequency": 0.4316,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_spilota, Morelia_tracyae}",
+      "size": 7,
+      "count": 402,
+      "frequency": 0.4016,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor}",
+      "size": 2,
+      "count": 374,
+      "frequency": 0.3736,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+      "size": 8,
+      "count": 331,
+      "frequency": 0.3307,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}",
+      "size": 7,
+      "count": 284,
+      "frequency": 0.2837,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 10,
+      "count": 268,
+      "frequency": 0.2677,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}",
+      "size": 9,
+      "count": 237,
+      "frequency": 0.2368,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_tracyae}",
+      "size": 4,
+      "count": 234,
+      "frequency": 0.2338,
+      "mean_length": null
+    },
+    {
+      "split": "{Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+      "size": 3,
+      "count": 223,
+      "frequency": 0.2228,
+      "mean_length": null
+    },
+    {
+      "split": "{Loxocemus_bicolor, Xenopeltis_unicolor}",
+      "size": 2,
+      "count": 194,
+      "frequency": 0.1938,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 13,
+      "count": 187,
+      "frequency": 0.1868,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 14,
+      "count": 166,
+      "frequency": 0.1658,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Morelia_boeleni, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 16,
+      "count": 162,
+      "frequency": 0.1618,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Liasis_fuscus, Liasis_mackloti}",
+      "size": 3,
+      "count": 132,
+      "frequency": 0.1319,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}",
+      "size": 16,
+      "count": 125,
+      "frequency": 0.1249,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Morelia_boeleni, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 10,
+      "count": 119,
+      "frequency": 0.1189,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 11,
+      "count": 112,
+      "frequency": 0.1119,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_molurus, Python_regius, Python_sebae}",
+      "size": 3,
+      "count": 112,
+      "frequency": 0.1119,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_stimsoni}",
+      "size": 3,
+      "count": 92,
+      "frequency": 0.0919,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_viridisN, Morelia_viridisS}",
+      "size": 6,
+      "count": 88,
+      "frequency": 0.0879,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 15,
+      "count": 72,
+      "frequency": 0.0719,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 9,
+      "count": 58,
+      "frequency": 0.0579,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+      "size": 5,
+      "count": 51,
+      "frequency": 0.0509,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 12,
+      "count": 47,
+      "frequency": 0.047,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_maculosa, Antaresia_perthensis}",
+      "size": 2,
+      "count": 40,
+      "frequency": 0.04,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Morelia_boeleni}",
+      "size": 3,
+      "count": 39,
+      "frequency": 0.039,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Python_reticulatus, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 5,
+      "count": 39,
+      "frequency": 0.039,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Candoia_aspera, Liasis_albertisii, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 11,
+      "count": 37,
+      "frequency": 0.037,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_bredli, Morelia_oenpelliensis, Morelia_spilota}",
+      "size": 3,
+      "count": 36,
+      "frequency": 0.036,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Bothrochilus_boa, Liasis_albertisii}",
+      "size": 4,
+      "count": 34,
+      "frequency": 0.034,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 14,
+      "count": 33,
+      "frequency": 0.033,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_tracyae}",
+      "size": 2,
+      "count": 29,
+      "frequency": 0.029,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 11,
+      "count": 29,
+      "frequency": 0.029,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 11,
+      "count": 28,
+      "frequency": 0.028,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 10,
+      "count": 27,
+      "frequency": 0.027,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_curtus, Python_regius}",
+      "size": 2,
+      "count": 24,
+      "frequency": 0.024,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Morelia_boeleni}",
+      "size": 3,
+      "count": 23,
+      "frequency": 0.023,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}",
+      "size": 6,
+      "count": 21,
+      "frequency": 0.021,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 4,
+      "count": 17,
+      "frequency": 0.017,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 16,
+      "count": 17,
+      "frequency": 0.017,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Candoia_aspera, Loxocemus_bicolor, Morelia_carinata, Morelia_viridisN, Morelia_viridisS, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 16,
+      "count": 15,
+      "frequency": 0.015,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Candoia_aspera, Liasis_albertisii, Loxocemus_bicolor, Morelia_boeleni, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 12,
+      "count": 14,
+      "frequency": 0.014,
+      "mean_length": null
+    },
+    {
+      "split": "{Loxocemus_bicolor, Python_reticulatus, Python_timoriensis}",
+      "size": 3,
+      "count": 11,
+      "frequency": 0.011,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}",
+      "size": 14,
+      "count": 10,
+      "frequency": 0.01,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Liasis_fuscus, Liasis_mackloti}",
+      "size": 4,
+      "count": 9,
+      "frequency": 0.009,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis}",
+      "size": 6,
+      "count": 9,
+      "frequency": 0.009,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Morelia_boeleni}",
+      "size": 2,
+      "count": 7,
+      "frequency": 0.007,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_kinghorni, Morelia_nauta}",
+      "size": 3,
+      "count": 7,
+      "frequency": 0.007,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_nauta, Morelia_tracyae}",
+      "size": 2,
+      "count": 7,
+      "frequency": 0.007,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_maculosa, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 4,
+      "count": 7,
+      "frequency": 0.007,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 8,
+      "count": 7,
+      "frequency": 0.007,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Morelia_carinata, Morelia_viridisN, Morelia_viridisS, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 12,
+      "count": 7,
+      "frequency": 0.007,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_carinata}",
+      "size": 8,
+      "count": 6,
+      "frequency": 0.006,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_kinghorni, Morelia_nauta, Morelia_tracyae}",
+      "size": 3,
+      "count": 6,
+      "frequency": 0.006,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_maculosa, Morelia_viridisN, Morelia_viridisS}",
+      "size": 3,
+      "count": 6,
+      "frequency": 0.006,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 12,
+      "count": 6,
+      "frequency": 0.006,
+      "mean_length": null
+    },
+    {
+      "split": "{Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_sebae}",
+      "size": 5,
+      "count": 6,
+      "frequency": 0.006,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_stimsoni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 6,
+      "count": 6,
+      "frequency": 0.006,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_boeleni, Morelia_carinata}",
+      "size": 2,
+      "count": 5,
+      "frequency": 0.005,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 12,
+      "count": 5,
+      "frequency": 0.005,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Bothrochilus_boa, Liasis_albertisii}",
+      "size": 3,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}",
+      "size": 5,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni}",
+      "size": 3,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_clastolepis, Morelia_tracyae}",
+      "size": 2,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 12,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 9,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_curtus, Python_molurus, Python_regius}",
+      "size": 3,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Python_curtus, Python_molurus, Python_regius, Python_sebae}",
+      "size": 5,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 15,
+      "count": 4,
+      "frequency": 0.004,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+      "size": 6,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_stimsoni, Loxocemus_bicolor}",
+      "size": 2,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_carinata}",
+      "size": 7,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_clastolepis, Morelia_kinghorni, Morelia_tracyae}",
+      "size": 3,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 15,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 13,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}",
+      "size": 9,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 8,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Candoia_aspera, Loxocemus_bicolor, Morelia_boeleni, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 12,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}",
+      "size": 16,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 15,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Loxocemus_bicolor, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 8,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Loxocemus_bicolor}",
+      "size": 5,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_stimsoni, Loxocemus_bicolor}",
+      "size": 3,
+      "count": 3,
+      "frequency": 0.003,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti}",
+      "size": 6,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}",
+      "size": 6,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_clastolepis}",
+      "size": 2,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_maculosa, Antaresia_perthensis, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 5,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}",
+      "size": 11,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_curtus, Python_molurus}",
+      "size": 2,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_regius, Python_sebae}",
+      "size": 2,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Python_reticulatus, Python_timoriensis}",
+      "size": 4,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_sebae, Xenopeltis_unicolor}",
+      "size": 6,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Candoia_aspera, Loxocemus_bicolor, Morelia_carinata, Morelia_viridisN, Morelia_viridisS, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}",
+      "size": 12,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Python_reticulatus, Python_timoriensis}",
+      "size": 16,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Bothrochilus_boa, Candoia_aspera, Liasis_albertisii, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 13,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 14,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_carinata}",
+      "size": 5,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_perthensis, Antaresia_stimsoni, Loxocemus_bicolor}",
+      "size": 4,
+      "count": 2,
+      "frequency": 0.002,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti}",
+      "size": 5,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_olivaceus}",
+      "size": 4,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}",
+      "size": 7,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Bothrochilus_boa, Liasis_albertisii, Morelia_boeleni}",
+      "size": 5,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_carinata}",
+      "size": 10,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 9,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 16,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 13,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 9,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 16,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 5,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 5,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Bothrochilus_boa, Liasis_albertisii, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 7,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}",
+      "size": 10,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Loxocemus_bicolor, Python_regius}",
+      "size": 2,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_sebae}",
+      "size": 6,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Python_reticulatus, Python_timoriensis}",
+      "size": 12,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Python_reticulatus, Python_timoriensis}",
+      "size": 13,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Candoia_aspera, Loxocemus_bicolor, Morelia_carinata, Morelia_viridisN, Morelia_viridisS, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}",
+      "size": 16,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis}",
+      "size": 14,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis}",
+      "size": 16,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Candoia_aspera, Loxocemus_bicolor, Xenopeltis_unicolor}",
+      "size": 5,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Xenopeltis_unicolor}",
+      "size": 9,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Morelia_boeleni, Xenopeltis_unicolor}",
+      "size": 10,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Morelia_carinata, Morelia_viridisN, Morelia_viridisS, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}",
+      "size": 16,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Python_reticulatus, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 3,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 10,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Apodora_papuana, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 13,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Morelia_carinata, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 10,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Candoia_aspera, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Loxocemus_bicolor, Morelia_carinata, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 16,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 13,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Bothrochilus_boa, Liasis_albertisii, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}",
+      "size": 11,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni, Morelia_viridisN, Morelia_viridisS}",
+      "size": 15,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Loxocemus_bicolor, Morelia_viridisN, Morelia_viridisS}",
+      "size": 7,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_viridisN, Morelia_viridisS}",
+      "size": 14,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_perthensis, Antaresia_stimsoni, Morelia_viridisN, Morelia_viridisS}",
+      "size": 5,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Bothrochilus_boa, Liasis_albertisii, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 15,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}",
+      "size": 13,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Candoia_aspera, Loxocemus_bicolor, Morelia_boeleni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}",
+      "size": 13,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}",
+      "size": 13,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    },
+    {
+      "split": "{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Bothrochilus_boa, Liasis_albertisii}",
+      "size": 6,
+      "count": 1,
+      "frequency": 0.001,
+      "mean_length": null
+    }
+  ],
+  "meta": {
+    "phylocompare_version": "0.1.0",
+    "timestamp_utc": "2026-12-06T13:26:29Z",
+    "inputs": [
+      {
+        "path": "pythonidae_ml_bootstraps.nwk.gz",
+        "sha256": "1003d72e1c0eb28645321ea7fbf2e173f0a74cf3144f94cb80910278e09d368b",
+        "format": "newick",
+        "trees_read": 1001,
+        "burnin": 0,
+        "thin": 1,
+        "trees_used": 1001
+      },
+      {
+        "path": "pythonidae_ml.nex",
+        "sha256": "b23041a17f926b46f6dd59e24137079d4f7ad0921207d7a10fa484fd759c9318",
+        "format": "nexus",
+        "trees_read": 1,
+        "burnin": 0,
+        "thin": 1,
+        "trees_used": 1
+      }
+    ],
+    "parameters": {
+      "burnin": 0,
+      "thin": 1,
+      "first_only": false,
+      "min_freq": 0.5,
+      "greedy": false,
+      "reference": "pythonidae_ml.nex"
+    },
+    "software": {
+      "python": "3.13.18",
+      "biopython": "1.88",
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1"
+    },
+    "command": "phylocompare consensus data/pythonidae_ml_bootstraps.nwk.gz --reference data/pythonidae_ml.nex --outgroup Candoia_aspera -o examples/bootstrap_support"
+  }
+}

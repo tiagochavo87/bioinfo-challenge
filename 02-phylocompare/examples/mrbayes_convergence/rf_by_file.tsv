@@ -1,0 +1,11 @@
+group_a	group_b	kind	n_pairs	mean	median	max
+run1.t.gz	run1.t.gz	within	703	7.3485	8.0000	14.0000
+run1.t.gz	run2.t.gz	between	1444	7.8781	8.0000	16.0000
+run1.t.gz	run3.t.gz	between	1444	7.4848	8.0000	16.0000
+run1.t.gz	run4.t.gz	between	1444	7.4889	8.0000	16.0000
+run2.t.gz	run2.t.gz	within	703	8.2418	8.0000	16.0000
+run2.t.gz	run3.t.gz	between	1444	7.9986	8.0000	16.0000
+run2.t.gz	run4.t.gz	between	1444	8.0249	8.0000	14.0000
+run3.t.gz	run3.t.gz	within	703	7.8179	8.0000	16.0000
+run3.t.gz	run4.t.gz	between	1444	7.5485	8.0000	16.0000
+run4.t.gz	run4.t.gz	within	703	7.4680	8.0000	14.0000

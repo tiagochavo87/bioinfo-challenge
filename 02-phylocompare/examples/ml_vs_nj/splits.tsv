@@ -1,0 +1,36 @@
+split	size	in	status	length_a	length_b
+{Antaresia_melanocephalus, Antaresia_ramsayi}	2	both	shared	0.043626	0.02391843
+{Bothrochilus_boa, Liasis_albertisii}	2	both	shared	0.038444	0.0111517
+{Liasis_fuscus, Liasis_mackloti}	2	both	shared	0.048505	0.028800157
+{Apodora_papuana, Liasis_olivaceus}	2	both	shared	0.010168	0.0025566008
+{Morelia_kinghorni, Morelia_nauta}	2	both	shared	0.004182	0.0023932534
+{Morelia_bredli, Morelia_spilota}	2	both	shared	0.026356	0.016169035
+{Morelia_viridisN, Morelia_viridisS}	2	both	shared	0.027329	0.014653497
+{Python_molurus, Python_sebae}	2	both	shared	0.02165	0.014526555
+{Python_reticulatus, Python_timoriensis}	2	both	shared	0.06004	0.018932233
+{Candoia_aspera, Xenopeltis_unicolor}	2	both	shared	0.048508	0.0071124896
+{Antaresia_childreni, Antaresia_stimsoni}	2	both	shared	0.032397	0.025607178
+{Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}	3	both	shared	0.018597	0.021125527
+{Morelia_carinata, Morelia_viridisN, Morelia_viridisS}	3	both	shared	0.013482	0.0028237122
+{Python_curtus, Python_molurus, Python_sebae}	3	both	shared	0.016163	0.0031987511
+{Candoia_aspera, Loxocemus_bicolor, Xenopeltis_unicolor}	3	both	shared	0.060789	0.019369839
+{Antaresia_childreni, Antaresia_perthensis, Antaresia_stimsoni}	3	both	shared	0.012848	0.0013969364
+{Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}	4	both	shared	0.013422	0.005758852
+{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}	4	only A	conflict	0.007181	
+{Python_curtus, Python_molurus, Python_regius, Python_sebae}	4	both	shared	0.032743	0.012550762
+{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni}	4	both	shared	0.011617	0.0063069749
+{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_tracyae}	5	both	shared	0.024796	0.019443407
+{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}	6	both	shared	0.007734	0.002744946
+{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_tracyae}	6	only A	conflict	0.004283	
+{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}	7	both	shared	0.030952	0.0060709276
+{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}	7	both	shared	0.015469	0.004575301
+{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}	8	only A	conflict	0.002713	
+{Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}	8	both	shared	0.031732	0.0090089883
+{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}	9	only A	conflict	0.002859	
+{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}	9	both	shared	0.027099	0.010155936
+{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}	15	only A	conflict	0.006602	
+{Morelia_bredli, Morelia_oenpelliensis, Morelia_spilota}	3	only B	conflict		0.0061048998
+{Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_tracyae}	4	only B	conflict		0.006055762
+{Morelia_amethistina, Morelia_boeleni, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}	9	only B	conflict		0.002124969
+{Bothrochilus_boa, Candoia_aspera, Liasis_albertisii, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}	11	only B	conflict		0.0007650396
+{Antaresia_childreni, Antaresia_maculosa, Antaresia_melanocephalus, Antaresia_perthensis, Antaresia_ramsayi, Antaresia_stimsoni, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}	13	only B	conflict		0.00081946178

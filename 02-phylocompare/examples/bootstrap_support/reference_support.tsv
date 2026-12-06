@@ -1,0 +1,31 @@
+split	support
+{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus, Morelia_boeleni}	0.2368
+{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Bothrochilus_boa, Liasis_albertisii, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}	0.3307
+{Candoia_aspera, Xenopeltis_unicolor}	0.4316
+{Morelia_kinghorni, Morelia_nauta}	0.5115
+{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_tracyae}	0.5624
+{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_amethistina, Morelia_bredli, Morelia_carinata, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae, Morelia_viridisN, Morelia_viridisS}	0.5964
+{Apodora_papuana, Liasis_olivaceus}	0.6424
+{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}	0.7373
+{Antaresia_melanocephalus, Antaresia_ramsayi, Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}	0.8611
+{Python_curtus, Python_molurus, Python_sebae}	0.8641
+{Antaresia_childreni, Antaresia_perthensis, Antaresia_stimsoni}	0.8651
+{Morelia_carinata, Morelia_viridisN, Morelia_viridisS}	0.9061
+{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni, Morelia_carinata, Morelia_viridisN, Morelia_viridisS}	0.9201
+{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_sebae, Xenopeltis_unicolor}	0.9371
+{Apodora_papuana, Liasis_fuscus, Liasis_mackloti, Liasis_olivaceus}	0.9411
+{Candoia_aspera, Loxocemus_bicolor, Xenopeltis_unicolor}	0.969
+{Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta}	0.976
+{Antaresia_childreni, Antaresia_maculosa, Antaresia_perthensis, Antaresia_stimsoni}	0.977
+{Python_molurus, Python_sebae}	0.992
+{Candoia_aspera, Loxocemus_bicolor, Python_curtus, Python_molurus, Python_regius, Python_reticulatus, Python_sebae, Python_timoriensis, Xenopeltis_unicolor}	0.993
+{Python_curtus, Python_molurus, Python_regius, Python_sebae}	0.997
+{Antaresia_childreni, Antaresia_stimsoni}	0.997
+{Morelia_amethistina, Morelia_bredli, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_oenpelliensis, Morelia_spilota, Morelia_tracyae}	1.0
+{Morelia_bredli, Morelia_spilota}	1.0
+{Morelia_amethistina, Morelia_clastolepis, Morelia_kinghorni, Morelia_nauta, Morelia_tracyae}	1.0
+{Morelia_viridisN, Morelia_viridisS}	1.0
+{Liasis_fuscus, Liasis_mackloti}	1.0
+{Antaresia_melanocephalus, Antaresia_ramsayi}	1.0
+{Bothrochilus_boa, Liasis_albertisii}	1.0
+{Python_reticulatus, Python_timoriensis}	1.0

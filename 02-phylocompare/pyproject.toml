@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phylocompare"
+version = "0.1.0"
+description = "Compare phylogenetic trees: Robinson-Foulds distances, shared and conflicting splits, tanglegrams, tree space and consensus"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["biopython>=1.81", "numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "dendropy>=4.6"]
+
+[project.scripts]
+phylocompare = "phylocompare.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

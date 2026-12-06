@@ -7,7 +7,7 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-1%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-2%20of%2010-5b3fa8)
 
 </div>
 
@@ -23,7 +23,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 - 🧪 **[GenoQC](01-genoqc/)** · `01` · ✅ *v0.1.0*: base composition, GC skew, N50, contamination hints and an HTML QC report.
 
 #### 🌿 Evolution & comparison
-- 🌳 **PhyloCompare** · `02`: compares tree topologies with the Robinson–Foulds metric.
+- 🌳 **[PhyloCompare](02-phylocompare/)** · `02` · ✅ *v0.1.0*: Robinson–Foulds distances, conflicting vs unresolved splits, tanglegrams, tree space and consensus.
 - 🔗 **OrthologFinder** · `03`: pairs genes across species via reciprocal BLAST hits.
 - ⚖️ **EvoRate** · `04`: estimates dN/dS to spot purifying or positive selection.
 
@@ -43,7 +43,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 
 | | Rule | In practice |
 |:-:|---|---|
-| 🧾 | Public data only | Every example cites an NCBI/RefSeq accession you can download yourself |
+| 🧾 | Public data only | Every example cites its public source (NCBI accession, published study) and how to download it |
 | ✅ | Tested before shipped | `pytest` runs on Python 3.10 and 3.12 for every push |
 | 📦 | One environment | A single `requirements.txt`, `.venv` and Docker image serve all ten folders |
 | 🔁 | Re-runnable | Reports record the input SHA-256, parameters and software versions |
@@ -51,7 +51,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 <details>
 <summary>🧰 Libraries used across the toolbox</summary>
 
-Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest
+Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only)
 
 </details>
 
@@ -82,12 +82,18 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc
+pip install --no-deps -e 01-genoqc -e 02-phylocompare
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
+pytest 02-phylocompare/tests -q       # should end with "45 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
+cd ..
+
+cd 02-phylocompare
+phylocompare compare data\pythonidae_ml.nex data\gene_trees\concatenated_nj.nwk -o results\ml_vs_nj --outgroup Candoia_aspera
+start results\ml_vs_nj\phylocompare_report.html
 cd ..
 ```
 
@@ -122,13 +128,14 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 
 ```
 bioinfo-challenge/
-├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, pytest)
+├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
 ├── Dockerfile           single image for every project
-├── Makefile             shortcuts: setup, test, genoqc-demo, docker-*
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
-└── 01-genoqc/           project 01 (own README, code, tests, data, examples)
+├── 01-genoqc/           project 01 (own README, code, tests, data, examples)
+└── 02-phylocompare/     project 02
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -136,4 +143,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪⬜⬜⬜⬜⬜⬜⬜⬜⬜ <b>1 / 10</b> · next up: 🌳 PhyloCompare</p>
+<p align="center">📈 Progress: 🟪🟪⬜⬜⬜⬜⬜⬜⬜⬜ <b>2 / 10</b> · next up: 🔗 OrthologFinder</p>

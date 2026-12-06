@@ -7,7 +7,11 @@
       "request": "launch",
       "module": "genoqc",
       "cwd": "${workspaceFolder}/01-genoqc",
-      "args": ["data/NC_000932.gb", "-o", "examples/arabidopsis_chloroplast"],
+      "args": [
+        "data/NC_000932.gb",
+        "-o",
+        "examples/arabidopsis_chloroplast"
+      ],
       "console": "integratedTerminal"
     },
     {
@@ -16,7 +20,28 @@
       "request": "launch",
       "module": "genoqc",
       "cwd": "${workspaceFolder}/01-genoqc",
-      "args": ["${file}", "-o", "${workspaceFolder}/01-genoqc/results/${fileBasenameNoExtension}"],
+      "args": [
+        "${file}",
+        "-o",
+        "${workspaceFolder}/01-genoqc/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "PhyloCompare: ML vs NJ",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "phylocompare",
+      "cwd": "${workspaceFolder}/02-phylocompare",
+      "args": [
+        "compare",
+        "data/pythonidae_ml.nex",
+        "data/gene_trees/concatenated_nj.nwk",
+        "-o",
+        "results/ml_vs_nj",
+        "--outgroup",
+        "Candoia_aspera"
+      ],
       "console": "integratedTerminal"
     },
     {
@@ -25,7 +50,22 @@
       "request": "launch",
       "module": "pytest",
       "cwd": "${workspaceFolder}",
-      "args": ["01-genoqc/tests", "-q"],
+      "args": [
+        "01-genoqc/tests",
+        "-q"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "PhyloCompare: tests (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "02-phylocompare/tests",
+        "-q"
+      ],
       "console": "integratedTerminal"
     }
   ]
