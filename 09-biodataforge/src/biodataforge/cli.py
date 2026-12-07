@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import shlex
 import sys
 from pathlib import Path
 
@@ -101,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
            for a in (sys.argv[1:] if argv is None else argv)]
     args = build_parser().parse_args(raw)
     from . import pipeline as PL
-    cmd = "biodataforge " + " ".join(raw)
+    cmd = shlex.join(["biodataforge"] + list(raw))
     log = lambda s: print(s, file=sys.stderr)  # noqa: E731
     o = PL.Options(plots=not getattr(args, "no_plots", False), name=getattr(args, "name", None), command=cmd,
                    allow_name_match=getattr(args, "allow_name_match", False), log=log)

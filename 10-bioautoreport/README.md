@@ -34,7 +34,7 @@ A finished analysis is a pile of outputs: HTML for people, JSON and TSV for mach
 | 📊 | **`table`** | for any TSV/CSV: column profile (kind, missing, robust outliers), distributions, Spearman matrix with Benjamini-Hochberg q-values and near-duplicate columns, `--group` comparisons (Kruskal-Wallis or Mann-Whitney with ε² or AUC) and `--target` correlations, each with figures |
 | 🧾 | **Output** | self-contained HTML (key findings first, contents bar, sortable and filterable tables, embedded figures, links to the original reports), Markdown, JSON and TSV; the report's own command, input SHA-256 and versions |
 
-How the provenance blocks are read: the nine tools spell the same things differently (`meta.software`, `meta.versions`, `meta.tool = "orthologfinder 0.1.0"`, `genoqc_version`; inputs as `{path, sha256}`, `{name, file, sha256}`, `panel` + `panel_sha256`, or parallel lists). BioAutoReport normalises all of them; a file named only by its base name is found through the command line or under `data/`. Commands recorded as `" ".join(argv)` lose their quotes, so `--name`/`--labels` values are glued back together before anything is re-run or re-quoted.
+How the provenance blocks are read: the nine tools spell the same things differently (`meta.software`, `meta.versions`, `meta.tool = "orthologfinder 0.1.0"`, `genoqc_version`; inputs as `{path, sha256}`, `{name, file, sha256}`, `panel` + `panel_sha256`, or parallel lists). BioAutoReport normalises all of them; a file named only by its base name is found through the command line or under `data/`. Tools 0.1.0 recorded their command as `" ".join(argv)`, which loses the quotes, so for those reports `--name`/`--labels` values are glued back together before anything is re-run or re-quoted. From 0.1.1 every tool records `shlex.join(argv)` (GenoQC now records its command and library versions too, GeneNetwork hashes `--info`/`--aliases`, VariantScope hashes `--reference`), and BioAutoReport splits those commands exactly with `shlex.split`.
 
 ---
 
@@ -66,7 +66,7 @@ bioautoreport collect .. --exclude 10-bioautoreport --rerun -o examples/toolbox
 | no date | OrthologFinder, EvoRate, VariantScope, GeneNetwork | which run is newer is unknown |
 | inputs read without a hash | GeneNetwork (`--info`, `--aliases` of STRING), VariantScope (`--reference` FASTA) | a changed copy would go unnoticed |
 | no `parameters` block | VariantScope | options live only in the command line |
-| commands that a shell would split | 23 of 34 recorded commands | `--name six human core promoters` or `--labels functional (score >= 700),…` were stored without quotes; in bash the parentheses are a syntax error. `replay.sh` and `replay.ps1` quote them |
+| commands that a shell would split | 23 of 34 recorded commands | `--name six human core promoters` or `--labels functional (score >= 700),…` were stored without quotes; in bash the parentheses are a syntax error. `replay.sh` and `replay.ps1` quote them. These example reports were written by the 0.1.0 tools; from 0.1.1 the tools record quoted commands |
 
 **Software.** The reports were made in two environments: numpy 2.5.3 with pandas 3.0.5 (PhyloCompare, EvoRate, PromoterScan, ProteinStability) and numpy 2.5.5 with pandas 3.1.2 (the others).
 

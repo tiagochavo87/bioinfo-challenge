@@ -73,3 +73,13 @@ def test_check_and_version(capsys):
     assert "docker" in capsys.readouterr().out
     with pytest.raises(SystemExit):
         main(["--version"])
+
+
+def test_command_is_recorded_quoted(tmp_path, data_dir):
+    import shlex
+    out = tmp_path / "out dir (1)"
+    argv = ["rbh", str(data_dir / "chloroplast" / "A_thaliana.gb"), str(data_dir / "chloroplast" / "N_tabacum.gb"),
+            "--hits-dir", str(data_dir / "hits"), "-o", str(out)]
+    assert main(argv) == 0
+    cmd = json.loads((out / "orthologfinder_report.json").read_text(encoding="utf-8"))["meta"]["command"]
+    assert shlex.split(cmd) == ["orthologfinder", *argv]

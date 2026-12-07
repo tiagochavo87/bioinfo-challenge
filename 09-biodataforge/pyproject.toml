@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "biodataforge"
-version = "0.1.0"
+version = "0.1.1"
 description = "Integrate, check and standardise biological data files (FASTA, GenBank, GFF3, GTF, BED, genePred, VCF, tables): contig reconciliation by sequence digest, annotation-to-genome checks, VCF normalisation and build detection, tidy tables"
 readme = "README.md"
 requires-python = ">=3.10"

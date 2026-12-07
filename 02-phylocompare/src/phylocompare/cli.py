@@ -92,7 +92,9 @@ def main(argv: list[str] | None = None) -> int:
         except (AttributeError, ValueError):
             pass
     a = build_parser().parse_args(argv)
+    from . import pipeline
     from .pipeline import run_compare, run_consensus, run_matrix  # heavy imports only after parsing
+    pipeline.COMMAND_ARGV = list(sys.argv[1:] if argv is None else argv)
 
     warnings.simplefilter("default")
     warnings.formatwarning = lambda msg, *args, **kw: f"phylocompare: warning: {msg}\n"

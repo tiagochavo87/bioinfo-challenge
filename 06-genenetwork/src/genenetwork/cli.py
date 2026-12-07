@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import shlex
 import sys
 from pathlib import Path
 
@@ -99,7 +100,7 @@ def main(argv: list[str] | None = None) -> int:
             pass
     args = build_parser().parse_args(argv)
     from .pipeline import AnalyzeOptions, NetworkOptions, run_analyze, run_compare
-    cmd = "genenetwork " + " ".join(sys.argv[1:] if argv is None else argv)
+    cmd = shlex.join(["genenetwork"] + list(sys.argv[1:] if argv is None else argv))
     log = lambda s: print(s, file=sys.stderr)  # noqa: E731
     try:
         common = dict(organism=args.organism, all_biogrid=args.all_biogrid, weight_column=args.weight_column,

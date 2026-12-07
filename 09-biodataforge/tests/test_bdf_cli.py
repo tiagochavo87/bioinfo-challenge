@@ -97,3 +97,12 @@ def test_convert_renames_contigs(tmp_path):
 def test_errors_exit_2(tmp_path, capsys):
     assert main(["annotation", str(write(tmp_path, "toy.gtf", TOY_GTF)), "-o", str(tmp_path / "x")]) == 2
     assert "error" in capsys.readouterr().err
+
+
+def test_command_is_recorded_quoted(tmp_path):
+    import shlex
+    out = tmp_path / "out dir (1)"
+    argv = ["inspect", str(GENBANK / "NC_005816.gb"), "--name", "plasmid pPCP1 (Y. pestis)", "-o", str(out)]
+    assert main(argv) == 0
+    cmd = json.loads((out / "biodataforge_inspect.json").read_text(encoding="utf-8"))["meta"]["command"]
+    assert shlex.split(cmd) == ["biodataforge", *argv]

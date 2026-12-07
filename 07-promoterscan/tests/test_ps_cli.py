@@ -106,3 +106,15 @@ def test_soft_masked_repeats_are_not_scanned(tmp_path):
     assert m["repeats_masked"] and not k["repeats_masked"]
     assert m["sites"] < k["sites"]
     assert k["top_positional"][0]["p_position"] < 1e-6 < m["top_positional"][0]["p_position"]
+
+
+def test_command_is_recorded_quoted(tmp_path):
+    import shlex
+    p = fasta(tmp_path, "p.fa", _promoters(60))
+    mot = write(tmp_path, "m.jaspar", TATA)
+    out = tmp_path / "out dir (1)"
+    argv = ["analyze", str(p), str(mot), "--tss", "500", "--name", "toy promoters (n=60)", "-o", str(out),
+            "--no-plots", "-p", "1e-3"]
+    assert main(argv) == 0
+    cmd = json.loads((out / "promoterscan_report.json").read_text(encoding="utf-8"))["meta"]["command"]
+    assert shlex.split(cmd) == ["promoterscan", *argv]

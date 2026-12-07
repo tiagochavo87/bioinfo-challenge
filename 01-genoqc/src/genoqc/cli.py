@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import shlex
 import sys
 from pathlib import Path
 
@@ -59,6 +60,7 @@ def main(argv: list[str] | None = None) -> int:
     except (OSError, ValueError) as exc:
         print(f"genoqc: error: {exc}", file=sys.stderr)
         return 1
+    result.meta["command"] = shlex.join(["genoqc"] + list(sys.argv[1:] if argv is None else argv))
     outdir = Path(a.outdir)
     figs = {} if a.no_plots else make_all(result, outdir / "plots", a.max_plots)
     files = write_all(result, figs, outdir, formats)

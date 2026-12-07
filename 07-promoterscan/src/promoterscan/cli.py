@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import shlex
 import sys
 from pathlib import Path
 
@@ -91,7 +92,7 @@ def main(argv: list[str] | None = None) -> int:
             pass
     args = build_parser().parse_args(argv)
     from . import pipeline as PL
-    cmd = "promoterscan " + " ".join(sys.argv[1:] if argv is None else argv)
+    cmd = shlex.join(["promoterscan"] + list(sys.argv[1:] if argv is None else argv))
     log = lambda s: print(s, file=sys.stderr)  # noqa: E731
     try:
         if args.command == "extract":

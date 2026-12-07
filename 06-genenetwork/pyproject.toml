@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "genenetwork"
-version = "0.1.0"
+version = "0.1.1"
 description = "Gene interaction networks with NetworkX: STRING/BioGRID/edge-list input, centrality, hub and bottleneck genes, modules, robustness and gene-set tests"
 readme = "README.md"
 requires-python = ">=3.10"

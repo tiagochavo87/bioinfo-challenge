@@ -11,11 +11,13 @@ import shlex
 from dataclasses import dataclass, field
 from pathlib import Path
 
-# options whose value is free text and was recorded without quotes (the tools join argv with spaces)
+# options whose value is free text and was recorded without quotes (the tools 0.1.0 join argv with spaces)
 FREE_TEXT_OPTIONS = ("--name", "--labels", "--title", "--name-a", "--name-b")
 OUT_OPTIONS = ("-o", "--outdir", "--output", "--out")
 LIBRARIES = ("python", "numpy", "pandas", "scipy", "biopython", "matplotlib", "networkx", "scikit-learn", "seaborn")
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
+# tool versions that wrote ' '.join(argv); later versions write shlex.join(argv), which shlex.split undoes exactly
+UNQUOTED_VERSIONS = ("", "0.1.0")
 
 
 @dataclass
@@ -39,6 +41,14 @@ class Provenance:
     versions: dict = field(default_factory=dict)
     inputs: list[InputFile] = field(default_factory=list)
     has_parameters: bool = False
+
+    @property
+    def quoted(self) -> bool:
+        """True when the tool recorded its command with shlex.join (tool versions after 0.1.0)."""
+        return self.command_source == "recorded" and self.tool_version not in UNQUOTED_VERSIONS
+
+    def argv(self) -> list[str]:
+        return split_command(self.command, quoted=self.quoted) if self.command else []
 
 
 # ----------------------------------------------------------------------------------------------- extraction
@@ -96,6 +106,9 @@ def _inputs(data: dict, meta: dict) -> list[InputFile]:
             for k, val in o.items():
                 if isinstance(val, str) and isinstance(o.get(f"{k}_sha256"), str):  # panel / panel_sha256
                     add(k, val, o[f"{k}_sha256"])
+                elif isinstance(val, list) and isinstance(o.get(f"{k}_sha256"), list):  # compare: one per network
+                    for i, (pp, sh) in enumerate(zip(val, o[f"{k}_sha256"])):
+                        add(f"{k}[{i}]", pp, sh)
                 if isinstance(val, (dict, list)):
                     walk(val, k)
         elif isinstance(o, list):
@@ -116,8 +129,17 @@ def _inputs(data: dict, meta: dict) -> list[InputFile]:
 
 # ------------------------------------------------------------------------------------------- command lines
 
-def split_command(command: str) -> list[str]:
-    """argv from a command recorded as ' '.join(argv): free-text values (--name) are glued back together."""
+def split_command(command: str, quoted: bool = False) -> list[str]:
+    """argv from a recorded command.
+
+    quoted=True: the tool wrote shlex.join(argv), so shlex.split is exact. quoted=False (tools 0.1.0): the command
+    was ' '.join(argv), so the words of free-text values (--name) are glued back together.
+    """
+    if quoted:
+        try:
+            return shlex.split(command, posix=True)
+        except ValueError:
+            pass
     try:
         raw = shlex.split(command, posix=True) if ("'" in command or '"' in command) else command.split()
     except ValueError:
@@ -139,8 +161,13 @@ def split_command(command: str) -> list[str]:
     return out
 
 
-def shell_safe(command: str) -> bool:
-    """Would pasting the recorded command into a POSIX shell or PowerShell give the same argv?"""
+def shell_safe(command: str, quoted: bool = False) -> bool:
+    """Would pasting the recorded command into a POSIX shell give the same argv?"""
+    if quoted:
+        try:
+            return shlex.join(shlex.split(command)) == command
+        except ValueError:
+            return False
     argv = split_command(command)
     try:
         again = shlex.split(command)
@@ -185,7 +212,7 @@ def outdir_of(argv: list[str]) -> str | None:
 
 
 def reconstruct_genoqc(data: dict) -> str | None:
-    """GenoQC 0.1.0 records its input and parameters but not the command: rebuild it."""
+    """GenoQC 0.1.0 records its input and parameters but not the command (0.1.1 does): rebuild it."""
     inp = (data.get("input") or {}).get("path")
     par = data.get("parameters") or {}
     if not inp:
@@ -238,7 +265,7 @@ def resolve_input(f: InputFile, project: Path, argv: list[str]) -> Path | None:
 
 
 def verify_inputs(prov: Provenance, project: Path, cache: dict) -> None:
-    argv = split_command(prov.command) if prov.command else []
+    argv = prov.argv()
     for f in prov.inputs:
         path = resolve_input(f, project, argv)
         if path is None:

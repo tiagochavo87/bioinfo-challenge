@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import shlex
 import sys
 from pathlib import Path
 
@@ -73,7 +74,7 @@ def main(argv: list[str] | None = None) -> int:
     opts = RunOptions(sel=Options(methods=methods, bootstrap=args.bootstrap, seed=args.seed, alpha=args.alpha),
                       threads=args.threads, window=args.window, step=args.step, plots=not args.no_plots,
                       window_max_ds=getattr(args, "window_max_ds", None),
-                      code=args.code, command="evorate " + " ".join(sys.argv[1:] if argv is None else argv))
+                      code=args.code, command=shlex.join(["evorate"] + list(sys.argv[1:] if argv is None else argv)))
     try:
         if args.command == "pairs":
             s = run_pairs(args.genbank_a, args.genbank_b, args.outdir, opts, args.orthologs, args.name_a,

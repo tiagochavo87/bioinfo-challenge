@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as _dt
 import platform
+import shlex
 import sys
 import warnings
 from pathlib import Path
@@ -20,6 +21,10 @@ from .splits import common_taxa, monophyly_table, split_label, tree_splits
 from .treespace import cluster_order, group_summary, pcoa
 
 
+# set by cli.main to the arguments it was given; falls back to sys.argv for direct calls
+COMMAND_ARGV: list[str] | None = None
+
+
 def _meta(files, params: dict) -> dict:
     import Bio
     import scipy
@@ -31,7 +36,7 @@ def _meta(files, params: dict) -> dict:
         "parameters": params,
         "software": {"python": platform.python_version(), "biopython": Bio.__version__,
                      "numpy": np.__version__, "pandas": pd.__version__, "scipy": scipy.__version__},
-        "command": " ".join(Path(a).name if i == 0 else a for i, a in enumerate(sys.argv)),
+        "command": shlex.join(["phylocompare"] + list(COMMAND_ARGV if COMMAND_ARGV is not None else sys.argv[1:])),
     }
 
 

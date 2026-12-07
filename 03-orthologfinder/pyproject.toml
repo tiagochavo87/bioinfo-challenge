@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "orthologfinder"
-version = "0.1.0"
+version = "0.1.1"
 description = "Orthologs between proteomes by Reciprocal Best Hits (BLAST+ native or Docker, DIAMOND), with filters, statistics, figures and validation"
 readme = "README.md"
 requires-python = ">=3.10"

@@ -55,3 +55,14 @@ def test_fetch_command_local(tmp_path):
                  "--drop-info", "-o", str(out)]) == 0
     head = [ln for ln in gzip.open(out, "rt", encoding="utf-8") if ln.startswith("#CHROM")][0]
     assert len(head.split("\t")) == 9 + 108
+
+
+def test_command_and_reference_hash_are_recorded(tmp_path):
+    import hashlib
+    import shlex
+    out = tmp_path / "out dir (1)"
+    argv = ["stats", str(NYGC), "--reference", str(REF38), "--pass-only", "--name", "NYGC 30x (chr22)", "-o", str(out)]
+    assert main(argv) == 0
+    meta = json.loads((out / "variantscope_report.json").read_text(encoding="utf-8"))["meta"]
+    assert shlex.split(meta["command"]) == ["variantscope", *argv]
+    assert meta["reference_sha256"] == hashlib.sha256(REF38.read_bytes()).hexdigest()

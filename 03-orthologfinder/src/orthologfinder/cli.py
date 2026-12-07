@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import glob
+import shlex
 import sys
 from pathlib import Path
 
@@ -92,7 +93,7 @@ def main(argv: list[str] | None = None) -> int:
         tie_tolerance=args.tie_tolerance, plots=not args.no_plots,
         hits_dir=Path(args.hits_dir) if args.hits_dir else None,
         truth=getattr(args, "truth", "none"),
-        command="orthologfinder " + " ".join(sys.argv[1:] if argv is None else argv))
+        command=shlex.join(["orthologfinder"] + list(sys.argv[1:] if argv is None else argv)))
     try:
         if args.command == "rbh":
             s = run_rbh(args.proteome_a, args.proteome_b, args.outdir, opts, args.name_a, args.name_b,

@@ -52,6 +52,17 @@ def sha256sum(path: str | Path) -> str:
     return h.hexdigest()
 
 
+def _library_versions() -> dict:
+    from importlib.metadata import PackageNotFoundError, version
+    out = {"python": platform.python_version()}
+    for pkg in ("numpy", "pandas", "biopython", "matplotlib"):
+        try:
+            out[pkg] = version(pkg)
+        except PackageNotFoundError:
+            out[pkg] = None
+    return out
+
+
 def run_qc(path: str | Path, window: int = 1000, step: int = 500,
            fmt: str | None = None, thresholds: Thresholds | None = None,
            circular: bool | None = None) -> QCResult:
@@ -78,5 +89,6 @@ def run_qc(path: str | Path, window: int = 1000, step: int = 500,
         "genoqc_version": __version__,
         "python": platform.python_version(),
         "timestamp_utc": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"),
+        "versions": _library_versions(),
     }
     return QCResult(str(path), sha256sum(path), window, step, th, results, asm, meta)

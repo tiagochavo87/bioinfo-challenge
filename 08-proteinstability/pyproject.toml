@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "proteinstability"
-version = "0.1.0"
+version = "0.1.1"
 description = "Protein physicochemical properties and stability indices (ExPASy ProtParam conventions) for single proteins and whole proteomes, thermal-adaptation signatures across proteomes and tests against measured melting temperatures"
 readme = "README.md"
 requires-python = ">=3.10"

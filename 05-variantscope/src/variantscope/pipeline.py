@@ -264,7 +264,8 @@ def run_stats(vcf: str, outdir: str | Path, o: StatsOptions) -> dict:
 
     rep.meta = {"input": vcf, "sha256": sha256(vcf), "filters": o.filters.describe(), "panel": o.panel,
                 "panel_sha256": sha256(o.panel) if o.panel else None, "group_by": res.group_by,
-                "reference": o.reference, "window_bp": o.window, "command": o.command, "versions": _versions(),
+                "reference": o.reference,
+                "reference_sha256": sha256(o.reference) if o.reference else None, "window_bp": o.window, "command": o.command, "versions": _versions(),
                 "argv": sys.argv[1:]}
     data = {"summary": summary, "funnel": res.funnel, "filters_seen": dict(res.filter_counts),
             "groups": tables.get("groups", pd.DataFrame()).to_dict(orient="records"),

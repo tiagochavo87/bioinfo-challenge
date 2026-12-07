@@ -86,3 +86,13 @@ def test_wildcards_are_expanded_for_windows_shells(data_dir, tmp_path):
     from phylocompare.cli import expand
     assert len(expand([str(data_dir / "mrbayes" / "run*.t.gz")])) == 4
     assert expand(["no_such_file.nwk"]) == ["no_such_file.nwk"]
+
+
+def test_command_is_recorded_quoted(data_dir, tmp_path):
+    import shlex
+    out = tmp_path / "out dir (1)"
+    argv = ["compare", str(data_dir / "pythonidae_ml.nex"), str(data_dir / "pythonidae_beast_mcc.nex"),
+            "-o", str(out), "--no-plots"]
+    assert main(argv) == 0
+    cmd = json.loads((out / "phylocompare_report.json").read_text(encoding="utf-8"))["meta"]["command"]
+    assert shlex.split(cmd) == ["phylocompare", *argv]

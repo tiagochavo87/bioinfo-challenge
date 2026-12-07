@@ -20,23 +20,23 @@
 The ten tools follow the path of a typical analysis, from checking a sequence to explaining it.
 
 #### 🧱 Sequence & assembly
-- 🧪 **[GenoQC](01-genoqc/)** · `01` · ✅ *v0.1.0*: base composition, GC skew, N50, contamination hints and an HTML QC report.
+- 🧪 **[GenoQC](01-genoqc/)** · `01` · ✅ *v0.1.1*: base composition, GC skew, N50, contamination hints and an HTML QC report.
 
 #### 🌿 Evolution & comparison
-- 🌳 **[PhyloCompare](02-phylocompare/)** · `02` · ✅ *v0.1.0*: Robinson–Foulds distances, conflicting vs unresolved splits, tanglegrams, tree space and consensus.
-- 🔗 **[OrthologFinder](03-orthologfinder/)** · `03` · ✅ *v0.1.0*: Reciprocal Best Hits with BLAST+ (native or Docker) or DIAMOND, filters, gene-order plots, validation and ortholog groups.
-- ⚖️ **[EvoRate](04-evorate/)** · `04` · ✅ *v0.1.0*: dN/dS by Nei–Gojobori, Li–Wu–Luo and codon-model ML (matches PAML), likelihood-ratio tests, bootstrap and sliding windows.
+- 🌳 **[PhyloCompare](02-phylocompare/)** · `02` · ✅ *v0.1.1*: Robinson–Foulds distances, conflicting vs unresolved splits, tanglegrams, tree space and consensus.
+- 🔗 **[OrthologFinder](03-orthologfinder/)** · `03` · ✅ *v0.1.1*: Reciprocal Best Hits with BLAST+ (native or Docker) or DIAMOND, filters, gene-order plots, validation and ortholog groups.
+- ⚖️ **[EvoRate](04-evorate/)** · `04` · ✅ *v0.1.1*: dN/dS by Nei–Gojobori, Li–Wu–Luo and codon-model ML (matches PAML), likelihood-ratio tests, bootstrap and sliding windows.
 
 #### 🧬 Variation & regulation
-- 🔎 **[VariantScope](05-variantscope/)** · `05` · ✅ *v0.1.0*: VCF statistics in pure Python (matches bcftools stats), Ts/Tv by FILTER, 96-channel spectra, per-sample QC, F<sub>ST</sub>, π, Tajima's D and PCA; region fetch over HTTP via tabix.
-- 🕸️ **[GeneNetwork](06-genenetwork/)** · `06` · ✅ *v0.1.0*: STRING, BioGRID or edge lists; exact betweenness and every other centrality (match igraph), hubs and bottlenecks, Louvain modules and module roles, robustness to hub removal, and gene-set tests (essential genes are central: AUC 0.93).
-- 🎛️ **[PromoterScan](07-promoterscan/)** · `07` · ✅ *v0.1.0*: promoters cut around annotated TSSs, CpG islands (Gardiner-Garden & Frommer, Takai & Jones) from a gene to a whole genome, CpG promoter classes, JASPAR motif scanning with exact p-values (matches Biopython), enrichment over shuffles and preferred positions (TATA box at −26 bp in 19,094 human promoters).
+- 🔎 **[VariantScope](05-variantscope/)** · `05` · ✅ *v0.1.1*: VCF statistics in pure Python (matches bcftools stats), Ts/Tv by FILTER, 96-channel spectra, per-sample QC, F<sub>ST</sub>, π, Tajima's D and PCA; region fetch over HTTP via tabix.
+- 🕸️ **[GeneNetwork](06-genenetwork/)** · `06` · ✅ *v0.1.1*: STRING, BioGRID or edge lists; exact betweenness and every other centrality (match igraph), hubs and bottlenecks, Louvain modules and module roles, robustness to hub removal, and gene-set tests (essential genes are central: AUC 0.93).
+- 🎛️ **[PromoterScan](07-promoterscan/)** · `07` · ✅ *v0.1.1*: promoters cut around annotated TSSs, CpG islands (Gardiner-Garden & Frommer, Takai & Jones) from a gene to a whole genome, CpG promoter classes, JASPAR motif scanning with exact p-values (matches Biopython), enrichment over shuffles and preferred positions (TATA box at −26 bp in 19,094 human promoters).
 
 #### 🧫 Proteins
-- 💧 **[ProteinStability](08-proteinstability/)** · `08` · ✅ *v0.1.0*: the ExPASy ProtParam set for one protein or a whole proteome (identical MW, GRAVY, aliphatic index, extinction and formula), nine pKa sets, thermal-adaptation signatures across 16 proteomes from 8 to 100 °C (IVYWREL rises with growth temperature in 228 of 230 shared protein families; the instability index does not), and every index tested against 15,761 Meltome melting temperatures.
+- 💧 **[ProteinStability](08-proteinstability/)** · `08` · ✅ *v0.1.1*: the ExPASy ProtParam set for one protein or a whole proteome (identical MW, GRAVY, aliphatic index, extinction and formula), nine pKa sets, thermal-adaptation signatures across 16 proteomes from 8 to 100 °C (IVYWREL rises with growth temperature in 228 of 230 shared protein families; the instability index does not), and every index tested against 15,761 Meltome melting temperatures.
 
 #### 🗃️ Data & reporting
-- 🧹 **[BioDataForge](09-biodataforge/)** · `09` · ✅ *v0.1.0*: FASTA, GFF3, GTF, BED, genePred, GenBank, VCF and messy tables read into one model; contigs matched by sequence digest (MD5, GA4GH refget) rather than by name, every CDS translated on every candidate assembly, the build of a VCF detected from its REF alleles, normalisation identical to `bcftools norm` (310,472 records) and spreadsheet-mangled gene names caught. Finds that Ensembl EF2 shares chromosome names but not sequence with yeast R64 (15 % of genes translate), that hg19's chrM is not the rCRS, and that a GRCh37 VCF read as GRCh38 puts every APOL1 variant in CACNG2.
+- 🧹 **[BioDataForge](09-biodataforge/)** · `09` · ✅ *v0.1.1*: FASTA, GFF3, GTF, BED, genePred, GenBank, VCF and messy tables read into one model; contigs matched by sequence digest (MD5, GA4GH refget) rather than by name, every CDS translated on every candidate assembly, the build of a VCF detected from its REF alleles, normalisation identical to `bcftools norm` (310,472 records) and spreadsheet-mangled gene names caught. Finds that Ensembl EF2 shares chromosome names but not sequence with yeast R64 (15 % of genes translate), that hg19's chrM is not the rCRS, and that a GRCh37 VCF read as GRCh38 puts every APOL1 variant in CACNG2.
 - 📝 **[BioAutoReport](10-bioautoreport/)** · `10` · ✅ *v0.1.0*: one report over every analysis of the toolbox (key numbers per run, data lineage by SHA-256, inputs hashed again, provenance gaps, version matrix, replay scripts for bash and PowerShell, methods text), every analysis run again and compared value by value, and rank-based statistics with FDR for any table. Finds that the 107 inputs on disk all still match their reports, that 28 of 31 repeatable analyses reproduce and the other 3 (EvoRate ML, one GeneNetwork AUC) move only after the 5th digit, that one chloroplast GenBank is stored four times under two names, and that 23 of 34 recorded commands would break in a shell.
 
 ## 📐 House rules

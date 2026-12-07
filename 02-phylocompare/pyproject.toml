@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "phylocompare"
-version = "0.1.0"
+version = "0.1.1"
 description = "Compare phylogenetic trees: Robinson-Foulds distances, shared and conflicting splits, tanglegrams, tree space and consensus"
 readme = "README.md"
 requires-python = ">=3.10"

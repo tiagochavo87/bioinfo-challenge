@@ -75,3 +75,35 @@ def test_checklist():
     q = P.extract({"meta": {"tool": "x 1"}}, "x")
     c = P.checklist(q)
     assert c["tool version"] and not c["command"] and not c["timestamp"] and not c["inputs hashed"]
+
+
+def test_quoted_commands_from_tools_after_0_1_0_are_split_exactly():
+    argv = ["promoterscan", "scan", "x.fa", "--name", "six -- core (n=6)", "-o", "out dir"]
+    cmd = shlex.join(argv)
+    meta = {"command": cmd, "versions": {"promoterscan": "0.1.1"}}
+    p = P.extract({"meta": meta}, "promoterscan")
+    assert p.quoted and p.argv() == argv
+    assert P.shell_safe(cmd, quoted=True)
+    # the same text from a 0.1.0 report is read with the legacy heuristic and judged unsafe
+    old = P.extract({"meta": {**meta, "versions": {"promoterscan": "0.1.0"}}}, "promoterscan")
+    assert not old.quoted
+    assert not P.shell_safe("promoterscan scan x.fa --name six core promoters -o out", quoted=False)
+    # a hand-edited, unquoted command in a new report is not shell-safe
+    assert not P.shell_safe("promoterscan scan x.fa --name a (b) -o out", quoted=True)
+
+
+def test_genoqc_0_1_1_command_is_used_as_recorded():
+    data = {"meta": {"genoqc_version": "0.1.1", "command": "genoqc 'my genome.fa' -o out",
+                     "versions": {"numpy": "2.0", "pandas": "2.2"}},
+            "input": {"path": "my genome.fa", "sha256": SHA}, "parameters": {"window": 1000}}
+    p = P.extract(data, "genoqc")
+    assert p.command_source == "recorded" and p.argv() == ["genoqc", "my genome.fa", "-o", "out"]
+    assert p.versions["genoqc"] == "0.1.1" and p.versions["numpy"] == "2.0"
+
+
+def test_side_file_hashes_in_lists_are_inputs():
+    meta = {"inputs": ["a.gz", "b.gz"], "sha256": [SHA, "b" * 64],
+            "info": ["i.txt", None], "info_sha256": ["c" * 64, None],
+            "aliases": "al.txt", "aliases_sha256": "d" * 64}
+    roles = {f.role: f.path for f in P.extract({"meta": meta}, "genenetwork").inputs}
+    assert roles == {"input[0]": "a.gz", "input[1]": "b.gz", "info[0]": "i.txt", "aliases": "al.txt"}

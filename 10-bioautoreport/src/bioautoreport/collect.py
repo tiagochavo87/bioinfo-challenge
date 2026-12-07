@@ -55,7 +55,7 @@ class Run:
 
     @property
     def argv(self) -> list[str]:
-        return P.split_command(self.prov.command) if self.prov.command else []
+        return self.prov.argv()
 
 
 def tool_of(path: Path, data: dict) -> str | None:
@@ -108,7 +108,7 @@ def load_run(path: Path, base: Path, cache: dict) -> Run | None:
         prov.command = P.reconstruct_genoqc(data)
         prov.command_source = "reconstructed" if prov.command else "none"
     P.verify_inputs(prov, project, cache)
-    argv = P.split_command(prov.command) if prov.command else []
+    argv = prov.argv()
     sub = argv[1] if len(argv) > 1 and not argv[1].startswith("-") and tool != "genoqc" else ""
     if not sub:
         parts = path.stem.split("_", 1)
@@ -121,7 +121,7 @@ def load_run(path: Path, base: Path, cache: dict) -> Run | None:
     r = Run(id=rid, tool=tool, number=num, display=disp, project=project, json_path=path,
             example=path.parent.name, subcommand=sub, data=data, prov=prov)
     r.checks = P.checklist(prov)
-    r.shell_safe = P.shell_safe(prov.command) if prov.command_source == "recorded" else None
+    r.shell_safe = P.shell_safe(prov.command, prov.quoted) if prov.command_source == "recorded" else None
     r.metrics, r.headline, r.kind = headline(tool, data)
     r.unhashed = unhashed_inputs(r)
     r.checks["inputs hashed"] = bool(prov.inputs) and not r.unhashed

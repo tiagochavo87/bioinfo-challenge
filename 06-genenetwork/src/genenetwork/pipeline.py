@@ -323,7 +323,8 @@ def run_analyze(path: str, outdir: str | Path, o: AnalyzeOptions) -> dict:
             rep.figure(figs[k])
 
     rep.meta = {"input": ld.source, "sha256": sha256(ld.source), "format": ld.fmt,
-                "info": o.network.info, "aliases": o.network.aliases,
+                "info": o.network.info, "info_sha256": _sha_opt(o.network.info),
+                "aliases": o.network.aliases, "aliases_sha256": _sha_opt(o.network.aliases),
                 "gene_sets": {n: {"path": p, "sha256": sha256(p) if Path(p).exists() else None} for n, p in all_sets},
                 "parameters": {"min_score": o.network.min_score, "hub_fraction": o.hub_fraction,
                                "betweenness": how["betweenness"], "resolution": o.resolution, "seed": o.seed,
@@ -337,6 +338,11 @@ def run_analyze(path: str, outdir: str | Path, o: AnalyzeOptions) -> dict:
     rep.write(out, "genenetwork_report", data)
     log(f"done in {time.time() - t0:.0f} s")
     return {**data, "graph": g, "nodes": nodes}
+
+
+def _sha_opt(path) -> str | None:
+    """SHA-256 of an optional side file (--info, --aliases); None when not given or not on disk."""
+    return sha256(path) if path and Path(path).exists() else None
 
 
 def run_compare(path1: str, path2: str, outdir: str | Path, o1: NetworkOptions, o2: NetworkOptions,
@@ -371,6 +377,8 @@ def run_compare(path1: str, path2: str, outdir: str | Path, o1: NetworkOptions, 
     if "scatter" in figs:
         rep.figure(figs["scatter"])
     rep.meta = {"inputs": [path1, path2], "sha256": [sha256(path1), sha256(path2)],
+                "info": [o1.info, o2.info], "info_sha256": [_sha_opt(o1.info), _sha_opt(o2.info)],
+                "aliases": [o1.aliases, o2.aliases], "aliases_sha256": [_sha_opt(o1.aliases), _sha_opt(o2.aliases)],
                 "parameters": {"min_score": [o1.min_score, o2.min_score], "top_fraction": top_fraction},
                 "command": command, "versions": _versions(), "runtime_s": round(time.time() - t0, 1)}
     rep.write(out, "genenetwork_compare", {"comparison": res, "labels": labels})

@@ -55,3 +55,13 @@ def test_bad_method_and_missing_file(tmp_path, capsys):
     assert main(["align", str(DATA / "lysin" / "lysin.fasta"), "--methods", "yn00", "-o", str(tmp_path)]) == 1
     assert main(["align", str(tmp_path / "nope.fasta"), "-o", str(tmp_path)]) == 1
     assert "error" in capsys.readouterr().err
+
+
+def test_command_is_recorded_quoted(tmp_path):
+    import shlex
+    out = tmp_path / "out dir (1)"
+    argv = ["pairs", str(GB_A), str(GB_B), "--methods", "ng86", "--bootstrap", "0", "--no-plots",
+            "--name-a", "A. thaliana (Col-0)", "-o", str(out)]
+    assert main(argv) == 0
+    cmd = json.loads((out / "evorate_report.json").read_text(encoding="utf-8"))["meta"]["command"]
+    assert shlex.split(cmd) == ["evorate", *argv]

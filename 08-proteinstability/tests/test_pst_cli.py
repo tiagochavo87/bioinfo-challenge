@@ -82,3 +82,13 @@ def test_tsv_outputs_have_unix_line_endings(tmp_path):
 def test_module_entry_point(tmp_path):
     r = subprocess.run([sys.executable, "-m", "proteinstability", "--version"], capture_output=True, text=True)
     assert r.returncode == 0 and "proteinstability" in r.stdout
+
+
+def test_command_is_recorded_quoted(tmp_path):
+    import shlex
+    f = fasta(tmp_path, "p.fa", {"HBB": HBB, "INS": INSULIN})
+    out = tmp_path / "out dir (1)"
+    argv = ["profile", str(f), "--name", "human HBB & insulin (test)", "--no-plots", "-o", str(out)]
+    assert main(argv) == 0
+    cmd = json.loads((out / "proteinstability_report.json").read_text(encoding="utf-8"))["meta"]["command"]
+    assert shlex.split(cmd) == ["proteinstability", *argv]

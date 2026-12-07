@@ -119,3 +119,14 @@ def test_gc_outlier_relative_to_whole_genome(tmp_path):
     assert len(by_id["contam"]["gc_outlier_windows"]) > 0
     assert by_id["contam"]["status"] == "WARN"
     assert by_id["host"]["status"] == "PASS"
+
+
+def test_command_and_versions_are_recorded_quoted(tmp_path):
+    import shlex
+    fa = _fasta(tmp_path, [("chr1", _rand(5000, 3))], name="my genome (v1).fa")
+    out = tmp_path / "out dir (1)"
+    argv = [str(fa), "-o", str(out), "-w", "500", "-s", "250", "--no-plots", "--report", "json"]
+    assert main(argv) == 0
+    meta = json.loads((out / "genoqc_report.json").read_text(encoding="utf-8"))["meta"]
+    assert shlex.split(meta["command"]) == ["genoqc", *argv]
+    assert {"numpy", "pandas", "biopython", "matplotlib", "python"} <= set(meta["versions"])

@@ -55,3 +55,20 @@ def test_errors_are_reported(tmp_path, capsys):
     assert main(["analyze", str(links), "--seeds", "NOPE", "-o", str(tmp_path / "z")]) == 1
     assert main(["analyze", str(links), "--gene-set", "bad", "-o", str(tmp_path / "w")]) == 1
     assert "error:" in capsys.readouterr().err
+
+
+def test_command_and_side_file_hashes_are_recorded(tmp_path):
+    import hashlib
+    import shlex
+    links, info = karate_string(tmp_path)
+    out = tmp_path / "out dir (1)"
+    argv = ["analyze", str(links), "--info", str(info), "--name", "karate club (Zachary 1977)", "--no-plots",
+            "--no-robustness", "-o", str(out)]
+    assert main(argv) == 0
+    meta = json.loads((out / "genenetwork_report.json").read_text(encoding="utf-8"))["meta"]
+    assert shlex.split(meta["command"]) == ["genenetwork", *argv]
+    assert meta["info_sha256"] == hashlib.sha256(info.read_bytes()).hexdigest()
+    assert meta["aliases"] is None and meta["aliases_sha256"] is None
+    assert main(["compare", str(links), str(links), "--info", str(info), "--no-plots", "-o", str(tmp_path / "c")]) == 0
+    meta = json.loads((tmp_path / "c" / "genenetwork_compare.json").read_text(encoding="utf-8"))["meta"]
+    assert meta["info_sha256"] == [hashlib.sha256(info.read_bytes()).hexdigest()] * 2

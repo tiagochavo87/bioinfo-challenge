@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "variantscope"
-version = "0.1.0"
+version = "0.1.1"
 description = "VCF statistics in pure Python: SNV/indel classes, Ts/Tv, spectra, per-sample counts, QUAL/FILTER and population comparison"
 readme = "README.md"
 requires-python = ">=3.10"

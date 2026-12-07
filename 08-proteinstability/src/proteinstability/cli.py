@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import shlex
 import sys
 from pathlib import Path
 
@@ -72,7 +73,7 @@ def main(argv: list[str] | None = None) -> int:
             pass
     args = build_parser().parse_args(argv)
     from . import pipeline as PL
-    cmd = "proteinstability " + " ".join(sys.argv[1:] if argv is None else argv)
+    cmd = shlex.join(["proteinstability"] + list(sys.argv[1:] if argv is None else argv))
     log = lambda s: print(s, file=sys.stderr)  # noqa: E731
     o = PL.Options(ph=args.ph, pka=args.pka, hydropathy=args.hydropathy, min_length=args.min_length,
                    plots=not args.no_plots, name=args.name, command=cmd, log=log)
