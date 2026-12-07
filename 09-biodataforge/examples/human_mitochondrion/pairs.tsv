@@ -1,0 +1,11 @@
+source_a	source_b	sequences_a	sequences_b	shared_sequences	shared_bp	identical_names	renamed	same_name_different_sequence	name_key_different_sequence	only_in_a	only_in_b
+UCSC_hg38	1000G_GRCh38	1	1	1	16569	1	0	0	0	0	0
+UCSC_hg38	iGenomes_NCBI_GRCh38	1	1	1	16569	1	0	0	0	0	0
+UCSC_hg38	Broad_b37	1	1	1	16569	0	1	0	0	0	0
+UCSC_hg38	UCSC_hg19	1	1	0	0	0	0	1	0	1	1
+1000G_GRCh38	iGenomes_NCBI_GRCh38	1	1	1	16569	1	0	0	0	0	0
+1000G_GRCh38	Broad_b37	1	1	1	16569	0	1	0	0	0	0
+1000G_GRCh38	UCSC_hg19	1	1	0	0	0	0	1	0	1	1
+iGenomes_NCBI_GRCh38	Broad_b37	1	1	1	16569	0	1	0	0	0	0
+iGenomes_NCBI_GRCh38	UCSC_hg19	1	1	0	0	0	0	1	0	1	1
+Broad_b37	UCSC_hg19	1	1	0	0	0	0	0	1	1	1

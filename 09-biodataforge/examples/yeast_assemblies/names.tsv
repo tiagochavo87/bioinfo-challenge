@@ -1,0 +1,208 @@
+source	name	length	other_source	other_name	other_length	status
+Ensembl_R64	I	230218	UCSC_sacCer3	chrI	230218	renamed
+Ensembl_R64	II	813184	UCSC_sacCer3	chrII	813184	renamed
+Ensembl_R64	III	316620	UCSC_sacCer3	chrIII	316620	renamed
+Ensembl_R64	IV	1531933	UCSC_sacCer3	chrIV	1.53193e+06	renamed
+Ensembl_R64	IX	439888	UCSC_sacCer3	chrIX	439888	renamed
+Ensembl_R64	MT	85779	UCSC_sacCer3	chrM	85779	renamed
+Ensembl_R64	V	576874	UCSC_sacCer3	chrV	576874	renamed
+Ensembl_R64	VI	270161	UCSC_sacCer3	chrVI	270161	renamed
+Ensembl_R64	VII	1090940	UCSC_sacCer3	chrVII	1.09094e+06	renamed
+Ensembl_R64	VIII	562643	UCSC_sacCer3	chrVIII	562643	renamed
+Ensembl_R64	X	745751	UCSC_sacCer3	chrX	745751	renamed
+Ensembl_R64	XI	666816	UCSC_sacCer3	chrXI	666816	renamed
+Ensembl_R64	XII	1078177	UCSC_sacCer3	chrXII	1.07818e+06	renamed
+Ensembl_R64	XIII	924431	UCSC_sacCer3	chrXIII	924431	renamed
+Ensembl_R64	XIV	784333	UCSC_sacCer3	chrXIV	784333	renamed
+Ensembl_R64	XV	1091291	UCSC_sacCer3	chrXV	1.09129e+06	renamed
+Ensembl_R64	XVI	948066	UCSC_sacCer3	chrXVI	948066	renamed
+Ensembl_R64	I	230218	NCBI_build3.1	I	230218	identical
+Ensembl_R64	II	813184	NCBI_build3.1	II	813184	identical
+Ensembl_R64	III	316620	NCBI_build3.1	III	316620	identical
+Ensembl_R64	IV	1531933	NCBI_build3.1	IV	1.53193e+06	identical
+Ensembl_R64	IX	439888	NCBI_build3.1	IX	439888	identical
+Ensembl_R64	MT	85779	NCBI_build3.1	MT	85779	identical
+Ensembl_R64	V	576874	NCBI_build3.1	V	576874	identical
+Ensembl_R64	VI	270161	NCBI_build3.1	VI	270161	identical
+Ensembl_R64	VII	1090940	NCBI_build3.1	VII	1.09094e+06	identical
+Ensembl_R64	VIII	562643	NCBI_build3.1	VIII	562643	identical
+Ensembl_R64	X	745751	NCBI_build3.1	X	745751	identical
+Ensembl_R64	XI	666816	NCBI_build3.1	XI	666816	identical
+Ensembl_R64	XII	1078177	NCBI_build3.1	XII	1.07818e+06	identical
+Ensembl_R64	XIII	924431	NCBI_build3.1	XIII	924431	identical
+Ensembl_R64	XIV	784333	NCBI_build3.1	XIV	784333	identical
+Ensembl_R64	XV	1091291	NCBI_build3.1	XV	1.09129e+06	identical
+Ensembl_R64	XVI	948066	NCBI_build3.1	XVI	948066	identical
+Ensembl_R64	I	230218	Ensembl_EF2	I	230208	same name, different sequence
+Ensembl_R64	II	813184	Ensembl_EF2	II	813178	same name, different sequence
+Ensembl_R64	III	316620	Ensembl_EF2	III	316617	same name, different sequence
+Ensembl_R64	IV	1531933	Ensembl_EF2	IV	1.53192e+06	same name, different sequence
+Ensembl_R64	IX	439888	Ensembl_EF2	IX	439885	same name, different sequence
+Ensembl_R64	MT	85779	Ensembl_EF2	MT	85779	identical
+Ensembl_R64	V	576874	Ensembl_EF2	V	576869	same name, different sequence
+Ensembl_R64	VI	270161	Ensembl_EF2	VI	270148	same name, different sequence
+Ensembl_R64	VII	1090940	Ensembl_EF2	VII	1.09095e+06	same name, different sequence
+Ensembl_R64	VIII	562643	Ensembl_EF2	VIII	562643	same name, different sequence
+Ensembl_R64	X	745751	Ensembl_EF2	X	745741	same name, different sequence
+Ensembl_R64	XI	666816	Ensembl_EF2	XI	666454	same name, different sequence
+Ensembl_R64	XII	1078177	Ensembl_EF2	XII	1.07818e+06	same name, different sequence
+Ensembl_R64	XIII	924431	Ensembl_EF2	XIII	924429	same name, different sequence
+Ensembl_R64	XIV	784333	Ensembl_EF2	XIV	784334	same name, different sequence
+Ensembl_R64	XV	1091291	Ensembl_EF2	XV	1.09129e+06	same name, different sequence
+Ensembl_R64	XVI	948066	Ensembl_EF2	XVI	948062	same name, different sequence
+UCSC_sacCer3	chrI	230218	Ensembl_R64	I	230218	renamed
+UCSC_sacCer3	chrII	813184	Ensembl_R64	II	813184	renamed
+UCSC_sacCer3	chrIII	316620	Ensembl_R64	III	316620	renamed
+UCSC_sacCer3	chrIV	1531933	Ensembl_R64	IV	1.53193e+06	renamed
+UCSC_sacCer3	chrIX	439888	Ensembl_R64	IX	439888	renamed
+UCSC_sacCer3	chrM	85779	Ensembl_R64	MT	85779	renamed
+UCSC_sacCer3	chrV	576874	Ensembl_R64	V	576874	renamed
+UCSC_sacCer3	chrVI	270161	Ensembl_R64	VI	270161	renamed
+UCSC_sacCer3	chrVII	1090940	Ensembl_R64	VII	1.09094e+06	renamed
+UCSC_sacCer3	chrVIII	562643	Ensembl_R64	VIII	562643	renamed
+UCSC_sacCer3	chrX	745751	Ensembl_R64	X	745751	renamed
+UCSC_sacCer3	chrXI	666816	Ensembl_R64	XI	666816	renamed
+UCSC_sacCer3	chrXII	1078177	Ensembl_R64	XII	1.07818e+06	renamed
+UCSC_sacCer3	chrXIII	924431	Ensembl_R64	XIII	924431	renamed
+UCSC_sacCer3	chrXIV	784333	Ensembl_R64	XIV	784333	renamed
+UCSC_sacCer3	chrXV	1091291	Ensembl_R64	XV	1.09129e+06	renamed
+UCSC_sacCer3	chrXVI	948066	Ensembl_R64	XVI	948066	renamed
+UCSC_sacCer3	chrI	230218	NCBI_build3.1	I	230218	renamed
+UCSC_sacCer3	chrII	813184	NCBI_build3.1	II	813184	renamed
+UCSC_sacCer3	chrIII	316620	NCBI_build3.1	III	316620	renamed
+UCSC_sacCer3	chrIV	1531933	NCBI_build3.1	IV	1.53193e+06	renamed
+UCSC_sacCer3	chrIX	439888	NCBI_build3.1	IX	439888	renamed
+UCSC_sacCer3	chrM	85779	NCBI_build3.1	MT	85779	renamed
+UCSC_sacCer3	chrV	576874	NCBI_build3.1	V	576874	renamed
+UCSC_sacCer3	chrVI	270161	NCBI_build3.1	VI	270161	renamed
+UCSC_sacCer3	chrVII	1090940	NCBI_build3.1	VII	1.09094e+06	renamed
+UCSC_sacCer3	chrVIII	562643	NCBI_build3.1	VIII	562643	renamed
+UCSC_sacCer3	chrX	745751	NCBI_build3.1	X	745751	renamed
+UCSC_sacCer3	chrXI	666816	NCBI_build3.1	XI	666816	renamed
+UCSC_sacCer3	chrXII	1078177	NCBI_build3.1	XII	1.07818e+06	renamed
+UCSC_sacCer3	chrXIII	924431	NCBI_build3.1	XIII	924431	renamed
+UCSC_sacCer3	chrXIV	784333	NCBI_build3.1	XIV	784333	renamed
+UCSC_sacCer3	chrXV	1091291	NCBI_build3.1	XV	1.09129e+06	renamed
+UCSC_sacCer3	chrXVI	948066	NCBI_build3.1	XVI	948066	renamed
+UCSC_sacCer3	chrI	230218	Ensembl_EF2	I	230208	name-key match, different sequence
+UCSC_sacCer3	chrII	813184	Ensembl_EF2	II	813178	name-key match, different sequence
+UCSC_sacCer3	chrIII	316620	Ensembl_EF2	III	316617	name-key match, different sequence
+UCSC_sacCer3	chrIV	1531933	Ensembl_EF2	IV	1.53192e+06	name-key match, different sequence
+UCSC_sacCer3	chrIX	439888	Ensembl_EF2	IX	439885	name-key match, different sequence
+UCSC_sacCer3	chrM	85779	Ensembl_EF2	MT	85779	renamed
+UCSC_sacCer3	chrV	576874	Ensembl_EF2	V	576869	name-key match, different sequence
+UCSC_sacCer3	chrVI	270161	Ensembl_EF2	VI	270148	name-key match, different sequence
+UCSC_sacCer3	chrVII	1090940	Ensembl_EF2	VII	1.09095e+06	name-key match, different sequence
+UCSC_sacCer3	chrVIII	562643	Ensembl_EF2	VIII	562643	name-key match, different sequence
+UCSC_sacCer3	chrX	745751	Ensembl_EF2	X	745741	name-key match, different sequence
+UCSC_sacCer3	chrXI	666816	Ensembl_EF2	XI	666454	name-key match, different sequence
+UCSC_sacCer3	chrXII	1078177	Ensembl_EF2	XII	1.07818e+06	name-key match, different sequence
+UCSC_sacCer3	chrXIII	924431	Ensembl_EF2	XIII	924429	name-key match, different sequence
+UCSC_sacCer3	chrXIV	784333	Ensembl_EF2	XIV	784334	name-key match, different sequence
+UCSC_sacCer3	chrXV	1091291	Ensembl_EF2	XV	1.09129e+06	name-key match, different sequence
+UCSC_sacCer3	chrXVI	948066	Ensembl_EF2	XVI	948062	name-key match, different sequence
+NCBI_build3.1	I	230218	Ensembl_R64	I	230218	identical
+NCBI_build3.1	II	813184	Ensembl_R64	II	813184	identical
+NCBI_build3.1	III	316620	Ensembl_R64	III	316620	identical
+NCBI_build3.1	IV	1531933	Ensembl_R64	IV	1.53193e+06	identical
+NCBI_build3.1	IX	439888	Ensembl_R64	IX	439888	identical
+NCBI_build3.1	MT	85779	Ensembl_R64	MT	85779	identical
+NCBI_build3.1	V	576874	Ensembl_R64	V	576874	identical
+NCBI_build3.1	VI	270161	Ensembl_R64	VI	270161	identical
+NCBI_build3.1	VII	1090940	Ensembl_R64	VII	1.09094e+06	identical
+NCBI_build3.1	VIII	562643	Ensembl_R64	VIII	562643	identical
+NCBI_build3.1	X	745751	Ensembl_R64	X	745751	identical
+NCBI_build3.1	XI	666816	Ensembl_R64	XI	666816	identical
+NCBI_build3.1	XII	1078177	Ensembl_R64	XII	1.07818e+06	identical
+NCBI_build3.1	XIII	924431	Ensembl_R64	XIII	924431	identical
+NCBI_build3.1	XIV	784333	Ensembl_R64	XIV	784333	identical
+NCBI_build3.1	XV	1091291	Ensembl_R64	XV	1.09129e+06	identical
+NCBI_build3.1	XVI	948066	Ensembl_R64	XVI	948066	identical
+NCBI_build3.1	I	230218	UCSC_sacCer3	chrI	230218	renamed
+NCBI_build3.1	II	813184	UCSC_sacCer3	chrII	813184	renamed
+NCBI_build3.1	III	316620	UCSC_sacCer3	chrIII	316620	renamed
+NCBI_build3.1	IV	1531933	UCSC_sacCer3	chrIV	1.53193e+06	renamed
+NCBI_build3.1	IX	439888	UCSC_sacCer3	chrIX	439888	renamed
+NCBI_build3.1	MT	85779	UCSC_sacCer3	chrM	85779	renamed
+NCBI_build3.1	V	576874	UCSC_sacCer3	chrV	576874	renamed
+NCBI_build3.1	VI	270161	UCSC_sacCer3	chrVI	270161	renamed
+NCBI_build3.1	VII	1090940	UCSC_sacCer3	chrVII	1.09094e+06	renamed
+NCBI_build3.1	VIII	562643	UCSC_sacCer3	chrVIII	562643	renamed
+NCBI_build3.1	X	745751	UCSC_sacCer3	chrX	745751	renamed
+NCBI_build3.1	XI	666816	UCSC_sacCer3	chrXI	666816	renamed
+NCBI_build3.1	XII	1078177	UCSC_sacCer3	chrXII	1.07818e+06	renamed
+NCBI_build3.1	XIII	924431	UCSC_sacCer3	chrXIII	924431	renamed
+NCBI_build3.1	XIV	784333	UCSC_sacCer3	chrXIV	784333	renamed
+NCBI_build3.1	XV	1091291	UCSC_sacCer3	chrXV	1.09129e+06	renamed
+NCBI_build3.1	XVI	948066	UCSC_sacCer3	chrXVI	948066	renamed
+NCBI_build3.1	I	230218	Ensembl_EF2	I	230208	same name, different sequence
+NCBI_build3.1	II	813184	Ensembl_EF2	II	813178	same name, different sequence
+NCBI_build3.1	III	316620	Ensembl_EF2	III	316617	same name, different sequence
+NCBI_build3.1	IV	1531933	Ensembl_EF2	IV	1.53192e+06	same name, different sequence
+NCBI_build3.1	IX	439888	Ensembl_EF2	IX	439885	same name, different sequence
+NCBI_build3.1	MT	85779	Ensembl_EF2	MT	85779	identical
+NCBI_build3.1	V	576874	Ensembl_EF2	V	576869	same name, different sequence
+NCBI_build3.1	VI	270161	Ensembl_EF2	VI	270148	same name, different sequence
+NCBI_build3.1	VII	1090940	Ensembl_EF2	VII	1.09095e+06	same name, different sequence
+NCBI_build3.1	VIII	562643	Ensembl_EF2	VIII	562643	same name, different sequence
+NCBI_build3.1	X	745751	Ensembl_EF2	X	745741	same name, different sequence
+NCBI_build3.1	XI	666816	Ensembl_EF2	XI	666454	same name, different sequence
+NCBI_build3.1	XII	1078177	Ensembl_EF2	XII	1.07818e+06	same name, different sequence
+NCBI_build3.1	XIII	924431	Ensembl_EF2	XIII	924429	same name, different sequence
+NCBI_build3.1	XIV	784333	Ensembl_EF2	XIV	784334	same name, different sequence
+NCBI_build3.1	XV	1091291	Ensembl_EF2	XV	1.09129e+06	same name, different sequence
+NCBI_build3.1	XVI	948066	Ensembl_EF2	XVI	948062	same name, different sequence
+Ensembl_EF2	2-micron	6318	Ensembl_R64			absent
+Ensembl_EF2	I	230208	Ensembl_R64	I	230218	same name, different sequence
+Ensembl_EF2	II	813178	Ensembl_R64	II	813184	same name, different sequence
+Ensembl_EF2	III	316617	Ensembl_R64	III	316620	same name, different sequence
+Ensembl_EF2	IV	1531919	Ensembl_R64	IV	1.53193e+06	same name, different sequence
+Ensembl_EF2	IX	439885	Ensembl_R64	IX	439888	same name, different sequence
+Ensembl_EF2	MT	85779	Ensembl_R64	MT	85779	identical
+Ensembl_EF2	V	576869	Ensembl_R64	V	576874	same name, different sequence
+Ensembl_EF2	VI	270148	Ensembl_R64	VI	270161	same name, different sequence
+Ensembl_EF2	VII	1090947	Ensembl_R64	VII	1.09094e+06	same name, different sequence
+Ensembl_EF2	VIII	562643	Ensembl_R64	VIII	562643	same name, different sequence
+Ensembl_EF2	X	745741	Ensembl_R64	X	745751	same name, different sequence
+Ensembl_EF2	XI	666454	Ensembl_R64	XI	666816	same name, different sequence
+Ensembl_EF2	XII	1078175	Ensembl_R64	XII	1.07818e+06	same name, different sequence
+Ensembl_EF2	XIII	924429	Ensembl_R64	XIII	924431	same name, different sequence
+Ensembl_EF2	XIV	784334	Ensembl_R64	XIV	784333	same name, different sequence
+Ensembl_EF2	XV	1091289	Ensembl_R64	XV	1.09129e+06	same name, different sequence
+Ensembl_EF2	XVI	948062	Ensembl_R64	XVI	948066	same name, different sequence
+Ensembl_EF2	2-micron	6318	UCSC_sacCer3			absent
+Ensembl_EF2	I	230208	UCSC_sacCer3	chrI	230218	name-key match, different sequence
+Ensembl_EF2	II	813178	UCSC_sacCer3	chrII	813184	name-key match, different sequence
+Ensembl_EF2	III	316617	UCSC_sacCer3	chrIII	316620	name-key match, different sequence
+Ensembl_EF2	IV	1531919	UCSC_sacCer3	chrIV	1.53193e+06	name-key match, different sequence
+Ensembl_EF2	IX	439885	UCSC_sacCer3	chrIX	439888	name-key match, different sequence
+Ensembl_EF2	MT	85779	UCSC_sacCer3	chrM	85779	renamed
+Ensembl_EF2	V	576869	UCSC_sacCer3	chrV	576874	name-key match, different sequence
+Ensembl_EF2	VI	270148	UCSC_sacCer3	chrVI	270161	name-key match, different sequence
+Ensembl_EF2	VII	1090947	UCSC_sacCer3	chrVII	1.09094e+06	name-key match, different sequence
+Ensembl_EF2	VIII	562643	UCSC_sacCer3	chrVIII	562643	name-key match, different sequence
+Ensembl_EF2	X	745741	UCSC_sacCer3	chrX	745751	name-key match, different sequence
+Ensembl_EF2	XI	666454	UCSC_sacCer3	chrXI	666816	name-key match, different sequence
+Ensembl_EF2	XII	1078175	UCSC_sacCer3	chrXII	1.07818e+06	name-key match, different sequence
+Ensembl_EF2	XIII	924429	UCSC_sacCer3	chrXIII	924431	name-key match, different sequence
+Ensembl_EF2	XIV	784334	UCSC_sacCer3	chrXIV	784333	name-key match, different sequence
+Ensembl_EF2	XV	1091289	UCSC_sacCer3	chrXV	1.09129e+06	name-key match, different sequence
+Ensembl_EF2	XVI	948062	UCSC_sacCer3	chrXVI	948066	name-key match, different sequence
+Ensembl_EF2	2-micron	6318	NCBI_build3.1			absent
+Ensembl_EF2	I	230208	NCBI_build3.1	I	230218	same name, different sequence
+Ensembl_EF2	II	813178	NCBI_build3.1	II	813184	same name, different sequence
+Ensembl_EF2	III	316617	NCBI_build3.1	III	316620	same name, different sequence
+Ensembl_EF2	IV	1531919	NCBI_build3.1	IV	1.53193e+06	same name, different sequence
+Ensembl_EF2	IX	439885	NCBI_build3.1	IX	439888	same name, different sequence
+Ensembl_EF2	MT	85779	NCBI_build3.1	MT	85779	identical
+Ensembl_EF2	V	576869	NCBI_build3.1	V	576874	same name, different sequence
+Ensembl_EF2	VI	270148	NCBI_build3.1	VI	270161	same name, different sequence
+Ensembl_EF2	VII	1090947	NCBI_build3.1	VII	1.09094e+06	same name, different sequence
+Ensembl_EF2	VIII	562643	NCBI_build3.1	VIII	562643	same name, different sequence
+Ensembl_EF2	X	745741	NCBI_build3.1	X	745751	same name, different sequence
+Ensembl_EF2	XI	666454	NCBI_build3.1	XI	666816	same name, different sequence
+Ensembl_EF2	XII	1078175	NCBI_build3.1	XII	1.07818e+06	same name, different sequence
+Ensembl_EF2	XIII	924429	NCBI_build3.1	XIII	924431	same name, different sequence
+Ensembl_EF2	XIV	784334	NCBI_build3.1	XIV	784333	same name, different sequence
+Ensembl_EF2	XV	1091289	NCBI_build3.1	XV	1.09129e+06	same name, different sequence
+Ensembl_EF2	XVI	948062	NCBI_build3.1	XVI	948066	same name, different sequence

@@ -1,0 +1,2 @@
+fasta	contigs_used	contigs_found	found_by	coding_transcripts	ok	no start codon	no stop codon	internal stop	length not a multiple of 3	sequence missing	ok_percent	reference_identical	reference_differs
+NC_000932	1	1	exact	85	84	1	0	0	0	0	98.82	84	1

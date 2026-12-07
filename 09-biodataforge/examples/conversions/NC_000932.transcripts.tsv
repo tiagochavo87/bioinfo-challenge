@@ -1,0 +1,130 @@
+transcript_id	gene_id	gene_name	seqid	start	end	strand	biotype	exons	cds_segments	cds_length	product	protein_id	transl_table	trans_spliced	pseudo
+NP_051037.1	ArthCp001	rps12	NC_000932.1	69611	98793	-	protein_coding	3	3	372	ribosomal protein S12	NP_051037.1	11	True	False
+ArthCt088	ArthCt088	trnH	NC_000932.1	4	76	-	tRNA	1	0	0	tRNA-His			False	False
+NP_051039.1	ArthCp002	psbA	NC_000932.1	383	1444	-	protein_coding	1	1	1062	photosystem II protein D1	NP_051039.1	11	False	False
+ArthCt089	ArthCt089	trnK	NC_000932.1	1717	4347	-	tRNA	2	0	0	tRNA-Lys			False	False
+NP_051040.2	ArthCp003	matK	NC_000932.1	2056	3570	-	protein_coding	1	1	1515	maturase K	NP_051040.2	11	False	False
+NP_051041.1	ArthCp004	rps16	NC_000932.1	5084	6188	-	protein_coding	2	2	240	ribosomal protein S16	NP_051041.1	11	False	False
+ArthCt090	ArthCt090	trnQ	NC_000932.1	6616	6687	-	tRNA	1	0	0	tRNA-Gln			False	False
+NP_051042.1	ArthCp005	psbK	NC_000932.1	7017	7202	+	protein_coding	1	1	186	photosystem II protein K	NP_051042.1	11	False	False
+NP_051043.1	ArthCp006	psbI	NC_000932.1	7583	7693	+	protein_coding	1	1	111	photosystem II protein I	NP_051043.1	11	False	False
+ArthCt091	ArthCt091	trnS	NC_000932.1	7785	7872	+	tRNA	1	0	0	tRNA-Ser			False	False
+ArthCt092	ArthCt092	trnG	NC_000932.1	8646	9431	+	tRNA	2	0	0	tRNA-Gly			False	False
+ArthCt093	ArthCt093	trnR	NC_000932.1	9590	9661	+	tRNA	1	0	0	tRNA-Arg			False	False
+NP_051044.1	ArthCp007	atpA	NC_000932.1	9938	11461	-	protein_coding	1	1	1524	ATP synthase CF1 alpha subunit	NP_051044.1	11	False	False
+NP_051045.1	ArthCp008	atpF	NC_000932.1	11529	12798	-	protein_coding	2	2	555	ATP synthase CF0 B subunit	NP_051045.1	11	False	False
+NP_051046.1	ArthCp009	atpH	NC_000932.1	13262	13507	-	protein_coding	1	1	246	ATP synthase CF0 C subunit	NP_051046.1	11	False	False
+NP_051047.1	ArthCp010	atpI	NC_000932.1	14021	14770	-	protein_coding	1	1	750	ATP synthase CF0 A subunit	NP_051047.1	11	False	False
+NP_051048.1	ArthCp011	rps2	NC_000932.1	15013	15723	-	protein_coding	1	1	711	ribosomal protein S2	NP_051048.1	11	False	False
+NP_051049.1	ArthCp012	rpoC2	NC_000932.1	15938	20068	-	protein_coding	1	1	4131	RNA polymerase beta'' subunit	NP_051049.1	11	False	False
+NP_051050.1	ArthCp013	rpoC1	NC_000932.1	20251	23084	-	protein_coding	2	2	2043	RNA polymerase beta' subunit	NP_051050.1	11	False	False
+NP_051051.1	ArthCp014	rpoB	NC_000932.1	23111	26329	-	protein_coding	1	1	3219	RNA polymerase beta subunit	NP_051051.1	11	False	False
+ArthCt094	ArthCt094	trnC	NC_000932.1	27373	27443	+	tRNA	1	0	0	tRNA-Cys			False	False
+NP_051052.1	ArthCp015	petN	NC_000932.1	28089	28178	+	protein_coding	1	1	90	cytochrome b6/f complex subunit VIII	NP_051052.1	11	False	False
+NP_051053.1	ArthCp016	psbM	NC_000932.1	28707	28811	-	protein_coding	1	1	105	photosystem II protein M	NP_051053.1	11	False	False
+ArthCt095	ArthCt095	trnD	NC_000932.1	29801	29874	-	tRNA	1	0	0	tRNA-Asp			False	False
+ArthCt096	ArthCt096	trnY	NC_000932.1	30323	30406	-	tRNA	1	0	0	tRNA-Tyr			False	False
+ArthCt097	ArthCt097	trnE	NC_000932.1	30466	30538	-	tRNA	1	0	0	tRNA-Glu			False	False
+ArthCt098	ArthCt098	trnT	NC_000932.1	31369	31440	+	tRNA	1	0	0	tRNA-Thr			False	False
+NP_051054.1	ArthCp017	psbD	NC_000932.1	32711	33772	+	protein_coding	1	1	1062	photosystem II protein D2	NP_051054.1	11	False	False
+NP_051055.1	ArthCp018	psbC	NC_000932.1	33720	35141	+	protein_coding	1	1	1422	photosystem II 44 kDa protein	NP_051055.1	11	False	False
+ArthCt117	ArthCt117	trnS	NC_000932.1	35312	35939	+	tRNA	1	0	0	tRNA-Ser			False	False
+NP_051056.1	ArthCp019	psbZ	NC_000932.1	35751	35939	+	protein_coding	1	1	189	photosystem II protein Z	NP_051056.1	11	False	False
+ArthCt116	ArthCt116	trnG	NC_000932.1	36490	36560	+	tRNA	1	0	0	tRNA-Gly			False	False
+ArthCt099	ArthCt099	trnfM	NC_000932.1	36704	36777	-	tRNA	1	0	0	tRNA-Met			False	False
+NP_051057.1	ArthCp020	rps14	NC_000932.1	36938	37240	-	protein_coding	1	1	303	ribosomal protein S14	NP_051057.1	11	False	False
+NP_051058.1	ArthCp021	psaB	NC_000932.1	37375	39579	-	protein_coding	1	1	2205	photosystem I P700 chlorophyll a apoprotein A2	NP_051058.1	11	False	False
+NP_051059.1	ArthCp022	psaA	NC_000932.1	39605	41857	-	protein_coding	1	1	2253	photosystem I P700 chlorophyll a apoprotein A1	NP_051059.1	11	False	False
+NP_051060.2	ArthCp023	ycf3	NC_000932.1	42584	44591	-	protein_coding	3	3	507	photosystem I assembly protein Ycf3	NP_051060.2	11	False	False
+ArthCt125	ArthCt125	trnS	NC_000932.1	44827	44913	+	tRNA	1	0	0	tRNA-Ser			False	False
+NP_051061.1	ArthCp024	rps4	NC_000932.1	45223	45828	-	protein_coding	1	1	606	ribosomal protein S4	NP_051061.1	11	False	False
+ArthCt100	ArthCt100		NC_000932.1	46213	46285	-	tRNA	1	0	0	tRNA-Thr			False	False
+ArthCt101	ArthCt101	trnL	NC_000932.1	46894	47490	+	tRNA	2	0	0	tRNA-Leu			False	False
+ArthCt102	ArthCt102	trnF	NC_000932.1	48175	48247	+	tRNA	1	0	0	tRNA-Phe			False	False
+NP_051062.1	ArthCp025	ndhJ	NC_000932.1	48677	49153	-	protein_coding	1	1	477	NADH dehydrogenase subunit J	NP_051062.1	11	False	False
+NP_051063.1	ArthCp026	ndhK	NC_000932.1	49257	49934	-	protein_coding	1	1	678	NADH dehydrogenase subunit K	NP_051063.1	11	False	False
+NP_051064.1	ArthCp027	ndhC	NC_000932.1	50001	50363	-	protein_coding	1	1	363	NADH dehydrogenase subunit 3	NP_051064.1	11	False	False
+ArthCt103	ArthCt103	trnV	NC_000932.1	51199	51871	-	tRNA	2	0	0	tRNA-Val			False	False
+ArthCt104	ArthCt104	trnM	NC_000932.1	52056	52128	+	tRNA	1	0	0	tRNA-Met			False	False
+NP_051065.1	ArthCp028	atpE	NC_000932.1	52265	52663	-	protein_coding	1	1	399	ATP synthase CF1 epsilon subunit	NP_051065.1	11	False	False
+NP_051066.1	ArthCp029	atpB	NC_000932.1	52660	54156	-	protein_coding	1	1	1497	ATP synthase CF1 beta subunit	NP_051066.1	11	False	False
+NP_051067.1	ArthCp030	rbcL	NC_000932.1	54958	56397	+	protein_coding	1	1	1440	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit	NP_051067.1	11	False	False
+NP_051068.1	ArthCp031	accD	NC_000932.1	57075	58541	+	protein_coding	1	1	1467	acetyl-CoA carboxylase beta subunit	NP_051068.1	11	False	False
+NP_051069.1	ArthCp032	psaI	NC_000932.1	59247	59360	+	protein_coding	1	1	114	photosystem I subunit VIII	NP_051069.1	11	False	False
+NP_051070.1	ArthCp033	ycf4	NC_000932.1	59772	60326	+	protein_coding	1	1	555	photosystem I assembly protein Ycf4	NP_051070.1	11	False	False
+NP_051071.1	ArthCp034	cemA	NC_000932.1	60741	61430	+	protein_coding	1	1	690	envelope membrane protein	NP_051071.1	11	False	False
+NP_051072.1	ArthCp035	petA	NC_000932.1	61657	62619	+	protein_coding	1	1	963	cytochrome f	NP_051072.1	11	False	False
+NP_051073.1	ArthCp036	psbJ	NC_000932.1	63538	63660	-	protein_coding	1	1	123	photosystem II protein J	NP_051073.1	11	False	False
+NP_051074.1	ArthCp037	psbL	NC_000932.1	63804	63920	-	protein_coding	1	1	117	photosystem II protein L	NP_051074.1	11	False	False
+NP_051075.1	ArthCp038	psbF	NC_000932.1	63942	64061	-	protein_coding	1	1	120	photosystem II protein VI	NP_051075.1	11	False	False
+NP_051076.1	ArthCp039	psbE	NC_000932.1	64071	64322	-	protein_coding	1	1	252	photosystem II protein V	NP_051076.1	11	False	False
+NP_051077.1	ArthCp040	petL	NC_000932.1	65712	65807	+	protein_coding	1	1	96	cytochrome b6/f complex subunit VI	NP_051077.1	11	False	False
+NP_051078.1	ArthCp041	petG	NC_000932.1	65998	66111	+	protein_coding	1	1	114	cytochrome b6/f complex subunit V	NP_051078.1	11	False	False
+ArthCt105	ArthCt105	trnW	NC_000932.1	66229	66302	-	tRNA	1	0	0	tRNA-Trp			False	False
+ArthCt106	ArthCt106	trnP	NC_000932.1	66490	66563	-	tRNA	1	0	0	tRNA-Pro			False	False
+NP_051079.1	ArthCp042	psaJ	NC_000932.1	66929	67063	+	protein_coding	1	1	135	photosystem I subunit IX	NP_051079.1	11	False	False
+NP_051080.1	ArthCp043	rpl33	NC_000932.1	67488	67688	+	protein_coding	1	1	201	ribosomal protein L33	NP_051080.1	11	False	False
+NP_051081.1	ArthCp044	rps18	NC_000932.1	67917	68222	+	protein_coding	1	1	306	ribosomal protein S18	NP_051081.1	11	False	False
+NP_051082.1	ArthCp045	rpl20	NC_000932.1	68512	68865	-	protein_coding	1	1	354	ribosomal protein L20	NP_051082.1	11	False	False
+NP_051038.1	ArthCp047	rps12	NC_000932.1	69611	140650	-	protein_coding	3	3	372	ribosomal protein S12	NP_051038.1	11	True	False
+NP_051083.1	ArthCp048	clpP	NC_000932.1	69910	71882	-	protein_coding	3	3	591	ATP-dependent Clp protease proteolytic subunit	NP_051083.1	11	False	False
+NP_051084.1	ArthCp049	psbB	NC_000932.1	72371	73897	+	protein_coding	1	1	1527	photosystem II 47 kDa protein	NP_051084.1	11	False	False
+NP_051085.1	ArthCp050	psbT	NC_000932.1	74082	74183	+	protein_coding	1	1	102	photosystem II protein T	NP_051085.1	11	False	False
+NP_051086.1	ArthCp051	psbN	NC_000932.1	74249	74380	-	protein_coding	1	1	132	photosystem II protein N	NP_051086.1	11	False	False
+NP_051087.1	ArthCp052	psbH	NC_000932.1	74485	74706	+	protein_coding	1	1	222	photosystem II protein H	NP_051087.1	11	False	False
+NP_051088.1	ArthCp053	petB	NC_000932.1	74841	76292	+	protein_coding	2	2	648	cytochrome b6	NP_051088.1	11	False	False
+NP_051089.1	ArthCp054	petD	NC_000932.1	76481	77672	+	protein_coding	2	2	483	cytochrome b6/f complex subunit IV	NP_051089.1	11	False	False
+NP_051090.1	ArthCp055	rpoA	NC_000932.1	77901	78890	-	protein_coding	1	1	990	RNA polymerase alpha subunit	NP_051090.1	11	False	False
+NP_051091.1	ArthCp056	rps11	NC_000932.1	78960	79376	-	protein_coding	1	1	417	ribosomal protein S11	NP_051091.1	11	False	False
+NP_051092.1	ArthCp057	rpl36	NC_000932.1	79489	79602	-	protein_coding	1	1	114	ribosomal protein L36	NP_051092.1	11	False	False
+NP_051093.1	ArthCp058	rps8	NC_000932.1	80068	80472	-	protein_coding	1	1	405	ribosomal protein S8	NP_051093.1	11	False	False
+NP_051094.1	ArthCp059	rpl14	NC_000932.1	80696	81064	-	protein_coding	1	1	369	ribosomal protein L14	NP_051094.1	11	False	False
+NP_051095.1	ArthCp060	rpl16	NC_000932.1	81189	82652	-	protein_coding	2	2	408	ribosomal protein L16	NP_051095.1	11	False	False
+NP_051096.1	ArthCp061	rps3	NC_000932.1	82826	83482	-	protein_coding	1	1	657	ribosomal protein S3	NP_051096.1	11	False	False
+NP_051097.1	ArthCp062	rpl22	NC_000932.1	83467	83949	-	protein_coding	1	1	483	ribosomal protein L22	NP_051097.1	11	False	False
+NP_051098.1	ArthCp063	rps19	NC_000932.1	84005	84283	-	protein_coding	1	1	279	ribosomal protein S19	NP_051098.1	11	False	False
+NP_051099.1	ArthCp064	rpl2	NC_000932.1	84337	85843	-	protein_coding	2	2	825	ribosomal protein L2	NP_051099.1	11	False	False
+NP_051100.1	ArthCp065	rpl23	NC_000932.1	85862	86143	-	protein_coding	1	1	282	ribosomal protein L23	NP_051100.1	11	False	False
+ArthCt113	ArthCt113	trnI	NC_000932.1	86312	86385	-	tRNA	1	0	0	tRNA-Ile			False	False
+NP_051101.1	ArthCp066	ycf2	NC_000932.1	86474	93358	+	protein_coding	1	1	6885	Ycf2	NP_051101.1	11	False	False
+ArthCt126	ArthCt126	trnL	NC_000932.1	94276	94356	-	tRNA	1	0	0	tRNA-Leu			False	False
+NP_051103.2	ArthCp068	ndhB	NC_000932.1	94941	97164	-	protein_coding	2	2	1539	NADH dehydrogenase subunit 2	NP_051103.2	11	False	False
+NP_051104.1	ArthCp069	rps7	NC_000932.1	97478	97945	-	protein_coding	1	1	468	ribosomal protein S7	NP_051104.1	11	False	False
+Arthct121	Arthct121	trnV	NC_000932.1	100709	100780	+	tRNA	1	0	0	tRNA-Val			False	False
+ArthCr086	ArthCr086	rrn16S	NC_000932.1	101012	102502	+	rRNA	1	0	0	16S ribosomal RNA			False	False
+ArthCt107	ArthCt107	trnI	NC_000932.1	102801	103601	+	tRNA	2	0	0	tRNA-Ile			False	False
+ArthCt108	ArthCt108	trnA	NC_000932.1	103665	104538	+	tRNA	2	0	0	tRNA-Ala			False	False
+ArthCr087	ArthCr087	rrn23S	NC_000932.1	104691	107500	+	rRNA	1	0	0	23S ribosomal RNA			False	False
+ArthCt109	ArthCt109	rrn4.5S	NC_000932.1	107599	107701	+	rRNA	1	0	0	4.5S ribosomal RNA			False	False
+ArthCt127	ArthCt127	trnR	NC_000932.1	108302	108375	+	tRNA	1	0	0	tRNA-Arg			False	False
+Arthct120	Arthct120	trnN	NC_000932.1	109013	109084	-	tRNA	1	0	0	tRNA-Asn			False	False
+NP_051105.1	ArthCp070	ycf1	NC_000932.1	109405	110436	+	protein_coding	1	1	1032	hypothetical protein	NP_051105.1	11	False	False
+NP_051106.1	ArthCp071	ndhF	NC_000932.1	110398	112638	-	protein_coding	1	1	2241	NADH dehydrogenase subunit 5	NP_051106.1	11	False	False
+NP_051107.1	ArthCp072	rpl32	NC_000932.1	113449	113607	+	protein_coding	1	1	159	ribosomal protein L32	NP_051107.1	11	False	False
+Arthct122	Arthct122	trnL	NC_000932.1	114270	114349	+	tRNA	1	0	0	tRNA-Leu			False	False
+NP_051108.1	ArthCp073	ccsA	NC_000932.1	114461	115447	+	protein_coding	1	1	987	cytochrome c biogenesis protein	NP_051108.1	11	False	False
+NP_051109.2	ArthCp074	ndhD	NC_000932.1	115665	117167	-	protein_coding	1	1	1503	NADH dehydrogenase subunit 4	NP_051109.2	11	False	False
+NP_051110.1	ArthCp075	psaC	NC_000932.1	117318	117563	-	protein_coding	1	1	246	photosystem I subunit VII	NP_051110.1	11	False	False
+NP_051111.1	ArthCp076	ndhE	NC_000932.1	117804	118109	-	protein_coding	1	1	306	NADH dehydrogenase subunit 4L	NP_051111.1	11	False	False
+NP_051112.1	ArthCp077	ndhG	NC_000932.1	118377	118907	-	protein_coding	1	1	531	NADH dehydrogenase subunit 6	NP_051112.1	11	False	False
+NP_051113.1	ArthCp078	ndhI	NC_000932.1	119244	119762	-	protein_coding	1	1	519	NADH dehydrogenase subunit I	NP_051113.1	11	False	False
+NP_051114.1	ArthCp079	ndhA	NC_000932.1	119847	122009	-	protein_coding	2	2	1083	NADH dehydrogenase subunit 1	NP_051114.1	11	False	False
+NP_051115.1	ArthCp080	ndhH	NC_000932.1	122011	123192	-	protein_coding	1	1	1182	NADH dehydrogenase subunit 7	NP_051115.1	11	False	False
+NP_051116.1	ArthCp081	rps15	NC_000932.1	123296	123562	-	protein_coding	1	1	267	ribosomal protein S15	NP_051116.1	11	False	False
+NP_051117.1	Arthcp087	ycf1	NC_000932.1	123884	129244	-	protein_coding	1	1	5361	hypothetical protein	NP_051117.1	11	False	False
+ArthCt110	ArthCt110	trnN	NC_000932.1	129565	129636	+	tRNA	1	0	0	tRNA-Asn			False	False
+ArthCt115	ArthCt115	trnR	NC_000932.1	130274	130347	-	tRNA	1	0	0	tRNA-Arg			False	False
+ArthCr091	ArthCr091		NC_000932.1	130580	130700	-	rRNA	1	0	0	5S ribosomal RNA			False	False
+ArthCr090	ArthCr090		NC_000932.1	130948	131050	-	rRNA	1	0	0	4.5S ribosomal RNA			False	False
+ArthCr089	ArthCr089		NC_000932.1	131149	133958	-	rRNA	1	0	0	23S ribosomal RNA			False	False
+ArthCt114	ArthCt114	trnA	NC_000932.1	134111	134984	-	tRNA	2	0	0	tRNA-Ala			False	False
+ArthCt124	ArthCt124	trnI	NC_000932.1	135048	135848	-	tRNA	2	0	0	tRNA-Ile			False	False
+ArthCr088	ArthCr088		NC_000932.1	136147	137637	-	rRNA	1	0	0	16S ribosomal RNA			False	False
+ArthCt112	ArthCt112		NC_000932.1	137869	137940	-	tRNA	1	0	0	tRNA-Val			False	False
+NP_051118.1	ArthCp088	rps7	NC_000932.1	140704	141171	+	protein_coding	1	1	468	ribosomal protein S7	NP_051118.1	11	False	False
+NP_051119.2	ArthCp086	ndhB	NC_000932.1	141485	143708	+	protein_coding	2	2	1539	NADH dehydrogenase subunit 2	NP_051119.2	11	False	False
+ArthCt118	ArthCt118	trnL	NC_000932.1	144293	144373	+	tRNA	1	0	0	tRNA-Leu			False	False
+NP_051121.1	ArthCp083	ycf2	NC_000932.1	145291	152175	-	protein_coding	1	1	6885	Ycf2	NP_051121.1	11	False	False
+ArthCt111	ArthCt111	trnI	NC_000932.1	152264	152337	+	tRNA	1	0	0	tRNA-Ile			False	False
+NP_051122.1	ArthCp084	rpl23	NC_000932.1	152506	152787	+	protein_coding	1	1	282	ribosomal protein L23	NP_051122.1	11	False	False
+NP_051123.1	ArthCp085	rpl2	NC_000932.1	152806	154312	+	protein_coding	2	2	825	ribosomal protein L2	NP_051123.1	11	False	False

@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge"
       },
       "problemMatcher": []
     },
@@ -267,6 +267,27 @@
       "problemMatcher": []
     },
     {
+      "label": "BioDataForge: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 09-biodataforge/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 09-biodataforge/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "BioDataForge: which build is each APOL1 VCF on?",
+      "type": "shell",
+      "command": "../.venv/bin/biodataforge variants data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --genes GRCh37=data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz --genes GRCh38=data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --allow-name-match -o results/apol1",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\biodataforge variants data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --genes GRCh37=data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz --genes GRCh38=data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --allow-name-match -o results/apol1"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/09-biodataforge"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -275,7 +296,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests 07-promoterscan/tests 08-proteinstability/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests 07-promoterscan/tests 08-proteinstability/tests 09-biodataforge/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },

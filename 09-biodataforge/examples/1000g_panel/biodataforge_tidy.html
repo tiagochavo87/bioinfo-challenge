@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>1000 Genomes phase 3 sample panel</title><style>
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:1180px;margin:2rem auto;padding:0 1rem;
+color:#1f2937;line-height:1.5}
+h1{margin-bottom:.2rem}h2{margin-top:2.2rem;border-bottom:2px solid #e5e7eb;padding-bottom:.3rem}
+.sub{color:#6b7280;margin-top:0}.tiles{display:flex;gap:12px;flex-wrap:wrap;margin:1.2rem 0}
+.tile{flex:1 1 150px;border:1px solid #e5e7eb;border-radius:10px;padding:.8rem 1rem;border-top:4px solid #8b6fd6}
+.tile b{display:block;font-size:1.6rem}.tile span{color:#6b7280;font-size:.85rem}
+table{border-collapse:collapse;font-size:.85rem;margin:.6rem 0;display:block;overflow-x:auto;max-width:100%}
+th,td{border-bottom:1px solid #e5e7eb;padding:.3rem .6rem;text-align:left;vertical-align:top}
+th{background:#f9fafb}img{max-width:100%;margin:.6rem 0}.muted{color:#6b7280;font-size:.85rem}
+code{background:#f3f4f6;padding:0 .25rem;border-radius:4px}
+.sev-error{color:#b91c1c;font-weight:600}.sev-warning{color:#b45309;font-weight:600}.sev-info{color:#6b7280}
+</style></head><body><h1>1000 Genomes phase 3 sample panel</h1><p class='sub'>BioDataForge tidy · NA spellings, whitespace, empty and duplicated columns, numbers, categories, dates that used to be gene symbols</p>
+<div class='tiles'><div class='tile'><b>2,504</b><span>rows</span></div><div class='tile'><b>6 → 4</b><span>columns</span></div><div class='tile'><b>0</b><span>errors</span></div><div class='tile'><b>2</b><span>warnings</span></div></div>
+<h2>Issues</h2>
+<table><thead><tr><th>severity</th><th>code</th><th>message</th><th>count</th><th>example</th></tr></thead><tbody><tr><td class='sev-warning'>warning</td><td>ragged</td><td>rows with fewer cells than the widest row (padded)</td><td>2504</td><td></td></tr><tr><td class='sev-warning'>warning</td><td>empty_columns</td><td>columns with no values (dropped)</td><td>2</td><td>&#x27;&#x27;</td></tr></tbody></table>
+<h2>Columns</h2>
+<table><thead><tr><th>column</th><th>original</th><th>filled</th><th>empty</th><th>distinct</th><th>kind</th><th>action</th></tr></thead><tbody><tr><td>sample</td><td>sample</td><td>2504</td><td>0</td><td>2504</td><td>text</td><td></td></tr><tr><td>pop</td><td>pop</td><td>2504</td><td>0</td><td>26</td><td>category</td><td></td></tr><tr><td>super_pop</td><td>super_pop</td><td>2504</td><td>0</td><td>5</td><td>category</td><td></td></tr><tr><td>gender</td><td>gender</td><td>2504</td><td>0</td><td>2</td><td>category</td><td></td></tr></tbody></table>
+<h2>First rows after tidying</h2>
+<table><thead><tr><th>sample</th><th>pop</th><th>super_pop</th><th>gender</th></tr></thead><tbody><tr><td>HG00096</td><td>GBR</td><td>EUR</td><td>male</td></tr><tr><td>HG00097</td><td>GBR</td><td>EUR</td><td>female</td></tr><tr><td>HG00099</td><td>GBR</td><td>EUR</td><td>female</td></tr><tr><td>HG00100</td><td>GBR</td><td>EUR</td><td>female</td></tr><tr><td>HG00101</td><td>GBR</td><td>EUR</td><td>male</td></tr><tr><td>HG00102</td><td>GBR</td><td>EUR</td><td>female</td></tr><tr><td>HG00103</td><td>GBR</td><td>EUR</td><td>male</td></tr><tr><td>HG00105</td><td>GBR</td><td>EUR</td><td>male</td></tr><tr><td>HG00106</td><td>GBR</td><td>EUR</td><td>female</td></tr><tr><td>HG00107</td><td>GBR</td><td>EUR</td><td>male</td></tr><tr><td>HG00108</td><td>GBR</td><td>EUR</td><td>male</td></tr><tr><td>HG00109</td><td>GBR</td><td>EUR</td><td>male</td></tr><tr><td>HG00110</td><td>GBR</td><td>EUR</td><td>female</td></tr><tr><td>HG00111</td><td>GBR</td><td>EUR</td><td>female</td></tr><tr><td>HG00112</td><td>GBR</td><td>EUR</td><td>male</td></tr></tbody></table>
+<h2>Reproducibility</h2><pre class='muted'>{
+  &quot;command&quot;: &quot;biodataforge tidy data/tables/1000g_phase3.panel --name 1000 Genomes phase 3 sample panel -o examples/1000g_panel&quot;,
+  &quot;inputs&quot;: {
+    &quot;table&quot;: {
+      &quot;path&quot;: &quot;data/tables/1000g_phase3.panel&quot;,
+      &quot;sha256&quot;: &quot;b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858&quot;
+    }
+  },
+  &quot;parameters&quot;: {},
+  &quot;versions&quot;: {
+    &quot;biodataforge&quot;: &quot;0.1.0&quot;,
+    &quot;python&quot;: &quot;3.13.18&quot;,
+    &quot;numpy&quot;: &quot;2.5.5&quot;,
+    &quot;pandas&quot;: &quot;3.1.2&quot;,
+    &quot;biopython&quot;: &quot;1.88&quot;,
+    &quot;matplotlib&quot;: &quot;3.11.2&quot;
+  },
+  &quot;date&quot;: &quot;2026-12-07 12:00:43&quot;
+}</pre></body></html>

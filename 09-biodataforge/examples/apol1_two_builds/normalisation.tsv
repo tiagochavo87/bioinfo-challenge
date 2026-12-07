@@ -1,0 +1,3 @@
+vcf	reference	records_in	multiallelic_split	records_after_split	left_shifted	trimmed	unchanged	skipped_symbolic	skipped_ref_mismatch	skipped_no_reference
+phase3_chr22_APOL1_40kb	GRCh37	1421	8	1431	0	3	1428	0	0	0
+nygc30x_chr22_APOL1_40kb.sites	GRCh38	2051	0	2051	0	0	2051	0	0	0

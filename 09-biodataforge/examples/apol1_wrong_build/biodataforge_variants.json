@@ -1,0 +1,122 @@
+{
+  "concordance": [
+    {
+      "vcf": "phase3_chr22_APOL1_40kb",
+      "reference": "GRCh37",
+      "records": 1421,
+      "tested": 1421,
+      "match": 1421,
+      "mismatch": 0,
+      "outside_reference": 0,
+      "contig_missing": 0,
+      "match_percent": 100.0,
+      "contig_names": "22->22 (exact)",
+      "found_by": "exact",
+      "verdict": "same build"
+    },
+    {
+      "vcf": "phase3_chr22_APOL1_40kb",
+      "reference": "GRCh38",
+      "records": 1421,
+      "tested": 1421,
+      "match": 314,
+      "mismatch": 1107,
+      "outside_reference": 0,
+      "contig_missing": 0,
+      "match_percent": 22.1,
+      "contig_names": "22->chr22 (name-key)",
+      "found_by": "name-key",
+      "verdict": "different build or coordinates"
+    }
+  ],
+  "summary": [
+    {
+      "vcf": "phase3_chr22_APOL1_40kb",
+      "records": 1421,
+      "samples": 2504,
+      "alleles": 1431,
+      "reference": "GRCh38",
+      "ref_match_%": 22.1,
+      "SNV": 1386,
+      "indels": 42,
+      "other": 3,
+      "genes_from": "UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+      "warning": "REF agrees with GRCh38 for only 22.1% of records"
+    }
+  ],
+  "normalisation": [
+    {
+      "vcf": "phase3_chr22_APOL1_40kb",
+      "reference": "GRCh38",
+      "records_in": 1421,
+      "multiallelic_split": 8,
+      "records_after_split": 1431,
+      "left_shifted": 0,
+      "trimmed": 0,
+      "unchanged": 315,
+      "skipped_symbolic": 0,
+      "skipped_ref_mismatch": 1116,
+      "skipped_no_reference": 0
+    }
+  ],
+  "regions": [
+    {
+      "vcf": "phase3_chr22_APOL1_40kb",
+      "intron": 1431
+    }
+  ],
+  "issues": [
+    {
+      "severity": "info",
+      "code": "multiallelic",
+      "message": "multi-allelic records (split with --split)",
+      "count": 8,
+      "example": "22:36646195",
+      "vcf": "phase3_chr22_APOL1_40kb"
+    },
+    {
+      "severity": "error",
+      "code": "build",
+      "message": "REF agrees with GRCh38 for only 22.1% of records",
+      "count": 1,
+      "example": "GRCh38",
+      "vcf": "phase3_chr22_APOL1_40kb"
+    }
+  ],
+  "meta": {
+    "command": "biodataforge variants data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --genes GRCh38=data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --build GRCh38 --allow-name-match --name What happens when the build is assumed: GRCh37 variants on GRCh38 genes -o examples/apol1_wrong_build",
+    "inputs": {
+      "vcf[0]": {
+        "path": "data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz",
+        "sha256": "633913bf270cb7d17119b7526cc69fcba47c7cafbf6df6bcaa701ae7f8072a7a"
+      },
+      "fasta[0]": {
+        "path": "data/human_chr22/GRCh37_22_two_windows.fa",
+        "sha256": "d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc"
+      },
+      "fasta[1]": {
+        "path": "data/human_chr22/GRCh38_chr22_two_windows.fa",
+        "sha256": "20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259"
+      },
+      "genes[0]": {
+        "path": "data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+        "sha256": "67b29b099ce895440235b1f6d9a85b2ee82218eb4c17bf045de0292fb3b1cc91"
+      }
+    },
+    "parameters": {
+      "split": true,
+      "rename": false,
+      "build": "GRCh38",
+      "allow_name_match": true
+    },
+    "versions": {
+      "biodataforge": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 12:00:43"
+  }
+}

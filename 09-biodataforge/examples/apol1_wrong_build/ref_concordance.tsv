@@ -1,0 +1,3 @@
+vcf	reference	records	tested	match	mismatch	outside_reference	contig_missing	match_percent	contig_names	found_by	verdict
+phase3_chr22_APOL1_40kb	GRCh37	1421	1421	1421	0	0	0	100	22->22 (exact)	exact	same build
+phase3_chr22_APOL1_40kb	GRCh38	1421	1421	314	1107	0	0	22.1	22->chr22 (name-key)	name-key	different build or coordinates

@@ -1,0 +1,21 @@
+source	name	length	other_source	other_name	other_length	status
+UCSC_hg38	chrM	16569	1000G_GRCh38	chrM	16569	identical
+UCSC_hg38	chrM	16569	iGenomes_NCBI_GRCh38	chrM	16569	identical
+UCSC_hg38	chrM	16569	Broad_b37	MT	16569	renamed
+UCSC_hg38	chrM	16569	UCSC_hg19	chrM	16571	same name, different sequence
+1000G_GRCh38	chrM	16569	UCSC_hg38	chrM	16569	identical
+1000G_GRCh38	chrM	16569	iGenomes_NCBI_GRCh38	chrM	16569	identical
+1000G_GRCh38	chrM	16569	Broad_b37	MT	16569	renamed
+1000G_GRCh38	chrM	16569	UCSC_hg19	chrM	16571	same name, different sequence
+iGenomes_NCBI_GRCh38	chrM	16569	UCSC_hg38	chrM	16569	identical
+iGenomes_NCBI_GRCh38	chrM	16569	1000G_GRCh38	chrM	16569	identical
+iGenomes_NCBI_GRCh38	chrM	16569	Broad_b37	MT	16569	renamed
+iGenomes_NCBI_GRCh38	chrM	16569	UCSC_hg19	chrM	16571	same name, different sequence
+Broad_b37	MT	16569	UCSC_hg38	chrM	16569	renamed
+Broad_b37	MT	16569	1000G_GRCh38	chrM	16569	renamed
+Broad_b37	MT	16569	iGenomes_NCBI_GRCh38	chrM	16569	renamed
+Broad_b37	MT	16569	UCSC_hg19	chrM	16571	name-key match, different sequence
+UCSC_hg19	chrM	16571	UCSC_hg38	chrM	16569	same name, different sequence
+UCSC_hg19	chrM	16571	1000G_GRCh38	chrM	16569	same name, different sequence
+UCSC_hg19	chrM	16571	iGenomes_NCBI_GRCh38	chrM	16569	same name, different sequence
+UCSC_hg19	chrM	16571	Broad_b37	MT	16569	name-key match, different sequence

@@ -1,0 +1,101 @@
+{
+  "fit": [
+    {
+      "fasta": "NC_000932",
+      "contigs_used": 1,
+      "contigs_found": 1,
+      "found_by": "exact",
+      "coding_transcripts": 85,
+      "ok": 84,
+      "no start codon": 1,
+      "no stop codon": 0,
+      "internal stop": 0,
+      "length not a multiple of 3": 0,
+      "sequence missing": 0,
+      "ok_percent": 98.82,
+      "reference_identical": 84,
+      "reference_differs": 1
+    }
+  ],
+  "status": {
+    "ok": 84,
+    "no start codon": 1
+  },
+  "problems": [
+    {
+      "transcript_id": "NP_051109.2",
+      "gene_id": "ArthCp074",
+      "gene_name": "ndhD",
+      "seqid": "NC_000932.1",
+      "strand": "-",
+      "start": 115665,
+      "end": 117167,
+      "segments": 1,
+      "transl_table": 11,
+      "cds_nt": 1503,
+      "start_codon": "ACG",
+      "stop_codon": "TAG",
+      "internal_stops": 0,
+      "first_internal_stop": null,
+      "protein_length": 500,
+      "status": "no start codon",
+      "flags": "exception=RNA editing",
+      "reference": "differs",
+      "mismatches": 1,
+      "detail": "first residue only: ACG start read as M in the reference"
+    }
+  ],
+  "reference_differs": [
+    {
+      "transcript_id": "NP_051109.2",
+      "gene_id": "ArthCp074",
+      "gene_name": "ndhD",
+      "seqid": "NC_000932.1",
+      "strand": "-",
+      "start": 115665,
+      "end": 117167,
+      "segments": 1,
+      "transl_table": 11,
+      "cds_nt": 1503,
+      "start_codon": "ACG",
+      "stop_codon": "TAG",
+      "internal_stops": 0,
+      "first_internal_stop": null,
+      "protein_length": 500,
+      "status": "no start codon",
+      "flags": "exception=RNA editing",
+      "reference": "differs",
+      "mismatches": 1,
+      "detail": "first residue only: ACG start read as M in the reference"
+    }
+  ],
+  "issues": [],
+  "meta": {
+    "command": "biodataforge annotation data/genbank/NC_000932.gb --proteins data/genbank/NC_000932.faa --name Arabidopsis thaliana chloroplast (NC_000932) -o examples/chloroplast_genbank",
+    "inputs": {
+      "annotation": {
+        "path": "data/genbank/NC_000932.gb",
+        "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480"
+      },
+      "proteins": {
+        "path": "data/genbank/NC_000932.faa",
+        "sha256": "c5ad2beced64c36fdfc78e2df230473d8cc9c0713a3632f61de7130754fdbc20"
+      }
+    },
+    "parameters": {
+      "code": 1,
+      "mito_code": null,
+      "plastid_code": null,
+      "allow_name_match": false
+    },
+    "versions": {
+      "biodataforge": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 12:00:40"
+  }
+}

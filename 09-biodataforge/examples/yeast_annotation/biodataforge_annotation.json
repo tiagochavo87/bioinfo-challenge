@@ -1,0 +1,166 @@
+{
+  "fit": [
+    {
+      "fasta": "Ensembl_R64",
+      "contigs_used": 17,
+      "contigs_found": 17,
+      "found_by": "exact",
+      "coding_transcripts": 6692,
+      "ok": 6690,
+      "no start codon": 0,
+      "no stop codon": 0,
+      "internal stop": 2,
+      "length not a multiple of 3": 0,
+      "sequence missing": 0,
+      "ok_percent": 99.97,
+      "reference_identical": 0,
+      "reference_differs": 0
+    },
+    {
+      "fasta": "UCSC_sacCer3",
+      "contigs_used": 17,
+      "contigs_found": 17,
+      "found_by": "alias",
+      "coding_transcripts": 6692,
+      "ok": 6690,
+      "no start codon": 0,
+      "no stop codon": 0,
+      "internal stop": 2,
+      "length not a multiple of 3": 0,
+      "sequence missing": 0,
+      "ok_percent": 99.97,
+      "reference_identical": 0,
+      "reference_differs": 0
+    },
+    {
+      "fasta": "Ensembl_EF2",
+      "contigs_used": 17,
+      "contigs_found": 17,
+      "found_by": "exact",
+      "coding_transcripts": 6692,
+      "ok": 1032,
+      "no start codon": 0,
+      "no stop codon": 621,
+      "internal stop": 5039,
+      "length not a multiple of 3": 0,
+      "sequence missing": 0,
+      "ok_percent": 15.42,
+      "reference_identical": 0,
+      "reference_differs": 0
+    }
+  ],
+  "status": {
+    "ok": 6690,
+    "internal stop": 2
+  },
+  "problems": [
+    {
+      "transcript_id": "YER109C",
+      "gene_id": "YER109C",
+      "gene_name": "FLO8",
+      "seqid": "V",
+      "strand": "-",
+      "start": 375215,
+      "end": 377614,
+      "segments": 1,
+      "transl_table": 1,
+      "cds_nt": 2400,
+      "start_codon": "ATG",
+      "stop_codon": "TGA",
+      "internal_stops": 1,
+      "first_internal_stop": 142.0,
+      "protein_length": 799,
+      "status": "internal stop",
+      "flags": "",
+      "reference": "none",
+      "mismatches": null,
+      "detail": ""
+    },
+    {
+      "transcript_id": "YOR031W",
+      "gene_id": "YOR031W",
+      "gene_name": "CRS5",
+      "seqid": "XV",
+      "strand": "+",
+      "start": 389213,
+      "end": 389422,
+      "segments": 1,
+      "transl_table": 1,
+      "cds_nt": 210,
+      "start_codon": "ATG",
+      "stop_codon": "TAG",
+      "internal_stops": 1,
+      "first_internal_stop": 9.0,
+      "protein_length": 69,
+      "status": "internal stop",
+      "flags": "",
+      "reference": "none",
+      "mismatches": null,
+      "detail": ""
+    }
+  ],
+  "reference_differs": [],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "phase",
+      "message": "coding transcripts whose CDS phase column disagrees with the segment lengths (translation here uses the first segment's phase only)",
+      "count": 183,
+      "example": "YAL003W"
+    },
+    {
+      "severity": "info",
+      "code": "gtf_stop",
+      "message": "GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS",
+      "count": 6516,
+      "example": ""
+    },
+    {
+      "severity": "info",
+      "code": "gtf_no_stop_feature",
+      "message": "coding transcripts with no stop_codon feature (incomplete 3' end, or the stop codon was left out)",
+      "count": 176,
+      "example": ""
+    }
+  ],
+  "meta": {
+    "command": "biodataforge annotation data/yeast/Ensembl_R64-1-1.genes.gtf.gz --fasta Ensembl_R64=data/yeast/Ensembl_R64-1-1.fa.gz --fasta UCSC_sacCer3=data/large/UCSC_sacCer3.fa --fasta Ensembl_EF2=data/large/Ensembl_EF2.fa --alias examples/yeast_assemblies/alias.tsv --mito-code 3 --name Yeast R64 genes on three FASTA files -o examples/yeast_annotation",
+    "inputs": {
+      "annotation": {
+        "path": "data/yeast/Ensembl_R64-1-1.genes.gtf.gz",
+        "sha256": "3312f90aaf449a7be5ba16a1baa6f8c1f55471348c94d994c0d7a4b3fb407f99"
+      },
+      "fasta[0]": {
+        "path": "data/yeast/Ensembl_R64-1-1.fa.gz",
+        "sha256": "fabe84042cf8d8c06b9cb3aa5e6073a3b39883a6a56e987fc3d49818ea449589"
+      },
+      "fasta[1]": {
+        "path": "data/large/UCSC_sacCer3.fa",
+        "sha256": "e81d991d9a54de1570a868da6ff6496e070ddb3d68638f61f967068d2e49e27c"
+      },
+      "fasta[2]": {
+        "path": "data/large/Ensembl_EF2.fa",
+        "sha256": "6772fb62709abc7e4cff6b03f335c6225aba9b034c857a6177abc336a6a37051"
+      },
+      "alias[0]": {
+        "path": "examples/yeast_assemblies/alias.tsv",
+        "sha256": "63de67aa231a6036df010e8c3486632faef0221e573eb3a4abb8a77ec8ec11f9"
+      }
+    },
+    "parameters": {
+      "code": 1,
+      "mito_code": 3,
+      "plastid_code": null,
+      "allow_name_match": false
+    },
+    "versions": {
+      "biodataforge": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 12:00:39"
+  }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>Every committed file, checked</title><style>
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:1180px;margin:2rem auto;padding:0 1rem;
+color:#1f2937;line-height:1.5}
+h1{margin-bottom:.2rem}h2{margin-top:2.2rem;border-bottom:2px solid #e5e7eb;padding-bottom:.3rem}
+.sub{color:#6b7280;margin-top:0}.tiles{display:flex;gap:12px;flex-wrap:wrap;margin:1.2rem 0}
+.tile{flex:1 1 150px;border:1px solid #e5e7eb;border-radius:10px;padding:.8rem 1rem;border-top:4px solid #8b6fd6}
+.tile b{display:block;font-size:1.6rem}.tile span{color:#6b7280;font-size:.85rem}
+table{border-collapse:collapse;font-size:.85rem;margin:.6rem 0;display:block;overflow-x:auto;max-width:100%}
+th,td{border-bottom:1px solid #e5e7eb;padding:.3rem .6rem;text-align:left;vertical-align:top}
+th{background:#f9fafb}img{max-width:100%;margin:.6rem 0}.muted{color:#6b7280;font-size:.85rem}
+code{background:#f3f4f6;padding:0 .25rem;border-radius:4px}
+.sev-error{color:#b91c1c;font-weight:600}.sev-warning{color:#b45309;font-weight:600}.sev-info{color:#6b7280}
+</style></head><body><h1>Every committed file, checked</h1><p class='sub'>BioDataForge inspect · format sniffed from content, never from the extension</p>
+<div class='tiles'><div class='tile'><b>9</b><span>files</span></div><div class='tile'><b>0</b><span>errors</span></div><div class='tile'><b>3</b><span>warnings</span></div></div>
+<h2>Files</h2>
+<table><thead><tr><th>file</th><th>format</th><th>size_bytes</th><th>errors</th><th>warnings</th><th>records</th><th>contigs</th></tr></thead><tbody><tr><td>Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz</td><td>genepred</td><td>12472</td><td>0</td><td>0</td><td>344</td><td>1</td></tr><tr><td>GRCh37_22_two_windows.fa</td><td>fasta</td><td>81382</td><td>0</td><td>0</td><td>2</td><td>1</td></tr><tr><td>GRCh38_chr22_two_windows.fa</td><td>fasta</td><td>81388</td><td>0</td><td>0</td><td>2</td><td>1</td></tr><tr><td>UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz</td><td>gtf</td><td>10145</td><td>0</td><td>0</td><td>1317</td><td>1</td></tr><tr><td>nygc30x_chr22_APOL1_40kb.sites.vcf.gz</td><td>vcf</td><td>75182</td><td>0</td><td>0</td><td>2051</td><td>1</td></tr><tr><td>phase3_chr22_APOL1_40kb.vcf.gz</td><td>vcf</td><td>274352</td><td>0</td><td>0</td><td>1421</td><td>1</td></tr><tr><td>Ensembl_R64-1-1.genes.gtf.gz</td><td>gtf</td><td>590965</td><td>0</td><td>1</td><td>34945</td><td>17</td></tr><tr><td>NC_000932.gb</td><td>genbank</td><td>305622</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1000g_phase3.panel</td><td>table</td><td>55156</td><td>0</td><td>2</td><td>2504</td><td>–</td></tr></tbody></table>
+<h2>Do the contig names fit the reference?</h2>
+<p>Every contig named in each file looked up in each FASTA: by exact name, through an alias table (two names, one sequence) or only by a name guess such as adding &#x27;chr&#x27;. A name guess is not evidence that the sequences agree.</p>
+<table><thead><tr><th>file</th><th>fasta</th><th>contigs_used</th><th>records</th><th>by_exact</th><th>by_alias</th><th>by_name_key</th><th>by_missing</th><th>unresolved</th><th>verdict</th></tr></thead><tbody><tr><td>Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz</td><td>GRCh37</td><td>1</td><td>344</td><td>344</td><td>0</td><td>0</td><td>0</td><td></td><td>works as is</td></tr><tr><td>GRCh38_chr22_two_windows.fa</td><td>GRCh37</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>chr22</td><td>names match only by guess (chr prefix / MT): prove it with `contigs`</td></tr><tr><td>UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz</td><td>GRCh37</td><td>1</td><td>1317</td><td>0</td><td>0</td><td>1317</td><td>0</td><td>chr22</td><td>names match only by guess (chr prefix / MT): prove it with `contigs`</td></tr><tr><td>nygc30x_chr22_APOL1_40kb.sites.vcf.gz</td><td>GRCh37</td><td>1</td><td>2051</td><td>0</td><td>0</td><td>2051</td><td>0</td><td>chr22</td><td>names match only by guess (chr prefix / MT): prove it with `contigs`</td></tr><tr><td>phase3_chr22_APOL1_40kb.vcf.gz</td><td>GRCh37</td><td>1</td><td>1421</td><td>1421</td><td>0</td><td>0</td><td>0</td><td></td><td>works as is</td></tr><tr><td>Ensembl_R64-1-1.genes.gtf.gz</td><td>GRCh37</td><td>17</td><td>34945</td><td>0</td><td>0</td><td>0</td><td>34945</td><td>I, II, III, IV, IX, MT</td><td>contigs missing</td></tr><tr><td>NC_000932.gb</td><td>GRCh37</td><td>1</td><td>288</td><td>0</td><td>0</td><td>0</td><td>288</td><td>NC_000932.1</td><td>contigs missing</td></tr><tr><td>Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz</td><td>GRCh38</td><td>1</td><td>344</td><td>0</td><td>0</td><td>344</td><td>0</td><td>22</td><td>names match only by guess (chr prefix / MT): prove it with `contigs`</td></tr><tr><td>GRCh37_22_two_windows.fa</td><td>GRCh38</td><td>1</td><td>2</td><td>0</td><td>0</td><td>2</td><td>0</td><td>22</td><td>names match only by guess (chr prefix / MT): prove it with `contigs`</td></tr><tr><td>UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz</td><td>GRCh38</td><td>1</td><td>1317</td><td>1317</td><td>0</td><td>0</td><td>0</td><td></td><td>works as is</td></tr><tr><td>nygc30x_chr22_APOL1_40kb.sites.vcf.gz</td><td>GRCh38</td><td>1</td><td>2051</td><td>2051</td><td>0</td><td>0</td><td>0</td><td></td><td>works as is</td></tr><tr><td>phase3_chr22_APOL1_40kb.vcf.gz</td><td>GRCh38</td><td>1</td><td>1421</td><td>0</td><td>0</td><td>1421</td><td>0</td><td>22</td><td>names match only by guess (chr prefix / MT): prove it with `contigs`</td></tr><tr><td>Ensembl_R64-1-1.genes.gtf.gz</td><td>GRCh38</td><td>17</td><td>34945</td><td>0</td><td>0</td><td>0</td><td>34945</td><td>I, II, III, IV, IX, MT</td><td>contigs missing</td></tr><tr><td>NC_000932.gb</td><td>GRCh38</td><td>1</td><td>288</td><td>0</td><td>0</td><td>0</td><td>288</td><td>NC_000932.1</td><td>contigs missing</td></tr></tbody></table>
+<h2>Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz · genepred</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz</td></tr><tr><td>format</td><td>genepred</td></tr><tr><td>size_bytes</td><td>12472</td></tr><tr><td>features</td><td>344</td></tr><tr><td>feature_types</td><td>transcript 344</td></tr><tr><td>transcripts</td><td>344</td></tr><tr><td>coding_transcripts</td><td>213</td></tr><tr><td>genes</td><td>77</td></tr><tr><td>contigs</td><td>1</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>0</td></tr></tbody></table>
+<table><thead><tr><th>severity</th><th>code</th><th>message</th><th>count</th><th>example</th></tr></thead><tbody><tr><td class='sev-info'>info</td><td>genepred_zero_based</td><td>genePred starts are 0-based; converted to 1-based</td><td>344</td><td></td></tr></tbody></table>
+<h2>GRCh37_22_two_windows.fa · fasta</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>GRCh37_22_two_windows.fa</td></tr><tr><td>format</td><td>fasta</td></tr><tr><td>size_bytes</td><td>81382</td></tr><tr><td>kind</td><td>nucleotide</td></tr><tr><td>sequences</td><td>2</td></tr><tr><td>total_length</td><td>80004</td></tr><tr><td>min_length</td><td>40001</td></tr><tr><td>max_length</td><td>40003</td></tr><tr><td>N50</td><td>40003</td></tr><tr><td>gc_percent</td><td>43.53</td></tr><tr><td>n_count</td><td>0</td></tr><tr><td>lowercase_percent</td><td>0</td></tr><tr><td>indexable_by_samtools</td><td>True</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>0</td></tr></tbody></table>
+<p class='muted'>No issues found.</p>
+<h2>GRCh38_chr22_two_windows.fa · fasta</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>GRCh38_chr22_two_windows.fa</td></tr><tr><td>format</td><td>fasta</td></tr><tr><td>size_bytes</td><td>81388</td></tr><tr><td>kind</td><td>nucleotide</td></tr><tr><td>sequences</td><td>2</td></tr><tr><td>total_length</td><td>80004</td></tr><tr><td>min_length</td><td>40001</td></tr><tr><td>max_length</td><td>40003</td></tr><tr><td>N50</td><td>40003</td></tr><tr><td>gc_percent</td><td>47.02</td></tr><tr><td>n_count</td><td>0</td></tr><tr><td>lowercase_percent</td><td>0</td></tr><tr><td>indexable_by_samtools</td><td>True</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>0</td></tr></tbody></table>
+<p class='muted'>No issues found.</p>
+<h2>UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz · gtf</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz</td></tr><tr><td>format</td><td>gtf</td></tr><tr><td>size_bytes</td><td>10145</td></tr><tr><td>features</td><td>1317</td></tr><tr><td>feature_types</td><td>exon 629, CDS 542, start_codon 73, stop_codon 73</td></tr><tr><td>transcripts</td><td>82</td></tr><tr><td>coding_transcripts</td><td>73</td></tr><tr><td>genes</td><td>44</td></tr><tr><td>contigs</td><td>1</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>0</td></tr></tbody></table>
+<table><thead><tr><th>severity</th><th>code</th><th>message</th><th>count</th><th>example</th></tr></thead><tbody><tr><td class='sev-info'>info</td><td>gtf_stop</td><td>GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS</td><td>73</td><td></td></tr></tbody></table>
+<h2>nygc30x_chr22_APOL1_40kb.sites.vcf.gz · vcf</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>nygc30x_chr22_APOL1_40kb.sites.vcf.gz</td></tr><tr><td>format</td><td>vcf</td></tr><tr><td>size_bytes</td><td>75182</td></tr><tr><td>records</td><td>2051</td></tr><tr><td>samples</td><td>0</td></tr><tr><td>contigs</td><td>1</td></tr><tr><td>alleles</td><td>SNV 1,815, deletion 127, insertion 109</td></tr><tr><td>fileformat</td><td>VCFv4.2</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>0</td></tr></tbody></table>
+<p class='muted'>No issues found.</p>
+<h2>phase3_chr22_APOL1_40kb.vcf.gz · vcf</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>phase3_chr22_APOL1_40kb.vcf.gz</td></tr><tr><td>format</td><td>vcf</td></tr><tr><td>size_bytes</td><td>274352</td></tr><tr><td>records</td><td>1421</td></tr><tr><td>samples</td><td>2504</td></tr><tr><td>contigs</td><td>1</td></tr><tr><td>alleles</td><td>SNV 1,386, deletion 30, insertion 12, complex 3</td></tr><tr><td>fileformat</td><td>VCFv4.1</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>0</td></tr></tbody></table>
+<table><thead><tr><th>severity</th><th>code</th><th>message</th><th>count</th><th>example</th></tr></thead><tbody><tr><td class='sev-info'>info</td><td>multiallelic</td><td>multi-allelic records (split with --split)</td><td>8</td><td>22:36646195</td></tr></tbody></table>
+<h2>Ensembl_R64-1-1.genes.gtf.gz · gtf</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>Ensembl_R64-1-1.genes.gtf.gz</td></tr><tr><td>format</td><td>gtf</td></tr><tr><td>size_bytes</td><td>590965</td></tr><tr><td>features</td><td>34945</td></tr><tr><td>feature_types</td><td>exon 7553, transcript 7126, CDS 7050, start_codon 6700, stop_codon 6516</td></tr><tr><td>transcripts</td><td>7126</td></tr><tr><td>coding_transcripts</td><td>6692</td></tr><tr><td>genes</td><td>7126</td></tr><tr><td>contigs</td><td>17</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>1</td></tr></tbody></table>
+<table><thead><tr><th>severity</th><th>code</th><th>message</th><th>count</th><th>example</th></tr></thead><tbody><tr><td class='sev-warning'>warning</td><td>phase</td><td>coding transcripts whose CDS phases disagree with the segment lengths</td><td>183</td><td>YAL003W</td></tr><tr><td class='sev-info'>info</td><td>gtf_stop</td><td>GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS</td><td>6516</td><td></td></tr><tr><td class='sev-info'>info</td><td>gtf_no_stop_feature</td><td>coding transcripts with no stop_codon feature (incomplete 3&#x27; end, or the stop codon was left out)</td><td>176</td><td></td></tr></tbody></table>
+<h2>NC_000932.gb · genbank</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>NC_000932.gb</td></tr><tr><td>format</td><td>genbank</td></tr><tr><td>size_bytes</td><td>305622</td></tr><tr><td>features</td><td>288</td></tr><tr><td>feature_types</td><td>gene 131, CDS 104, tRNA 45, rRNA 7, source 1</td></tr><tr><td>transcripts</td><td>129</td></tr><tr><td>coding_transcripts</td><td>85</td></tr><tr><td>genes</td><td>129</td></tr><tr><td>contigs</td><td>1</td></tr><tr><td>sequences</td><td>1</td></tr><tr><td>total_length</td><td>154478</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>0</td></tr></tbody></table>
+<table><thead><tr><th>severity</th><th>code</th><th>message</th><th>count</th><th>example</th></tr></thead><tbody><tr><td class='sev-info'>info</td><td>trans_spliced</td><td>trans-spliced transcripts (pieces on both strands)</td><td>2</td><td>NP_051037.1</td></tr></tbody></table>
+<h2>1000g_phase3.panel · table</h2>
+<table><thead><tr><th>field</th><th>value</th></tr></thead><tbody><tr><td>file</td><td>1000g_phase3.panel</td></tr><tr><td>format</td><td>table</td></tr><tr><td>size_bytes</td><td>55156</td></tr><tr><td>rows</td><td>2504</td></tr><tr><td>columns</td><td>6</td></tr><tr><td>delimiter</td><td>tab</td></tr><tr><td>errors</td><td>0</td></tr><tr><td>warnings</td><td>2</td></tr></tbody></table>
+<table><thead><tr><th>severity</th><th>code</th><th>message</th><th>count</th><th>example</th></tr></thead><tbody><tr><td class='sev-warning'>warning</td><td>ragged</td><td>rows with fewer cells than the widest row (padded)</td><td>2504</td><td></td></tr><tr><td class='sev-warning'>warning</td><td>empty_columns</td><td>columns with no values (dropped)</td><td>2</td><td>&#x27;&#x27;</td></tr></tbody></table>
+<h2>Reproducibility</h2><pre class='muted'>{
+  &quot;command&quot;: &quot;biodataforge inspect data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz data/human_chr22/GRCh37_22_two_windows.fa data/human_chr22/GRCh38_chr22_two_windows.fa data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz data/yeast/Ensembl_R64-1-1.genes.gtf.gz data/genbank/NC_000932.gb data/tables/1000g_phase3.panel --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --name Every committed file, checked -o examples/inspect_all&quot;,
+  &quot;inputs&quot;: {
+    &quot;files[0]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz&quot;,
+      &quot;sha256&quot;: &quot;2cf5ad26e04f1ec06628a05410804032fe6cfb6c50c31e5c66a2a7945d53a29e&quot;
+    },
+    &quot;files[1]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/GRCh37_22_two_windows.fa&quot;,
+      &quot;sha256&quot;: &quot;d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc&quot;
+    },
+    &quot;files[2]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/GRCh38_chr22_two_windows.fa&quot;,
+      &quot;sha256&quot;: &quot;20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259&quot;
+    },
+    &quot;files[3]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz&quot;,
+      &quot;sha256&quot;: &quot;67b29b099ce895440235b1f6d9a85b2ee82218eb4c17bf045de0292fb3b1cc91&quot;
+    },
+    &quot;files[4]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz&quot;,
+      &quot;sha256&quot;: &quot;c7eb43d2fd45ea0385abf4f181810de8a03b2b369b69a9de810cb9cc00ee1980&quot;
+    },
+    &quot;files[5]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz&quot;,
+      &quot;sha256&quot;: &quot;633913bf270cb7d17119b7526cc69fcba47c7cafbf6df6bcaa701ae7f8072a7a&quot;
+    },
+    &quot;files[6]&quot;: {
+      &quot;path&quot;: &quot;data/yeast/Ensembl_R64-1-1.genes.gtf.gz&quot;,
+      &quot;sha256&quot;: &quot;3312f90aaf449a7be5ba16a1baa6f8c1f55471348c94d994c0d7a4b3fb407f99&quot;
+    },
+    &quot;files[7]&quot;: {
+      &quot;path&quot;: &quot;data/genbank/NC_000932.gb&quot;,
+      &quot;sha256&quot;: &quot;a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480&quot;
+    },
+    &quot;files[8]&quot;: {
+      &quot;path&quot;: &quot;data/tables/1000g_phase3.panel&quot;,
+      &quot;sha256&quot;: &quot;b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858&quot;
+    },
+    &quot;fasta[0]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/GRCh37_22_two_windows.fa&quot;,
+      &quot;sha256&quot;: &quot;d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc&quot;
+    },
+    &quot;fasta[1]&quot;: {
+      &quot;path&quot;: &quot;data/human_chr22/GRCh38_chr22_two_windows.fa&quot;,
+      &quot;sha256&quot;: &quot;20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259&quot;
+    }
+  },
+  &quot;parameters&quot;: {},
+  &quot;versions&quot;: {
+    &quot;biodataforge&quot;: &quot;0.1.0&quot;,
+    &quot;python&quot;: &quot;3.13.18&quot;,
+    &quot;numpy&quot;: &quot;2.5.5&quot;,
+    &quot;pandas&quot;: &quot;3.1.2&quot;,
+    &quot;biopython&quot;: &quot;1.88&quot;,
+    &quot;matplotlib&quot;: &quot;3.11.2&quot;
+  },
+  &quot;date&quot;: &quot;2026-12-07 12:00:45&quot;
+}</pre></body></html>

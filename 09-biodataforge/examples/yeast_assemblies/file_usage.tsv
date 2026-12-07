@@ -1,0 +1,9 @@
+file	format	fasta	contigs_used	exact	via_alias	name_guess_only	missing
+Ensembl_R64-1-1.genes.gtf.gz	gtf	Ensembl_R64	17	34945	0	0	0
+Ensembl_R64-1-1.genes.gtf.gz	gtf	UCSC_sacCer3	17	0	34945	0	0
+Ensembl_R64-1-1.genes.gtf.gz	gtf	NCBI_build3.1	17	34945	0	0	0
+Ensembl_R64-1-1.genes.gtf.gz	gtf	Ensembl_EF2	17	34945	0	0	0
+Ensembl_EF2.genes.gtf.gz	gtf	Ensembl_R64	18	27989	0	0	16
+Ensembl_EF2.genes.gtf.gz	gtf	UCSC_sacCer3	18	0	27989	0	16
+Ensembl_EF2.genes.gtf.gz	gtf	NCBI_build3.1	18	27989	0	0	16
+Ensembl_EF2.genes.gtf.gz	gtf	Ensembl_EF2	18	28005	0	0	0

@@ -1,0 +1,687 @@
+{
+  "sources": [
+    {
+      "source": "Ensembl_R64",
+      "file": "Ensembl_R64-1-1.fa.gz",
+      "sequences": 17,
+      "total_bp": 12157105,
+      "N": 0,
+      "lowercase_%": 0.0,
+      "indexable": false,
+      "identical_to_Ensembl_R64": 17
+    },
+    {
+      "source": "UCSC_sacCer3",
+      "file": "UCSC_sacCer3.fa",
+      "sequences": 17,
+      "total_bp": 12157105,
+      "N": 0,
+      "lowercase_%": 0.0,
+      "indexable": true,
+      "identical_to_Ensembl_R64": 17
+    },
+    {
+      "source": "NCBI_build3.1",
+      "file": "iGenomes_NCBI_build3.1.fa",
+      "sequences": 17,
+      "total_bp": 12157105,
+      "N": 0,
+      "lowercase_%": 0.0,
+      "indexable": true,
+      "identical_to_Ensembl_R64": 17
+    },
+    {
+      "source": "Ensembl_EF2",
+      "file": "Ensembl_EF2.fa",
+      "sequences": 18,
+      "total_bp": 12162995,
+      "N": 0,
+      "lowercase_%": 0.0,
+      "indexable": true,
+      "identical_to_Ensembl_R64": 1
+    }
+  ],
+  "pairs": [
+    {
+      "source_a": "Ensembl_R64",
+      "source_b": "UCSC_sacCer3",
+      "sequences_a": 17,
+      "sequences_b": 17,
+      "shared_sequences": 17,
+      "shared_bp": 12157105,
+      "identical_names": 0,
+      "renamed": 17,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "Ensembl_R64",
+      "source_b": "NCBI_build3.1",
+      "sequences_a": 17,
+      "sequences_b": 17,
+      "shared_sequences": 17,
+      "shared_bp": 12157105,
+      "identical_names": 17,
+      "renamed": 0,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "Ensembl_R64",
+      "source_b": "Ensembl_EF2",
+      "sequences_a": 17,
+      "sequences_b": 18,
+      "shared_sequences": 1,
+      "shared_bp": 85779,
+      "identical_names": 1,
+      "renamed": 0,
+      "same_name_different_sequence": 16,
+      "name_key_different_sequence": 0,
+      "only_in_a": 16,
+      "only_in_b": 17
+    },
+    {
+      "source_a": "UCSC_sacCer3",
+      "source_b": "NCBI_build3.1",
+      "sequences_a": 17,
+      "sequences_b": 17,
+      "shared_sequences": 17,
+      "shared_bp": 12157105,
+      "identical_names": 0,
+      "renamed": 17,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "UCSC_sacCer3",
+      "source_b": "Ensembl_EF2",
+      "sequences_a": 17,
+      "sequences_b": 18,
+      "shared_sequences": 1,
+      "shared_bp": 85779,
+      "identical_names": 0,
+      "renamed": 1,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 16,
+      "only_in_a": 16,
+      "only_in_b": 17
+    },
+    {
+      "source_a": "NCBI_build3.1",
+      "source_b": "Ensembl_EF2",
+      "sequences_a": 17,
+      "sequences_b": 18,
+      "shared_sequences": 1,
+      "shared_bp": 85779,
+      "identical_names": 1,
+      "renamed": 0,
+      "same_name_different_sequence": 16,
+      "name_key_different_sequence": 0,
+      "only_in_a": 16,
+      "only_in_b": 17
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "Ensembl_EF2",
+      "name": "I",
+      "length": 230208,
+      "other_source": "Ensembl_R64",
+      "other_name": "I",
+      "other_length": 230218.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "II",
+      "length": 813178,
+      "other_source": "Ensembl_R64",
+      "other_name": "II",
+      "other_length": 813184.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "III",
+      "length": 316617,
+      "other_source": "Ensembl_R64",
+      "other_name": "III",
+      "other_length": 316620.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "IV",
+      "length": 1531919,
+      "other_source": "Ensembl_R64",
+      "other_name": "IV",
+      "other_length": 1531933.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "IX",
+      "length": 439885,
+      "other_source": "Ensembl_R64",
+      "other_name": "IX",
+      "other_length": 439888.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "V",
+      "length": 576869,
+      "other_source": "Ensembl_R64",
+      "other_name": "V",
+      "other_length": 576874.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VI",
+      "length": 270148,
+      "other_source": "Ensembl_R64",
+      "other_name": "VI",
+      "other_length": 270161.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VII",
+      "length": 1090947,
+      "other_source": "Ensembl_R64",
+      "other_name": "VII",
+      "other_length": 1090940.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VIII",
+      "length": 562643,
+      "other_source": "Ensembl_R64",
+      "other_name": "VIII",
+      "other_length": 562643.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "X",
+      "length": 745741,
+      "other_source": "Ensembl_R64",
+      "other_name": "X",
+      "other_length": 745751.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XI",
+      "length": 666454,
+      "other_source": "Ensembl_R64",
+      "other_name": "XI",
+      "other_length": 666816.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XII",
+      "length": 1078175,
+      "other_source": "Ensembl_R64",
+      "other_name": "XII",
+      "other_length": 1078177.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XIII",
+      "length": 924429,
+      "other_source": "Ensembl_R64",
+      "other_name": "XIII",
+      "other_length": 924431.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XIV",
+      "length": 784334,
+      "other_source": "Ensembl_R64",
+      "other_name": "XIV",
+      "other_length": 784333.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XV",
+      "length": 1091289,
+      "other_source": "Ensembl_R64",
+      "other_name": "XV",
+      "other_length": 1091291.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XVI",
+      "length": 948062,
+      "other_source": "Ensembl_R64",
+      "other_name": "XVI",
+      "other_length": 948066.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "I",
+      "length": 230208,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrI",
+      "other_length": 230218.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "II",
+      "length": 813178,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrII",
+      "other_length": 813184.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "III",
+      "length": 316617,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrIII",
+      "other_length": 316620.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "IV",
+      "length": 1531919,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrIV",
+      "other_length": 1531933.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "IX",
+      "length": 439885,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrIX",
+      "other_length": 439888.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "V",
+      "length": 576869,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrV",
+      "other_length": 576874.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VI",
+      "length": 270148,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrVI",
+      "other_length": 270161.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VII",
+      "length": 1090947,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrVII",
+      "other_length": 1090940.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VIII",
+      "length": 562643,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrVIII",
+      "other_length": 562643.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "X",
+      "length": 745741,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrX",
+      "other_length": 745751.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XI",
+      "length": 666454,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrXI",
+      "other_length": 666816.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XII",
+      "length": 1078175,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrXII",
+      "other_length": 1078177.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XIII",
+      "length": 924429,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrXIII",
+      "other_length": 924431.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XIV",
+      "length": 784334,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrXIV",
+      "other_length": 784333.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XV",
+      "length": 1091289,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrXV",
+      "other_length": 1091291.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XVI",
+      "length": 948062,
+      "other_source": "UCSC_sacCer3",
+      "other_name": "chrXVI",
+      "other_length": 948066.0,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "I",
+      "length": 230208,
+      "other_source": "NCBI_build3.1",
+      "other_name": "I",
+      "other_length": 230218.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "II",
+      "length": 813178,
+      "other_source": "NCBI_build3.1",
+      "other_name": "II",
+      "other_length": 813184.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "III",
+      "length": 316617,
+      "other_source": "NCBI_build3.1",
+      "other_name": "III",
+      "other_length": 316620.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "IV",
+      "length": 1531919,
+      "other_source": "NCBI_build3.1",
+      "other_name": "IV",
+      "other_length": 1531933.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "IX",
+      "length": 439885,
+      "other_source": "NCBI_build3.1",
+      "other_name": "IX",
+      "other_length": 439888.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "V",
+      "length": 576869,
+      "other_source": "NCBI_build3.1",
+      "other_name": "V",
+      "other_length": 576874.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VI",
+      "length": 270148,
+      "other_source": "NCBI_build3.1",
+      "other_name": "VI",
+      "other_length": 270161.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VII",
+      "length": 1090947,
+      "other_source": "NCBI_build3.1",
+      "other_name": "VII",
+      "other_length": 1090940.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "VIII",
+      "length": 562643,
+      "other_source": "NCBI_build3.1",
+      "other_name": "VIII",
+      "other_length": 562643.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "X",
+      "length": 745741,
+      "other_source": "NCBI_build3.1",
+      "other_name": "X",
+      "other_length": 745751.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XI",
+      "length": 666454,
+      "other_source": "NCBI_build3.1",
+      "other_name": "XI",
+      "other_length": 666816.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XII",
+      "length": 1078175,
+      "other_source": "NCBI_build3.1",
+      "other_name": "XII",
+      "other_length": 1078177.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XIII",
+      "length": 924429,
+      "other_source": "NCBI_build3.1",
+      "other_name": "XIII",
+      "other_length": 924431.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XIV",
+      "length": 784334,
+      "other_source": "NCBI_build3.1",
+      "other_name": "XIV",
+      "other_length": 784333.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XV",
+      "length": 1091289,
+      "other_source": "NCBI_build3.1",
+      "other_name": "XV",
+      "other_length": 1091291.0,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Ensembl_EF2",
+      "name": "XVI",
+      "length": 948062,
+      "other_source": "NCBI_build3.1",
+      "other_name": "XVI",
+      "other_length": 948066.0,
+      "status": "same name, different sequence"
+    }
+  ],
+  "file_usage": [
+    {
+      "file": "Ensembl_R64-1-1.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "Ensembl_R64",
+      "contigs_used": 17,
+      "exact": 34945,
+      "via_alias": 0,
+      "name_guess_only": 0,
+      "missing": 0
+    },
+    {
+      "file": "Ensembl_R64-1-1.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "UCSC_sacCer3",
+      "contigs_used": 17,
+      "exact": 0,
+      "via_alias": 34945,
+      "name_guess_only": 0,
+      "missing": 0
+    },
+    {
+      "file": "Ensembl_R64-1-1.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "NCBI_build3.1",
+      "contigs_used": 17,
+      "exact": 34945,
+      "via_alias": 0,
+      "name_guess_only": 0,
+      "missing": 0
+    },
+    {
+      "file": "Ensembl_R64-1-1.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "Ensembl_EF2",
+      "contigs_used": 17,
+      "exact": 34945,
+      "via_alias": 0,
+      "name_guess_only": 0,
+      "missing": 0
+    },
+    {
+      "file": "Ensembl_EF2.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "Ensembl_R64",
+      "contigs_used": 18,
+      "exact": 27989,
+      "via_alias": 0,
+      "name_guess_only": 0,
+      "missing": 16
+    },
+    {
+      "file": "Ensembl_EF2.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "UCSC_sacCer3",
+      "contigs_used": 18,
+      "exact": 0,
+      "via_alias": 27989,
+      "name_guess_only": 0,
+      "missing": 16
+    },
+    {
+      "file": "Ensembl_EF2.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "NCBI_build3.1",
+      "contigs_used": 18,
+      "exact": 27989,
+      "via_alias": 0,
+      "name_guess_only": 0,
+      "missing": 16
+    },
+    {
+      "file": "Ensembl_EF2.genes.gtf.gz",
+      "format": "gtf",
+      "fasta": "Ensembl_EF2",
+      "contigs_used": 18,
+      "exact": 28005,
+      "via_alias": 0,
+      "name_guess_only": 0,
+      "missing": 0
+    }
+  ],
+  "meta": {
+    "command": "biodataforge contigs Ensembl_R64=data/yeast/Ensembl_R64-1-1.fa.gz UCSC_sacCer3=data/large/UCSC_sacCer3.fa NCBI_build3.1=data/large/iGenomes_NCBI_build3.1.fa Ensembl_EF2=data/large/Ensembl_EF2.fa --check data/yeast/Ensembl_R64-1-1.genes.gtf.gz data/yeast/Ensembl_EF2.genes.gtf.gz --name One yeast genome, four downloads -o examples/yeast_assemblies",
+    "inputs": {
+      "fasta[0]": {
+        "path": "data/yeast/Ensembl_R64-1-1.fa.gz",
+        "sha256": "fabe84042cf8d8c06b9cb3aa5e6073a3b39883a6a56e987fc3d49818ea449589"
+      },
+      "fasta[1]": {
+        "path": "data/large/UCSC_sacCer3.fa",
+        "sha256": "e81d991d9a54de1570a868da6ff6496e070ddb3d68638f61f967068d2e49e27c"
+      },
+      "fasta[2]": {
+        "path": "data/large/iGenomes_NCBI_build3.1.fa",
+        "sha256": "127896b113ba69d1efe61cf54758fd724104ae17bd98498654aecf6bbfaec3a6"
+      },
+      "fasta[3]": {
+        "path": "data/large/Ensembl_EF2.fa",
+        "sha256": "6772fb62709abc7e4cff6b03f335c6225aba9b034c857a6177abc336a6a37051"
+      },
+      "check[0]": {
+        "path": "data/yeast/Ensembl_R64-1-1.genes.gtf.gz",
+        "sha256": "3312f90aaf449a7be5ba16a1baa6f8c1f55471348c94d994c0d7a4b3fb407f99"
+      },
+      "check[1]": {
+        "path": "data/yeast/Ensembl_EF2.genes.gtf.gz",
+        "sha256": "5d6e18d8c1c0b23342c907aba1b7335df8d1f7d45fdbc5e6579fca2a49457123"
+      }
+    },
+    "parameters": {
+      "reference": "Ensembl_R64"
+    },
+    "versions": {
+      "biodataforge": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 12:00:35"
+  }
+}

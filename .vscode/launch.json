@@ -252,6 +252,38 @@
         "${workspaceFolder}/08-proteinstability/results/${fileBasenameNoExtension}"
       ],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "BioDataForge: five human chrM references (committed data)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "biodataforge",
+      "cwd": "${workspaceFolder}/09-biodataforge",
+      "args": [
+        "contigs",
+        "data/human_mt/UCSC_hg38_chrM.fa",
+        "data/human_mt/1000G_GRCh38_chrM.fa",
+        "data/human_mt/iGenomes_NCBI_GRCh38_chrM.fa",
+        "data/human_mt/Broad_b37_MT.fa",
+        "data/human_mt/UCSC_hg19_chrM.fa",
+        "-o",
+        "results/chrM"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "BioDataForge: inspect file open in editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "biodataforge",
+      "cwd": "${workspaceFolder}/09-biodataforge",
+      "args": [
+        "inspect",
+        "${file}",
+        "-o",
+        "${workspaceFolder}/09-biodataforge/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
     }
   ]
 }

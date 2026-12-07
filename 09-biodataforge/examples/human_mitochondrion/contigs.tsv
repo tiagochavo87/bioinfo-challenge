@@ -1,0 +1,6 @@
+source	name	length	md5	sha512t24u	gc_percent	n_count	lowercase_percent	non_iupac	description
+UCSC_hg38	chrM	16569	c68f52674c9fb33aef52dcf399755519	k3grVkjY-hoWcCUojHw6VU6GE3MZ8Sct	44.363	1	2.523	0	
+1000G_GRCh38	chrM	16569	c68f52674c9fb33aef52dcf399755519	k3grVkjY-hoWcCUojHw6VU6GE3MZ8Sct	44.363	1	0	0	
+iGenomes_NCBI_GRCh38	chrM	16569	c68f52674c9fb33aef52dcf399755519	k3grVkjY-hoWcCUojHw6VU6GE3MZ8Sct	44.363	1	0	0	
+Broad_b37	MT	16569	c68f52674c9fb33aef52dcf399755519	k3grVkjY-hoWcCUojHw6VU6GE3MZ8Sct	44.363	1	0	0	
+UCSC_hg19	chrM	16571	d2ed829b8a1628d16cbeee88e88e39eb	0OuoW5TtYDY1wRpMuLRWJbm53fqreyy5	44.487	0	2.251	0	

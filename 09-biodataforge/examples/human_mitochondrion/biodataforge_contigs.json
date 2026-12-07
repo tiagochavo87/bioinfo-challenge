@@ -1,0 +1,272 @@
+{
+  "sources": [
+    {
+      "source": "UCSC_hg38",
+      "file": "UCSC_hg38_chrM.fa",
+      "sequences": 1,
+      "total_bp": 16569,
+      "N": 1,
+      "lowercase_%": 2.52,
+      "indexable": true,
+      "identical_to_UCSC_hg38": 1
+    },
+    {
+      "source": "1000G_GRCh38",
+      "file": "1000G_GRCh38_chrM.fa",
+      "sequences": 1,
+      "total_bp": 16569,
+      "N": 1,
+      "lowercase_%": 0.0,
+      "indexable": true,
+      "identical_to_UCSC_hg38": 1
+    },
+    {
+      "source": "iGenomes_NCBI_GRCh38",
+      "file": "iGenomes_NCBI_GRCh38_chrM.fa",
+      "sequences": 1,
+      "total_bp": 16569,
+      "N": 1,
+      "lowercase_%": 0.0,
+      "indexable": true,
+      "identical_to_UCSC_hg38": 1
+    },
+    {
+      "source": "Broad_b37",
+      "file": "Broad_b37_MT.fa",
+      "sequences": 1,
+      "total_bp": 16569,
+      "N": 1,
+      "lowercase_%": 0.0,
+      "indexable": true,
+      "identical_to_UCSC_hg38": 1
+    },
+    {
+      "source": "UCSC_hg19",
+      "file": "UCSC_hg19_chrM.fa",
+      "sequences": 1,
+      "total_bp": 16571,
+      "N": 0,
+      "lowercase_%": 2.25,
+      "indexable": true,
+      "identical_to_UCSC_hg38": 0
+    }
+  ],
+  "pairs": [
+    {
+      "source_a": "UCSC_hg38",
+      "source_b": "1000G_GRCh38",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 1,
+      "shared_bp": 16569,
+      "identical_names": 1,
+      "renamed": 0,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "UCSC_hg38",
+      "source_b": "iGenomes_NCBI_GRCh38",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 1,
+      "shared_bp": 16569,
+      "identical_names": 1,
+      "renamed": 0,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "UCSC_hg38",
+      "source_b": "Broad_b37",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 1,
+      "shared_bp": 16569,
+      "identical_names": 0,
+      "renamed": 1,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "UCSC_hg38",
+      "source_b": "UCSC_hg19",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 0,
+      "shared_bp": 0,
+      "identical_names": 0,
+      "renamed": 0,
+      "same_name_different_sequence": 1,
+      "name_key_different_sequence": 0,
+      "only_in_a": 1,
+      "only_in_b": 1
+    },
+    {
+      "source_a": "1000G_GRCh38",
+      "source_b": "iGenomes_NCBI_GRCh38",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 1,
+      "shared_bp": 16569,
+      "identical_names": 1,
+      "renamed": 0,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "1000G_GRCh38",
+      "source_b": "Broad_b37",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 1,
+      "shared_bp": 16569,
+      "identical_names": 0,
+      "renamed": 1,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "1000G_GRCh38",
+      "source_b": "UCSC_hg19",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 0,
+      "shared_bp": 0,
+      "identical_names": 0,
+      "renamed": 0,
+      "same_name_different_sequence": 1,
+      "name_key_different_sequence": 0,
+      "only_in_a": 1,
+      "only_in_b": 1
+    },
+    {
+      "source_a": "iGenomes_NCBI_GRCh38",
+      "source_b": "Broad_b37",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 1,
+      "shared_bp": 16569,
+      "identical_names": 0,
+      "renamed": 1,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 0,
+      "only_in_a": 0,
+      "only_in_b": 0
+    },
+    {
+      "source_a": "iGenomes_NCBI_GRCh38",
+      "source_b": "UCSC_hg19",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 0,
+      "shared_bp": 0,
+      "identical_names": 0,
+      "renamed": 0,
+      "same_name_different_sequence": 1,
+      "name_key_different_sequence": 0,
+      "only_in_a": 1,
+      "only_in_b": 1
+    },
+    {
+      "source_a": "Broad_b37",
+      "source_b": "UCSC_hg19",
+      "sequences_a": 1,
+      "sequences_b": 1,
+      "shared_sequences": 0,
+      "shared_bp": 0,
+      "identical_names": 0,
+      "renamed": 0,
+      "same_name_different_sequence": 0,
+      "name_key_different_sequence": 1,
+      "only_in_a": 1,
+      "only_in_b": 1
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "1000G_GRCh38",
+      "name": "chrM",
+      "length": 16569,
+      "other_source": "UCSC_hg19",
+      "other_name": "chrM",
+      "other_length": 16571,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "Broad_b37",
+      "name": "MT",
+      "length": 16569,
+      "other_source": "UCSC_hg19",
+      "other_name": "chrM",
+      "other_length": 16571,
+      "status": "name-key match, different sequence"
+    },
+    {
+      "source": "UCSC_hg19",
+      "name": "chrM",
+      "length": 16571,
+      "other_source": "UCSC_hg38",
+      "other_name": "chrM",
+      "other_length": 16569,
+      "status": "same name, different sequence"
+    },
+    {
+      "source": "UCSC_hg19",
+      "name": "chrM",
+      "length": 16571,
+      "other_source": "iGenomes_NCBI_GRCh38",
+      "other_name": "chrM",
+      "other_length": 16569,
+      "status": "same name, different sequence"
+    }
+  ],
+  "file_usage": [],
+  "meta": {
+    "command": "biodataforge contigs UCSC_hg38=data/human_mt/UCSC_hg38_chrM.fa 1000G_GRCh38=data/human_mt/1000G_GRCh38_chrM.fa iGenomes_NCBI_GRCh38=data/human_mt/iGenomes_NCBI_GRCh38_chrM.fa Broad_b37=data/human_mt/Broad_b37_MT.fa UCSC_hg19=data/human_mt/UCSC_hg19_chrM.fa --name The human mitochondrion in five references -o examples/human_mitochondrion",
+    "inputs": {
+      "fasta[0]": {
+        "path": "data/human_mt/UCSC_hg38_chrM.fa",
+        "sha256": "3dad7de5894800cfbc8b9b2ffe2c7db3d1aadcf88b7734f8d9fe0823e8189e2e"
+      },
+      "fasta[1]": {
+        "path": "data/human_mt/1000G_GRCh38_chrM.fa",
+        "sha256": "b02d627055166c7e1ca5ea04f8842a99cfd24ae850f17cce5e59cd117bafdef9"
+      },
+      "fasta[2]": {
+        "path": "data/human_mt/iGenomes_NCBI_GRCh38_chrM.fa",
+        "sha256": "b02d627055166c7e1ca5ea04f8842a99cfd24ae850f17cce5e59cd117bafdef9"
+      },
+      "fasta[3]": {
+        "path": "data/human_mt/Broad_b37_MT.fa",
+        "sha256": "9bf22385f899c616ac47999314da63e7b5359673f1457e7970bb4c2d42f84fa0"
+      },
+      "fasta[4]": {
+        "path": "data/human_mt/UCSC_hg19_chrM.fa",
+        "sha256": "de4633f69780253ab22dbe6d3d759b1dbeafa9b6036d6e9a7883193baf847397"
+      }
+    },
+    "parameters": {
+      "reference": "UCSC_hg38"
+    },
+    "versions": {
+      "biodataforge": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 12:00:40"
+  }
+}

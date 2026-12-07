@@ -1,0 +1,520 @@
+##gff-version 3
+##sequence-region NC_000932.1 1 154478
+NC_000932.1	GenBank	gene	4	76	.	-	.	ID=gene:ArthCt088;Name=trnH;biotype=tRNA
+NC_000932.1	GenBank	tRNA	4	76	.	-	.	ID=transcript:ArthCt088;Parent=gene:ArthCt088;biotype=tRNA;product=tRNA-His
+NC_000932.1	GenBank	exon	4	76	.	-	.	Parent=transcript:ArthCt088
+NC_000932.1	GenBank	gene	383	1444	.	-	.	ID=gene:ArthCp002;Name=psbA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	383	1444	.	-	.	ID=transcript:NP_051039.1;Parent=gene:ArthCp002;biotype=protein_coding;product=photosystem II protein D1
+NC_000932.1	GenBank	exon	383	1444	.	-	.	Parent=transcript:NP_051039.1
+NC_000932.1	GenBank	CDS	383	1444	.	-	0	ID=cds:NP_051039.1;Parent=transcript:NP_051039.1;protein_id=NP_051039.1;transl_table=11
+NC_000932.1	GenBank	gene	1717	4347	.	-	.	ID=gene:ArthCt089;Name=trnK;biotype=tRNA
+NC_000932.1	GenBank	tRNA	1717	4347	.	-	.	ID=transcript:ArthCt089;Parent=gene:ArthCt089;biotype=tRNA;product=tRNA-Lys
+NC_000932.1	GenBank	exon	1717	1751	.	-	.	Parent=transcript:ArthCt089
+NC_000932.1	GenBank	gene	2056	3570	.	-	.	ID=gene:ArthCp003;Name=matK;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	2056	3570	.	-	.	ID=transcript:NP_051040.2;Parent=gene:ArthCp003;biotype=protein_coding;product=maturase K
+NC_000932.1	GenBank	exon	2056	3570	.	-	.	Parent=transcript:NP_051040.2
+NC_000932.1	GenBank	CDS	2056	3570	.	-	0	ID=cds:NP_051040.2;Parent=transcript:NP_051040.2;protein_id=NP_051040.2;transl_table=11
+NC_000932.1	GenBank	exon	4311	4347	.	-	.	Parent=transcript:ArthCt089
+NC_000932.1	GenBank	gene	5084	6188	.	-	.	ID=gene:ArthCp004;Name=rps16;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	5084	6188	.	-	.	ID=transcript:NP_051041.1;Parent=gene:ArthCp004;biotype=protein_coding;product=ribosomal protein S16
+NC_000932.1	GenBank	exon	5084	5283	.	-	.	Parent=transcript:NP_051041.1
+NC_000932.1	GenBank	CDS	5084	5283	.	-	2	ID=cds:NP_051041.1;Parent=transcript:NP_051041.1;protein_id=NP_051041.1;transl_table=11
+NC_000932.1	GenBank	exon	6149	6188	.	-	.	Parent=transcript:NP_051041.1
+NC_000932.1	GenBank	CDS	6149	6188	.	-	0	ID=cds:NP_051041.1;Parent=transcript:NP_051041.1;protein_id=NP_051041.1;transl_table=11
+NC_000932.1	GenBank	gene	6616	6687	.	-	.	ID=gene:ArthCt090;Name=trnQ;biotype=tRNA
+NC_000932.1	GenBank	tRNA	6616	6687	.	-	.	ID=transcript:ArthCt090;Parent=gene:ArthCt090;biotype=tRNA;product=tRNA-Gln
+NC_000932.1	GenBank	exon	6616	6687	.	-	.	Parent=transcript:ArthCt090
+NC_000932.1	GenBank	gene	7017	7202	.	+	.	ID=gene:ArthCp005;Name=psbK;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	7017	7202	.	+	.	ID=transcript:NP_051042.1;Parent=gene:ArthCp005;biotype=protein_coding;product=photosystem II protein K
+NC_000932.1	GenBank	exon	7017	7202	.	+	.	Parent=transcript:NP_051042.1
+NC_000932.1	GenBank	CDS	7017	7202	.	+	0	ID=cds:NP_051042.1;Parent=transcript:NP_051042.1;protein_id=NP_051042.1;transl_table=11
+NC_000932.1	GenBank	gene	7583	7693	.	+	.	ID=gene:ArthCp006;Name=psbI;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	7583	7693	.	+	.	ID=transcript:NP_051043.1;Parent=gene:ArthCp006;biotype=protein_coding;product=photosystem II protein I
+NC_000932.1	GenBank	exon	7583	7693	.	+	.	Parent=transcript:NP_051043.1
+NC_000932.1	GenBank	CDS	7583	7693	.	+	0	ID=cds:NP_051043.1;Parent=transcript:NP_051043.1;protein_id=NP_051043.1;transl_table=11
+NC_000932.1	GenBank	gene	7785	7872	.	+	.	ID=gene:ArthCt091;Name=trnS;biotype=tRNA
+NC_000932.1	GenBank	tRNA	7785	7872	.	+	.	ID=transcript:ArthCt091;Parent=gene:ArthCt091;biotype=tRNA;product=tRNA-Ser
+NC_000932.1	GenBank	exon	7785	7872	.	+	.	Parent=transcript:ArthCt091
+NC_000932.1	GenBank	gene	8646	9431	.	+	.	ID=gene:ArthCt092;Name=trnG;biotype=tRNA
+NC_000932.1	GenBank	tRNA	8646	9431	.	+	.	ID=transcript:ArthCt092;Parent=gene:ArthCt092;biotype=tRNA;product=tRNA-Gly
+NC_000932.1	GenBank	exon	8646	8668	.	+	.	Parent=transcript:ArthCt092
+NC_000932.1	GenBank	exon	9383	9431	.	+	.	Parent=transcript:ArthCt092
+NC_000932.1	GenBank	gene	9590	9661	.	+	.	ID=gene:ArthCt093;Name=trnR;biotype=tRNA
+NC_000932.1	GenBank	tRNA	9590	9661	.	+	.	ID=transcript:ArthCt093;Parent=gene:ArthCt093;biotype=tRNA;product=tRNA-Arg
+NC_000932.1	GenBank	exon	9590	9661	.	+	.	Parent=transcript:ArthCt093
+NC_000932.1	GenBank	gene	9938	11461	.	-	.	ID=gene:ArthCp007;Name=atpA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	9938	11461	.	-	.	ID=transcript:NP_051044.1;Parent=gene:ArthCp007;biotype=protein_coding;product=ATP synthase CF1 alpha subunit
+NC_000932.1	GenBank	exon	9938	11461	.	-	.	Parent=transcript:NP_051044.1
+NC_000932.1	GenBank	CDS	9938	11461	.	-	0	ID=cds:NP_051044.1;Parent=transcript:NP_051044.1;protein_id=NP_051044.1;transl_table=11
+NC_000932.1	GenBank	gene	11529	12798	.	-	.	ID=gene:ArthCp008;Name=atpF;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	11529	12798	.	-	.	ID=transcript:NP_051045.1;Parent=gene:ArthCp008;biotype=protein_coding;product=ATP synthase CF0 B subunit
+NC_000932.1	GenBank	exon	11529	11938	.	-	.	Parent=transcript:NP_051045.1
+NC_000932.1	GenBank	CDS	11529	11938	.	-	2	ID=cds:NP_051045.1;Parent=transcript:NP_051045.1;protein_id=NP_051045.1;transl_table=11
+NC_000932.1	GenBank	exon	12654	12798	.	-	.	Parent=transcript:NP_051045.1
+NC_000932.1	GenBank	CDS	12654	12798	.	-	0	ID=cds:NP_051045.1;Parent=transcript:NP_051045.1;protein_id=NP_051045.1;transl_table=11
+NC_000932.1	GenBank	gene	13262	13507	.	-	.	ID=gene:ArthCp009;Name=atpH;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	13262	13507	.	-	.	ID=transcript:NP_051046.1;Parent=gene:ArthCp009;biotype=protein_coding;product=ATP synthase CF0 C subunit
+NC_000932.1	GenBank	exon	13262	13507	.	-	.	Parent=transcript:NP_051046.1
+NC_000932.1	GenBank	CDS	13262	13507	.	-	0	ID=cds:NP_051046.1;Parent=transcript:NP_051046.1;protein_id=NP_051046.1;transl_table=11
+NC_000932.1	GenBank	gene	14021	14770	.	-	.	ID=gene:ArthCp010;Name=atpI;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	14021	14770	.	-	.	ID=transcript:NP_051047.1;Parent=gene:ArthCp010;biotype=protein_coding;product=ATP synthase CF0 A subunit
+NC_000932.1	GenBank	exon	14021	14770	.	-	.	Parent=transcript:NP_051047.1
+NC_000932.1	GenBank	CDS	14021	14770	.	-	0	ID=cds:NP_051047.1;Parent=transcript:NP_051047.1;protein_id=NP_051047.1;transl_table=11
+NC_000932.1	GenBank	gene	15013	15723	.	-	.	ID=gene:ArthCp011;Name=rps2;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	15013	15723	.	-	.	ID=transcript:NP_051048.1;Parent=gene:ArthCp011;biotype=protein_coding;product=ribosomal protein S2
+NC_000932.1	GenBank	exon	15013	15723	.	-	.	Parent=transcript:NP_051048.1
+NC_000932.1	GenBank	CDS	15013	15723	.	-	0	ID=cds:NP_051048.1;Parent=transcript:NP_051048.1;protein_id=NP_051048.1;transl_table=11
+NC_000932.1	GenBank	gene	15938	20068	.	-	.	ID=gene:ArthCp012;Name=rpoC2;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	15938	20068	.	-	.	ID=transcript:NP_051049.1;Parent=gene:ArthCp012;biotype=protein_coding;product=RNA polymerase beta'' subunit
+NC_000932.1	GenBank	exon	15938	20068	.	-	.	Parent=transcript:NP_051049.1
+NC_000932.1	GenBank	CDS	15938	20068	.	-	0	ID=cds:NP_051049.1;Parent=transcript:NP_051049.1;protein_id=NP_051049.1;transl_table=11
+NC_000932.1	GenBank	gene	20251	23084	.	-	.	ID=gene:ArthCp013;Name=rpoC1;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	20251	23084	.	-	.	ID=transcript:NP_051050.1;Parent=gene:ArthCp013;biotype=protein_coding;product=RNA polymerase beta' subunit
+NC_000932.1	GenBank	exon	20251	21861	.	-	.	Parent=transcript:NP_051050.1
+NC_000932.1	GenBank	CDS	20251	21861	.	-	0	ID=cds:NP_051050.1;Parent=transcript:NP_051050.1;protein_id=NP_051050.1;transl_table=11
+NC_000932.1	GenBank	exon	22653	23084	.	-	.	Parent=transcript:NP_051050.1
+NC_000932.1	GenBank	CDS	22653	23084	.	-	0	ID=cds:NP_051050.1;Parent=transcript:NP_051050.1;protein_id=NP_051050.1;transl_table=11
+NC_000932.1	GenBank	gene	23111	26329	.	-	.	ID=gene:ArthCp014;Name=rpoB;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	23111	26329	.	-	.	ID=transcript:NP_051051.1;Parent=gene:ArthCp014;biotype=protein_coding;product=RNA polymerase beta subunit
+NC_000932.1	GenBank	exon	23111	26329	.	-	.	Parent=transcript:NP_051051.1
+NC_000932.1	GenBank	CDS	23111	26329	.	-	0	ID=cds:NP_051051.1;Parent=transcript:NP_051051.1;protein_id=NP_051051.1;transl_table=11
+NC_000932.1	GenBank	gene	27373	27443	.	+	.	ID=gene:ArthCt094;Name=trnC;biotype=tRNA
+NC_000932.1	GenBank	tRNA	27373	27443	.	+	.	ID=transcript:ArthCt094;Parent=gene:ArthCt094;biotype=tRNA;product=tRNA-Cys
+NC_000932.1	GenBank	exon	27373	27443	.	+	.	Parent=transcript:ArthCt094
+NC_000932.1	GenBank	gene	28089	28178	.	+	.	ID=gene:ArthCp015;Name=petN;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	28089	28178	.	+	.	ID=transcript:NP_051052.1;Parent=gene:ArthCp015;biotype=protein_coding;product=cytochrome b6/f complex subunit VIII
+NC_000932.1	GenBank	exon	28089	28178	.	+	.	Parent=transcript:NP_051052.1
+NC_000932.1	GenBank	CDS	28089	28178	.	+	0	ID=cds:NP_051052.1;Parent=transcript:NP_051052.1;protein_id=NP_051052.1;transl_table=11
+NC_000932.1	GenBank	gene	28707	28811	.	-	.	ID=gene:ArthCp016;Name=psbM;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	28707	28811	.	-	.	ID=transcript:NP_051053.1;Parent=gene:ArthCp016;biotype=protein_coding;product=photosystem II protein M
+NC_000932.1	GenBank	exon	28707	28811	.	-	.	Parent=transcript:NP_051053.1
+NC_000932.1	GenBank	CDS	28707	28811	.	-	0	ID=cds:NP_051053.1;Parent=transcript:NP_051053.1;protein_id=NP_051053.1;transl_table=11
+NC_000932.1	GenBank	gene	29801	29874	.	-	.	ID=gene:ArthCt095;Name=trnD;biotype=tRNA
+NC_000932.1	GenBank	tRNA	29801	29874	.	-	.	ID=transcript:ArthCt095;Parent=gene:ArthCt095;biotype=tRNA;product=tRNA-Asp
+NC_000932.1	GenBank	exon	29801	29874	.	-	.	Parent=transcript:ArthCt095
+NC_000932.1	GenBank	gene	30323	30406	.	-	.	ID=gene:ArthCt096;Name=trnY;biotype=tRNA
+NC_000932.1	GenBank	tRNA	30323	30406	.	-	.	ID=transcript:ArthCt096;Parent=gene:ArthCt096;biotype=tRNA;product=tRNA-Tyr
+NC_000932.1	GenBank	exon	30323	30406	.	-	.	Parent=transcript:ArthCt096
+NC_000932.1	GenBank	gene	30466	30538	.	-	.	ID=gene:ArthCt097;Name=trnE;biotype=tRNA
+NC_000932.1	GenBank	tRNA	30466	30538	.	-	.	ID=transcript:ArthCt097;Parent=gene:ArthCt097;biotype=tRNA;product=tRNA-Glu
+NC_000932.1	GenBank	exon	30466	30538	.	-	.	Parent=transcript:ArthCt097
+NC_000932.1	GenBank	gene	31369	31440	.	+	.	ID=gene:ArthCt098;Name=trnT;biotype=tRNA
+NC_000932.1	GenBank	tRNA	31369	31440	.	+	.	ID=transcript:ArthCt098;Parent=gene:ArthCt098;biotype=tRNA;product=tRNA-Thr
+NC_000932.1	GenBank	exon	31369	31440	.	+	.	Parent=transcript:ArthCt098
+NC_000932.1	GenBank	gene	32711	33772	.	+	.	ID=gene:ArthCp017;Name=psbD;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	32711	33772	.	+	.	ID=transcript:NP_051054.1;Parent=gene:ArthCp017;biotype=protein_coding;product=photosystem II protein D2
+NC_000932.1	GenBank	exon	32711	33772	.	+	.	Parent=transcript:NP_051054.1
+NC_000932.1	GenBank	CDS	32711	33772	.	+	0	ID=cds:NP_051054.1;Parent=transcript:NP_051054.1;protein_id=NP_051054.1;transl_table=11
+NC_000932.1	GenBank	gene	33720	35141	.	+	.	ID=gene:ArthCp018;Name=psbC;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	33720	35141	.	+	.	ID=transcript:NP_051055.1;Parent=gene:ArthCp018;biotype=protein_coding;product=photosystem II 44 kDa protein
+NC_000932.1	GenBank	exon	33720	35141	.	+	.	Parent=transcript:NP_051055.1
+NC_000932.1	GenBank	CDS	33720	35141	.	+	0	ID=cds:NP_051055.1;Parent=transcript:NP_051055.1;protein_id=NP_051055.1;transl_table=11
+NC_000932.1	GenBank	gene	35312	35939	.	+	.	ID=gene:ArthCt117;Name=trnS;biotype=tRNA
+NC_000932.1	GenBank	tRNA	35312	35939	.	+	.	ID=transcript:ArthCt117;Parent=gene:ArthCt117;biotype=tRNA;product=tRNA-Ser
+NC_000932.1	GenBank	exon	35312	35939	.	+	.	Parent=transcript:ArthCt117
+NC_000932.1	GenBank	gene	35751	35939	.	+	.	ID=gene:ArthCp019;Name=psbZ;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	35751	35939	.	+	.	ID=transcript:NP_051056.1;Parent=gene:ArthCp019;biotype=protein_coding;product=photosystem II protein Z
+NC_000932.1	GenBank	exon	35751	35939	.	+	.	Parent=transcript:NP_051056.1
+NC_000932.1	GenBank	CDS	35751	35939	.	+	0	ID=cds:NP_051056.1;Parent=transcript:NP_051056.1;protein_id=NP_051056.1;transl_table=11
+NC_000932.1	GenBank	gene	36490	36560	.	+	.	ID=gene:ArthCt116;Name=trnG;biotype=tRNA
+NC_000932.1	GenBank	tRNA	36490	36560	.	+	.	ID=transcript:ArthCt116;Parent=gene:ArthCt116;biotype=tRNA;product=tRNA-Gly
+NC_000932.1	GenBank	exon	36490	36560	.	+	.	Parent=transcript:ArthCt116
+NC_000932.1	GenBank	gene	36704	36777	.	-	.	ID=gene:ArthCt099;Name=trnfM;biotype=tRNA
+NC_000932.1	GenBank	tRNA	36704	36777	.	-	.	ID=transcript:ArthCt099;Parent=gene:ArthCt099;biotype=tRNA;product=tRNA-Met
+NC_000932.1	GenBank	exon	36704	36777	.	-	.	Parent=transcript:ArthCt099
+NC_000932.1	GenBank	gene	36938	37240	.	-	.	ID=gene:ArthCp020;Name=rps14;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	36938	37240	.	-	.	ID=transcript:NP_051057.1;Parent=gene:ArthCp020;biotype=protein_coding;product=ribosomal protein S14
+NC_000932.1	GenBank	exon	36938	37240	.	-	.	Parent=transcript:NP_051057.1
+NC_000932.1	GenBank	CDS	36938	37240	.	-	0	ID=cds:NP_051057.1;Parent=transcript:NP_051057.1;protein_id=NP_051057.1;transl_table=11
+NC_000932.1	GenBank	gene	37375	39579	.	-	.	ID=gene:ArthCp021;Name=psaB;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	37375	39579	.	-	.	ID=transcript:NP_051058.1;Parent=gene:ArthCp021;biotype=protein_coding;product=photosystem I P700 chlorophyll a apoprotein A2
+NC_000932.1	GenBank	exon	37375	39579	.	-	.	Parent=transcript:NP_051058.1
+NC_000932.1	GenBank	CDS	37375	39579	.	-	0	ID=cds:NP_051058.1;Parent=transcript:NP_051058.1;protein_id=NP_051058.1;transl_table=11
+NC_000932.1	GenBank	gene	39605	41857	.	-	.	ID=gene:ArthCp022;Name=psaA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	39605	41857	.	-	.	ID=transcript:NP_051059.1;Parent=gene:ArthCp022;biotype=protein_coding;product=photosystem I P700 chlorophyll a apoprotein A1
+NC_000932.1	GenBank	exon	39605	41857	.	-	.	Parent=transcript:NP_051059.1
+NC_000932.1	GenBank	CDS	39605	41857	.	-	0	ID=cds:NP_051059.1;Parent=transcript:NP_051059.1;protein_id=NP_051059.1;transl_table=11
+NC_000932.1	GenBank	gene	42584	44591	.	-	.	ID=gene:ArthCp023;Name=ycf3;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	42584	44591	.	-	.	ID=transcript:NP_051060.2;Parent=gene:ArthCp023;biotype=protein_coding;product=photosystem I assembly protein Ycf3
+NC_000932.1	GenBank	exon	42584	42736	.	-	.	Parent=transcript:NP_051060.2
+NC_000932.1	GenBank	CDS	42584	42736	.	-	0	ID=cds:NP_051060.2;Parent=transcript:NP_051060.2;protein_id=NP_051060.2;transl_table=11
+NC_000932.1	GenBank	exon	43524	43751	.	-	.	Parent=transcript:NP_051060.2
+NC_000932.1	GenBank	CDS	43524	43751	.	-	0	ID=cds:NP_051060.2;Parent=transcript:NP_051060.2;protein_id=NP_051060.2;transl_table=11
+NC_000932.1	GenBank	exon	44466	44591	.	-	.	Parent=transcript:NP_051060.2
+NC_000932.1	GenBank	CDS	44466	44591	.	-	0	ID=cds:NP_051060.2;Parent=transcript:NP_051060.2;protein_id=NP_051060.2;transl_table=11
+NC_000932.1	GenBank	gene	44827	44913	.	+	.	ID=gene:ArthCt125;Name=trnS;biotype=tRNA
+NC_000932.1	GenBank	tRNA	44827	44913	.	+	.	ID=transcript:ArthCt125;Parent=gene:ArthCt125;biotype=tRNA;product=tRNA-Ser
+NC_000932.1	GenBank	exon	44827	44913	.	+	.	Parent=transcript:ArthCt125
+NC_000932.1	GenBank	gene	45223	45828	.	-	.	ID=gene:ArthCp024;Name=rps4;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	45223	45828	.	-	.	ID=transcript:NP_051061.1;Parent=gene:ArthCp024;biotype=protein_coding;product=ribosomal protein S4
+NC_000932.1	GenBank	exon	45223	45828	.	-	.	Parent=transcript:NP_051061.1
+NC_000932.1	GenBank	CDS	45223	45828	.	-	0	ID=cds:NP_051061.1;Parent=transcript:NP_051061.1;protein_id=NP_051061.1;transl_table=11
+NC_000932.1	GenBank	gene	46213	46285	.	-	.	ID=gene:ArthCt100;biotype=tRNA
+NC_000932.1	GenBank	tRNA	46213	46285	.	-	.	ID=transcript:ArthCt100;Parent=gene:ArthCt100;biotype=tRNA;product=tRNA-Thr
+NC_000932.1	GenBank	exon	46213	46285	.	-	.	Parent=transcript:ArthCt100
+NC_000932.1	GenBank	gene	46894	47490	.	+	.	ID=gene:ArthCt101;Name=trnL;biotype=tRNA
+NC_000932.1	GenBank	tRNA	46894	47490	.	+	.	ID=transcript:ArthCt101;Parent=gene:ArthCt101;biotype=tRNA;product=tRNA-Leu
+NC_000932.1	GenBank	exon	46894	46928	.	+	.	Parent=transcript:ArthCt101
+NC_000932.1	GenBank	exon	47441	47490	.	+	.	Parent=transcript:ArthCt101
+NC_000932.1	GenBank	gene	48175	48247	.	+	.	ID=gene:ArthCt102;Name=trnF;biotype=tRNA
+NC_000932.1	GenBank	tRNA	48175	48247	.	+	.	ID=transcript:ArthCt102;Parent=gene:ArthCt102;biotype=tRNA;product=tRNA-Phe
+NC_000932.1	GenBank	exon	48175	48247	.	+	.	Parent=transcript:ArthCt102
+NC_000932.1	GenBank	gene	48677	49153	.	-	.	ID=gene:ArthCp025;Name=ndhJ;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	48677	49153	.	-	.	ID=transcript:NP_051062.1;Parent=gene:ArthCp025;biotype=protein_coding;product=NADH dehydrogenase subunit J
+NC_000932.1	GenBank	exon	48677	49153	.	-	.	Parent=transcript:NP_051062.1
+NC_000932.1	GenBank	CDS	48677	49153	.	-	0	ID=cds:NP_051062.1;Parent=transcript:NP_051062.1;protein_id=NP_051062.1;transl_table=11
+NC_000932.1	GenBank	gene	49257	49934	.	-	.	ID=gene:ArthCp026;Name=ndhK;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	49257	49934	.	-	.	ID=transcript:NP_051063.1;Parent=gene:ArthCp026;biotype=protein_coding;product=NADH dehydrogenase subunit K
+NC_000932.1	GenBank	exon	49257	49934	.	-	.	Parent=transcript:NP_051063.1
+NC_000932.1	GenBank	CDS	49257	49934	.	-	0	ID=cds:NP_051063.1;Parent=transcript:NP_051063.1;protein_id=NP_051063.1;transl_table=11
+NC_000932.1	GenBank	gene	50001	50363	.	-	.	ID=gene:ArthCp027;Name=ndhC;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	50001	50363	.	-	.	ID=transcript:NP_051064.1;Parent=gene:ArthCp027;biotype=protein_coding;product=NADH dehydrogenase subunit 3
+NC_000932.1	GenBank	exon	50001	50363	.	-	.	Parent=transcript:NP_051064.1
+NC_000932.1	GenBank	CDS	50001	50363	.	-	0	ID=cds:NP_051064.1;Parent=transcript:NP_051064.1;protein_id=NP_051064.1;transl_table=11
+NC_000932.1	GenBank	gene	51199	51871	.	-	.	ID=gene:ArthCt103;Name=trnV;biotype=tRNA
+NC_000932.1	GenBank	tRNA	51199	51871	.	-	.	ID=transcript:ArthCt103;Parent=gene:ArthCt103;biotype=tRNA;product=tRNA-Val
+NC_000932.1	GenBank	exon	51199	51233	.	-	.	Parent=transcript:ArthCt103
+NC_000932.1	GenBank	exon	51833	51871	.	-	.	Parent=transcript:ArthCt103
+NC_000932.1	GenBank	gene	52056	52128	.	+	.	ID=gene:ArthCt104;Name=trnM;biotype=tRNA
+NC_000932.1	GenBank	tRNA	52056	52128	.	+	.	ID=transcript:ArthCt104;Parent=gene:ArthCt104;biotype=tRNA;product=tRNA-Met
+NC_000932.1	GenBank	exon	52056	52128	.	+	.	Parent=transcript:ArthCt104
+NC_000932.1	GenBank	gene	52265	52663	.	-	.	ID=gene:ArthCp028;Name=atpE;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	52265	52663	.	-	.	ID=transcript:NP_051065.1;Parent=gene:ArthCp028;biotype=protein_coding;product=ATP synthase CF1 epsilon subunit
+NC_000932.1	GenBank	exon	52265	52663	.	-	.	Parent=transcript:NP_051065.1
+NC_000932.1	GenBank	CDS	52265	52663	.	-	0	ID=cds:NP_051065.1;Parent=transcript:NP_051065.1;protein_id=NP_051065.1;transl_table=11
+NC_000932.1	GenBank	gene	52660	54156	.	-	.	ID=gene:ArthCp029;Name=atpB;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	52660	54156	.	-	.	ID=transcript:NP_051066.1;Parent=gene:ArthCp029;biotype=protein_coding;product=ATP synthase CF1 beta subunit
+NC_000932.1	GenBank	exon	52660	54156	.	-	.	Parent=transcript:NP_051066.1
+NC_000932.1	GenBank	CDS	52660	54156	.	-	0	ID=cds:NP_051066.1;Parent=transcript:NP_051066.1;protein_id=NP_051066.1;transl_table=11
+NC_000932.1	GenBank	gene	54958	56397	.	+	.	ID=gene:ArthCp030;Name=rbcL;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	54958	56397	.	+	.	ID=transcript:NP_051067.1;Parent=gene:ArthCp030;biotype=protein_coding;product=ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit
+NC_000932.1	GenBank	exon	54958	56397	.	+	.	Parent=transcript:NP_051067.1
+NC_000932.1	GenBank	CDS	54958	56397	.	+	0	ID=cds:NP_051067.1;Parent=transcript:NP_051067.1;protein_id=NP_051067.1;transl_table=11
+NC_000932.1	GenBank	gene	57075	58541	.	+	.	ID=gene:ArthCp031;Name=accD;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	57075	58541	.	+	.	ID=transcript:NP_051068.1;Parent=gene:ArthCp031;biotype=protein_coding;product=acetyl-CoA carboxylase beta subunit
+NC_000932.1	GenBank	exon	57075	58541	.	+	.	Parent=transcript:NP_051068.1
+NC_000932.1	GenBank	CDS	57075	58541	.	+	0	ID=cds:NP_051068.1;Parent=transcript:NP_051068.1;protein_id=NP_051068.1;transl_table=11
+NC_000932.1	GenBank	gene	59247	59360	.	+	.	ID=gene:ArthCp032;Name=psaI;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	59247	59360	.	+	.	ID=transcript:NP_051069.1;Parent=gene:ArthCp032;biotype=protein_coding;product=photosystem I subunit VIII
+NC_000932.1	GenBank	exon	59247	59360	.	+	.	Parent=transcript:NP_051069.1
+NC_000932.1	GenBank	CDS	59247	59360	.	+	0	ID=cds:NP_051069.1;Parent=transcript:NP_051069.1;protein_id=NP_051069.1;transl_table=11
+NC_000932.1	GenBank	gene	59772	60326	.	+	.	ID=gene:ArthCp033;Name=ycf4;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	59772	60326	.	+	.	ID=transcript:NP_051070.1;Parent=gene:ArthCp033;biotype=protein_coding;product=photosystem I assembly protein Ycf4
+NC_000932.1	GenBank	exon	59772	60326	.	+	.	Parent=transcript:NP_051070.1
+NC_000932.1	GenBank	CDS	59772	60326	.	+	0	ID=cds:NP_051070.1;Parent=transcript:NP_051070.1;protein_id=NP_051070.1;transl_table=11
+NC_000932.1	GenBank	gene	60741	61430	.	+	.	ID=gene:ArthCp034;Name=cemA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	60741	61430	.	+	.	ID=transcript:NP_051071.1;Parent=gene:ArthCp034;biotype=protein_coding;product=envelope membrane protein
+NC_000932.1	GenBank	exon	60741	61430	.	+	.	Parent=transcript:NP_051071.1
+NC_000932.1	GenBank	CDS	60741	61430	.	+	0	ID=cds:NP_051071.1;Parent=transcript:NP_051071.1;protein_id=NP_051071.1;transl_table=11
+NC_000932.1	GenBank	gene	61657	62619	.	+	.	ID=gene:ArthCp035;Name=petA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	61657	62619	.	+	.	ID=transcript:NP_051072.1;Parent=gene:ArthCp035;biotype=protein_coding;product=cytochrome f
+NC_000932.1	GenBank	exon	61657	62619	.	+	.	Parent=transcript:NP_051072.1
+NC_000932.1	GenBank	CDS	61657	62619	.	+	0	ID=cds:NP_051072.1;Parent=transcript:NP_051072.1;protein_id=NP_051072.1;transl_table=11
+NC_000932.1	GenBank	gene	63538	63660	.	-	.	ID=gene:ArthCp036;Name=psbJ;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	63538	63660	.	-	.	ID=transcript:NP_051073.1;Parent=gene:ArthCp036;biotype=protein_coding;product=photosystem II protein J
+NC_000932.1	GenBank	exon	63538	63660	.	-	.	Parent=transcript:NP_051073.1
+NC_000932.1	GenBank	CDS	63538	63660	.	-	0	ID=cds:NP_051073.1;Parent=transcript:NP_051073.1;protein_id=NP_051073.1;transl_table=11
+NC_000932.1	GenBank	gene	63804	63920	.	-	.	ID=gene:ArthCp037;Name=psbL;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	63804	63920	.	-	.	ID=transcript:NP_051074.1;Parent=gene:ArthCp037;biotype=protein_coding;product=photosystem II protein L
+NC_000932.1	GenBank	exon	63804	63920	.	-	.	Parent=transcript:NP_051074.1
+NC_000932.1	GenBank	CDS	63804	63920	.	-	0	ID=cds:NP_051074.1;Parent=transcript:NP_051074.1;protein_id=NP_051074.1;transl_table=11
+NC_000932.1	GenBank	gene	63942	64061	.	-	.	ID=gene:ArthCp038;Name=psbF;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	63942	64061	.	-	.	ID=transcript:NP_051075.1;Parent=gene:ArthCp038;biotype=protein_coding;product=photosystem II protein VI
+NC_000932.1	GenBank	exon	63942	64061	.	-	.	Parent=transcript:NP_051075.1
+NC_000932.1	GenBank	CDS	63942	64061	.	-	0	ID=cds:NP_051075.1;Parent=transcript:NP_051075.1;protein_id=NP_051075.1;transl_table=11
+NC_000932.1	GenBank	gene	64071	64322	.	-	.	ID=gene:ArthCp039;Name=psbE;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	64071	64322	.	-	.	ID=transcript:NP_051076.1;Parent=gene:ArthCp039;biotype=protein_coding;product=photosystem II protein V
+NC_000932.1	GenBank	exon	64071	64322	.	-	.	Parent=transcript:NP_051076.1
+NC_000932.1	GenBank	CDS	64071	64322	.	-	0	ID=cds:NP_051076.1;Parent=transcript:NP_051076.1;protein_id=NP_051076.1;transl_table=11
+NC_000932.1	GenBank	gene	65712	65807	.	+	.	ID=gene:ArthCp040;Name=petL;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	65712	65807	.	+	.	ID=transcript:NP_051077.1;Parent=gene:ArthCp040;biotype=protein_coding;product=cytochrome b6/f complex subunit VI
+NC_000932.1	GenBank	exon	65712	65807	.	+	.	Parent=transcript:NP_051077.1
+NC_000932.1	GenBank	CDS	65712	65807	.	+	0	ID=cds:NP_051077.1;Parent=transcript:NP_051077.1;protein_id=NP_051077.1;transl_table=11
+NC_000932.1	GenBank	gene	65998	66111	.	+	.	ID=gene:ArthCp041;Name=petG;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	65998	66111	.	+	.	ID=transcript:NP_051078.1;Parent=gene:ArthCp041;biotype=protein_coding;product=cytochrome b6/f complex subunit V
+NC_000932.1	GenBank	exon	65998	66111	.	+	.	Parent=transcript:NP_051078.1
+NC_000932.1	GenBank	CDS	65998	66111	.	+	0	ID=cds:NP_051078.1;Parent=transcript:NP_051078.1;protein_id=NP_051078.1;transl_table=11
+NC_000932.1	GenBank	gene	66229	66302	.	-	.	ID=gene:ArthCt105;Name=trnW;biotype=tRNA
+NC_000932.1	GenBank	tRNA	66229	66302	.	-	.	ID=transcript:ArthCt105;Parent=gene:ArthCt105;biotype=tRNA;product=tRNA-Trp
+NC_000932.1	GenBank	exon	66229	66302	.	-	.	Parent=transcript:ArthCt105
+NC_000932.1	GenBank	gene	66490	66563	.	-	.	ID=gene:ArthCt106;Name=trnP;biotype=tRNA
+NC_000932.1	GenBank	tRNA	66490	66563	.	-	.	ID=transcript:ArthCt106;Parent=gene:ArthCt106;biotype=tRNA;product=tRNA-Pro
+NC_000932.1	GenBank	exon	66490	66563	.	-	.	Parent=transcript:ArthCt106
+NC_000932.1	GenBank	gene	66929	67063	.	+	.	ID=gene:ArthCp042;Name=psaJ;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	66929	67063	.	+	.	ID=transcript:NP_051079.1;Parent=gene:ArthCp042;biotype=protein_coding;product=photosystem I subunit IX
+NC_000932.1	GenBank	exon	66929	67063	.	+	.	Parent=transcript:NP_051079.1
+NC_000932.1	GenBank	CDS	66929	67063	.	+	0	ID=cds:NP_051079.1;Parent=transcript:NP_051079.1;protein_id=NP_051079.1;transl_table=11
+NC_000932.1	GenBank	gene	67488	67688	.	+	.	ID=gene:ArthCp043;Name=rpl33;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	67488	67688	.	+	.	ID=transcript:NP_051080.1;Parent=gene:ArthCp043;biotype=protein_coding;product=ribosomal protein L33
+NC_000932.1	GenBank	exon	67488	67688	.	+	.	Parent=transcript:NP_051080.1
+NC_000932.1	GenBank	CDS	67488	67688	.	+	0	ID=cds:NP_051080.1;Parent=transcript:NP_051080.1;protein_id=NP_051080.1;transl_table=11
+NC_000932.1	GenBank	gene	67917	68222	.	+	.	ID=gene:ArthCp044;Name=rps18;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	67917	68222	.	+	.	ID=transcript:NP_051081.1;Parent=gene:ArthCp044;biotype=protein_coding;product=ribosomal protein S18
+NC_000932.1	GenBank	exon	67917	68222	.	+	.	Parent=transcript:NP_051081.1
+NC_000932.1	GenBank	CDS	67917	68222	.	+	0	ID=cds:NP_051081.1;Parent=transcript:NP_051081.1;protein_id=NP_051081.1;transl_table=11
+NC_000932.1	GenBank	gene	68512	68865	.	-	.	ID=gene:ArthCp045;Name=rpl20;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	68512	68865	.	-	.	ID=transcript:NP_051082.1;Parent=gene:ArthCp045;biotype=protein_coding;product=ribosomal protein L20
+NC_000932.1	GenBank	exon	68512	68865	.	-	.	Parent=transcript:NP_051082.1
+NC_000932.1	GenBank	CDS	68512	68865	.	-	0	ID=cds:NP_051082.1;Parent=transcript:NP_051082.1;protein_id=NP_051082.1;transl_table=11
+NC_000932.1	GenBank	gene	69611	98793	.	-	.	ID=gene:ArthCp001;Name=rps12;biotype=protein_coding
+NC_000932.1	GenBank	gene	69611	140650	.	-	.	ID=gene:ArthCp047;Name=rps12;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	69611	98793	.	-	.	ID=transcript:NP_051037.1;Parent=gene:ArthCp001;biotype=protein_coding;product=ribosomal protein S12;exception=trans-splicing
+NC_000932.1	GenBank	mRNA	69611	140650	.	.	.	ID=transcript:NP_051038.1;Parent=gene:ArthCp047;biotype=protein_coding;product=ribosomal protein S12;exception=trans-splicing
+NC_000932.1	GenBank	exon	69611	69724	.	-	.	Parent=transcript:NP_051037.1
+NC_000932.1	GenBank	exon	69611	69724	.	-	.	Parent=transcript:NP_051038.1
+NC_000932.1	GenBank	CDS	69611	69724	.	-	0	ID=cds:NP_051037.1;Parent=transcript:NP_051037.1;protein_id=NP_051037.1;transl_table=11;part=1/3
+NC_000932.1	GenBank	CDS	69611	69724	.	-	0	ID=cds:NP_051038.1;Parent=transcript:NP_051038.1;protein_id=NP_051038.1;transl_table=11;part=1/3
+NC_000932.1	GenBank	gene	69910	71882	.	-	.	ID=gene:ArthCp048;Name=clpP;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	69910	71882	.	-	.	ID=transcript:NP_051083.1;Parent=gene:ArthCp048;biotype=protein_coding;product=ATP-dependent Clp protease proteolytic subunit
+NC_000932.1	GenBank	exon	69910	70137	.	-	.	Parent=transcript:NP_051083.1
+NC_000932.1	GenBank	CDS	69910	70137	.	-	0	ID=cds:NP_051083.1;Parent=transcript:NP_051083.1;protein_id=NP_051083.1;transl_table=11
+NC_000932.1	GenBank	exon	70653	70944	.	-	.	Parent=transcript:NP_051083.1
+NC_000932.1	GenBank	CDS	70653	70944	.	-	1	ID=cds:NP_051083.1;Parent=transcript:NP_051083.1;protein_id=NP_051083.1;transl_table=11
+NC_000932.1	GenBank	exon	71812	71882	.	-	.	Parent=transcript:NP_051083.1
+NC_000932.1	GenBank	CDS	71812	71882	.	-	0	ID=cds:NP_051083.1;Parent=transcript:NP_051083.1;protein_id=NP_051083.1;transl_table=11
+NC_000932.1	GenBank	gene	72371	73897	.	+	.	ID=gene:ArthCp049;Name=psbB;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	72371	73897	.	+	.	ID=transcript:NP_051084.1;Parent=gene:ArthCp049;biotype=protein_coding;product=photosystem II 47 kDa protein
+NC_000932.1	GenBank	exon	72371	73897	.	+	.	Parent=transcript:NP_051084.1
+NC_000932.1	GenBank	CDS	72371	73897	.	+	0	ID=cds:NP_051084.1;Parent=transcript:NP_051084.1;protein_id=NP_051084.1;transl_table=11
+NC_000932.1	GenBank	gene	74082	74183	.	+	.	ID=gene:ArthCp050;Name=psbT;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	74082	74183	.	+	.	ID=transcript:NP_051085.1;Parent=gene:ArthCp050;biotype=protein_coding;product=photosystem II protein T
+NC_000932.1	GenBank	exon	74082	74183	.	+	.	Parent=transcript:NP_051085.1
+NC_000932.1	GenBank	CDS	74082	74183	.	+	0	ID=cds:NP_051085.1;Parent=transcript:NP_051085.1;protein_id=NP_051085.1;transl_table=11
+NC_000932.1	GenBank	gene	74249	74380	.	-	.	ID=gene:ArthCp051;Name=psbN;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	74249	74380	.	-	.	ID=transcript:NP_051086.1;Parent=gene:ArthCp051;biotype=protein_coding;product=photosystem II protein N
+NC_000932.1	GenBank	exon	74249	74380	.	-	.	Parent=transcript:NP_051086.1
+NC_000932.1	GenBank	CDS	74249	74380	.	-	0	ID=cds:NP_051086.1;Parent=transcript:NP_051086.1;protein_id=NP_051086.1;transl_table=11
+NC_000932.1	GenBank	gene	74485	74706	.	+	.	ID=gene:ArthCp052;Name=psbH;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	74485	74706	.	+	.	ID=transcript:NP_051087.1;Parent=gene:ArthCp052;biotype=protein_coding;product=photosystem II protein H
+NC_000932.1	GenBank	exon	74485	74706	.	+	.	Parent=transcript:NP_051087.1
+NC_000932.1	GenBank	CDS	74485	74706	.	+	0	ID=cds:NP_051087.1;Parent=transcript:NP_051087.1;protein_id=NP_051087.1;transl_table=11
+NC_000932.1	GenBank	gene	74841	76292	.	+	.	ID=gene:ArthCp053;Name=petB;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	74841	76292	.	+	.	ID=transcript:NP_051088.1;Parent=gene:ArthCp053;biotype=protein_coding;product=cytochrome b6
+NC_000932.1	GenBank	exon	74841	74846	.	+	.	Parent=transcript:NP_051088.1
+NC_000932.1	GenBank	CDS	74841	74846	.	+	0	ID=cds:NP_051088.1;Parent=transcript:NP_051088.1;protein_id=NP_051088.1;transl_table=11
+NC_000932.1	GenBank	exon	75651	76292	.	+	.	Parent=transcript:NP_051088.1
+NC_000932.1	GenBank	CDS	75651	76292	.	+	0	ID=cds:NP_051088.1;Parent=transcript:NP_051088.1;protein_id=NP_051088.1;transl_table=11
+NC_000932.1	GenBank	gene	76481	77672	.	+	.	ID=gene:ArthCp054;Name=petD;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	76481	77672	.	+	.	ID=transcript:NP_051089.1;Parent=gene:ArthCp054;biotype=protein_coding;product=cytochrome b6/f complex subunit IV
+NC_000932.1	GenBank	exon	76481	76488	.	+	.	Parent=transcript:NP_051089.1
+NC_000932.1	GenBank	CDS	76481	76488	.	+	0	ID=cds:NP_051089.1;Parent=transcript:NP_051089.1;protein_id=NP_051089.1;transl_table=11
+NC_000932.1	GenBank	exon	77198	77672	.	+	.	Parent=transcript:NP_051089.1
+NC_000932.1	GenBank	CDS	77198	77672	.	+	1	ID=cds:NP_051089.1;Parent=transcript:NP_051089.1;protein_id=NP_051089.1;transl_table=11
+NC_000932.1	GenBank	gene	77901	78890	.	-	.	ID=gene:ArthCp055;Name=rpoA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	77901	78890	.	-	.	ID=transcript:NP_051090.1;Parent=gene:ArthCp055;biotype=protein_coding;product=RNA polymerase alpha subunit
+NC_000932.1	GenBank	exon	77901	78890	.	-	.	Parent=transcript:NP_051090.1
+NC_000932.1	GenBank	CDS	77901	78890	.	-	0	ID=cds:NP_051090.1;Parent=transcript:NP_051090.1;protein_id=NP_051090.1;transl_table=11
+NC_000932.1	GenBank	gene	78960	79376	.	-	.	ID=gene:ArthCp056;Name=rps11;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	78960	79376	.	-	.	ID=transcript:NP_051091.1;Parent=gene:ArthCp056;biotype=protein_coding;product=ribosomal protein S11
+NC_000932.1	GenBank	exon	78960	79376	.	-	.	Parent=transcript:NP_051091.1
+NC_000932.1	GenBank	CDS	78960	79376	.	-	0	ID=cds:NP_051091.1;Parent=transcript:NP_051091.1;protein_id=NP_051091.1;transl_table=11
+NC_000932.1	GenBank	gene	79489	79602	.	-	.	ID=gene:ArthCp057;Name=rpl36;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	79489	79602	.	-	.	ID=transcript:NP_051092.1;Parent=gene:ArthCp057;biotype=protein_coding;product=ribosomal protein L36
+NC_000932.1	GenBank	exon	79489	79602	.	-	.	Parent=transcript:NP_051092.1
+NC_000932.1	GenBank	CDS	79489	79602	.	-	0	ID=cds:NP_051092.1;Parent=transcript:NP_051092.1;protein_id=NP_051092.1;transl_table=11
+NC_000932.1	GenBank	gene	80068	80472	.	-	.	ID=gene:ArthCp058;Name=rps8;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	80068	80472	.	-	.	ID=transcript:NP_051093.1;Parent=gene:ArthCp058;biotype=protein_coding;product=ribosomal protein S8
+NC_000932.1	GenBank	exon	80068	80472	.	-	.	Parent=transcript:NP_051093.1
+NC_000932.1	GenBank	CDS	80068	80472	.	-	0	ID=cds:NP_051093.1;Parent=transcript:NP_051093.1;protein_id=NP_051093.1;transl_table=11
+NC_000932.1	GenBank	gene	80696	81064	.	-	.	ID=gene:ArthCp059;Name=rpl14;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	80696	81064	.	-	.	ID=transcript:NP_051094.1;Parent=gene:ArthCp059;biotype=protein_coding;product=ribosomal protein L14
+NC_000932.1	GenBank	exon	80696	81064	.	-	.	Parent=transcript:NP_051094.1
+NC_000932.1	GenBank	CDS	80696	81064	.	-	0	ID=cds:NP_051094.1;Parent=transcript:NP_051094.1;protein_id=NP_051094.1;transl_table=11
+NC_000932.1	GenBank	gene	81189	82652	.	-	.	ID=gene:ArthCp060;Name=rpl16;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	81189	82652	.	-	.	ID=transcript:NP_051095.1;Parent=gene:ArthCp060;biotype=protein_coding;product=ribosomal protein L16
+NC_000932.1	GenBank	exon	81189	81587	.	-	.	Parent=transcript:NP_051095.1
+NC_000932.1	GenBank	CDS	81189	81587	.	-	0	ID=cds:NP_051095.1;Parent=transcript:NP_051095.1;protein_id=NP_051095.1;transl_table=11
+NC_000932.1	GenBank	exon	82644	82652	.	-	.	Parent=transcript:NP_051095.1
+NC_000932.1	GenBank	CDS	82644	82652	.	-	0	ID=cds:NP_051095.1;Parent=transcript:NP_051095.1;protein_id=NP_051095.1;transl_table=11
+NC_000932.1	GenBank	gene	82826	83482	.	-	.	ID=gene:ArthCp061;Name=rps3;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	82826	83482	.	-	.	ID=transcript:NP_051096.1;Parent=gene:ArthCp061;biotype=protein_coding;product=ribosomal protein S3
+NC_000932.1	GenBank	exon	82826	83482	.	-	.	Parent=transcript:NP_051096.1
+NC_000932.1	GenBank	CDS	82826	83482	.	-	0	ID=cds:NP_051096.1;Parent=transcript:NP_051096.1;protein_id=NP_051096.1;transl_table=11
+NC_000932.1	GenBank	gene	83467	83949	.	-	.	ID=gene:ArthCp062;Name=rpl22;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	83467	83949	.	-	.	ID=transcript:NP_051097.1;Parent=gene:ArthCp062;biotype=protein_coding;product=ribosomal protein L22
+NC_000932.1	GenBank	exon	83467	83949	.	-	.	Parent=transcript:NP_051097.1
+NC_000932.1	GenBank	CDS	83467	83949	.	-	0	ID=cds:NP_051097.1;Parent=transcript:NP_051097.1;protein_id=NP_051097.1;transl_table=11
+NC_000932.1	GenBank	gene	84005	84283	.	-	.	ID=gene:ArthCp063;Name=rps19;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	84005	84283	.	-	.	ID=transcript:NP_051098.1;Parent=gene:ArthCp063;biotype=protein_coding;product=ribosomal protein S19
+NC_000932.1	GenBank	exon	84005	84283	.	-	.	Parent=transcript:NP_051098.1
+NC_000932.1	GenBank	CDS	84005	84283	.	-	0	ID=cds:NP_051098.1;Parent=transcript:NP_051098.1;protein_id=NP_051098.1;transl_table=11
+NC_000932.1	GenBank	gene	84337	85843	.	-	.	ID=gene:ArthCp064;Name=rpl2;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	84337	85843	.	-	.	ID=transcript:NP_051099.1;Parent=gene:ArthCp064;biotype=protein_coding;product=ribosomal protein L2
+NC_000932.1	GenBank	exon	84337	84771	.	-	.	Parent=transcript:NP_051099.1
+NC_000932.1	GenBank	CDS	84337	84771	.	-	0	ID=cds:NP_051099.1;Parent=transcript:NP_051099.1;protein_id=NP_051099.1;transl_table=11
+NC_000932.1	GenBank	exon	85454	85843	.	-	.	Parent=transcript:NP_051099.1
+NC_000932.1	GenBank	CDS	85454	85843	.	-	0	ID=cds:NP_051099.1;Parent=transcript:NP_051099.1;protein_id=NP_051099.1;transl_table=11
+NC_000932.1	GenBank	gene	85862	86143	.	-	.	ID=gene:ArthCp065;Name=rpl23;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	85862	86143	.	-	.	ID=transcript:NP_051100.1;Parent=gene:ArthCp065;biotype=protein_coding;product=ribosomal protein L23
+NC_000932.1	GenBank	exon	85862	86143	.	-	.	Parent=transcript:NP_051100.1
+NC_000932.1	GenBank	CDS	85862	86143	.	-	0	ID=cds:NP_051100.1;Parent=transcript:NP_051100.1;protein_id=NP_051100.1;transl_table=11
+NC_000932.1	GenBank	gene	86312	86385	.	-	.	ID=gene:ArthCt113;Name=trnI;biotype=tRNA
+NC_000932.1	GenBank	tRNA	86312	86385	.	-	.	ID=transcript:ArthCt113;Parent=gene:ArthCt113;biotype=tRNA;product=tRNA-Ile
+NC_000932.1	GenBank	exon	86312	86385	.	-	.	Parent=transcript:ArthCt113
+NC_000932.1	GenBank	gene	86474	93358	.	+	.	ID=gene:ArthCp066;Name=ycf2;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	86474	93358	.	+	.	ID=transcript:NP_051101.1;Parent=gene:ArthCp066;biotype=protein_coding;product=Ycf2
+NC_000932.1	GenBank	exon	86474	93358	.	+	.	Parent=transcript:NP_051101.1
+NC_000932.1	GenBank	CDS	86474	93358	.	+	0	ID=cds:NP_051101.1;Parent=transcript:NP_051101.1;protein_id=NP_051101.1;transl_table=11
+NC_000932.1	GenBank	gene	94276	94356	.	-	.	ID=gene:ArthCt126;Name=trnL;biotype=tRNA
+NC_000932.1	GenBank	tRNA	94276	94356	.	-	.	ID=transcript:ArthCt126;Parent=gene:ArthCt126;biotype=tRNA;product=tRNA-Leu
+NC_000932.1	GenBank	exon	94276	94356	.	-	.	Parent=transcript:ArthCt126
+NC_000932.1	GenBank	gene	94941	97164	.	-	.	ID=gene:ArthCp068;Name=ndhB;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	94941	97164	.	-	.	ID=transcript:NP_051103.2;Parent=gene:ArthCp068;biotype=protein_coding;product=NADH dehydrogenase subunit 2
+NC_000932.1	GenBank	exon	94941	95702	.	-	.	Parent=transcript:NP_051103.2
+NC_000932.1	GenBank	CDS	94941	95702	.	-	0	ID=cds:NP_051103.2;Parent=transcript:NP_051103.2;protein_id=NP_051103.2;transl_table=11
+NC_000932.1	GenBank	exon	96388	97164	.	-	.	Parent=transcript:NP_051103.2
+NC_000932.1	GenBank	CDS	96388	97164	.	-	0	ID=cds:NP_051103.2;Parent=transcript:NP_051103.2;protein_id=NP_051103.2;transl_table=11
+NC_000932.1	GenBank	gene	97478	97945	.	-	.	ID=gene:ArthCp069;Name=rps7;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	97478	97945	.	-	.	ID=transcript:NP_051104.1;Parent=gene:ArthCp069;biotype=protein_coding;product=ribosomal protein S7
+NC_000932.1	GenBank	exon	97478	97945	.	-	.	Parent=transcript:NP_051104.1
+NC_000932.1	GenBank	CDS	97478	97945	.	-	0	ID=cds:NP_051104.1;Parent=transcript:NP_051104.1;protein_id=NP_051104.1;transl_table=11
+NC_000932.1	GenBank	exon	97999	98024	.	-	.	Parent=transcript:NP_051037.1
+NC_000932.1	GenBank	CDS	97999	98024	.	-	2	ID=cds:NP_051037.1;Parent=transcript:NP_051037.1;protein_id=NP_051037.1;transl_table=11;part=3/3
+NC_000932.1	GenBank	exon	98562	98793	.	-	.	Parent=transcript:NP_051037.1
+NC_000932.1	GenBank	CDS	98562	98793	.	-	0	ID=cds:NP_051037.1;Parent=transcript:NP_051037.1;protein_id=NP_051037.1;transl_table=11;part=2/3
+NC_000932.1	GenBank	gene	100709	100780	.	+	.	ID=gene:Arthct121;Name=trnV;biotype=tRNA
+NC_000932.1	GenBank	tRNA	100709	100780	.	+	.	ID=transcript:Arthct121;Parent=gene:Arthct121;biotype=tRNA;product=tRNA-Val
+NC_000932.1	GenBank	exon	100709	100780	.	+	.	Parent=transcript:Arthct121
+NC_000932.1	GenBank	gene	101012	102502	.	+	.	ID=gene:ArthCr086;Name=rrn16S;biotype=rRNA
+NC_000932.1	GenBank	rRNA	101012	102502	.	+	.	ID=transcript:ArthCr086;Parent=gene:ArthCr086;biotype=rRNA;product=16S ribosomal RNA
+NC_000932.1	GenBank	exon	101012	102502	.	+	.	Parent=transcript:ArthCr086
+NC_000932.1	GenBank	gene	102801	103601	.	+	.	ID=gene:ArthCt107;Name=trnI;biotype=tRNA
+NC_000932.1	GenBank	tRNA	102801	103601	.	+	.	ID=transcript:ArthCt107;Parent=gene:ArthCt107;biotype=tRNA;product=tRNA-Ile
+NC_000932.1	GenBank	exon	102801	102837	.	+	.	Parent=transcript:ArthCt107
+NC_000932.1	GenBank	exon	103567	103601	.	+	.	Parent=transcript:ArthCt107
+NC_000932.1	GenBank	gene	103665	104538	.	+	.	ID=gene:ArthCt108;Name=trnA;biotype=tRNA
+NC_000932.1	GenBank	tRNA	103665	104538	.	+	.	ID=transcript:ArthCt108;Parent=gene:ArthCt108;biotype=tRNA;product=tRNA-Ala
+NC_000932.1	GenBank	exon	103665	103702	.	+	.	Parent=transcript:ArthCt108
+NC_000932.1	GenBank	exon	104504	104538	.	+	.	Parent=transcript:ArthCt108
+NC_000932.1	GenBank	gene	104691	107500	.	+	.	ID=gene:ArthCr087;Name=rrn23S;biotype=rRNA
+NC_000932.1	GenBank	rRNA	104691	107500	.	+	.	ID=transcript:ArthCr087;Parent=gene:ArthCr087;biotype=rRNA;product=23S ribosomal RNA
+NC_000932.1	GenBank	exon	104691	107500	.	+	.	Parent=transcript:ArthCr087
+NC_000932.1	GenBank	gene	107599	107701	.	+	.	ID=gene:ArthCt109;Name=rrn4.5S;biotype=rRNA
+NC_000932.1	GenBank	rRNA	107599	107701	.	+	.	ID=transcript:ArthCt109;Parent=gene:ArthCt109;biotype=rRNA;product=4.5S ribosomal RNA
+NC_000932.1	GenBank	exon	107599	107701	.	+	.	Parent=transcript:ArthCt109
+NC_000932.1	GenBank	gene	108302	108375	.	+	.	ID=gene:ArthCt127;Name=trnR;biotype=tRNA
+NC_000932.1	GenBank	tRNA	108302	108375	.	+	.	ID=transcript:ArthCt127;Parent=gene:ArthCt127;biotype=tRNA;product=tRNA-Arg
+NC_000932.1	GenBank	exon	108302	108375	.	+	.	Parent=transcript:ArthCt127
+NC_000932.1	GenBank	gene	109013	109084	.	-	.	ID=gene:Arthct120;Name=trnN;biotype=tRNA
+NC_000932.1	GenBank	tRNA	109013	109084	.	-	.	ID=transcript:Arthct120;Parent=gene:Arthct120;biotype=tRNA;product=tRNA-Asn
+NC_000932.1	GenBank	exon	109013	109084	.	-	.	Parent=transcript:Arthct120
+NC_000932.1	GenBank	gene	109405	110436	.	+	.	ID=gene:ArthCp070;Name=ycf1;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	109405	110436	.	+	.	ID=transcript:NP_051105.1;Parent=gene:ArthCp070;biotype=protein_coding;product=hypothetical protein
+NC_000932.1	GenBank	exon	109405	110436	.	+	.	Parent=transcript:NP_051105.1
+NC_000932.1	GenBank	CDS	109405	110436	.	+	0	ID=cds:NP_051105.1;Parent=transcript:NP_051105.1;protein_id=NP_051105.1;transl_table=11
+NC_000932.1	GenBank	gene	110398	112638	.	-	.	ID=gene:ArthCp071;Name=ndhF;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	110398	112638	.	-	.	ID=transcript:NP_051106.1;Parent=gene:ArthCp071;biotype=protein_coding;product=NADH dehydrogenase subunit 5
+NC_000932.1	GenBank	exon	110398	112638	.	-	.	Parent=transcript:NP_051106.1
+NC_000932.1	GenBank	CDS	110398	112638	.	-	0	ID=cds:NP_051106.1;Parent=transcript:NP_051106.1;protein_id=NP_051106.1;transl_table=11
+NC_000932.1	GenBank	gene	113449	113607	.	+	.	ID=gene:ArthCp072;Name=rpl32;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	113449	113607	.	+	.	ID=transcript:NP_051107.1;Parent=gene:ArthCp072;biotype=protein_coding;product=ribosomal protein L32
+NC_000932.1	GenBank	exon	113449	113607	.	+	.	Parent=transcript:NP_051107.1
+NC_000932.1	GenBank	CDS	113449	113607	.	+	0	ID=cds:NP_051107.1;Parent=transcript:NP_051107.1;protein_id=NP_051107.1;transl_table=11
+NC_000932.1	GenBank	gene	114270	114349	.	+	.	ID=gene:Arthct122;Name=trnL;biotype=tRNA
+NC_000932.1	GenBank	tRNA	114270	114349	.	+	.	ID=transcript:Arthct122;Parent=gene:Arthct122;biotype=tRNA;product=tRNA-Leu
+NC_000932.1	GenBank	exon	114270	114349	.	+	.	Parent=transcript:Arthct122
+NC_000932.1	GenBank	gene	114461	115447	.	+	.	ID=gene:ArthCp073;Name=ccsA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	114461	115447	.	+	.	ID=transcript:NP_051108.1;Parent=gene:ArthCp073;biotype=protein_coding;product=cytochrome c biogenesis protein
+NC_000932.1	GenBank	exon	114461	115447	.	+	.	Parent=transcript:NP_051108.1
+NC_000932.1	GenBank	CDS	114461	115447	.	+	0	ID=cds:NP_051108.1;Parent=transcript:NP_051108.1;protein_id=NP_051108.1;transl_table=11
+NC_000932.1	GenBank	gene	115665	117167	.	-	.	ID=gene:ArthCp074;Name=ndhD;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	115665	117167	.	-	.	ID=transcript:NP_051109.2;Parent=gene:ArthCp074;biotype=protein_coding;product=NADH dehydrogenase subunit 4
+NC_000932.1	GenBank	exon	115665	117167	.	-	.	Parent=transcript:NP_051109.2
+NC_000932.1	GenBank	CDS	115665	117167	.	-	0	ID=cds:NP_051109.2;Parent=transcript:NP_051109.2;protein_id=NP_051109.2;transl_table=11
+NC_000932.1	GenBank	gene	117318	117563	.	-	.	ID=gene:ArthCp075;Name=psaC;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	117318	117563	.	-	.	ID=transcript:NP_051110.1;Parent=gene:ArthCp075;biotype=protein_coding;product=photosystem I subunit VII
+NC_000932.1	GenBank	exon	117318	117563	.	-	.	Parent=transcript:NP_051110.1
+NC_000932.1	GenBank	CDS	117318	117563	.	-	0	ID=cds:NP_051110.1;Parent=transcript:NP_051110.1;protein_id=NP_051110.1;transl_table=11
+NC_000932.1	GenBank	gene	117804	118109	.	-	.	ID=gene:ArthCp076;Name=ndhE;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	117804	118109	.	-	.	ID=transcript:NP_051111.1;Parent=gene:ArthCp076;biotype=protein_coding;product=NADH dehydrogenase subunit 4L
+NC_000932.1	GenBank	exon	117804	118109	.	-	.	Parent=transcript:NP_051111.1
+NC_000932.1	GenBank	CDS	117804	118109	.	-	0	ID=cds:NP_051111.1;Parent=transcript:NP_051111.1;protein_id=NP_051111.1;transl_table=11
+NC_000932.1	GenBank	gene	118377	118907	.	-	.	ID=gene:ArthCp077;Name=ndhG;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	118377	118907	.	-	.	ID=transcript:NP_051112.1;Parent=gene:ArthCp077;biotype=protein_coding;product=NADH dehydrogenase subunit 6
+NC_000932.1	GenBank	exon	118377	118907	.	-	.	Parent=transcript:NP_051112.1
+NC_000932.1	GenBank	CDS	118377	118907	.	-	0	ID=cds:NP_051112.1;Parent=transcript:NP_051112.1;protein_id=NP_051112.1;transl_table=11
+NC_000932.1	GenBank	gene	119244	119762	.	-	.	ID=gene:ArthCp078;Name=ndhI;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	119244	119762	.	-	.	ID=transcript:NP_051113.1;Parent=gene:ArthCp078;biotype=protein_coding;product=NADH dehydrogenase subunit I
+NC_000932.1	GenBank	exon	119244	119762	.	-	.	Parent=transcript:NP_051113.1
+NC_000932.1	GenBank	CDS	119244	119762	.	-	0	ID=cds:NP_051113.1;Parent=transcript:NP_051113.1;protein_id=NP_051113.1;transl_table=11
+NC_000932.1	GenBank	gene	119847	122009	.	-	.	ID=gene:ArthCp079;Name=ndhA;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	119847	122009	.	-	.	ID=transcript:NP_051114.1;Parent=gene:ArthCp079;biotype=protein_coding;product=NADH dehydrogenase subunit 1
+NC_000932.1	GenBank	exon	119847	120376	.	-	.	Parent=transcript:NP_051114.1
+NC_000932.1	GenBank	CDS	119847	120376	.	-	2	ID=cds:NP_051114.1;Parent=transcript:NP_051114.1;protein_id=NP_051114.1;transl_table=11
+NC_000932.1	GenBank	exon	121457	122009	.	-	.	Parent=transcript:NP_051114.1
+NC_000932.1	GenBank	CDS	121457	122009	.	-	0	ID=cds:NP_051114.1;Parent=transcript:NP_051114.1;protein_id=NP_051114.1;transl_table=11
+NC_000932.1	GenBank	gene	122011	123192	.	-	.	ID=gene:ArthCp080;Name=ndhH;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	122011	123192	.	-	.	ID=transcript:NP_051115.1;Parent=gene:ArthCp080;biotype=protein_coding;product=NADH dehydrogenase subunit 7
+NC_000932.1	GenBank	exon	122011	123192	.	-	.	Parent=transcript:NP_051115.1
+NC_000932.1	GenBank	CDS	122011	123192	.	-	0	ID=cds:NP_051115.1;Parent=transcript:NP_051115.1;protein_id=NP_051115.1;transl_table=11
+NC_000932.1	GenBank	gene	123296	123562	.	-	.	ID=gene:ArthCp081;Name=rps15;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	123296	123562	.	-	.	ID=transcript:NP_051116.1;Parent=gene:ArthCp081;biotype=protein_coding;product=ribosomal protein S15
+NC_000932.1	GenBank	exon	123296	123562	.	-	.	Parent=transcript:NP_051116.1
+NC_000932.1	GenBank	CDS	123296	123562	.	-	0	ID=cds:NP_051116.1;Parent=transcript:NP_051116.1;protein_id=NP_051116.1;transl_table=11
+NC_000932.1	GenBank	gene	123884	129244	.	-	.	ID=gene:Arthcp087;Name=ycf1;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	123884	129244	.	-	.	ID=transcript:NP_051117.1;Parent=gene:Arthcp087;biotype=protein_coding;product=hypothetical protein
+NC_000932.1	GenBank	exon	123884	129244	.	-	.	Parent=transcript:NP_051117.1
+NC_000932.1	GenBank	CDS	123884	129244	.	-	0	ID=cds:NP_051117.1;Parent=transcript:NP_051117.1;protein_id=NP_051117.1;transl_table=11
+NC_000932.1	GenBank	gene	129565	129636	.	+	.	ID=gene:ArthCt110;Name=trnN;biotype=tRNA
+NC_000932.1	GenBank	tRNA	129565	129636	.	+	.	ID=transcript:ArthCt110;Parent=gene:ArthCt110;biotype=tRNA;product=tRNA-Asn
+NC_000932.1	GenBank	exon	129565	129636	.	+	.	Parent=transcript:ArthCt110
+NC_000932.1	GenBank	gene	130274	130347	.	-	.	ID=gene:ArthCt115;Name=trnR;biotype=tRNA
+NC_000932.1	GenBank	tRNA	130274	130347	.	-	.	ID=transcript:ArthCt115;Parent=gene:ArthCt115;biotype=tRNA;product=tRNA-Arg
+NC_000932.1	GenBank	exon	130274	130347	.	-	.	Parent=transcript:ArthCt115
+NC_000932.1	GenBank	gene	130580	130700	.	-	.	ID=gene:ArthCr091;biotype=rRNA
+NC_000932.1	GenBank	rRNA	130580	130700	.	-	.	ID=transcript:ArthCr091;Parent=gene:ArthCr091;biotype=rRNA;product=5S ribosomal RNA
+NC_000932.1	GenBank	exon	130580	130700	.	-	.	Parent=transcript:ArthCr091
+NC_000932.1	GenBank	gene	130948	131050	.	-	.	ID=gene:ArthCr090;biotype=rRNA
+NC_000932.1	GenBank	rRNA	130948	131050	.	-	.	ID=transcript:ArthCr090;Parent=gene:ArthCr090;biotype=rRNA;product=4.5S ribosomal RNA
+NC_000932.1	GenBank	exon	130948	131050	.	-	.	Parent=transcript:ArthCr090
+NC_000932.1	GenBank	gene	131149	133958	.	-	.	ID=gene:ArthCr089;biotype=rRNA
+NC_000932.1	GenBank	rRNA	131149	133958	.	-	.	ID=transcript:ArthCr089;Parent=gene:ArthCr089;biotype=rRNA;product=23S ribosomal RNA
+NC_000932.1	GenBank	exon	131149	133958	.	-	.	Parent=transcript:ArthCr089
+NC_000932.1	GenBank	gene	134111	134984	.	-	.	ID=gene:ArthCt114;Name=trnA;biotype=tRNA
+NC_000932.1	GenBank	tRNA	134111	134984	.	-	.	ID=transcript:ArthCt114;Parent=gene:ArthCt114;biotype=tRNA;product=tRNA-Ala
+NC_000932.1	GenBank	exon	134111	134145	.	-	.	Parent=transcript:ArthCt114
+NC_000932.1	GenBank	exon	134947	134984	.	-	.	Parent=transcript:ArthCt114
+NC_000932.1	GenBank	gene	135048	135848	.	-	.	ID=gene:ArthCt124;Name=trnI;biotype=tRNA
+NC_000932.1	GenBank	tRNA	135048	135848	.	-	.	ID=transcript:ArthCt124;Parent=gene:ArthCt124;biotype=tRNA;product=tRNA-Ile
+NC_000932.1	GenBank	exon	135048	135082	.	-	.	Parent=transcript:ArthCt124
+NC_000932.1	GenBank	exon	135812	135848	.	-	.	Parent=transcript:ArthCt124
+NC_000932.1	GenBank	gene	136147	137637	.	-	.	ID=gene:ArthCr088;biotype=rRNA
+NC_000932.1	GenBank	rRNA	136147	137637	.	-	.	ID=transcript:ArthCr088;Parent=gene:ArthCr088;biotype=rRNA;product=16S ribosomal RNA
+NC_000932.1	GenBank	exon	136147	137637	.	-	.	Parent=transcript:ArthCr088
+NC_000932.1	GenBank	gene	137869	137940	.	-	.	ID=gene:ArthCt112;biotype=tRNA
+NC_000932.1	GenBank	tRNA	137869	137940	.	-	.	ID=transcript:ArthCt112;Parent=gene:ArthCt112;biotype=tRNA;product=tRNA-Val
+NC_000932.1	GenBank	exon	137869	137940	.	-	.	Parent=transcript:ArthCt112
+NC_000932.1	GenBank	exon	139856	140087	.	+	.	Parent=transcript:NP_051038.1
+NC_000932.1	GenBank	CDS	139856	140087	.	+	0	ID=cds:NP_051038.1;Parent=transcript:NP_051038.1;protein_id=NP_051038.1;transl_table=11;part=2/3
+NC_000932.1	GenBank	exon	140625	140650	.	+	.	Parent=transcript:NP_051038.1
+NC_000932.1	GenBank	CDS	140625	140650	.	+	2	ID=cds:NP_051038.1;Parent=transcript:NP_051038.1;protein_id=NP_051038.1;transl_table=11;part=3/3
+NC_000932.1	GenBank	gene	140704	141171	.	+	.	ID=gene:ArthCp088;Name=rps7;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	140704	141171	.	+	.	ID=transcript:NP_051118.1;Parent=gene:ArthCp088;biotype=protein_coding;product=ribosomal protein S7
+NC_000932.1	GenBank	exon	140704	141171	.	+	.	Parent=transcript:NP_051118.1
+NC_000932.1	GenBank	CDS	140704	141171	.	+	0	ID=cds:NP_051118.1;Parent=transcript:NP_051118.1;protein_id=NP_051118.1;transl_table=11
+NC_000932.1	GenBank	gene	141485	143708	.	+	.	ID=gene:ArthCp086;Name=ndhB;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	141485	143708	.	+	.	ID=transcript:NP_051119.2;Parent=gene:ArthCp086;biotype=protein_coding;product=NADH dehydrogenase subunit 2
+NC_000932.1	GenBank	exon	141485	142261	.	+	.	Parent=transcript:NP_051119.2
+NC_000932.1	GenBank	CDS	141485	142261	.	+	0	ID=cds:NP_051119.2;Parent=transcript:NP_051119.2;protein_id=NP_051119.2;transl_table=11
+NC_000932.1	GenBank	exon	142947	143708	.	+	.	Parent=transcript:NP_051119.2
+NC_000932.1	GenBank	CDS	142947	143708	.	+	0	ID=cds:NP_051119.2;Parent=transcript:NP_051119.2;protein_id=NP_051119.2;transl_table=11
+NC_000932.1	GenBank	gene	144293	144373	.	+	.	ID=gene:ArthCt118;Name=trnL;biotype=tRNA
+NC_000932.1	GenBank	tRNA	144293	144373	.	+	.	ID=transcript:ArthCt118;Parent=gene:ArthCt118;biotype=tRNA;product=tRNA-Leu
+NC_000932.1	GenBank	exon	144293	144373	.	+	.	Parent=transcript:ArthCt118
+NC_000932.1	GenBank	gene	145291	152175	.	-	.	ID=gene:ArthCp083;Name=ycf2;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	145291	152175	.	-	.	ID=transcript:NP_051121.1;Parent=gene:ArthCp083;biotype=protein_coding;product=Ycf2
+NC_000932.1	GenBank	exon	145291	152175	.	-	.	Parent=transcript:NP_051121.1
+NC_000932.1	GenBank	CDS	145291	152175	.	-	0	ID=cds:NP_051121.1;Parent=transcript:NP_051121.1;protein_id=NP_051121.1;transl_table=11
+NC_000932.1	GenBank	gene	152264	152337	.	+	.	ID=gene:ArthCt111;Name=trnI;biotype=tRNA
+NC_000932.1	GenBank	tRNA	152264	152337	.	+	.	ID=transcript:ArthCt111;Parent=gene:ArthCt111;biotype=tRNA;product=tRNA-Ile
+NC_000932.1	GenBank	exon	152264	152337	.	+	.	Parent=transcript:ArthCt111
+NC_000932.1	GenBank	gene	152506	152787	.	+	.	ID=gene:ArthCp084;Name=rpl23;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	152506	152787	.	+	.	ID=transcript:NP_051122.1;Parent=gene:ArthCp084;biotype=protein_coding;product=ribosomal protein L23
+NC_000932.1	GenBank	exon	152506	152787	.	+	.	Parent=transcript:NP_051122.1
+NC_000932.1	GenBank	CDS	152506	152787	.	+	0	ID=cds:NP_051122.1;Parent=transcript:NP_051122.1;protein_id=NP_051122.1;transl_table=11
+NC_000932.1	GenBank	gene	152806	154312	.	+	.	ID=gene:ArthCp085;Name=rpl2;biotype=protein_coding
+NC_000932.1	GenBank	mRNA	152806	154312	.	+	.	ID=transcript:NP_051123.1;Parent=gene:ArthCp085;biotype=protein_coding;product=ribosomal protein L2
+NC_000932.1	GenBank	exon	152806	153195	.	+	.	Parent=transcript:NP_051123.1
+NC_000932.1	GenBank	CDS	152806	153195	.	+	0	ID=cds:NP_051123.1;Parent=transcript:NP_051123.1;protein_id=NP_051123.1;transl_table=11
+NC_000932.1	GenBank	exon	153878	154312	.	+	.	Parent=transcript:NP_051123.1
+NC_000932.1	GenBank	CDS	153878	154312	.	+	0	ID=cds:NP_051123.1;Parent=transcript:NP_051123.1;protein_id=NP_051123.1;transl_table=11

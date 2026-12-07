@@ -1,0 +1,451 @@
+{
+  "files": {
+    "Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz": {
+      "summary": {
+        "file": "Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+        "format": "genepred",
+        "size_bytes": 12472,
+        "features": 344,
+        "feature_types": "transcript 344",
+        "transcripts": 344,
+        "coding_transcripts": 213,
+        "genes": 77,
+        "contigs": 1,
+        "errors": 0,
+        "warnings": 0
+      },
+      "issues": [
+        {
+          "severity": "info",
+          "code": "genepred_zero_based",
+          "message": "genePred starts are 0-based; converted to 1-based",
+          "count": 344,
+          "example": ""
+        }
+      ]
+    },
+    "GRCh37_22_two_windows.fa": {
+      "summary": {
+        "file": "GRCh37_22_two_windows.fa",
+        "format": "fasta",
+        "size_bytes": 81382,
+        "kind": "nucleotide",
+        "sequences": 2,
+        "total_length": 80004,
+        "min_length": 40001,
+        "max_length": 40003,
+        "N50": 40003,
+        "gc_percent": 43.528,
+        "n_count": 0,
+        "lowercase_percent": 0.0,
+        "indexable_by_samtools": true,
+        "errors": 0,
+        "warnings": 0
+      },
+      "issues": []
+    },
+    "GRCh38_chr22_two_windows.fa": {
+      "summary": {
+        "file": "GRCh38_chr22_two_windows.fa",
+        "format": "fasta",
+        "size_bytes": 81388,
+        "kind": "nucleotide",
+        "sequences": 2,
+        "total_length": 80004,
+        "min_length": 40001,
+        "max_length": 40003,
+        "N50": 40003,
+        "gc_percent": 47.023,
+        "n_count": 0,
+        "lowercase_percent": 0.0,
+        "indexable_by_samtools": true,
+        "errors": 0,
+        "warnings": 0
+      },
+      "issues": []
+    },
+    "UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz": {
+      "summary": {
+        "file": "UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+        "format": "gtf",
+        "size_bytes": 10145,
+        "features": 1317,
+        "feature_types": "exon 629, CDS 542, start_codon 73, stop_codon 73",
+        "transcripts": 82,
+        "coding_transcripts": 73,
+        "genes": 44,
+        "contigs": 1,
+        "errors": 0,
+        "warnings": 0
+      },
+      "issues": [
+        {
+          "severity": "info",
+          "code": "gtf_stop",
+          "message": "GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS",
+          "count": 73,
+          "example": ""
+        }
+      ]
+    },
+    "nygc30x_chr22_APOL1_40kb.sites.vcf.gz": {
+      "summary": {
+        "file": "nygc30x_chr22_APOL1_40kb.sites.vcf.gz",
+        "format": "vcf",
+        "size_bytes": 75182,
+        "records": 2051,
+        "samples": 0,
+        "contigs": 1,
+        "alleles": "SNV 1,815, deletion 127, insertion 109",
+        "fileformat": "VCFv4.2",
+        "errors": 0,
+        "warnings": 0
+      },
+      "issues": []
+    },
+    "phase3_chr22_APOL1_40kb.vcf.gz": {
+      "summary": {
+        "file": "phase3_chr22_APOL1_40kb.vcf.gz",
+        "format": "vcf",
+        "size_bytes": 274352,
+        "records": 1421,
+        "samples": 2504,
+        "contigs": 1,
+        "alleles": "SNV 1,386, deletion 30, insertion 12, complex 3",
+        "fileformat": "VCFv4.1",
+        "errors": 0,
+        "warnings": 0
+      },
+      "issues": [
+        {
+          "severity": "info",
+          "code": "multiallelic",
+          "message": "multi-allelic records (split with --split)",
+          "count": 8,
+          "example": "22:36646195"
+        }
+      ]
+    },
+    "Ensembl_R64-1-1.genes.gtf.gz": {
+      "summary": {
+        "file": "Ensembl_R64-1-1.genes.gtf.gz",
+        "format": "gtf",
+        "size_bytes": 590965,
+        "features": 34945,
+        "feature_types": "exon 7553, transcript 7126, CDS 7050, start_codon 6700, stop_codon 6516",
+        "transcripts": 7126,
+        "coding_transcripts": 6692,
+        "genes": 7126,
+        "contigs": 17,
+        "errors": 0,
+        "warnings": 1
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "phase",
+          "message": "coding transcripts whose CDS phases disagree with the segment lengths",
+          "count": 183,
+          "example": "YAL003W"
+        },
+        {
+          "severity": "info",
+          "code": "gtf_stop",
+          "message": "GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS",
+          "count": 6516,
+          "example": ""
+        },
+        {
+          "severity": "info",
+          "code": "gtf_no_stop_feature",
+          "message": "coding transcripts with no stop_codon feature (incomplete 3' end, or the stop codon was left out)",
+          "count": 176,
+          "example": ""
+        }
+      ]
+    },
+    "NC_000932.gb": {
+      "summary": {
+        "file": "NC_000932.gb",
+        "format": "genbank",
+        "size_bytes": 305622,
+        "features": 288,
+        "feature_types": "gene 131, CDS 104, tRNA 45, rRNA 7, source 1",
+        "transcripts": 129,
+        "coding_transcripts": 85,
+        "genes": 129,
+        "contigs": 1,
+        "sequences": 1,
+        "total_length": 154478,
+        "errors": 0,
+        "warnings": 0
+      },
+      "issues": [
+        {
+          "severity": "info",
+          "code": "trans_spliced",
+          "message": "trans-spliced transcripts (pieces on both strands)",
+          "count": 2,
+          "example": "NP_051037.1"
+        }
+      ]
+    },
+    "1000g_phase3.panel": {
+      "summary": {
+        "file": "1000g_phase3.panel",
+        "format": "table",
+        "size_bytes": 55156,
+        "rows": 2504,
+        "columns": 6,
+        "delimiter": "tab",
+        "errors": 0,
+        "warnings": 2
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "ragged",
+          "message": "rows with fewer cells than the widest row (padded)",
+          "count": 2504,
+          "example": ""
+        },
+        {
+          "severity": "warning",
+          "code": "empty_columns",
+          "message": "columns with no values (dropped)",
+          "count": 2,
+          "example": "''"
+        }
+      ]
+    }
+  },
+  "contig_fit": [
+    {
+      "file": "Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+      "fasta": "GRCh37",
+      "contigs_used": 1,
+      "records": 344,
+      "by_exact": 344,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 0,
+      "unresolved": "",
+      "verdict": "works as is"
+    },
+    {
+      "file": "GRCh38_chr22_two_windows.fa",
+      "fasta": "GRCh37",
+      "contigs_used": 1,
+      "records": 2,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 2,
+      "by_missing": 0,
+      "unresolved": "chr22",
+      "verdict": "names match only by guess (chr prefix / MT): prove it with `contigs`"
+    },
+    {
+      "file": "UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+      "fasta": "GRCh37",
+      "contigs_used": 1,
+      "records": 1317,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 1317,
+      "by_missing": 0,
+      "unresolved": "chr22",
+      "verdict": "names match only by guess (chr prefix / MT): prove it with `contigs`"
+    },
+    {
+      "file": "nygc30x_chr22_APOL1_40kb.sites.vcf.gz",
+      "fasta": "GRCh37",
+      "contigs_used": 1,
+      "records": 2051,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 2051,
+      "by_missing": 0,
+      "unresolved": "chr22",
+      "verdict": "names match only by guess (chr prefix / MT): prove it with `contigs`"
+    },
+    {
+      "file": "phase3_chr22_APOL1_40kb.vcf.gz",
+      "fasta": "GRCh37",
+      "contigs_used": 1,
+      "records": 1421,
+      "by_exact": 1421,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 0,
+      "unresolved": "",
+      "verdict": "works as is"
+    },
+    {
+      "file": "Ensembl_R64-1-1.genes.gtf.gz",
+      "fasta": "GRCh37",
+      "contigs_used": 17,
+      "records": 34945,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 34945,
+      "unresolved": "I, II, III, IV, IX, MT",
+      "verdict": "contigs missing"
+    },
+    {
+      "file": "NC_000932.gb",
+      "fasta": "GRCh37",
+      "contigs_used": 1,
+      "records": 288,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 288,
+      "unresolved": "NC_000932.1",
+      "verdict": "contigs missing"
+    },
+    {
+      "file": "Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+      "fasta": "GRCh38",
+      "contigs_used": 1,
+      "records": 344,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 344,
+      "by_missing": 0,
+      "unresolved": "22",
+      "verdict": "names match only by guess (chr prefix / MT): prove it with `contigs`"
+    },
+    {
+      "file": "GRCh37_22_two_windows.fa",
+      "fasta": "GRCh38",
+      "contigs_used": 1,
+      "records": 2,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 2,
+      "by_missing": 0,
+      "unresolved": "22",
+      "verdict": "names match only by guess (chr prefix / MT): prove it with `contigs`"
+    },
+    {
+      "file": "UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+      "fasta": "GRCh38",
+      "contigs_used": 1,
+      "records": 1317,
+      "by_exact": 1317,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 0,
+      "unresolved": "",
+      "verdict": "works as is"
+    },
+    {
+      "file": "nygc30x_chr22_APOL1_40kb.sites.vcf.gz",
+      "fasta": "GRCh38",
+      "contigs_used": 1,
+      "records": 2051,
+      "by_exact": 2051,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 0,
+      "unresolved": "",
+      "verdict": "works as is"
+    },
+    {
+      "file": "phase3_chr22_APOL1_40kb.vcf.gz",
+      "fasta": "GRCh38",
+      "contigs_used": 1,
+      "records": 1421,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 1421,
+      "by_missing": 0,
+      "unresolved": "22",
+      "verdict": "names match only by guess (chr prefix / MT): prove it with `contigs`"
+    },
+    {
+      "file": "Ensembl_R64-1-1.genes.gtf.gz",
+      "fasta": "GRCh38",
+      "contigs_used": 17,
+      "records": 34945,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 34945,
+      "unresolved": "I, II, III, IV, IX, MT",
+      "verdict": "contigs missing"
+    },
+    {
+      "file": "NC_000932.gb",
+      "fasta": "GRCh38",
+      "contigs_used": 1,
+      "records": 288,
+      "by_exact": 0,
+      "by_alias": 0,
+      "by_name_key": 0,
+      "by_missing": 288,
+      "unresolved": "NC_000932.1",
+      "verdict": "contigs missing"
+    }
+  ],
+  "meta": {
+    "command": "biodataforge inspect data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz data/human_chr22/GRCh37_22_two_windows.fa data/human_chr22/GRCh38_chr22_two_windows.fa data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz data/yeast/Ensembl_R64-1-1.genes.gtf.gz data/genbank/NC_000932.gb data/tables/1000g_phase3.panel --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --name Every committed file, checked -o examples/inspect_all",
+    "inputs": {
+      "files[0]": {
+        "path": "data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+        "sha256": "2cf5ad26e04f1ec06628a05410804032fe6cfb6c50c31e5c66a2a7945d53a29e"
+      },
+      "files[1]": {
+        "path": "data/human_chr22/GRCh37_22_two_windows.fa",
+        "sha256": "d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc"
+      },
+      "files[2]": {
+        "path": "data/human_chr22/GRCh38_chr22_two_windows.fa",
+        "sha256": "20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259"
+      },
+      "files[3]": {
+        "path": "data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+        "sha256": "67b29b099ce895440235b1f6d9a85b2ee82218eb4c17bf045de0292fb3b1cc91"
+      },
+      "files[4]": {
+        "path": "data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz",
+        "sha256": "c7eb43d2fd45ea0385abf4f181810de8a03b2b369b69a9de810cb9cc00ee1980"
+      },
+      "files[5]": {
+        "path": "data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz",
+        "sha256": "633913bf270cb7d17119b7526cc69fcba47c7cafbf6df6bcaa701ae7f8072a7a"
+      },
+      "files[6]": {
+        "path": "data/yeast/Ensembl_R64-1-1.genes.gtf.gz",
+        "sha256": "3312f90aaf449a7be5ba16a1baa6f8c1f55471348c94d994c0d7a4b3fb407f99"
+      },
+      "files[7]": {
+        "path": "data/genbank/NC_000932.gb",
+        "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480"
+      },
+      "files[8]": {
+        "path": "data/tables/1000g_phase3.panel",
+        "sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858"
+      },
+      "fasta[0]": {
+        "path": "data/human_chr22/GRCh37_22_two_windows.fa",
+        "sha256": "d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc"
+      },
+      "fasta[1]": {
+        "path": "data/human_chr22/GRCh38_chr22_two_windows.fa",
+        "sha256": "20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259"
+      }
+    },
+    "parameters": {},
+    "versions": {
+      "biodataforge": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 12:00:45"
+  }
+}

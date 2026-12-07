@@ -1,0 +1,4 @@
+severity	code	message	count	example
+warning	phase	coding transcripts whose CDS phase column disagrees with the segment lengths (translation here uses the first segment's phase only)	183	YAL003W
+info	gtf_stop	GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS	6516	
+info	gtf_no_stop_feature	coding transcripts with no stop_codon feature (incomplete 3' end, or the stop codon was left out)	176	

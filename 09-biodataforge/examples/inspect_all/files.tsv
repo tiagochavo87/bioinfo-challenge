@@ -1,0 +1,10 @@
+file	format	size_bytes	errors	warnings	records	contigs
+Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz	genepred	12472	0	0	344	1
+GRCh37_22_two_windows.fa	fasta	81382	0	0	2	1
+GRCh38_chr22_two_windows.fa	fasta	81388	0	0	2	1
+UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz	gtf	10145	0	0	1317	1
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	vcf	75182	0	0	2051	1
+phase3_chr22_APOL1_40kb.vcf.gz	vcf	274352	0	0	1421	1
+Ensembl_R64-1-1.genes.gtf.gz	gtf	590965	0	1	34945	17
+NC_000932.gb	genbank	305622	0	0	1	1
+1000g_phase3.panel	table	55156	0	2	2504	

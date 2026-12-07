@@ -7,7 +7,7 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-8%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-9%20of%2010-5b3fa8)
 
 </div>
 
@@ -36,7 +36,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 - 💧 **[ProteinStability](08-proteinstability/)** · `08` · ✅ *v0.1.0*: the ExPASy ProtParam set for one protein or a whole proteome (identical MW, GRAVY, aliphatic index, extinction and formula), nine pKa sets, thermal-adaptation signatures across 16 proteomes from 8 to 100 °C (IVYWREL rises with growth temperature in 228 of 230 shared protein families; the instability index does not), and every index tested against 15,761 Meltome melting temperatures.
 
 #### 🗃️ Data & reporting
-- 🧹 **BioDataForge** · `09`: converts and tidies FASTA, GenBank, GFF, VCF and tabular data into one schema.
+- 🧹 **[BioDataForge](09-biodataforge/)** · `09` · ✅ *v0.1.0*: FASTA, GFF3, GTF, BED, genePred, GenBank, VCF and messy tables read into one model; contigs matched by sequence digest (MD5, GA4GH refget) rather than by name, every CDS translated on every candidate assembly, the build of a VCF detected from its REF alleles, normalisation identical to `bcftools norm` (310,472 records) and spreadsheet-mangled gene names caught. Finds that Ensembl EF2 shares chromosome names but not sequence with yeast R64 (15 % of genes translate), that hg19's chrM is not the rCRS, and that a GRCh37 VCF read as GRCh38 puts every APOL1 variant in CACNG2.
 - 📝 **BioAutoReport** · `10`: turns analysis outputs into figures and a reproducible write-up.
 
 ## 📐 House rules
@@ -51,7 +51,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 <details>
 <summary>🧰 Libraries used across the toolbox</summary>
 
-Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only) · python-igraph (GeneNetwork validation only) · pyJASPAR (exporting the JASPAR 2024 matrices only) · peptides (ProteinStability validation only)
+Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only) · python-igraph (GeneNetwork validation only) · pyJASPAR (exporting the JASPAR 2024 matrices only) · peptides (ProteinStability validation only) · samtools, bcftools, gffread and bedtools (BioDataForge validation only)
 
 External tools: NCBI BLAST+ (native, in the toolbox Docker image or via `ncbi/blast`) · DIAMOND (optional)
 
@@ -84,7 +84,7 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability
+pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
 pytest 02-phylocompare/tests -q       # should end with "45 passed"
@@ -94,6 +94,7 @@ pytest 05-variantscope/tests -q       # should end with "49 passed"
 pytest 06-genenetwork/tests -q        # should end with "44 passed"
 pytest 07-promoterscan/tests -q       # should end with "59 passed"
 pytest 08-proteinstability/tests -q   # should end with "46 passed"
+pytest 09-biodataforge/tests -q       # should end with "53 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
@@ -136,6 +137,12 @@ proteinstability profile data\proteomes\human.fasta.gz -o results\human
 start results\human\proteinstability_report.html
 proteinstability tm data\meltome_tm.tsv.gz -o results\meltome
 cd ..
+
+cd 09-biodataforge
+biodataforge variants data\human_chr22\phase3_chr22_APOL1_40kb.vcf.gz data\human_chr22\nygc30x_chr22_APOL1_40kb.sites.vcf.gz --fasta GRCh37=data\human_chr22\GRCh37_22_two_windows.fa --fasta GRCh38=data\human_chr22\GRCh38_chr22_two_windows.fa --genes GRCh37=data\human_chr22\Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz --genes GRCh38=data\human_chr22\UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --allow-name-match -o results\apol1
+start results\apol1\biodataforge_variants.html
+biodataforge contigs (Get-ChildItem data\human_mt\*.fa).FullName -o results\chrM
+cd ..
 ```
 
 If `Activate.ps1` is blocked ("execution of scripts is disabled"), run
@@ -173,7 +180,7 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 bioinfo-challenge/
 ├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
 ├── Dockerfile           single image for every project (includes BLAST+)
-├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, promoterscan-demo, proteinstability-demo, docker-*
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, promoterscan-demo, proteinstability-demo, biodataforge-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
@@ -184,7 +191,8 @@ bioinfo-challenge/
 ├── 05-variantscope/     project 05
 ├── 06-genenetwork/      project 06
 ├── 07-promoterscan/     project 07
-└── 08-proteinstability/ project 08
+├── 08-proteinstability/ project 08
+└── 09-biodataforge/     project 09
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -192,4 +200,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪🟪🟪⬜⬜ <b>8 / 10</b> · next up: 🧹 BioDataForge</p>
+<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪🟪🟪🟪⬜ <b>9 / 10</b> · next up: 📝 BioAutoReport</p>

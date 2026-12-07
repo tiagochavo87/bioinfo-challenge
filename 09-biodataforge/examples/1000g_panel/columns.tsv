@@ -1,0 +1,5 @@
+column	original	filled	empty	distinct	kind	action
+sample	sample	2504	0	2504	text	
+pop	pop	2504	0	26	category	
+super_pop	super_pop	2504	0	5	category	
+gender	gender	2504	0	2	category	

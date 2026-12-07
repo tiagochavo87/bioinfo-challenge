@@ -1,0 +1,10 @@
+severity	code	message	count	example	file
+info	genepred_zero_based	genePred starts are 0-based; converted to 1-based	344		Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz
+info	gtf_stop	GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS	73		UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz
+info	multiallelic	multi-allelic records (split with --split)	8	22:36646195	phase3_chr22_APOL1_40kb.vcf.gz
+warning	phase	coding transcripts whose CDS phases disagree with the segment lengths	183	YAL003W	Ensembl_R64-1-1.genes.gtf.gz
+info	gtf_stop	GTF CDS lines exclude the stop codon; stop_codon features were joined to the CDS	6516		Ensembl_R64-1-1.genes.gtf.gz
+info	gtf_no_stop_feature	coding transcripts with no stop_codon feature (incomplete 3' end, or the stop codon was left out)	176		Ensembl_R64-1-1.genes.gtf.gz
+info	trans_spliced	trans-spliced transcripts (pieces on both strands)	2	NP_051037.1	NC_000932.gb
+warning	ragged	rows with fewer cells than the widest row (padded)	2504		1000g_phase3.panel
+warning	empty_columns	columns with no values (dropped)	2	''	1000g_phase3.panel

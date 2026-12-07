@@ -1,0 +1,294 @@
+{
+  "versions": {
+    "samtools": "samtools 1.19.2",
+    "bcftools": "bcftools 1.19",
+    "gffread": "0.12.7",
+    "bedtools": "bedtools v2.31.1"
+  },
+  "fasta": [
+    {
+      "file": "Ensembl_R64-1-1.fa.gz",
+      "sequences": 17,
+      "bp": 12157105,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "17/17"
+    },
+    {
+      "file": "UCSC_sacCer3.fa",
+      "sequences": 17,
+      "bp": 12157105,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "17/17"
+    },
+    {
+      "file": "iGenomes_NCBI_build3.1.fa",
+      "sequences": 17,
+      "bp": 12157105,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "17/17"
+    },
+    {
+      "file": "Ensembl_EF2.fa",
+      "sequences": 18,
+      "bp": 12162995,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "18/18"
+    },
+    {
+      "file": "GRCh37_22.fa",
+      "sequences": 1,
+      "bp": 51304566,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "1/1"
+    },
+    {
+      "file": "GRCh38_chr22.fa",
+      "sequences": 1,
+      "bp": 50818468,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "1/1"
+    },
+    {
+      "file": "1000G_GRCh38_chrM.fa",
+      "sequences": 1,
+      "bp": 16569,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "1/1"
+    },
+    {
+      "file": "Broad_b37_MT.fa",
+      "sequences": 1,
+      "bp": 16569,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "1/1"
+    },
+    {
+      "file": "UCSC_hg19_chrM.fa",
+      "sequences": 1,
+      "bp": 16571,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "1/1"
+    },
+    {
+      "file": "UCSC_hg38_chrM.fa",
+      "sequences": 1,
+      "bp": 16569,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "1/1"
+    },
+    {
+      "file": "iGenomes_NCBI_GRCh38_chrM.fa",
+      "sequences": 1,
+      "bp": 16569,
+      "fai_identical": true,
+      "md5_equal_samtools_dict": "1/1"
+    }
+  ],
+  "refget": {
+    "yeast_I_sha512t24u": "lZyxiD_ByprhOUzrR1o1bq0ezO_1gkrn",
+    "expected_I": "lZyxiD_ByprhOUzrR1o1bq0ezO_1gkrn",
+    "ACGT": "aKF498dAxcJAqme6QYQ7EZ07-fiw8Kw2",
+    "expected_ACGT": "aKF498dAxcJAqme6QYQ7EZ07-fiw8Kw2"
+  },
+  "gffread": {
+    "yeast_gtf": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_written_as_gff3": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_gff3_read_back": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_written_as_gtf": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_gtf_read_back": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_written_as_bed": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_bed_read_back": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_nuclear_proteins_vs_gffread_y": {
+      "compared": 6664,
+      "identical": 6664,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "yeast_translation_vs_biopython": {
+      "compared": 6692,
+      "identical": 6692,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "hg38_refGene_gtf": {
+      "compared": 73,
+      "identical": 73,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "ensembl_refFlat_via_gff3": {
+      "compared": 213,
+      "identical": 213,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0
+    },
+    "genbank_NC_000932.gb": {
+      "compared": 83,
+      "identical": 83,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0,
+      "trans_spliced_excluded": [
+        "NP_051037.1",
+        "NP_051038.1"
+      ]
+    },
+    "genbank_NC_005816.gb": {
+      "compared": 10,
+      "identical": 10,
+      "differ": 0,
+      "examples": [],
+      "only_ours": 0,
+      "only_gffread": 0,
+      "trans_spliced_excluded": []
+    }
+  },
+  "genbank": {
+    "NC_000932.gb": {
+      "cds": 85,
+      "identical_to_translation_qualifier": 84,
+      "differ": [
+        {
+          "transcript_id": "NP_051109.2",
+          "gene_name": "ndhD",
+          "start_codon": "ACG",
+          "detail": "first residue only: ACG start read as M in the reference"
+        }
+      ],
+      "identical_to_ncbi_protein_fasta": 84,
+      "in_protein_fasta": 85
+    },
+    "NC_005816.gb": {
+      "cds": 10,
+      "identical_to_translation_qualifier": 10,
+      "differ": [],
+      "identical_to_ncbi_protein_fasta": 10,
+      "in_protein_fasta": 10
+    }
+  },
+  "bcftools": {
+    "phase3_40kb_window": {
+      "records_in": 1421,
+      "records_out": 1431,
+      "bcftools_out": 1431,
+      "identical_with_info_and_genotypes": true,
+      "differing": 0,
+      "multiallelic_split": 8,
+      "left_shifted": 0,
+      "trimmed": 3,
+      "skipped_symbolic": 0
+    },
+    "nygc30x_40kb_window": {
+      "records_in": 2051,
+      "records_out": 2051,
+      "bcftools_out": 2051,
+      "identical_with_info_and_genotypes": true,
+      "differing": 0,
+      "multiallelic_split": 0,
+      "left_shifted": 0,
+      "trimmed": 0,
+      "skipped_symbolic": 0
+    },
+    "phase3_10Mb": {
+      "records_in": 308792,
+      "records_out": 310472,
+      "bcftools_out": 310472,
+      "identical_with_info_and_genotypes": true,
+      "differing": 0,
+      "multiallelic_split": 1580,
+      "left_shifted": 28,
+      "trimmed": 414,
+      "skipped_symbolic": 207
+    },
+    "nygc30x_10Mb": {
+      "records_in": 473183,
+      "records_out": 473183,
+      "bcftools_out": 473183,
+      "identical_with_info_and_genotypes": true,
+      "differing": 0,
+      "multiallelic_split": 0,
+      "left_shifted": 0,
+      "trimmed": 0,
+      "skipped_symbolic": 0
+    },
+    "right_shifted_indels": {
+      "records_in": 58600,
+      "records_out": 58600,
+      "bcftools_out": 58600,
+      "identical_with_info_and_genotypes": true,
+      "differing": 0,
+      "multiallelic_split": 0,
+      "left_shifted": 58600,
+      "trimmed": 0,
+      "skipped_symbolic": 0,
+      "back_to_original_spelling": "58600/58600"
+    }
+  },
+  "bedtools": {
+    "records": 473183,
+    "in_transcript_ours": 53420,
+    "in_transcript_bedtools": 53420,
+    "transcript_sets_identical": true,
+    "in_cds_ours": 1998,
+    "in_cds_bedtools": 1998,
+    "cds_sets_identical": true
+  }
+}

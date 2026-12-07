@@ -1,0 +1,3 @@
+severity	code	message	count	example
+warning	ragged	rows with fewer cells than the widest row (padded)	2504	
+warning	empty_columns	columns with no values (dropped)	2	''
