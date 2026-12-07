@@ -1,0 +1,39 @@
+run	tool	tool version	python	biopython	matplotlib	networkx	numpy	pandas	scipy
+01-genoqc/examples/arabidopsis_chloroplast	GenoQC	0.1.0	3.13.18						
+01-genoqc/examples/demo_draft	GenoQC	0.1.0	3.13.18						
+01-genoqc/examples/ecoli_k12_10kb	GenoQC	0.1.0	3.13.18						
+01-genoqc/examples/ypestis_pPCP1	GenoQC	0.1.0	3.13.18						
+02-phylocompare/examples/bootstrap_support	PhyloCompare	0.1.0	3.13.18	1.88			2.5.3	3.0.5	1.18.1
+02-phylocompare/examples/methods_and_genes	PhyloCompare	0.1.0	3.13.18	1.88			2.5.3	3.0.5	1.18.1
+02-phylocompare/examples/ml_vs_nj	PhyloCompare	0.1.0	3.13.18	1.88			2.5.3	3.0.5	1.18.1
+02-phylocompare/examples/mrbayes_consensus	PhyloCompare	0.1.0	3.13.18	1.88			2.5.3	3.0.5	1.18.1
+02-phylocompare/examples/mrbayes_convergence	PhyloCompare	0.1.0	3.13.18	1.88			2.5.3	3.0.5	1.18.1
+03-orthologfinder/examples/chloroplast_rbh	OrthologFinder	0.1.0	3.13.18	1.88			2.5.5	3.1.2	
+03-orthologfinder/examples/mycoplasma_groups	OrthologFinder	0.1.0	3.13.18	1.88			2.5.5	3.1.2	
+03-orthologfinder/examples/mycoplasma_rbh	OrthologFinder	0.1.0	3.13.18	1.88			2.5.5	3.1.2	
+04-evorate/examples/abalone_lysin	EvoRate	0.1.0	3.13.18	1.88			2.5.3	3.0.5	1.18.1
+04-evorate/examples/chloroplast	EvoRate	0.1.0	3.13.18	1.88			2.5.3	3.0.5	1.18.1
+05-variantscope/examples/nygc30x_sites	VariantScope	0.1.0	3.13.18		3.11.2		2.5.5	3.1.2	
+05-variantscope/examples/phase3_populations	VariantScope	0.1.0	3.13.18		3.11.2		2.5.5	3.1.2	
+05-variantscope/examples/phase3_superpopulations	VariantScope	0.1.0	3.13.18		3.11.2		2.5.5	3.1.2	
+06-genenetwork/examples/functional_vs_physical	GeneNetwork	0.1.0	3.13.18		3.11.2	3.7	2.5.5	3.1.2	1.18.1
+06-genenetwork/examples/physical_essential	GeneNetwork	0.1.0	3.13.18		3.11.2	3.7	2.5.5	3.1.2	1.18.1
+06-genenetwork/examples/string_essential	GeneNetwork	0.1.0	3.13.18		3.11.2	3.7	2.5.5	3.1.2	1.18.1
+06-genenetwork/examples/tp53_neighbourhood	GeneNetwork	0.1.0	3.13.18		3.11.2	3.7	2.5.5	3.1.2	1.18.1
+07-promoterscan/examples/chr21_cpg_islands_ggf	PromoterScan	0.1.0	3.13.18	1.88	3.11.2		2.5.3	3.0.5	1.18.1
+07-promoterscan/examples/hg38_cpg_islands_tj	PromoterScan	0.1.0	3.13.18	1.88	3.11.2		2.5.3	3.0.5	1.18.1
+07-promoterscan/examples/hg38_promoters	PromoterScan	0.1.0	3.13.18	1.88	3.11.2		2.5.3	3.0.5	1.18.1
+07-promoterscan/examples/six_promoters_scan	PromoterScan	0.1.0	3.13.18	1.88	3.11.2		2.5.3	3.0.5	1.18.1
+08-proteinstability/examples/bacteriorhodopsin	ProteinStability	0.1.0	3.13.18		3.11.2		2.5.3	3.0.5	1.18.1
+08-proteinstability/examples/four_human_proteins	ProteinStability	0.1.0	3.13.18		3.11.2		2.5.3	3.0.5	1.18.1
+08-proteinstability/examples/growth_temperature	ProteinStability	0.1.0	3.13.18		3.11.2		2.5.3	3.0.5	1.18.1
+08-proteinstability/examples/human_proteome	ProteinStability	0.1.0	3.13.18		3.11.2		2.5.3	3.0.5	1.18.1
+08-proteinstability/examples/meltome_tm	ProteinStability	0.1.0	3.13.18		3.11.2		2.5.3	3.0.5	1.18.1
+09-biodataforge/examples/1000g_panel	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	
+09-biodataforge/examples/apol1_two_builds	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	
+09-biodataforge/examples/apol1_wrong_build	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	
+09-biodataforge/examples/chloroplast_genbank	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	
+09-biodataforge/examples/human_mitochondrion	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	
+09-biodataforge/examples/inspect_all	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	
+09-biodataforge/examples/yeast_annotation	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	
+09-biodataforge/examples/yeast_assemblies	BioDataForge	0.1.0	3.13.18	1.88	3.11.2		2.5.5	3.1.2	

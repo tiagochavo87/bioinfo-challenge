@@ -1,0 +1,39 @@
+run	tool	status	verdict	values compared	identical	within tolerance	different	text or structure different	max relative difference	tables identical	seconds	note
+01-genoqc/examples/arabidopsis_chloroplast	GenoQC	rerun	identical	116	116	0	0	0	0.0	2/2	2.3	
+01-genoqc/examples/demo_draft	GenoQC	rerun	identical	634	634	0	0	0	0.0	2/2	4.1	exit code 2 (the tool's verdict)
+01-genoqc/examples/ecoli_k12_10kb	GenoQC	rerun	identical	101	101	0	0	0	0.0	2/2	2.2	
+01-genoqc/examples/ypestis_pPCP1	GenoQC	rerun	identical	101	101	0	0	0	0.0	2/2	2.1	
+02-phylocompare/examples/bootstrap_support	PhyloCompare	rerun	identical	955	955	0	0	0	0.0	5/5	3.4	
+02-phylocompare/examples/methods_and_genes	PhyloCompare	rerun	identical	73	73	0	0	0	0.0	5/5	1.3	
+02-phylocompare/examples/ml_vs_nj	PhyloCompare	rerun	identical	258	258	0	0	0	0.0	1/1	1.3	
+02-phylocompare/examples/mrbayes_consensus	PhyloCompare	rerun	identical	440	440	0	0	0	0.0	5/5	2.8	
+02-phylocompare/examples/mrbayes_convergence	PhyloCompare	rerun	identical	431	431	0	0	0	0.0	6/6	2.0	
+03-orthologfinder/examples/chloroplast_rbh	OrthologFinder	rerun	identical	27	27	0	0	0	0.0	5/5	2.9	
+03-orthologfinder/examples/mycoplasma_groups	OrthologFinder	rerun	identical	37	37	0	0	0	0.0	5/5	3.2	
+03-orthologfinder/examples/mycoplasma_rbh	OrthologFinder	rerun	identical	29	29	0	0	0	0.0	5/5	3.1	
+04-evorate/examples/abalone_lysin	EvoRate	rerun	numbers drift	49	46	0	3	0	7.192897344831996e-05	2/6	11.9	
+04-evorate/examples/chloroplast	EvoRate	rerun	numbers drift	49	43	1	5	0	1.2406835580613095e-05	3/5	6.5	
+05-variantscope/examples/nygc30x_sites	VariantScope	skipped	input not on disk: data/large/nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	0	0	0	0	0			0.0	
+05-variantscope/examples/phase3_populations	VariantScope	skipped	input not on disk: data/large/phase3_chr22_36-38Mb.vcf.gz	0	0	0	0	0			0.0	
+05-variantscope/examples/phase3_superpopulations	VariantScope	skipped	input not on disk: data/large/phase3_chr22_36-38Mb.vcf.gz	0	0	0	0	0			0.0	
+06-genenetwork/examples/functional_vs_physical	GeneNetwork	rerun	identical	20	20	0	0	0	0.0	1/1	19.1	
+06-genenetwork/examples/physical_essential	GeneNetwork	rerun	numbers drift	779	722	56	1	0	1.4777092864805987e-06	8/10	89.2	
+06-genenetwork/examples/string_essential	GeneNetwork	rerun	reproduced (within tolerance)	778	723	55	0	0	8.677443125523518e-08	8/10	289.2	
+06-genenetwork/examples/tp53_neighbourhood	GeneNetwork	rerun	reproduced (within tolerance)	598	551	47	0	0	0.0	5/7	17.3	
+07-promoterscan/examples/chr21_cpg_islands_ggf	PromoterScan	skipped	input not on disk: data/large/hg38/chr21.fa, data/large/refGene.txt	0	0	0	0	0			0.0	
+07-promoterscan/examples/hg38_cpg_islands_tj	PromoterScan	skipped	input not on disk: data/large/refGene.txt	0	0	0	0	0			0.0	
+07-promoterscan/examples/hg38_promoters	PromoterScan	rerun	identical	718	718	0	0	0	0.0	5/5	511.5	
+07-promoterscan/examples/six_promoters_scan	PromoterScan	rerun	identical	117	117	0	0	0	0.0	3/3	2.3	
+08-proteinstability/examples/bacteriorhodopsin	ProteinStability	rerun	identical	33	33	0	0	0	0.0	1/1	1.9	
+08-proteinstability/examples/four_human_proteins	ProteinStability	rerun	identical	83	83	0	0	0	0.0	1/1	3.7	
+08-proteinstability/examples/growth_temperature	ProteinStability	rerun	identical	436	436	0	0	0	0.0	5/5	15.2	
+08-proteinstability/examples/human_proteome	ProteinStability	rerun	identical	132	132	0	0	0	0.0	3/3	8.7	
+08-proteinstability/examples/meltome_tm	ProteinStability	rerun	identical	404	404	0	0	0	0.0	5/5	7.8	
+09-biodataforge/examples/1000g_panel	BioDataForge	rerun	identical	41	41	0	0	0	0.0	3/3	1.2	
+09-biodataforge/examples/apol1_two_builds	BioDataForge	rerun	identical	157	157	0	0	0	0.0	7/9	3.3	
+09-biodataforge/examples/apol1_wrong_build	BioDataForge	rerun	identical	83	83	0	0	0	0.0	6/7	2.3	
+09-biodataforge/examples/chloroplast_genbank	BioDataForge	rerun	identical	60	60	0	0	0	0.0	6/6	1.4	
+09-biodataforge/examples/human_mitochondrion	BioDataForge	rerun	identical	205	205	0	0	0	0.0	6/6	1.6	
+09-biodataforge/examples/inspect_all	BioDataForge	rerun	identical	289	289	0	0	0	0.0	3/3	2.0	
+09-biodataforge/examples/yeast_annotation	BioDataForge	skipped	input not on disk: data/large/UCSC_sacCer3.fa, data/large/Ensembl_EF2.fa	0	0	0	0	0			0.0	
+09-biodataforge/examples/yeast_assemblies	BioDataForge	skipped	input not on disk: data/large/UCSC_sacCer3.fa, data/large/iGenomes_NCBI_build3.1.fa …	0	0	0	0	0			0.0	

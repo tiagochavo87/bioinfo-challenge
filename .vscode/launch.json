@@ -284,6 +284,36 @@
         "${workspaceFolder}/09-biodataforge/results/${fileBasenameNoExtension}"
       ],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "BioAutoReport: collect every example of tools 01-09",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "bioautoreport",
+      "cwd": "${workspaceFolder}/10-bioautoreport",
+      "args": [
+        "collect",
+        "..",
+        "--exclude",
+        "10-bioautoreport",
+        "-o",
+        "results/toolbox"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "BioAutoReport: statistics of the table open in editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "bioautoreport",
+      "cwd": "${workspaceFolder}/10-bioautoreport",
+      "args": [
+        "table",
+        "${file}",
+        "-o",
+        "${workspaceFolder}/10-bioautoreport/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
     }
   ]
 }

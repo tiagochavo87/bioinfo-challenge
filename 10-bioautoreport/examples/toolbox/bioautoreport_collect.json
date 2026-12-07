@@ -1,0 +1,2660 @@
+{
+  "summary": {
+    "runs": 38,
+    "tools": 9,
+    "inputs": 118,
+    "inputs_match": 107,
+    "complete_provenance": 22
+  },
+  "findings": [
+    "**28 of 31** repeated runs reproduce their committed JSON (26 bit-for-bit, 2 within a relative tolerance of 1e-06); 8,233 values compared.",
+    "abalone_lysin, chloroplast, physical_essential: only floating-point numbers move (largest relative difference 7.2e-05); no category, count or label changes. Typical of numerical optimisation run with other library versions.",
+    "7 runs skipped: input not on disk.",
+    "**107 of 118** input files named in the reports are on disk and every one still matches its recorded SHA-256.",
+    "**11** inputs are not on disk (data/large/Ensembl_EF2.fa, data/large/UCSC_sacCer3.fa, data/large/hg38/chr21.fa and 4 more): 7 runs cannot be repeated until the tool's fetch script downloads them (they are large files kept out of git).",
+    "**A_thaliana.gb** (`a8b5d8239001…`) is the most shared input: the same bytes are stored 4 times under 2 names (A_thaliana.gb, NC_000932.gb) and read by 5 runs of 4 tools (BioDataForge, EvoRate, GenoQC, OrthologFinder). 2 other file(s) also cross tools.",
+    "The reports were made with different library versions: numpy 2.5.5 (18 runs) / 2.5.3 (16 runs); pandas 3.1.2 (18 runs) / 3.0.5 (16 runs). This environment has python 3.13.18, biopython 1.88, matplotlib 3.11.2, networkx 3.7, numpy 2.5.5, pandas 3.1.2, scipy 1.18.1.",
+    "Provenance gaps: no command line (GenoQC); no library versions (GenoQC); no timestamp (EvoRate, GeneNetwork, OrthologFinder, VariantScope); no `parameters` block (VariantScope).",
+    "GeneNetwork, VariantScope read 9606.protein.aliases.v12.0.genes.txt.gz, 9606.protein.info.v12.0.names.txt.gz, GRCh38_chr22_35.6-37.6Mb.fa without recording a SHA-256 (5 runs): a changed copy would go unnoticed.",
+    "**23 of 34** recorded commands cannot be pasted back into a shell as written (a `--name` with spaces or parentheses was stored without quotes). The replay scripts below quote them correctly for bash and PowerShell.",
+    "4 commands rebuilt from the recorded input and parameters (GenoQC does not store its command line)."
+  ],
+  "runs": [
+    {
+      "id": "01-genoqc/examples/arabidopsis_chloroplast",
+      "tool": "genoqc",
+      "subcommand": "qc",
+      "headline": "1 sequence(s), 154,478 bp, GC 36.29 %: QC **PASS**",
+      "metrics": {
+        "status": "PASS",
+        "sequences": 1,
+        "total bp": 154478,
+        "N50": 154478,
+        "GC %": 36.29
+      },
+      "command": "genoqc data/NC_000932.gb -w 1000 -s 500 --max-n-warn 1.0 --max-n-fail 5.0 --min-length 500 --gc-z 3.5 --max-homopolymer 20",
+      "command_source": "reconstructed",
+      "shell_safe": null,
+      "timestamp": "2026-12-06T11:09:50+00:00",
+      "versions": {
+        "genoqc": "0.1.0",
+        "python": "3.13.18"
+      },
+      "checks": {
+        "command": false,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": false,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/NC_000932.gb",
+          "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "01-genoqc/examples/demo_draft",
+      "tool": "genoqc",
+      "subcommand": "qc",
+      "headline": "9 sequence(s), 153,900 bp, GC 36.41 %: QC **FAIL**; 3 sequence(s) flagged (FAIL, WARN)",
+      "metrics": {
+        "status": "FAIL",
+        "sequences": 9,
+        "total bp": 153900,
+        "N50": 31000,
+        "GC %": 36.41
+      },
+      "command": "genoqc examples/demo_draft.fasta -w 1000 -s 500 --max-n-warn 1.0 --max-n-fail 5.0 --min-length 500 --gc-z 3.5 --max-homopolymer 20",
+      "command_source": "reconstructed",
+      "shell_safe": null,
+      "timestamp": "2026-12-06T11:09:56+00:00",
+      "versions": {
+        "genoqc": "0.1.0",
+        "python": "3.13.18"
+      },
+      "checks": {
+        "command": false,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": false,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "examples/demo_draft.fasta",
+          "sha256": "931c8ce30a9658d632cd6bc9cc5734fb597a11f7ef3ceda2759ca215595f942e",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "01-genoqc/examples/ecoli_k12_10kb",
+      "tool": "genoqc",
+      "subcommand": "qc",
+      "headline": "1 sequence(s), 10,000 bp, GC 52.07 %: QC **PASS**",
+      "metrics": {
+        "status": "PASS",
+        "sequences": 1,
+        "total bp": 10000,
+        "N50": 10000,
+        "GC %": 52.07
+      },
+      "command": "genoqc data/ecoli_k12_first10kb.fasta -w 500 -s 100 --max-n-warn 1.0 --max-n-fail 5.0 --min-length 500 --gc-z 3.5 --max-homopolymer 20",
+      "command_source": "reconstructed",
+      "shell_safe": null,
+      "timestamp": "2026-12-06T11:09:54+00:00",
+      "versions": {
+        "genoqc": "0.1.0",
+        "python": "3.13.18"
+      },
+      "checks": {
+        "command": false,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": false,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/ecoli_k12_first10kb.fasta",
+          "sha256": "b84a8b3c3e7130b7485ac63da29c9f5cecc234f5cd490e0c3e3a6f375c49e92b",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "01-genoqc/examples/ypestis_pPCP1",
+      "tool": "genoqc",
+      "subcommand": "qc",
+      "headline": "1 sequence(s), 9,609 bp, GC 45.26 %: QC **PASS**",
+      "metrics": {
+        "status": "PASS",
+        "sequences": 1,
+        "total bp": 9609,
+        "N50": 9609,
+        "GC %": 45.26
+      },
+      "command": "genoqc data/NC_005816.fna -w 500 -s 250 --max-n-warn 1.0 --max-n-fail 5.0 --min-length 500 --gc-z 3.5 --max-homopolymer 20",
+      "command_source": "reconstructed",
+      "shell_safe": null,
+      "timestamp": "2026-12-06T11:09:52+00:00",
+      "versions": {
+        "genoqc": "0.1.0",
+        "python": "3.13.18"
+      },
+      "checks": {
+        "command": false,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": false,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/NC_005816.fna",
+          "sha256": "ecf45b132b98f149284dd214eea45801d6bab2de084f8843f366351d80fd4a3f",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "02-phylocompare/examples/bootstrap_support",
+      "tool": "phylocompare",
+      "subcommand": "consensus",
+      "headline": "1,001 trees, majority-rule consensus with 27 splits; pythonidae_ml splits have mean support 0.84 (3 below 0.5)",
+      "metrics": {
+        "trees": 1001,
+        "consensus splits": 27,
+        "mean RF to consensus": 8.508491508491508,
+        "reference mean support": 0.8414918414918415
+      },
+      "command": "phylocompare consensus data/pythonidae_ml_bootstraps.nwk.gz --reference data/pythonidae_ml.nex --outgroup Candoia_aspera -o examples/bootstrap_support",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": "2026-12-06T13:26:29Z",
+      "versions": {
+        "phylocompare": "0.1.0",
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scipy": "1.18.1"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "inputs[0]",
+          "path": "data/pythonidae_ml_bootstraps.nwk.gz",
+          "sha256": "1003d72e1c0eb28645321ea7fbf2e173f0a74cf3144f94cb80910278e09d368b",
+          "status": "match"
+        },
+        {
+          "role": "inputs[1]",
+          "path": "data/pythonidae_ml.nex",
+          "sha256": "b23041a17f926b46f6dd59e24137079d4f7ad0921207d7a10fa484fd759c9318",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "02-phylocompare/examples/methods_and_genes",
+      "tool": "phylocompare",
+      "subcommand": "matrix",
+      "headline": "8 trees, mean RF 31.6 (range 0–54), medoid **pythonidae_ml**",
+      "metrics": {
+        "trees": 8,
+        "mean RF": 31.607142857142858,
+        "mean nRF": 0.528410008071025,
+        "medoid": "pythonidae_ml"
+      },
+      "command": "phylocompare matrix --first data/pythonidae_ml.nex data/pythonidae_mrbayes_con.nex data/pythonidae_beast_mcc.nex data/gene_trees/12S_nj.nwk data/gene_trees/16S_nj.nwk data/gene_trees/CR_nj.nwk data/gene_trees/CYTB_nj.nwk data/gene_trees/concatenated_nj.nwk -o examples/methods_and_genes",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": "2026-12-06T13:26:22Z",
+      "versions": {
+        "phylocompare": "0.1.0",
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scipy": "1.18.1"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "inputs[0]",
+          "path": "data/pythonidae_ml.nex",
+          "sha256": "b23041a17f926b46f6dd59e24137079d4f7ad0921207d7a10fa484fd759c9318",
+          "status": "match"
+        },
+        {
+          "role": "inputs[1]",
+          "path": "data/pythonidae_mrbayes_con.nex",
+          "sha256": "e99990961de5c84d3354e0570d90f916474249c5ab0ebe5d26d0506bc350bab2",
+          "status": "match"
+        },
+        {
+          "role": "inputs[2]",
+          "path": "data/pythonidae_beast_mcc.nex",
+          "sha256": "b2473d718228c2a49d5c52e32103b7fea773e9781f231100e9a5d7e8ea158777",
+          "status": "match"
+        },
+        {
+          "role": "inputs[3]",
+          "path": "data/gene_trees/12S_nj.nwk",
+          "sha256": "7bbf9c74e6474c0718c8bec74ecd935c0f5b01431e39ab4829e436487ba282db",
+          "status": "match"
+        },
+        {
+          "role": "inputs[4]",
+          "path": "data/gene_trees/16S_nj.nwk",
+          "sha256": "179d71ddce6a92eefe228e86cd2ba94471db05bc6a94d3faac9d8e9659f7b44c",
+          "status": "match"
+        },
+        {
+          "role": "inputs[5]",
+          "path": "data/gene_trees/CR_nj.nwk",
+          "sha256": "40b5db87cd4b69b40d9af5f2669952129bcda70318009ef1152c5b56d9b025ee",
+          "status": "match"
+        },
+        {
+          "role": "inputs[6]",
+          "path": "data/gene_trees/CYTB_nj.nwk",
+          "sha256": "7783eda3c7a5d22027e8eff6464028f04809949d171c6c44bae51193685cb2fd",
+          "status": "match"
+        },
+        {
+          "role": "inputs[7]",
+          "path": "data/gene_trees/concatenated_nj.nwk",
+          "sha256": "ddd43ea88790a8db0359b66693df3a4e90a14db63c1adafdbc22d3ec81445986",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "02-phylocompare/examples/ml_vs_nj",
+      "tool": "phylocompare",
+      "subcommand": "compare",
+      "headline": "**pythonidae_ml** vs **concatenated_nj**: RF 10 of 60 (nRF 0.17); 10 splits conflict, 0 are only unresolved",
+      "metrics": {
+        "taxa": 33,
+        "RF": 10,
+        "normalised RF": 0.16666666666666666,
+        "conflicting splits": 10
+      },
+      "command": "phylocompare compare data/pythonidae_ml.nex data/gene_trees/concatenated_nj.nwk -o examples/ml_vs_nj --outgroup Candoia_aspera",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": "2026-12-06T13:26:21Z",
+      "versions": {
+        "phylocompare": "0.1.0",
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scipy": "1.18.1"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "inputs[0]",
+          "path": "data/pythonidae_ml.nex",
+          "sha256": "b23041a17f926b46f6dd59e24137079d4f7ad0921207d7a10fa484fd759c9318",
+          "status": "match"
+        },
+        {
+          "role": "inputs[1]",
+          "path": "data/gene_trees/concatenated_nj.nwk",
+          "sha256": "ddd43ea88790a8db0359b66693df3a4e90a14db63c1adafdbc22d3ec81445986",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "02-phylocompare/examples/mrbayes_consensus",
+      "tool": "phylocompare",
+      "subcommand": "consensus",
+      "headline": "304 trees, majority-rule consensus with 29 splits; pythonidae_ml splits have mean support 0.87 (3 below 0.5)",
+      "metrics": {
+        "trees": 304,
+        "consensus splits": 29,
+        "mean RF to consensus": 5.328947368421052,
+        "reference mean support": 0.8742324561403509
+      },
+      "command": "phylocompare consensus data/mrbayes/run1.t.gz data/mrbayes/run2.t.gz data/mrbayes/run3.t.gz data/mrbayes/run4.t.gz --burnin 0.25 --reference data/pythonidae_ml.nex --outgroup Candoia_aspera -o examples/mrbayes_consensus",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": "2026-12-06T13:26:26Z",
+      "versions": {
+        "phylocompare": "0.1.0",
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scipy": "1.18.1"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "inputs[0]",
+          "path": "data/mrbayes/run1.t.gz",
+          "sha256": "8a819f311abec1f845108af787e59967d617c70588be16c80b8c20a51dea1b69",
+          "status": "match"
+        },
+        {
+          "role": "inputs[1]",
+          "path": "data/mrbayes/run2.t.gz",
+          "sha256": "3f9ffc1af744dd2497cefd6200f1eff0991464ee5f79b144d76e28f58575f514",
+          "status": "match"
+        },
+        {
+          "role": "inputs[2]",
+          "path": "data/mrbayes/run3.t.gz",
+          "sha256": "5cdf0792d3d6512e59a1d945cd902cedd9ed1f973be0f3212892a61f8564457b",
+          "status": "match"
+        },
+        {
+          "role": "inputs[3]",
+          "path": "data/mrbayes/run4.t.gz",
+          "sha256": "730aaef2b723721bc386706823fd504c513d10ff6316a123503b69711b1e6982",
+          "status": "match"
+        },
+        {
+          "role": "inputs[4]",
+          "path": "data/pythonidae_ml.nex",
+          "sha256": "b23041a17f926b46f6dd59e24137079d4f7ad0921207d7a10fa484fd759c9318",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "02-phylocompare/examples/mrbayes_convergence",
+      "tool": "phylocompare",
+      "subcommand": "matrix",
+      "headline": "152 trees, mean RF 7.7 (range 0–16), medoid **run1#36**; RF within runs 7.72 vs between runs 7.74",
+      "metrics": {
+        "trees": 152,
+        "mean RF": 7.732833739979087,
+        "mean nRF": 0.12888056233298478,
+        "medoid": "run1#36"
+      },
+      "command": "phylocompare matrix data/mrbayes/run1.t.gz data/mrbayes/run2.t.gz data/mrbayes/run3.t.gz data/mrbayes/run4.t.gz --burnin 0.25 --thin 2 -o examples/mrbayes_convergence",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": "2026-12-06T13:26:24Z",
+      "versions": {
+        "phylocompare": "0.1.0",
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scipy": "1.18.1"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "inputs[0]",
+          "path": "data/mrbayes/run1.t.gz",
+          "sha256": "8a819f311abec1f845108af787e59967d617c70588be16c80b8c20a51dea1b69",
+          "status": "match"
+        },
+        {
+          "role": "inputs[1]",
+          "path": "data/mrbayes/run2.t.gz",
+          "sha256": "3f9ffc1af744dd2497cefd6200f1eff0991464ee5f79b144d76e28f58575f514",
+          "status": "match"
+        },
+        {
+          "role": "inputs[2]",
+          "path": "data/mrbayes/run3.t.gz",
+          "sha256": "5cdf0792d3d6512e59a1d945cd902cedd9ed1f973be0f3212892a61f8564457b",
+          "status": "match"
+        },
+        {
+          "role": "inputs[3]",
+          "path": "data/mrbayes/run4.t.gz",
+          "sha256": "730aaef2b723721bc386706823fd504c513d10ff6316a123503b69711b1e6982",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "03-orthologfinder/examples/chloroplast_rbh",
+      "tool": "orthologfinder",
+      "subcommand": "rbh",
+      "headline": "A_thaliana × N_tabacum: **97** reciprocal best hits, median identity 93.9 %; against gene names precision 1.00, recall 1.00",
+      "metrics": {
+        "RBH pairs": 97,
+        "median identity %": 93.939,
+        "gene-order ρ": 0.9631105499881638,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "command": "orthologfinder rbh data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --hits-dir data/hits -o examples/chloroplast_rbh",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": null,
+      "versions": {
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "orthologfinder": "0.1.0"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "A_thaliana",
+          "path": "data/chloroplast/A_thaliana.gb",
+          "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480",
+          "status": "match"
+        },
+        {
+          "role": "N_tabacum",
+          "path": "data/chloroplast/N_tabacum.gb",
+          "sha256": "25c5b39fd25d702c0a390fe5e7480eda0ccc1e4d6d7c388445b4686049412a24",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "03-orthologfinder/examples/mycoplasma_groups",
+      "tool": "orthologfinder",
+      "subcommand": "groups",
+      "headline": "4 proteomes: 261 ortholog groups in all, 254 single-copy, 1065 singletons",
+      "metrics": {
+        "proteomes": 4,
+        "groups (2+)": 519,
+        "core": 261,
+        "core single-copy": 254
+      },
+      "command": "orthologfinder groups data/mycoplasma/M_agalactiae.faa.gz data/mycoplasma/M_gallisepticum.faa.gz data/mycoplasma/M_genitalium.faa.gz data/mycoplasma/M_hyopneumoniae.faa.gz --hits-dir data/hits -o examples/mycoplasma_groups",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": null,
+      "versions": {
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "orthologfinder": "0.1.0"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "M_agalactiae",
+          "path": "data/mycoplasma/M_agalactiae.faa.gz",
+          "sha256": "71bcbb1957c1423acd1199df9f7d4854af2b983a5206c4429ec79fbdbd586768",
+          "status": "match"
+        },
+        {
+          "role": "M_gallisepticum",
+          "path": "data/mycoplasma/M_gallisepticum.faa.gz",
+          "sha256": "887c06ff4ac82da8baa07b293460d3307c9e51d2c0efa3733f5c7cb7ac8a935c",
+          "status": "match"
+        },
+        {
+          "role": "M_genitalium",
+          "path": "data/mycoplasma/M_genitalium.faa.gz",
+          "sha256": "5c974cd96e4394fb87ea79cad04c513b96fed4af13f8c7f0650bc0a7359172dd",
+          "status": "match"
+        },
+        {
+          "role": "M_hyopneumoniae",
+          "path": "data/mycoplasma/M_hyopneumoniae.faa.gz",
+          "sha256": "9d8092ed56b2a9a0534be4b0ac4d62c40af1ce241740b1bd78238965e029bfc9",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "03-orthologfinder/examples/mycoplasma_rbh",
+      "tool": "orthologfinder",
+      "subcommand": "rbh",
+      "headline": "M_genitalium × M_gallisepticum: **372** reciprocal best hits, median identity 44.9 %; against gene names precision 0.88, recall 0.98",
+      "metrics": {
+        "RBH pairs": 372,
+        "median identity %": 44.902,
+        "gene-order ρ": -0.26120143883047353,
+        "precision": 0.8847352024922118,
+        "recall": 0.9775280898876404
+      },
+      "command": "orthologfinder rbh data/mycoplasma/M_genitalium.faa.gz data/mycoplasma/M_gallisepticum.faa.gz --hits-dir data/hits -o examples/mycoplasma_rbh",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": null,
+      "versions": {
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "orthologfinder": "0.1.0"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "M_genitalium",
+          "path": "data/mycoplasma/M_genitalium.faa.gz",
+          "sha256": "5c974cd96e4394fb87ea79cad04c513b96fed4af13f8c7f0650bc0a7359172dd",
+          "status": "match"
+        },
+        {
+          "role": "M_gallisepticum",
+          "path": "data/mycoplasma/M_gallisepticum.faa.gz",
+          "sha256": "887c06ff4ac82da8baa07b293460d3307c9e51d2c0efa3733f5c7cb7ac8a935c",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "04-evorate/examples/abalone_lysin",
+      "tool": "evorate",
+      "subcommand": "align",
+      "headline": "25 sequences, 300 pairs: median ω 0.57, 12 pairs with significant positive selection; peak window codons 11–40 (ω 2.79)",
+      "metrics": {
+        "sequences": 25,
+        "pairs": 300,
+        "median ω": 0.5701101246513329,
+        "pairs ω > 1": 60,
+        "positive (LRT)": 12
+      },
+      "command": "evorate align data/lysin/lysin.fasta --name abalone_lysin --window-max-ds 0.2 --threads 4 -o examples/abalone_lysin",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": null,
+      "versions": {
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "evorate": "0.1.0"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "inputs[0]",
+          "path": "data/lysin/lysin.fasta",
+          "sha256": "426458c53c3cac9012b46b8e2ebd539318761c7cfe750b1fc589188e0e209aa7",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "04-evorate/examples/chloroplast",
+      "tool": "evorate",
+      "subcommand": "pairs",
+      "headline": "A_thaliana vs N_tabacum: median ω = 0.091 over 79 genes; 76 under purifying selection, 0 positive; highest ω rpl23 (0.63)",
+      "metrics": {
+        "genes": 79,
+        "median ω": 0.09086229152671524,
+        "purifying": 76,
+        "positive": 0,
+        "concatenated ω (ML)": 0.16135782466091586
+      },
+      "command": "evorate pairs data/chloroplast/A_thaliana.gb data/chloroplast/N_tabacum.gb --orthologs data/chloroplast/A_thaliana__N_tabacum.orthologs.tsv --name-a A_thaliana --name-b N_tabacum --windows ycf1,matK,rbcL --window 60 --step 10 --threads 4 -o examples/chloroplast",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": null,
+      "versions": {
+        "python": "3.13.18",
+        "biopython": "1.88",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "evorate": "0.1.0"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "inputs[0]",
+          "path": "data/chloroplast/A_thaliana.gb",
+          "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480",
+          "status": "match"
+        },
+        {
+          "role": "inputs[1]",
+          "path": "data/chloroplast/N_tabacum.gb",
+          "sha256": "25c5b39fd25d702c0a390fe5e7480eda0ccc1e4d6d7c388445b4686049412a24",
+          "status": "match"
+        },
+        {
+          "role": "inputs[2]",
+          "path": "data/chloroplast/A_thaliana__N_tabacum.orthologs.tsv",
+          "sha256": "7b0baf96f6ce45389bbb124c57e3efd3a0551eeb8bf55df06bb388ecca3b1c59",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "05-variantscope/examples/nygc30x_sites",
+      "tool": "variantscope",
+      "subcommand": "stats",
+      "headline": "96,254 records in chr22:35,600,007-37,599,991: Ts/Tv 2.23; highest FST AFR–EAS = 0.193",
+      "metrics": {
+        "records": 96254,
+        "SNV sites": 82215,
+        "indel sites": 14039,
+        "Ts/Tv": 2.2262684927206373,
+        "samples": 0,
+        "max FST": 0.1926013644445809
+      },
+      "command": "variantscope stats data/large/nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz --reference data/large/GRCh38_chr22_35.6-37.6Mb.fa --highlight APOL1:36253071-36267531 --highlight MYH9:36281280-36388018 --focus rs73885319,rs60910145,rs143830837 --name 1000 Genomes 30x (NYGC), chr22 35.6-37.6 Mb, sites -o examples/nygc30x_sites",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": null,
+      "versions": {
+        "variantscope": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": false,
+        "parameters": false,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [
+        "data/large/GRCh38_chr22_35.6-37.6Mb.fa"
+      ],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/large/nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz",
+          "sha256": "5fde57a23e663defa391c9169ebe32d82b2608cdc2d7ae7881a809a1441c73ea",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "05-variantscope/examples/phase3_populations",
+      "tool": "variantscope",
+      "subcommand": "stats",
+      "headline": "40,675 records in 22:36,000,047-37,999,990: Ts/Tv 2.51; highest FST PEL–YRI = 0.235",
+      "metrics": {
+        "records": 40675,
+        "SNV sites": 38493,
+        "indel sites": 2175,
+        "Ts/Tv": 2.50580656868082,
+        "samples": 913,
+        "max FST": 0.2345805528871191
+      },
+      "command": "variantscope stats data/large/phase3_chr22_36-38Mb.vcf.gz --panel data/1000g_phase3.panel --group-by population --groups YRI,LWK,GWD,CEU,FIN,CHB,JPT,GIH,PEL --highlight APOL1:36649117-36663577 --focus rs73885319,rs60910145,rs143830837 --name 1000 Genomes phase 3, chr22 36-38 Mb, 9 populations -o examples/phase3_populations",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": null,
+      "versions": {
+        "variantscope": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": false,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/large/phase3_chr22_36-38Mb.vcf.gz",
+          "sha256": "684a0c6c7223e3b7c4c070973c83fbbf79ba2f6eb6e1cf4ea7933bad03a0eaa9",
+          "status": "missing"
+        },
+        {
+          "role": "panel",
+          "path": "data/1000g_phase3.panel",
+          "sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "05-variantscope/examples/phase3_superpopulations",
+      "tool": "variantscope",
+      "subcommand": "stats",
+      "headline": "64,116 records in 22:36,000,047-37,999,998: Ts/Tv 2.47; highest FST AFR–EAS = 0.198",
+      "metrics": {
+        "records": 64116,
+        "SNV sites": 61783,
+        "indel sites": 2324,
+        "Ts/Tv": 2.4693866129393327,
+        "samples": 2504,
+        "max FST": 0.19839582261450125
+      },
+      "command": "variantscope stats data/large/phase3_chr22_36-38Mb.vcf.gz --panel data/1000g_phase3.panel --highlight APOL1:36649117-36663577 --highlight MYH9:36677327-36784063 --focus rs73885319,rs60910145,rs143830837 --name 1000 Genomes phase 3, chr22 36-38 Mb -o examples/phase3_superpopulations",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": null,
+      "versions": {
+        "variantscope": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": false,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/large/phase3_chr22_36-38Mb.vcf.gz",
+          "sha256": "684a0c6c7223e3b7c4c070973c83fbbf79ba2f6eb6e1cf4ea7933bad03a0eaa9",
+          "status": "missing"
+        },
+        {
+          "role": "panel",
+          "path": "data/1000g_phase3.panel",
+          "sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "06-genenetwork/examples/functional_vs_physical",
+      "tool": "genenetwork",
+      "subcommand": "compare",
+      "headline": "functional (score >= 700) vs physical (score >= 700): edge Jaccard 0.42, degree ρ 0.75, 318 shared hubs (27 expected)",
+      "metrics": {
+        "shared genes": 10746,
+        "edge Jaccard": 0.42018075946170397,
+        "degree ρ": 0.7484541291709369,
+        "shared hubs": 318
+      },
+      "command": "genenetwork compare data/9606.protein.links.v12.0.min700.txt.gz data/9606.protein.physical.links.v12.0.min400.txt.gz --min-score 700 --min-score2 700 --info data/9606.protein.info.v12.0.names.txt.gz --aliases data/9606.protein.aliases.v12.0.genes.txt.gz --labels functional (score >= 700),physical (score >= 700) -o examples/functional_vs_physical",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": null,
+      "versions": {
+        "genenetwork": "0.1.0",
+        "python": "3.13.18",
+        "networkx": "3.7",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": false,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [
+        "data/9606.protein.info.v12.0.names.txt.gz",
+        "data/9606.protein.aliases.v12.0.genes.txt.gz"
+      ],
+      "inputs": [
+        {
+          "role": "input[0]",
+          "path": "data/9606.protein.links.v12.0.min700.txt.gz",
+          "sha256": "6323c0f380cbb1fa07a5af326bd834c9b9f9833ac7e29d7180701e320993e634",
+          "status": "match"
+        },
+        {
+          "role": "input[1]",
+          "path": "data/9606.protein.physical.links.v12.0.min400.txt.gz",
+          "sha256": "736da130e36a3aca32e4f4664f149c4f66421cd2a56fb3fc6b55cc84b0d7a5db",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "06-genenetwork/examples/physical_essential",
+      "tool": "genenetwork",
+      "subcommand": "analyze",
+      "headline": "10,746 genes, 86,519 edges, 155 modules; top hub **RPS27A** (degree 434); essential genes have higher degree, AUC 0.84",
+      "metrics": {
+        "genes": 10746,
+        "edges": 86519,
+        "modules": 155,
+        "top hub": "RPS27A",
+        "AUC essential (degree)": 0.8354767596494221
+      },
+      "command": "genenetwork analyze data/9606.protein.physical.links.v12.0.min400.txt.gz --min-score 700 --info data/9606.protein.info.v12.0.names.txt.gz --aliases data/9606.protein.aliases.v12.0.genes.txt.gz --gene-set essential=data/CEGv2.txt --control non_essential=data/NEGv1.txt --name STRING v12 human physical links, score >= 700 -o examples/physical_essential",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": null,
+      "versions": {
+        "genenetwork": "0.1.0",
+        "python": "3.13.18",
+        "networkx": "3.7",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": false,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [
+        "data/9606.protein.info.v12.0.names.txt.gz",
+        "data/9606.protein.aliases.v12.0.genes.txt.gz"
+      ],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/9606.protein.physical.links.v12.0.min400.txt.gz",
+          "sha256": "736da130e36a3aca32e4f4664f149c4f66421cd2a56fb3fc6b55cc84b0d7a5db",
+          "status": "match"
+        },
+        {
+          "role": "essential",
+          "path": "data/CEGv2.txt",
+          "sha256": "1b1df46f829e2c47dc8a4c164f60f5f1dc67513bafba7d8b9609421e0c75d27e",
+          "status": "match"
+        },
+        {
+          "role": "non_essential",
+          "path": "data/NEGv1.txt",
+          "sha256": "18a6b37a8f182a1bf501548e6b28fe4fcef02fcd296f873ef500a21eeb433739",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "06-genenetwork/examples/string_essential",
+      "tool": "genenetwork",
+      "subcommand": "analyze",
+      "headline": "16,201 genes, 236,930 edges, 65 modules; top hub **RPS27A** (degree 589); essential genes have higher degree, AUC 0.86",
+      "metrics": {
+        "genes": 16201,
+        "edges": 236930,
+        "modules": 65,
+        "top hub": "RPS27A",
+        "AUC essential (degree)": 0.8641996244512596
+      },
+      "command": "genenetwork analyze data/9606.protein.links.v12.0.min700.txt.gz --info data/9606.protein.info.v12.0.names.txt.gz --aliases data/9606.protein.aliases.v12.0.genes.txt.gz --gene-set essential=data/CEGv2.txt --control non_essential=data/NEGv1.txt --name STRING v12 human, score >= 700 -o examples/string_essential",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": null,
+      "versions": {
+        "genenetwork": "0.1.0",
+        "python": "3.13.18",
+        "networkx": "3.7",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": false,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [
+        "data/9606.protein.info.v12.0.names.txt.gz",
+        "data/9606.protein.aliases.v12.0.genes.txt.gz"
+      ],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/9606.protein.links.v12.0.min700.txt.gz",
+          "sha256": "6323c0f380cbb1fa07a5af326bd834c9b9f9833ac7e29d7180701e320993e634",
+          "status": "match"
+        },
+        {
+          "role": "essential",
+          "path": "data/CEGv2.txt",
+          "sha256": "1b1df46f829e2c47dc8a4c164f60f5f1dc67513bafba7d8b9609421e0c75d27e",
+          "status": "match"
+        },
+        {
+          "role": "non_essential",
+          "path": "data/NEGv1.txt",
+          "sha256": "18a6b37a8f182a1bf501548e6b28fe4fcef02fcd296f873ef500a21eeb433739",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "06-genenetwork/examples/tp53_neighbourhood",
+      "tool": "genenetwork",
+      "subcommand": "analyze",
+      "headline": "250 genes, 5,868 edges, 4 modules; top hub **TP53** (degree 249)",
+      "metrics": {
+        "genes": 250,
+        "edges": 5868,
+        "modules": 4,
+        "top hub": "TP53"
+      },
+      "command": "genenetwork analyze data/9606.protein.links.v12.0.min700.txt.gz --info data/9606.protein.info.v12.0.names.txt.gz --aliases data/9606.protein.aliases.v12.0.genes.txt.gz --seeds TP53 --hops 1 --max-nodes 250 --graphml --name TP53 and its 249 closest partners (STRING v12, score >= 700) -o examples/tp53_neighbourhood",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": null,
+      "versions": {
+        "genenetwork": "0.1.0",
+        "python": "3.13.18",
+        "networkx": "3.7",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": false,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": false
+      },
+      "unhashed": [
+        "data/9606.protein.info.v12.0.names.txt.gz",
+        "data/9606.protein.aliases.v12.0.genes.txt.gz"
+      ],
+      "inputs": [
+        {
+          "role": "input",
+          "path": "data/9606.protein.links.v12.0.min700.txt.gz",
+          "sha256": "6323c0f380cbb1fa07a5af326bd834c9b9f9833ac7e29d7180701e320993e634",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "07-promoterscan/examples/chr21_cpg_islands_ggf",
+      "tool": "promoterscan",
+      "subcommand": "cpg",
+      "headline": "1,589 CpG islands (Gardiner-Garden & Frommer 1987); 59.1 % of TSSs fall in one vs 2.8 % of random positions",
+      "metrics": {
+        "islands": 1589,
+        "bp scanned": 46709983,
+        "median length": 321.0,
+        "TSS in island %": 59.06976744186046
+      },
+      "command": "promoterscan cpg data/large/hg38/chr21.fa --criteria ggf --mask-lowercase --tss data/large/refGene.txt --name hg38 chr21, Gardiner-Garden & Frommer -o examples/chr21_cpg_islands_ggf",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 00:54:24",
+      "versions": {
+        "promoterscan": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2",
+        "biopython": "1.88"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "sequences",
+          "path": "data/large/hg38/chr21.fa",
+          "sha256": "a44cf4cd4f6cb2565f7fc4520f3f3d908ec3dfa05de1f50d4ed655b0f640a207",
+          "status": "missing"
+        },
+        {
+          "role": "tss",
+          "path": "data/large/refGene.txt",
+          "sha256": "744a69749c2928801a734b04097c5fff8ac41c1273ca9ffa9145bb586a043cd8",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "07-promoterscan/examples/hg38_cpg_islands_tj",
+      "tool": "promoterscan",
+      "subcommand": "cpg",
+      "headline": "25,076 CpG islands (Takai & Jones 2002); 60.4 % of TSSs fall in one vs 1.8 % of random positions",
+      "metrics": {
+        "islands": 25076,
+        "bp scanned": 3088269832,
+        "median length": 780.0,
+        "TSS in island %": 60.395935896093015
+      },
+      "command": "promoterscan cpg data/large/hg38 --criteria tj --mask-lowercase --tss data/large/refGene.txt --name hg38, 24 chromosomes, Takai-Jones -o examples/hg38_cpg_islands_tj",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 00:54:05",
+      "versions": {
+        "promoterscan": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2",
+        "biopython": "1.88"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "tss",
+          "path": "data/large/refGene.txt",
+          "sha256": "744a69749c2928801a734b04097c5fff8ac41c1273ca9ffa9145bb586a043cd8",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "07-promoterscan/examples/hg38_promoters",
+      "tool": "promoterscan",
+      "subcommand": "analyze",
+      "headline": "19,094 promoters, 67.6 % with a CpG island; 523 of 879 motifs enriched over shuffles (top KLF14, 2.67×); 402 positionally constrained",
+      "metrics": {
+        "promoters": 19094,
+        "HCP": 12138,
+        "motifs enriched": 523,
+        "positional motifs": 402
+      },
+      "command": "promoterscan analyze data/hg38_refseq_promoters.fa.gz data/JASPAR2024_CORE_vertebrates_nr.jaspar -j 4 --name hg38 RefSeq protein-coding promoters, JASPAR 2024 vertebrates -o examples/hg38_promoters",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 00:44:45",
+      "versions": {
+        "promoterscan": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2",
+        "biopython": "1.88"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "promoters",
+          "path": "data/hg38_refseq_promoters.fa.gz",
+          "sha256": "0b3aa7575fc2e998876a77c2b6e975b3a9ee9ea57deece3652fba58a502f8b0f",
+          "status": "match"
+        },
+        {
+          "role": "motifs",
+          "path": "data/JASPAR2024_CORE_vertebrates_nr.jaspar",
+          "sha256": "70b5935666510e814ee49b19bf26beff365e1ec8f0a7e295e83c6e962cbff85f",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "07-promoterscan/examples/six_promoters_scan",
+      "tool": "promoterscan",
+      "subcommand": "scan",
+      "headline": "52 sites of 14 motifs in 6 promoters; most frequent TBP (19 sites, 1.8 expected)",
+      "metrics": {
+        "sequences": 6,
+        "motifs": 14,
+        "sites": 52
+      },
+      "command": "promoterscan scan examples/core_promoters.fa data/JASPAR2024_CORE_vertebrates_nr.jaspar --tf TBP,NFYA,SP1,YY1,NRF1,ELK1,CREB1,ZNF143 --name six human core promoters -o examples/six_promoters_scan",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 00:44:47",
+      "versions": {
+        "promoterscan": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2",
+        "biopython": "1.88"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "sequences",
+          "path": "examples/core_promoters.fa",
+          "sha256": "27f07d39a889dec97bbc160a00db72578f41505d5a0403a0c9132709f9ac249f",
+          "status": "match"
+        },
+        {
+          "role": "motifs",
+          "path": "data/JASPAR2024_CORE_vertebrates_nr.jaspar",
+          "sha256": "70b5935666510e814ee49b19bf26beff365e1ec8f0a7e295e83c6e962cbff85f",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "08-proteinstability/examples/bacteriorhodopsin",
+      "tool": "proteinstability",
+      "subcommand": "protein",
+      "headline": "ProtParam set for P02945 pI 4.62, GRAVY 0.723, II 27.03",
+      "metrics": {
+        "proteins": 1,
+        "length": "262",
+        "Theoretical pI": "4.62",
+        "GRAVY": "0.723",
+        "Instability index": "27.03"
+      },
+      "command": "proteinstability protein data/proteomes/hsal.fasta.gz --id P02945 --name Bacteriorhodopsin -o examples/bacteriorhodopsin",
+      "command_source": "recorded",
+      "shell_safe": true,
+      "timestamp": "2026-12-07 02:16:18",
+      "versions": {
+        "proteinstability": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "sequences",
+          "path": "data/proteomes/hsal.fasta.gz",
+          "sha256": "e309e49a70255d704810cfde4db290e16b4b750cea38008522fa3660c12d2c4f",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "08-proteinstability/examples/four_human_proteins",
+      "tool": "proteinstability",
+      "subcommand": "protein",
+      "headline": "ProtParam set for P02768 pI 5.92, GRAVY -0.354, II 39.06; P04637 pI 6.33, GRAVY -0.756, II 73.59; P06454 pI 3.69, GRAVY -1.971, II 72.90; P68871 pI 6.74, GRAVY 0.014, II 6.16",
+      "metrics": {
+        "proteins": 4
+      },
+      "command": "proteinstability protein data/proteomes/human.fasta.gz --id P04637 --id P02768 --id P68871 --id P06454 --name Four human proteins -o examples/four_human_proteins",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 02:16:17",
+      "versions": {
+        "proteinstability": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "sequences",
+          "path": "data/proteomes/human.fasta.gz",
+          "sha256": "838c63c9ff2201f85ff2da11de8cde10afddf1657068c3d5a859e24996c9390b",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "08-proteinstability/examples/growth_temperature",
+      "tool": "proteinstability",
+      "subcommand": "compare",
+      "headline": "16 proteomes: IVYWREL fraction rises with growth temperature in 228 of 230 protein families; instability index ρ = -0.59 (p = 0.017)",
+      "metrics": {
+        "proteomes": 16,
+        "families": 230,
+        "IVYWREL fraction rising": 228
+      },
+      "command": "proteinstability compare data/proteomes/aaeo.fasta.gz data/proteomes/aful.fasta.gz data/proteomes/bsub.fasta.gz data/proteomes/cpsy.fasta.gz data/proteomes/dpsy.fasta.gz data/proteomes/ecoli.fasta.gz data/proteomes/hsal.fasta.gz data/proteomes/human.fasta.gz data/proteomes/mjan.fasta.gz data/proteomes/mtub.fasta.gz data/proteomes/pfal.fasta.gz data/proteomes/pfur.fasta.gz data/proteomes/ssol.fasta.gz data/proteomes/tmar.fasta.gz data/proteomes/tthe.fasta.gz data/proteomes/yeast.fasta.gz --meta data/organisms.tsv --trait ogt_c --name From 8 to 100 C: 16 reviewed proteomes -o examples/growth_temperature",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 02:16:09",
+      "versions": {
+        "proteinstability": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "proteomes[0]",
+          "path": "data/proteomes/aaeo.fasta.gz",
+          "sha256": "eebfc183a58d10e9bc8609a61f7c1eaa18f22ad3fd28988a19dac82b2cb6f606",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[1]",
+          "path": "data/proteomes/aful.fasta.gz",
+          "sha256": "ddcc7adcb2a0939a2298aa0eefde21128a7d999dafbc62cb07e512a756ce90c5",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[2]",
+          "path": "data/proteomes/bsub.fasta.gz",
+          "sha256": "04a94e6188c1d473a8f2753afc565fc8fe212aa10576de2d21e6a6f2ccc7b750",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[3]",
+          "path": "data/proteomes/cpsy.fasta.gz",
+          "sha256": "8b9c32ee7d7413f41db720ef4e28a6684a0c56484ce6e722ed92f3b5107e964b",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[4]",
+          "path": "data/proteomes/dpsy.fasta.gz",
+          "sha256": "571a727784a3b30e496792a8f79e0ee7d4cf0e35035628d827fc17f08df26e9d",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[5]",
+          "path": "data/proteomes/ecoli.fasta.gz",
+          "sha256": "09ecdb331f7d42635080ed3772cd45fcb42d75505ca7eddd3bf948a43fe3f3de",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[6]",
+          "path": "data/proteomes/hsal.fasta.gz",
+          "sha256": "e309e49a70255d704810cfde4db290e16b4b750cea38008522fa3660c12d2c4f",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[7]",
+          "path": "data/proteomes/human.fasta.gz",
+          "sha256": "838c63c9ff2201f85ff2da11de8cde10afddf1657068c3d5a859e24996c9390b",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[8]",
+          "path": "data/proteomes/mjan.fasta.gz",
+          "sha256": "5c5aedbb9497ca5e4ad8f037818f4f08c129a6b119146db5bdbda5233bb361c0",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[9]",
+          "path": "data/proteomes/mtub.fasta.gz",
+          "sha256": "f020c97d202e5cbcf4e650c2700abcda410d298a68752aabe5216e963fd23e48",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[10]",
+          "path": "data/proteomes/pfal.fasta.gz",
+          "sha256": "3d2d6e7400d2dd174b2884f72968a8aa576d285c66ced0e4010fcf513c95d759",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[11]",
+          "path": "data/proteomes/pfur.fasta.gz",
+          "sha256": "1031ddd62bdde0e16ee20d4e0fa5e6327a582adbba25e2f03dd6d8ff833ce5d5",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[12]",
+          "path": "data/proteomes/ssol.fasta.gz",
+          "sha256": "5ae10311183484a08a4343123019db727c22d900c28a5f46e40a47d99942a817",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[13]",
+          "path": "data/proteomes/tmar.fasta.gz",
+          "sha256": "0d28aedbfeaaa8fa184977e78117facb796b8c8a290b47293a7e524a8f5ec76b",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[14]",
+          "path": "data/proteomes/tthe.fasta.gz",
+          "sha256": "eca179fc10f2198236274cc53bc8b3a3ed2df886e5e5cc96964305ffab8ce6b9",
+          "status": "match"
+        },
+        {
+          "role": "proteomes[15]",
+          "path": "data/proteomes/yeast.fasta.gz",
+          "sha256": "a79040e8361638ba52d14199496b7abc667f97ce8b74684c8ab12ac00d2a99e5",
+          "status": "match"
+        },
+        {
+          "role": "meta",
+          "path": "data/organisms.tsv",
+          "sha256": "599f4ae413dd6cd74a89ec6ec0f041bcab9029b4aea56a8b2b1f1b46e6924af0",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "08-proteinstability/examples/human_proteome",
+      "tool": "proteinstability",
+      "subcommand": "profile",
+      "headline": "20,611 proteins: median pI 7.07, 77.7 % called unstable by the instability index",
+      "metrics": {
+        "proteins": 20611,
+        "median pI": 7.07363361120224,
+        "median GRAVY": -0.3623762376237623,
+        "unstable (II ≥ 40) %": 77.7
+      },
+      "command": "proteinstability profile data/proteomes/human.fasta.gz --name Human proteome (Swiss-Prot, 20,611 proteins) -o examples/human_proteome",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 02:15:59",
+      "versions": {
+        "proteinstability": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "proteins",
+          "path": "data/proteomes/human.fasta.gz",
+          "sha256": "838c63c9ff2201f85ff2da11de8cde10afddf1657068c3d5a859e24996c9390b",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "08-proteinstability/examples/meltome_tm",
+      "tool": "proteinstability",
+      "subcommand": "tm",
+      "headline": "instability index vs melting temperature, Spearman ρ: bsub 0.06, ecoli -0.12, human -0.30, yeast 0.06; best model composition (human, CV R² 0.24)",
+      "metrics": {
+        "organisms": 4,
+        "best CV R²": 0.23932405488442432,
+        "best predictor": "composition"
+      },
+      "command": "proteinstability tm data/meltome_tm.tsv.gz --name Sequence indices vs Meltome melting temperatures -o examples/meltome_tm",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 02:16:13",
+      "versions": {
+        "proteinstability": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "table",
+          "path": "data/meltome_tm.tsv.gz",
+          "sha256": "91b47c544d510c09a4706f3a0da0de2c83e797fd262861a7b0faf4f027809735",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/1000g_panel",
+      "tool": "biodataforge",
+      "subcommand": "tidy",
+      "headline": "rows with fewer cells than the widest row (padded): 2,504.",
+      "metrics": {
+        "columns": 4,
+        "issues": 2,
+        "findings": 3
+      },
+      "command": "biodataforge tidy data/tables/1000g_phase3.panel --name 1000 Genomes phase 3 sample panel -o examples/1000g_panel",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:31",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "table",
+          "path": "data/tables/1000g_phase3.panel",
+          "sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/apol1_two_builds",
+      "tool": "biodataforge",
+      "subcommand": "variants",
+      "headline": "On GRCh38 genes, where REF matches only 22.1 %, the same positions of phase3_chr22_APOL1_40kb fall in: CACNG2 1,431. No error is raised; only the gene names are wrong.",
+      "metrics": {
+        "VCF × reference": 4,
+        "findings": 7
+      },
+      "command": "biodataforge variants data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --genes GRCh37=data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz --genes GRCh38=data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --allow-name-match --name APOL1 in two 1000 Genomes call sets, two builds -o examples/apol1_two_builds",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:28",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "vcf[0]",
+          "path": "data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz",
+          "sha256": "633913bf270cb7d17119b7526cc69fcba47c7cafbf6df6bcaa701ae7f8072a7a",
+          "status": "match"
+        },
+        {
+          "role": "vcf[1]",
+          "path": "data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz",
+          "sha256": "c7eb43d2fd45ea0385abf4f181810de8a03b2b369b69a9de810cb9cc00ee1980",
+          "status": "match"
+        },
+        {
+          "role": "fasta[0]",
+          "path": "data/human_chr22/GRCh37_22_two_windows.fa",
+          "sha256": "d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc",
+          "status": "match"
+        },
+        {
+          "role": "fasta[1]",
+          "path": "data/human_chr22/GRCh38_chr22_two_windows.fa",
+          "sha256": "20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259",
+          "status": "match"
+        },
+        {
+          "role": "genes[0]",
+          "path": "data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+          "sha256": "2cf5ad26e04f1ec06628a05410804032fe6cfb6c50c31e5c66a2a7945d53a29e",
+          "status": "match"
+        },
+        {
+          "role": "genes[1]",
+          "path": "data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+          "sha256": "67b29b099ce895440235b1f6d9a85b2ee82218eb4c17bf045de0292fb3b1cc91",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/apol1_wrong_build",
+      "tool": "biodataforge",
+      "subcommand": "variants",
+      "headline": "phase3_chr22_APOL1_40kb was processed on GRCh38 because --build said so, but its REF alleles match GRCh38 for only 22.1 %. Every position, gene and region below is placed on the wrong sequence.",
+      "metrics": {
+        "VCF × reference": 2,
+        "findings": 5
+      },
+      "command": "biodataforge variants data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --genes GRCh37=data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz --genes GRCh38=data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --build GRCh38 --allow-name-match --name What happens when the build is assumed: GRCh37 variants on GRCh38 genes -o examples/apol1_wrong_build",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:30",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "vcf[0]",
+          "path": "data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz",
+          "sha256": "633913bf270cb7d17119b7526cc69fcba47c7cafbf6df6bcaa701ae7f8072a7a",
+          "status": "match"
+        },
+        {
+          "role": "fasta[0]",
+          "path": "data/human_chr22/GRCh37_22_two_windows.fa",
+          "sha256": "d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc",
+          "status": "match"
+        },
+        {
+          "role": "fasta[1]",
+          "path": "data/human_chr22/GRCh38_chr22_two_windows.fa",
+          "sha256": "20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259",
+          "status": "match"
+        },
+        {
+          "role": "genes[0]",
+          "path": "data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+          "sha256": "2cf5ad26e04f1ec06628a05410804032fe6cfb6c50c31e5c66a2a7945d53a29e",
+          "status": "match"
+        },
+        {
+          "role": "genes[1]",
+          "path": "data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+          "sha256": "67b29b099ce895440235b1f6d9a85b2ee82218eb4c17bf045de0292fb3b1cc91",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/chloroplast_genbank",
+      "tool": "biodataforge",
+      "subcommand": "annotation",
+      "headline": "On NC_000932, 98.8 % translate cleanly (1 no start codon).",
+      "metrics": {
+        "FASTA tested": 1,
+        "findings": 4
+      },
+      "command": "biodataforge annotation data/genbank/NC_000932.gb --proteins data/genbank/NC_000932.faa --name Arabidopsis thaliana chloroplast (NC_000932) -o examples/chloroplast_genbank",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:25",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "annotation",
+          "path": "data/genbank/NC_000932.gb",
+          "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480",
+          "status": "match"
+        },
+        {
+          "role": "proteins",
+          "path": "data/genbank/NC_000932.faa",
+          "sha256": "c5ad2beced64c36fdfc78e2df230473d8cc9c0713a3632f61de7130754fdbc20",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/human_mitochondrion",
+      "tool": "biodataforge",
+      "subcommand": "contigs",
+      "headline": "UCSC_hg38, 1000G_GRCh38, iGenomes_NCBI_GRCh38, Broad_b37 hold exactly the same sequence (identical digests), under 2 naming systems (e.g. chrM / MT): alias.tsv maps one to the other.",
+      "metrics": {
+        "sources": 5,
+        "findings": 2
+      },
+      "command": "biodataforge contigs UCSC_hg38=data/human_mt/UCSC_hg38_chrM.fa 1000G_GRCh38=data/human_mt/1000G_GRCh38_chrM.fa iGenomes_NCBI_GRCh38=data/human_mt/iGenomes_NCBI_GRCh38_chrM.fa Broad_b37=data/human_mt/Broad_b37_MT.fa UCSC_hg19=data/human_mt/UCSC_hg19_chrM.fa --name The human mitochondrion in five references -o examples/human_mitochondrion",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:24",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "fasta[0]",
+          "path": "data/human_mt/UCSC_hg38_chrM.fa",
+          "sha256": "3dad7de5894800cfbc8b9b2ffe2c7db3d1aadcf88b7734f8d9fe0823e8189e2e",
+          "status": "match"
+        },
+        {
+          "role": "fasta[1]",
+          "path": "data/human_mt/1000G_GRCh38_chrM.fa",
+          "sha256": "b02d627055166c7e1ca5ea04f8842a99cfd24ae850f17cce5e59cd117bafdef9",
+          "status": "match"
+        },
+        {
+          "role": "fasta[2]",
+          "path": "data/human_mt/iGenomes_NCBI_GRCh38_chrM.fa",
+          "sha256": "b02d627055166c7e1ca5ea04f8842a99cfd24ae850f17cce5e59cd117bafdef9",
+          "status": "match"
+        },
+        {
+          "role": "fasta[3]",
+          "path": "data/human_mt/Broad_b37_MT.fa",
+          "sha256": "9bf22385f899c616ac47999314da63e7b5359673f1457e7970bb4c2d42f84fa0",
+          "status": "match"
+        },
+        {
+          "role": "fasta[4]",
+          "path": "data/human_mt/UCSC_hg19_chrM.fa",
+          "sha256": "de4633f69780253ab22dbe6d3d759b1dbeafa9b6036d6e9a7883193baf847397",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/inspect_all",
+      "tool": "biodataforge",
+      "subcommand": "inspect",
+      "headline": "9 files inspected: 0 errors, 3 warnings; 4 of 14 file × FASTA pairs work as is",
+      "metrics": {
+        "files": 9,
+        "errors": 0,
+        "warnings": 3,
+        "file × FASTA fits": "4/14"
+      },
+      "command": "biodataforge inspect data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz data/human_chr22/GRCh37_22_two_windows.fa data/human_chr22/GRCh38_chr22_two_windows.fa data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz data/yeast/Ensembl_R64-1-1.genes.gtf.gz data/genbank/NC_000932.gb data/tables/1000g_phase3.panel --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --name Every committed file, checked -o examples/inspect_all",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:32",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "files[0]",
+          "path": "data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+          "sha256": "2cf5ad26e04f1ec06628a05410804032fe6cfb6c50c31e5c66a2a7945d53a29e",
+          "status": "match"
+        },
+        {
+          "role": "files[1]",
+          "path": "data/human_chr22/GRCh37_22_two_windows.fa",
+          "sha256": "d522f716bd4598e478d17d425e04a751af43b9e6971f8bb7076a00d413ef4adc",
+          "status": "match"
+        },
+        {
+          "role": "files[2]",
+          "path": "data/human_chr22/GRCh38_chr22_two_windows.fa",
+          "sha256": "20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259",
+          "status": "match"
+        },
+        {
+          "role": "files[3]",
+          "path": "data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+          "sha256": "67b29b099ce895440235b1f6d9a85b2ee82218eb4c17bf045de0292fb3b1cc91",
+          "status": "match"
+        },
+        {
+          "role": "files[4]",
+          "path": "data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz",
+          "sha256": "c7eb43d2fd45ea0385abf4f181810de8a03b2b369b69a9de810cb9cc00ee1980",
+          "status": "match"
+        },
+        {
+          "role": "files[5]",
+          "path": "data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz",
+          "sha256": "633913bf270cb7d17119b7526cc69fcba47c7cafbf6df6bcaa701ae7f8072a7a",
+          "status": "match"
+        },
+        {
+          "role": "files[6]",
+          "path": "data/yeast/Ensembl_R64-1-1.genes.gtf.gz",
+          "sha256": "3312f90aaf449a7be5ba16a1baa6f8c1f55471348c94d994c0d7a4b3fb407f99",
+          "status": "match"
+        },
+        {
+          "role": "files[7]",
+          "path": "data/genbank/NC_000932.gb",
+          "sha256": "a8b5d8239001f56a5b8b3ff047b10338b839329cf594aad36bfa4755a0dfb480",
+          "status": "match"
+        },
+        {
+          "role": "files[8]",
+          "path": "data/tables/1000g_phase3.panel",
+          "sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/yeast_annotation",
+      "tool": "biodataforge",
+      "subcommand": "annotation",
+      "headline": "On Ensembl_R64, 99.97 % of 6,692 coding transcripts translate cleanly (2 internal stop).",
+      "metrics": {
+        "FASTA tested": 3,
+        "findings": 8
+      },
+      "command": "biodataforge annotation data/yeast/Ensembl_R64-1-1.genes.gtf.gz --fasta Ensembl_R64=data/yeast/Ensembl_R64-1-1.fa.gz --fasta UCSC_sacCer3=data/large/UCSC_sacCer3.fa --fasta Ensembl_EF2=data/large/Ensembl_EF2.fa --alias examples/yeast_assemblies/alias.tsv --mito-code 3 --name Yeast R64 genes on three FASTA files -o examples/yeast_annotation",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:23",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "annotation",
+          "path": "data/yeast/Ensembl_R64-1-1.genes.gtf.gz",
+          "sha256": "3312f90aaf449a7be5ba16a1baa6f8c1f55471348c94d994c0d7a4b3fb407f99",
+          "status": "match"
+        },
+        {
+          "role": "fasta[0]",
+          "path": "data/yeast/Ensembl_R64-1-1.fa.gz",
+          "sha256": "fabe84042cf8d8c06b9cb3aa5e6073a3b39883a6a56e987fc3d49818ea449589",
+          "status": "match"
+        },
+        {
+          "role": "fasta[1]",
+          "path": "data/large/UCSC_sacCer3.fa",
+          "sha256": "e81d991d9a54de1570a868da6ff6496e070ddb3d68638f61f967068d2e49e27c",
+          "status": "missing"
+        },
+        {
+          "role": "fasta[2]",
+          "path": "data/large/Ensembl_EF2.fa",
+          "sha256": "6772fb62709abc7e4cff6b03f335c6225aba9b034c857a6177abc336a6a37051",
+          "status": "missing"
+        },
+        {
+          "role": "alias[0]",
+          "path": "examples/yeast_assemblies/alias.tsv",
+          "sha256": "63de67aa231a6036df010e8c3486632faef0221e573eb3a4abb8a77ec8ec11f9",
+          "status": "match"
+        }
+      ]
+    },
+    {
+      "id": "09-biodataforge/examples/yeast_assemblies",
+      "tool": "biodataforge",
+      "subcommand": "contigs",
+      "headline": "Ensembl_R64, UCSC_sacCer3, NCBI_build3.1 hold exactly the same 17 sequences (identical digests), under 2 naming systems (e.g. I / chrI): alias.tsv maps one to the other.",
+      "metrics": {
+        "sources": 4,
+        "findings": 4
+      },
+      "command": "biodataforge contigs Ensembl_R64=data/yeast/Ensembl_R64-1-1.fa.gz UCSC_sacCer3=data/large/UCSC_sacCer3.fa NCBI_build3.1=data/large/iGenomes_NCBI_build3.1.fa Ensembl_EF2=data/large/Ensembl_EF2.fa --check data/yeast/Ensembl_R64-1-1.genes.gtf.gz data/yeast/Ensembl_EF2.genes.gtf.gz --name One yeast genome, four downloads -o examples/yeast_assemblies",
+      "command_source": "recorded",
+      "shell_safe": false,
+      "timestamp": "2026-12-07 13:03:19",
+      "versions": {
+        "biodataforge": "0.1.0",
+        "python": "3.13.18",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "biopython": "1.88",
+        "matplotlib": "3.11.2"
+      },
+      "checks": {
+        "command": true,
+        "inputs hashed": true,
+        "parameters": true,
+        "tool version": true,
+        "library versions": true,
+        "timestamp": true
+      },
+      "unhashed": [],
+      "inputs": [
+        {
+          "role": "fasta[0]",
+          "path": "data/yeast/Ensembl_R64-1-1.fa.gz",
+          "sha256": "fabe84042cf8d8c06b9cb3aa5e6073a3b39883a6a56e987fc3d49818ea449589",
+          "status": "match"
+        },
+        {
+          "role": "fasta[1]",
+          "path": "data/large/UCSC_sacCer3.fa",
+          "sha256": "e81d991d9a54de1570a868da6ff6496e070ddb3d68638f61f967068d2e49e27c",
+          "status": "missing"
+        },
+        {
+          "role": "fasta[2]",
+          "path": "data/large/iGenomes_NCBI_build3.1.fa",
+          "sha256": "127896b113ba69d1efe61cf54758fd724104ae17bd98498654aecf6bbfaec3a6",
+          "status": "missing"
+        },
+        {
+          "role": "fasta[3]",
+          "path": "data/large/Ensembl_EF2.fa",
+          "sha256": "6772fb62709abc7e4cff6b03f335c6225aba9b034c857a6177abc336a6a37051",
+          "status": "missing"
+        },
+        {
+          "role": "check[0]",
+          "path": "data/yeast/Ensembl_R64-1-1.genes.gtf.gz",
+          "sha256": "3312f90aaf449a7be5ba16a1baa6f8c1f55471348c94d994c0d7a4b3fb407f99",
+          "status": "match"
+        },
+        {
+          "role": "check[1]",
+          "path": "data/yeast/Ensembl_EF2.genes.gtf.gz",
+          "sha256": "5d6e18d8c1c0b23342c907aba1b7335df8d1f7d45fdbc5e6579fca2a49457123",
+          "status": "match"
+        }
+      ]
+    }
+  ],
+  "rerun": [
+    {
+      "run": "01-genoqc/examples/arabidopsis_chloroplast",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 116,
+      "identical": 116,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 2.3,
+      "note": ""
+    },
+    {
+      "run": "01-genoqc/examples/demo_draft",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 634,
+      "identical": 634,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 4.1,
+      "note": "exit code 2 (the tool's verdict)"
+    },
+    {
+      "run": "01-genoqc/examples/ecoli_k12_10kb",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 101,
+      "identical": 101,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 2.2,
+      "note": ""
+    },
+    {
+      "run": "01-genoqc/examples/ypestis_pPCP1",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 101,
+      "identical": 101,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 2.1,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/bootstrap_support",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 955,
+      "identical": 955,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 3.4,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/methods_and_genes",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 73,
+      "identical": 73,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 1.3,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/ml_vs_nj",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 258,
+      "identical": 258,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "1/1",
+      "seconds": 1.3,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/mrbayes_consensus",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 440,
+      "identical": 440,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 2.8,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/mrbayes_convergence",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 431,
+      "identical": 431,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "6/6",
+      "seconds": 2.0,
+      "note": ""
+    },
+    {
+      "run": "03-orthologfinder/examples/chloroplast_rbh",
+      "tool": "OrthologFinder",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 27,
+      "identical": 27,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 2.9,
+      "note": ""
+    },
+    {
+      "run": "03-orthologfinder/examples/mycoplasma_groups",
+      "tool": "OrthologFinder",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 37,
+      "identical": 37,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 3.2,
+      "note": ""
+    },
+    {
+      "run": "03-orthologfinder/examples/mycoplasma_rbh",
+      "tool": "OrthologFinder",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 29,
+      "identical": 29,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 3.1,
+      "note": ""
+    },
+    {
+      "run": "04-evorate/examples/abalone_lysin",
+      "tool": "EvoRate",
+      "status": "rerun",
+      "verdict": "numbers drift",
+      "values compared": 49,
+      "identical": 46,
+      "within tolerance": 0,
+      "different": 3,
+      "text or structure different": 0,
+      "max relative difference": 7.192897344831996e-05,
+      "tables identical": "2/6",
+      "seconds": 11.9,
+      "note": ""
+    },
+    {
+      "run": "04-evorate/examples/chloroplast",
+      "tool": "EvoRate",
+      "status": "rerun",
+      "verdict": "numbers drift",
+      "values compared": 49,
+      "identical": 43,
+      "within tolerance": 1,
+      "different": 5,
+      "text or structure different": 0,
+      "max relative difference": 1.2406835580613095e-05,
+      "tables identical": "3/5",
+      "seconds": 6.5,
+      "note": ""
+    },
+    {
+      "run": "05-variantscope/examples/nygc30x_sites",
+      "tool": "VariantScope",
+      "status": "skipped",
+      "verdict": "input not on disk: data/large/nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz",
+      "values compared": 0,
+      "identical": 0,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": null,
+      "tables identical": "",
+      "seconds": 0.0,
+      "note": ""
+    },
+    {
+      "run": "05-variantscope/examples/phase3_populations",
+      "tool": "VariantScope",
+      "status": "skipped",
+      "verdict": "input not on disk: data/large/phase3_chr22_36-38Mb.vcf.gz",
+      "values compared": 0,
+      "identical": 0,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": null,
+      "tables identical": "",
+      "seconds": 0.0,
+      "note": ""
+    },
+    {
+      "run": "05-variantscope/examples/phase3_superpopulations",
+      "tool": "VariantScope",
+      "status": "skipped",
+      "verdict": "input not on disk: data/large/phase3_chr22_36-38Mb.vcf.gz",
+      "values compared": 0,
+      "identical": 0,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": null,
+      "tables identical": "",
+      "seconds": 0.0,
+      "note": ""
+    },
+    {
+      "run": "06-genenetwork/examples/functional_vs_physical",
+      "tool": "GeneNetwork",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 20,
+      "identical": 20,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "1/1",
+      "seconds": 19.1,
+      "note": ""
+    },
+    {
+      "run": "06-genenetwork/examples/physical_essential",
+      "tool": "GeneNetwork",
+      "status": "rerun",
+      "verdict": "numbers drift",
+      "values compared": 779,
+      "identical": 722,
+      "within tolerance": 56,
+      "different": 1,
+      "text or structure different": 0,
+      "max relative difference": 1.4777092864805987e-06,
+      "tables identical": "8/10",
+      "seconds": 89.2,
+      "note": ""
+    },
+    {
+      "run": "06-genenetwork/examples/string_essential",
+      "tool": "GeneNetwork",
+      "status": "rerun",
+      "verdict": "reproduced (within tolerance)",
+      "values compared": 778,
+      "identical": 723,
+      "within tolerance": 55,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 8.677443125523518e-08,
+      "tables identical": "8/10",
+      "seconds": 289.2,
+      "note": ""
+    },
+    {
+      "run": "06-genenetwork/examples/tp53_neighbourhood",
+      "tool": "GeneNetwork",
+      "status": "rerun",
+      "verdict": "reproduced (within tolerance)",
+      "values compared": 598,
+      "identical": 551,
+      "within tolerance": 47,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/7",
+      "seconds": 17.3,
+      "note": ""
+    },
+    {
+      "run": "07-promoterscan/examples/chr21_cpg_islands_ggf",
+      "tool": "PromoterScan",
+      "status": "skipped",
+      "verdict": "input not on disk: data/large/hg38/chr21.fa, data/large/refGene.txt",
+      "values compared": 0,
+      "identical": 0,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": null,
+      "tables identical": "",
+      "seconds": 0.0,
+      "note": ""
+    },
+    {
+      "run": "07-promoterscan/examples/hg38_cpg_islands_tj",
+      "tool": "PromoterScan",
+      "status": "skipped",
+      "verdict": "input not on disk: data/large/refGene.txt",
+      "values compared": 0,
+      "identical": 0,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": null,
+      "tables identical": "",
+      "seconds": 0.0,
+      "note": ""
+    },
+    {
+      "run": "07-promoterscan/examples/hg38_promoters",
+      "tool": "PromoterScan",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 718,
+      "identical": 718,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 511.5,
+      "note": ""
+    },
+    {
+      "run": "07-promoterscan/examples/six_promoters_scan",
+      "tool": "PromoterScan",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 117,
+      "identical": 117,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "3/3",
+      "seconds": 2.3,
+      "note": ""
+    },
+    {
+      "run": "08-proteinstability/examples/bacteriorhodopsin",
+      "tool": "ProteinStability",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 33,
+      "identical": 33,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "1/1",
+      "seconds": 1.9,
+      "note": ""
+    },
+    {
+      "run": "08-proteinstability/examples/four_human_proteins",
+      "tool": "ProteinStability",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 83,
+      "identical": 83,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "1/1",
+      "seconds": 3.7,
+      "note": ""
+    },
+    {
+      "run": "08-proteinstability/examples/growth_temperature",
+      "tool": "ProteinStability",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 436,
+      "identical": 436,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 15.2,
+      "note": ""
+    },
+    {
+      "run": "08-proteinstability/examples/human_proteome",
+      "tool": "ProteinStability",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 132,
+      "identical": 132,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "3/3",
+      "seconds": 8.7,
+      "note": ""
+    },
+    {
+      "run": "08-proteinstability/examples/meltome_tm",
+      "tool": "ProteinStability",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 404,
+      "identical": 404,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 7.8,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/1000g_panel",
+      "tool": "BioDataForge",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 41,
+      "identical": 41,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "3/3",
+      "seconds": 1.2,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/apol1_two_builds",
+      "tool": "BioDataForge",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 157,
+      "identical": 157,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "7/9",
+      "seconds": 3.3,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/apol1_wrong_build",
+      "tool": "BioDataForge",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 83,
+      "identical": 83,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "6/7",
+      "seconds": 2.3,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/chloroplast_genbank",
+      "tool": "BioDataForge",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 60,
+      "identical": 60,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "6/6",
+      "seconds": 1.4,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/human_mitochondrion",
+      "tool": "BioDataForge",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 205,
+      "identical": 205,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "6/6",
+      "seconds": 1.6,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/inspect_all",
+      "tool": "BioDataForge",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 289,
+      "identical": 289,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "3/3",
+      "seconds": 2.0,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/yeast_annotation",
+      "tool": "BioDataForge",
+      "status": "skipped",
+      "verdict": "input not on disk: data/large/UCSC_sacCer3.fa, data/large/Ensembl_EF2.fa",
+      "values compared": 0,
+      "identical": 0,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": null,
+      "tables identical": "",
+      "seconds": 0.0,
+      "note": ""
+    },
+    {
+      "run": "09-biodataforge/examples/yeast_assemblies",
+      "tool": "BioDataForge",
+      "status": "skipped",
+      "verdict": "input not on disk: data/large/UCSC_sacCer3.fa, data/large/iGenomes_NCBI_build3.1.fa …",
+      "values compared": 0,
+      "identical": 0,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": null,
+      "tables identical": "",
+      "seconds": 0.0,
+      "note": ""
+    }
+  ],
+  "meta": {
+    "command": "bioautoreport collect .. --exclude 10-bioautoreport --rerun --timeout 1800 --name 'bioinfo-challenge: 38 analyses of 9 tools, checked and repeated' -o examples/toolbox",
+    "inputs": {
+      "roots": [
+        ".."
+      ]
+    },
+    "parameters": {
+      "exclude": [
+        "10-bioautoreport"
+      ],
+      "rerun": true,
+      "only": [],
+      "rtol": 1e-06
+    },
+    "versions": {
+      "bioautoreport": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2",
+      "networkx": "3.7"
+    },
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+    "date": "2026-12-07 14:02:02"
+  }
+}

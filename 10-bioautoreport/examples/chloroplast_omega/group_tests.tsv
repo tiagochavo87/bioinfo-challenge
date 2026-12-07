@@ -1,0 +1,7 @@
+column	test	statistic	groups	n	p	effect	effect size	highest median	lowest median	q
+aa_identity	Kruskal-Wallis H	34.69322716224431	8	78	1.2771149214395941e-05	0.4505613917174586	epsilon²	Photosystem II (98.42)	Other / unknown function (77.28)	5.127406163282174e-05
+dN	Kruskal-Wallis H	34.018026066760285	8	78	1.7091353877607247e-05	0.4417925463215621	epsilon²	Other / unknown function (0.1287)	Photosystem II (0.007109)	5.127406163282174e-05
+omega	Kruskal-Wallis H	31.888235331350057	8	78	4.260000469733222e-05	0.41413292638116955	epsilon²	Other / unknown function (0.3106)	Photosystem II (0.02083)	8.520000939466446e-05
+codons	Kruskal-Wallis H	29.698942314177796	8	78	0.00010782323091421577	0.38570054953477656	epsilon²	RNA polymerase (875)	Photosystem II (61)	0.00016173484637132366
+ml_kappa	Kruskal-Wallis H	14.392464076008395	8	78	0.044625389100144734	0.1869151178702389	epsilon²	Photosystem II (4.959)	Other / unknown function (2.159)	0.05355046692017368
+dS	Kruskal-Wallis H	6.102801417991287	8	78	0.5277984366822519	0.07925716127261412	epsilon²	Other / unknown function (0.5845)	Photosystem II (0.3271)	0.5277984366822519

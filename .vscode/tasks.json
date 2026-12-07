@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge -e 10-bioautoreport",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge -e 10-bioautoreport"
       },
       "problemMatcher": []
     },
@@ -288,6 +288,27 @@
       "problemMatcher": []
     },
     {
+      "label": "BioAutoReport: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 10-bioautoreport/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 10-bioautoreport/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "BioAutoReport: one report over every example of tools 01-09",
+      "type": "shell",
+      "command": "../.venv/bin/bioautoreport collect .. --exclude 10-bioautoreport -o results/toolbox",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\bioautoreport collect .. --exclude 10-bioautoreport -o results/toolbox"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/10-bioautoreport"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -296,7 +317,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests 07-promoterscan/tests 08-proteinstability/tests 09-biodataforge/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests 07-promoterscan/tests 08-proteinstability/tests 09-biodataforge/tests 10-bioautoreport/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },

@@ -7,13 +7,13 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-9%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-10%20of%2010-2a9d8f)
 
 </div>
 
 > 💡 Each folder here starts from a concrete question a biologist would ask about their data,
 > and ends with a command-line tool, a test suite and a worked example on public sequences.
-> The whole set is being written in a two-week sprint.
+> The whole set was written in a two-week sprint, and the last tool checks the other nine.
 
 ## 🧭 Toolbox map
 
@@ -37,7 +37,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 
 #### 🗃️ Data & reporting
 - 🧹 **[BioDataForge](09-biodataforge/)** · `09` · ✅ *v0.1.0*: FASTA, GFF3, GTF, BED, genePred, GenBank, VCF and messy tables read into one model; contigs matched by sequence digest (MD5, GA4GH refget) rather than by name, every CDS translated on every candidate assembly, the build of a VCF detected from its REF alleles, normalisation identical to `bcftools norm` (310,472 records) and spreadsheet-mangled gene names caught. Finds that Ensembl EF2 shares chromosome names but not sequence with yeast R64 (15 % of genes translate), that hg19's chrM is not the rCRS, and that a GRCh37 VCF read as GRCh38 puts every APOL1 variant in CACNG2.
-- 📝 **BioAutoReport** · `10`: turns analysis outputs into figures and a reproducible write-up.
+- 📝 **[BioAutoReport](10-bioautoreport/)** · `10` · ✅ *v0.1.0*: one report over every analysis of the toolbox (key numbers per run, data lineage by SHA-256, inputs hashed again, provenance gaps, version matrix, replay scripts for bash and PowerShell, methods text), every analysis run again and compared value by value, and rank-based statistics with FDR for any table. Finds that the 107 inputs on disk all still match their reports, that 28 of 31 repeatable analyses reproduce and the other 3 (EvoRate ML, one GeneNetwork AUC) move only after the 5th digit, that one chloroplast GenBank is stored four times under two names, and that 23 of 34 recorded commands would break in a shell.
 
 ## 📐 House rules
 
@@ -46,7 +46,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 | 🧾 | Public data only | Every example cites its public source (NCBI accession, 1000 Genomes release, STRING version, Swiss-Prot release, published study) and how to download it |
 | ✅ | Tested before shipped | `pytest` runs on Python 3.10 and 3.12 for every push |
 | 📦 | One environment | A single `requirements.txt`, `.venv` and Docker image serve all ten folders |
-| 🔁 | Re-runnable | Reports record the input SHA-256, parameters and software versions |
+| 🔁 | Re-runnable | Reports record the input SHA-256, parameters and software versions; BioAutoReport checks them and runs every example again |
 
 <details>
 <summary>🧰 Libraries used across the toolbox</summary>
@@ -84,7 +84,7 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge
+pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability -e 09-biodataforge -e 10-bioautoreport
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
 pytest 02-phylocompare/tests -q       # should end with "45 passed"
@@ -95,6 +95,7 @@ pytest 06-genenetwork/tests -q        # should end with "44 passed"
 pytest 07-promoterscan/tests -q       # should end with "59 passed"
 pytest 08-proteinstability/tests -q   # should end with "46 passed"
 pytest 09-biodataforge/tests -q       # should end with "59 passed"
+pytest 10-bioautoreport/tests -q      # should end with "32 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
@@ -143,6 +144,12 @@ biodataforge variants data\human_chr22\phase3_chr22_APOL1_40kb.vcf.gz data\human
 start results\apol1\biodataforge_variants.html
 biodataforge contigs (Get-ChildItem data\human_mt\*.fa).FullName -o results\chrM
 cd ..
+
+cd 10-bioautoreport
+bioautoreport collect .. --exclude 10-bioautoreport -o results\toolbox
+start results\toolbox\bioautoreport_collect.html
+bioautoreport rerun .. --only 01-genoqc --only 04-evorate -o results\rerun   # runs analyses again (~1 min)
+cd ..
 ```
 
 If `Activate.ps1` is blocked ("execution of scripts is disabled"), run
@@ -180,7 +187,7 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 bioinfo-challenge/
 ├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
 ├── Dockerfile           single image for every project (includes BLAST+)
-├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, promoterscan-demo, proteinstability-demo, biodataforge-demo, docker-*
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, promoterscan-demo, proteinstability-demo, biodataforge-demo, bioautoreport-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
@@ -192,7 +199,8 @@ bioinfo-challenge/
 ├── 06-genenetwork/      project 06
 ├── 07-promoterscan/     project 07
 ├── 08-proteinstability/ project 08
-└── 09-biodataforge/     project 09
+├── 09-biodataforge/     project 09
+└── 10-bioautoreport/    project 10
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -200,4 +208,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪🟪🟪🟪⬜ <b>9 / 10</b> · next up: 📝 BioAutoReport</p>
+<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪🟪🟪🟪🟪 <b>10 / 10</b> · challenge complete</p>

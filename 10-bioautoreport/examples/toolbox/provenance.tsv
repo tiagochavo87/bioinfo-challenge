@@ -1,0 +1,39 @@
+run	tool	command	inputs hashed	parameters	tool version	library versions	timestamp	shell-safe command	unhashed inputs
+01-genoqc/examples/arabidopsis_chloroplast	GenoQC	False	True	True	True	False	True		0
+01-genoqc/examples/demo_draft	GenoQC	False	True	True	True	False	True		0
+01-genoqc/examples/ecoli_k12_10kb	GenoQC	False	True	True	True	False	True		0
+01-genoqc/examples/ypestis_pPCP1	GenoQC	False	True	True	True	False	True		0
+02-phylocompare/examples/bootstrap_support	PhyloCompare	True	True	True	True	True	True	True	0
+02-phylocompare/examples/methods_and_genes	PhyloCompare	True	True	True	True	True	True	True	0
+02-phylocompare/examples/ml_vs_nj	PhyloCompare	True	True	True	True	True	True	True	0
+02-phylocompare/examples/mrbayes_consensus	PhyloCompare	True	True	True	True	True	True	True	0
+02-phylocompare/examples/mrbayes_convergence	PhyloCompare	True	True	True	True	True	True	True	0
+03-orthologfinder/examples/chloroplast_rbh	OrthologFinder	True	True	True	True	True	False	True	0
+03-orthologfinder/examples/mycoplasma_groups	OrthologFinder	True	True	True	True	True	False	True	0
+03-orthologfinder/examples/mycoplasma_rbh	OrthologFinder	True	True	True	True	True	False	True	0
+04-evorate/examples/abalone_lysin	EvoRate	True	True	True	True	True	False	True	0
+04-evorate/examples/chloroplast	EvoRate	True	True	True	True	True	False	True	0
+05-variantscope/examples/nygc30x_sites	VariantScope	True	False	False	True	True	False	False	1
+05-variantscope/examples/phase3_populations	VariantScope	True	True	False	True	True	False	False	0
+05-variantscope/examples/phase3_superpopulations	VariantScope	True	True	False	True	True	False	False	0
+06-genenetwork/examples/functional_vs_physical	GeneNetwork	True	False	True	True	True	False	False	2
+06-genenetwork/examples/physical_essential	GeneNetwork	True	False	True	True	True	False	False	2
+06-genenetwork/examples/string_essential	GeneNetwork	True	False	True	True	True	False	False	2
+06-genenetwork/examples/tp53_neighbourhood	GeneNetwork	True	False	True	True	True	False	False	2
+07-promoterscan/examples/chr21_cpg_islands_ggf	PromoterScan	True	True	True	True	True	True	False	0
+07-promoterscan/examples/hg38_cpg_islands_tj	PromoterScan	True	True	True	True	True	True	False	0
+07-promoterscan/examples/hg38_promoters	PromoterScan	True	True	True	True	True	True	False	0
+07-promoterscan/examples/six_promoters_scan	PromoterScan	True	True	True	True	True	True	False	0
+08-proteinstability/examples/bacteriorhodopsin	ProteinStability	True	True	True	True	True	True	True	0
+08-proteinstability/examples/four_human_proteins	ProteinStability	True	True	True	True	True	True	False	0
+08-proteinstability/examples/growth_temperature	ProteinStability	True	True	True	True	True	True	False	0
+08-proteinstability/examples/human_proteome	ProteinStability	True	True	True	True	True	True	False	0
+08-proteinstability/examples/meltome_tm	ProteinStability	True	True	True	True	True	True	False	0
+09-biodataforge/examples/1000g_panel	BioDataForge	True	True	True	True	True	True	False	0
+09-biodataforge/examples/apol1_two_builds	BioDataForge	True	True	True	True	True	True	False	0
+09-biodataforge/examples/apol1_wrong_build	BioDataForge	True	True	True	True	True	True	False	0
+09-biodataforge/examples/chloroplast_genbank	BioDataForge	True	True	True	True	True	True	False	0
+09-biodataforge/examples/human_mitochondrion	BioDataForge	True	True	True	True	True	True	False	0
+09-biodataforge/examples/inspect_all	BioDataForge	True	True	True	True	True	True	False	0
+09-biodataforge/examples/yeast_annotation	BioDataForge	True	True	True	True	True	True	False	0
+09-biodataforge/examples/yeast_assemblies	BioDataForge	True	True	True	True	True	True	False	0

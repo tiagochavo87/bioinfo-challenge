@@ -1,0 +1,207 @@
+{
+  "summary": {
+    "runs": 11,
+    "repeated": 11,
+    "reproduced": 9
+  },
+  "findings": [
+    "**9 of 11** repeated runs reproduce their committed JSON (9 bit-for-bit, 0 within a relative tolerance of 1e-06); 3,207 values compared.",
+    "abalone_lysin, chloroplast: only floating-point numbers move (largest relative difference 7.2e-05); no category, count or label changes. Typical of numerical optimisation run with other library versions."
+  ],
+  "runs": [
+    {
+      "run": "01-genoqc/examples/arabidopsis_chloroplast",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 116,
+      "identical": 116,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 2.5,
+      "note": ""
+    },
+    {
+      "run": "01-genoqc/examples/demo_draft",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 634,
+      "identical": 634,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 4.2,
+      "note": "exit code 2 (the tool's verdict)"
+    },
+    {
+      "run": "01-genoqc/examples/ecoli_k12_10kb",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 101,
+      "identical": 101,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 2.4,
+      "note": ""
+    },
+    {
+      "run": "01-genoqc/examples/ypestis_pPCP1",
+      "tool": "GenoQC",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 101,
+      "identical": 101,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "2/2",
+      "seconds": 2.3,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/bootstrap_support",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 955,
+      "identical": 955,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 3.9,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/methods_and_genes",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 73,
+      "identical": 73,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 1.5,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/ml_vs_nj",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 258,
+      "identical": 258,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "1/1",
+      "seconds": 1.5,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/mrbayes_consensus",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 440,
+      "identical": 440,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "5/5",
+      "seconds": 3.1,
+      "note": ""
+    },
+    {
+      "run": "02-phylocompare/examples/mrbayes_convergence",
+      "tool": "PhyloCompare",
+      "status": "rerun",
+      "verdict": "identical",
+      "values compared": 431,
+      "identical": 431,
+      "within tolerance": 0,
+      "different": 0,
+      "text or structure different": 0,
+      "max relative difference": 0.0,
+      "tables identical": "6/6",
+      "seconds": 2.4,
+      "note": ""
+    },
+    {
+      "run": "04-evorate/examples/abalone_lysin",
+      "tool": "EvoRate",
+      "status": "rerun",
+      "verdict": "numbers drift",
+      "values compared": 49,
+      "identical": 46,
+      "within tolerance": 0,
+      "different": 3,
+      "text or structure different": 0,
+      "max relative difference": 7.192897344831996e-05,
+      "tables identical": "2/6",
+      "seconds": 14.6,
+      "note": ""
+    },
+    {
+      "run": "04-evorate/examples/chloroplast",
+      "tool": "EvoRate",
+      "status": "rerun",
+      "verdict": "numbers drift",
+      "values compared": 49,
+      "identical": 43,
+      "within tolerance": 1,
+      "different": 5,
+      "text or structure different": 0,
+      "max relative difference": 1.2406835580613095e-05,
+      "tables identical": "3/5",
+      "seconds": 9.9,
+      "note": ""
+    }
+  ],
+  "meta": {
+    "command": "bioautoreport rerun .. --exclude 10-bioautoreport --only 01-genoqc --only 02-phylocompare --only 04-evorate --name 'Quick check: GenoQC, PhyloCompare and EvoRate run again' -o examples/rerun_quick",
+    "inputs": {
+      "roots": [
+        ".."
+      ]
+    },
+    "parameters": {
+      "only": [
+        "01-genoqc",
+        "02-phylocompare",
+        "04-evorate"
+      ],
+      "timeout": 900,
+      "rtol": 1e-06
+    },
+    "versions": {
+      "bioautoreport": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "biopython": "1.88",
+      "matplotlib": "3.11.2",
+      "networkx": "3.7"
+    },
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+    "date": "2026-12-07 13:42:49"
+  }
+}

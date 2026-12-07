@@ -1,0 +1,12 @@
+run	tool	status	verdict	values compared	identical	within tolerance	different	text or structure different	max relative difference	tables identical	seconds	note
+01-genoqc/examples/arabidopsis_chloroplast	GenoQC	rerun	identical	116	116	0	0	0	0.0	2/2	2.5	
+01-genoqc/examples/demo_draft	GenoQC	rerun	identical	634	634	0	0	0	0.0	2/2	4.2	exit code 2 (the tool's verdict)
+01-genoqc/examples/ecoli_k12_10kb	GenoQC	rerun	identical	101	101	0	0	0	0.0	2/2	2.4	
+01-genoqc/examples/ypestis_pPCP1	GenoQC	rerun	identical	101	101	0	0	0	0.0	2/2	2.3	
+02-phylocompare/examples/bootstrap_support	PhyloCompare	rerun	identical	955	955	0	0	0	0.0	5/5	3.9	
+02-phylocompare/examples/methods_and_genes	PhyloCompare	rerun	identical	73	73	0	0	0	0.0	5/5	1.5	
+02-phylocompare/examples/ml_vs_nj	PhyloCompare	rerun	identical	258	258	0	0	0	0.0	1/1	1.5	
+02-phylocompare/examples/mrbayes_consensus	PhyloCompare	rerun	identical	440	440	0	0	0	0.0	5/5	3.1	
+02-phylocompare/examples/mrbayes_convergence	PhyloCompare	rerun	identical	431	431	0	0	0	0.0	6/6	2.4	
+04-evorate/examples/abalone_lysin	EvoRate	rerun	numbers drift	49	46	0	3	0	7.192897344831996e-05	2/6	14.6	
+04-evorate/examples/chloroplast	EvoRate	rerun	numbers drift	49	43	1	5	0	1.2406835580613095e-05	3/5	9.9	

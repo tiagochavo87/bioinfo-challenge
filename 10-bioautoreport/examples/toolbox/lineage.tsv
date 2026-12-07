@@ -1,0 +1,73 @@
+file	sha256	bytes	runs	tools	used by	copies	stored as
+A_thaliana.gb = NC_000932.gb	a8b5d8239001	305622.0	5	4	BioDataForge, EvoRate, GenoQC, OrthologFinder	4	01-genoqc/data/NC_000932.gb · 03-orthologfinder/data/chloroplast/A_thaliana.gb · 04-evorate/data/chloroplast/A_thaliana.gb · 09-biodataforge/data/genbank/NC_000932.gb
+1000g_phase3.panel	b4023dc6ee2d	55156.0	4	2	BioDataForge, VariantScope	2	05-variantscope/data/1000g_phase3.panel · 09-biodataforge/data/tables/1000g_phase3.panel
+N_tabacum.gb	25c5b39fd25d	331860.0	2	2	EvoRate, OrthologFinder	2	03-orthologfinder/data/chloroplast/N_tabacum.gb · 04-evorate/data/chloroplast/N_tabacum.gb
+pythonidae_ml.nex	b23041a17f92	2278.0	4	1	PhyloCompare	1	02-phylocompare/data/pythonidae_ml.nex
+9606.protein.links.v12.0.min700.txt.gz	6323c0f380cb	1576641.0	3	1	GeneNetwork	1	06-genenetwork/data/9606.protein.links.v12.0.min700.txt.gz
+human.fasta.gz	838c63c9ff22	7336598.0	3	1	ProteinStability	1	08-proteinstability/data/proteomes/human.fasta.gz
+phase3_chr22_APOL1_40kb.vcf.gz	633913bf270c	274352.0	3	1	BioDataForge	1	09-biodataforge/data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz
+GRCh37_22_two_windows.fa	d522f716bd45	81382.0	3	1	BioDataForge	1	09-biodataforge/data/human_chr22/GRCh37_22_two_windows.fa
+GRCh38_chr22_two_windows.fa	20c6bd852350	81388.0	3	1	BioDataForge	1	09-biodataforge/data/human_chr22/GRCh38_chr22_two_windows.fa
+Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz	2cf5ad26e04f	12472.0	3	1	BioDataForge	1	09-biodataforge/data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz
+UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz	67b29b099ce8	10145.0	3	1	BioDataForge	1	09-biodataforge/data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz
+Ensembl_R64-1-1.genes.gtf.gz	3312f90aaf44	590965.0	3	1	BioDataForge	1	09-biodataforge/data/yeast/Ensembl_R64-1-1.genes.gtf.gz
+concatenated_nj.nwk	ddd43ea88790	1405.0	2	1	PhyloCompare	1	02-phylocompare/data/gene_trees/concatenated_nj.nwk
+run1.t.gz	8a819f311abe	36118.0	2	1	PhyloCompare	1	02-phylocompare/data/mrbayes/run1.t.gz
+run2.t.gz	3f9ffc1af744	35968.0	2	1	PhyloCompare	1	02-phylocompare/data/mrbayes/run2.t.gz
+run3.t.gz	5cdf0792d3d6	36084.0	2	1	PhyloCompare	1	02-phylocompare/data/mrbayes/run3.t.gz
+run4.t.gz	730aaef2b723	35921.0	2	1	PhyloCompare	1	02-phylocompare/data/mrbayes/run4.t.gz
+M_gallisepticum.faa.gz	887c06ff4ac8	189885.0	2	1	OrthologFinder	1	03-orthologfinder/data/mycoplasma/M_gallisepticum.faa.gz
+M_genitalium.faa.gz	5c974cd96e43	115998.0	2	1	OrthologFinder	1	03-orthologfinder/data/mycoplasma/M_genitalium.faa.gz
+phase3_chr22_36-38Mb.vcf.gz	684a0c6c7223		2	1	VariantScope	1	05-variantscope/data/large/phase3_chr22_36-38Mb.vcf.gz
+9606.protein.physical.links.v12.0.min400.txt.gz	736da130e36a	1331828.0	2	1	GeneNetwork	1	06-genenetwork/data/9606.protein.physical.links.v12.0.min400.txt.gz
+CEGv2.txt	1b1df46f829e	15088.0	2	1	GeneNetwork	1	06-genenetwork/data/CEGv2.txt
+NEGv1.txt	18a6b37a8f18	21712.0	2	1	GeneNetwork	1	06-genenetwork/data/NEGv1.txt
+refGene.txt	744a69749c29		2	1	PromoterScan	1	07-promoterscan/data/large/refGene.txt
+JASPAR2024_CORE_vertebrates_nr.jaspar	70b593566651	283814.0	2	1	PromoterScan	1	07-promoterscan/data/JASPAR2024_CORE_vertebrates_nr.jaspar
+hsal.fasta.gz	e309e49a7025	103097.0	2	1	ProteinStability	1	08-proteinstability/data/proteomes/hsal.fasta.gz
+nygc30x_chr22_APOL1_40kb.sites.vcf.gz	c7eb43d2fd45	75182.0	2	1	BioDataForge	1	09-biodataforge/data/human_chr22/nygc30x_chr22_APOL1_40kb.sites.vcf.gz
+Ensembl_R64-1-1.fa.gz	fabe84042cf8	3645630.0	2	1	BioDataForge	1	09-biodataforge/data/yeast/Ensembl_R64-1-1.fa.gz
+UCSC_sacCer3.fa	e81d991d9a54		2	1	BioDataForge	1	09-biodataforge/data/large/UCSC_sacCer3.fa
+Ensembl_EF2.fa	6772fb62709a		2	1	BioDataForge	1	09-biodataforge/data/large/Ensembl_EF2.fa
+1000G_GRCh38_chrM.fa = iGenomes_NCBI_GRCh38_chrM.fa	b02d62705516	16852.0	1	1	BioDataForge	2	09-biodataforge/data/human_mt/1000G_GRCh38_chrM.fa · 09-biodataforge/data/human_mt/iGenomes_NCBI_GRCh38_chrM.fa
+demo_draft.fasta	931c8ce30a96	156624.0	1	1	GenoQC	1	01-genoqc/examples/demo_draft.fasta
+ecoli_k12_first10kb.fasta	b84a8b3c3e71	10268.0	1	1	GenoQC	1	01-genoqc/data/ecoli_k12_first10kb.fasta
+NC_005816.fna	ecf45b132b98	9853.0	1	1	GenoQC	1	01-genoqc/data/NC_005816.fna
+pythonidae_ml_bootstraps.nwk.gz	1003d72e1c0e	24657.0	1	1	PhyloCompare	1	02-phylocompare/data/pythonidae_ml_bootstraps.nwk.gz
+pythonidae_mrbayes_con.nex	e99990961de5	3411.0	1	1	PhyloCompare	1	02-phylocompare/data/pythonidae_mrbayes_con.nex
+pythonidae_beast_mcc.nex	b2473d718228	21973.0	1	1	PhyloCompare	1	02-phylocompare/data/pythonidae_beast_mcc.nex
+12S_nj.nwk	7bbf9c74e647	1386.0	1	1	PhyloCompare	1	02-phylocompare/data/gene_trees/12S_nj.nwk
+16S_nj.nwk	179d71ddce6a	1358.0	1	1	PhyloCompare	1	02-phylocompare/data/gene_trees/16S_nj.nwk
+CR_nj.nwk	40b5db87cd4b	1382.0	1	1	PhyloCompare	1	02-phylocompare/data/gene_trees/CR_nj.nwk
+CYTB_nj.nwk	7783eda3c7a5	1413.0	1	1	PhyloCompare	1	02-phylocompare/data/gene_trees/CYTB_nj.nwk
+M_agalactiae.faa.gz	71bcbb1957c1	190583.0	1	1	OrthologFinder	1	03-orthologfinder/data/mycoplasma/M_agalactiae.faa.gz
+M_hyopneumoniae.faa.gz	9d8092ed56b2	166033.0	1	1	OrthologFinder	1	03-orthologfinder/data/mycoplasma/M_hyopneumoniae.faa.gz
+lysin.fasta	426458c53c3c	10708.0	1	1	EvoRate	1	04-evorate/data/lysin/lysin.fasta
+A_thaliana__N_tabacum.orthologs.tsv	7b0baf96f6ce	11887.0	1	1	EvoRate	1	04-evorate/data/chloroplast/A_thaliana__N_tabacum.orthologs.tsv
+nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz	5fde57a23e66		1	1	VariantScope	1	05-variantscope/data/large/nygc30x_chr22_35.6-37.6Mb.sites.vcf.gz
+chr21.fa	a44cf4cd4f6c		1	1	PromoterScan	1	07-promoterscan/data/large/hg38/chr21.fa
+hg38_refseq_promoters.fa.gz	0b3aa7575fc2	9593111.0	1	1	PromoterScan	1	07-promoterscan/data/hg38_refseq_promoters.fa.gz
+core_promoters.fa	27f07d39a889	9450.0	1	1	PromoterScan	1	07-promoterscan/examples/core_promoters.fa
+aaeo.fasta.gz	eebfc183a58d	160769.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/aaeo.fasta.gz
+aful.fasta.gz	ddcc7adcb2a0	172162.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/aful.fasta.gz
+bsub.fasta.gz	04a94e6188c1	841395.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/bsub.fasta.gz
+cpsy.fasta.gz	8b9c32ee7d74	98054.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/cpsy.fasta.gz
+dpsy.fasta.gz	571a727784a3	71379.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/dpsy.fasta.gz
+ecoli.fasta.gz	09ecdb331f7d	941733.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/ecoli.fasta.gz
+mjan.fasta.gz	5c5aedbb9497	339813.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/mjan.fasta.gz
+mtub.fasta.gz	f020c97d202e	527384.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/mtub.fasta.gz
+pfal.fasta.gz	3d2d6e7400d2	169155.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/pfal.fasta.gz
+pfur.fasta.gz	1031ddd62bdd	105364.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/pfur.fasta.gz
+ssol.fasta.gz	5ae103111834	103917.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/ssol.fasta.gz
+tmar.fasta.gz	0d28aedbfeaa	126102.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/tmar.fasta.gz
+tthe.fasta.gz	eca179fc10f2	94584.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/tthe.fasta.gz
+yeast.fasta.gz	a79040e83616	1957354.0	1	1	ProteinStability	1	08-proteinstability/data/proteomes/yeast.fasta.gz
+organisms.tsv	599f4ae413dd	1112.0	1	1	ProteinStability	1	08-proteinstability/data/organisms.tsv
+meltome_tm.tsv.gz	91b47c544d51	4842268.0	1	1	ProteinStability	1	08-proteinstability/data/meltome_tm.tsv.gz
+NC_000932.faa	c5ad2beced64	33600.0	1	1	BioDataForge	1	09-biodataforge/data/genbank/NC_000932.faa
+UCSC_hg38_chrM.fa	3dad7de58948	16852.0	1	1	BioDataForge	1	09-biodataforge/data/human_mt/UCSC_hg38_chrM.fa
+Broad_b37_MT.fa	9bf22385f899	16850.0	1	1	BioDataForge	1	09-biodataforge/data/human_mt/Broad_b37_MT.fa
+UCSC_hg19_chrM.fa	de4633f69780	16854.0	1	1	BioDataForge	1	09-biodataforge/data/human_mt/UCSC_hg19_chrM.fa
+alias.tsv	63de67aa231a	992.0	1	1	BioDataForge	1	09-biodataforge/examples/yeast_assemblies/alias.tsv
+iGenomes_NCBI_build3.1.fa	127896b113ba		1	1	BioDataForge	1	09-biodataforge/data/large/iGenomes_NCBI_build3.1.fa
+Ensembl_EF2.genes.gtf.gz	5d6e18d8c1c0	476853.0	1	1	BioDataForge	1	09-biodataforge/data/yeast/Ensembl_EF2.genes.gtf.gz
