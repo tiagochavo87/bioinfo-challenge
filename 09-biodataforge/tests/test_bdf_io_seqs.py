@@ -25,6 +25,15 @@ def test_scan_fasta_and_fai(tmp_path):
     assert fai_text(df) == "s1\t9\t14\t5\t6\ns2\t6\t29\t4\t5\n"   # what samtools faidx writes
 
 
+def test_crlf_fai_matches_samtools(tmp_path):
+    # samtools faidx 1.19 on this file: the \r is part of each line, so linewidth = bases + 2
+    p = tmp_path / "crlf.fa"
+    p.write_bytes(b">s1 first one\r\nACGTN\r\nacgt\r\n>s2\r\nGGGG\r\nCC\r\n")
+    df = scan_fasta(p)
+    assert list(df.length) == [9, 6] and df.n_count[0] == 1
+    assert fai_text(df) == "s1\t9\t15\t5\t7\ns2\t6\t33\t4\t6\n"
+
+
 def test_irregular_lines_are_not_indexable(tmp_path):
     df = scan_fasta(write(tmp_path, "b.fa", ">s\nACG\nACGTA\nAC\n"))
     assert not df.attrs["indexable"]

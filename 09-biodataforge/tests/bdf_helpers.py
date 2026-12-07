@@ -31,7 +31,7 @@ TOY_GTF = "".join("\t".join(x) + "\n" for x in [
 
 def write(tmp: Path, name: str, text: str) -> Path:
     p = tmp / name
-    p.write_text(text, encoding="utf-8")
+    p.write_text(text, encoding="utf-8", newline="\n")   # LF on every platform
     return p
 
 

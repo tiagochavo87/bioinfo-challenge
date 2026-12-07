@@ -94,7 +94,7 @@ pytest 05-variantscope/tests -q       # should end with "49 passed"
 pytest 06-genenetwork/tests -q        # should end with "44 passed"
 pytest 07-promoterscan/tests -q       # should end with "59 passed"
 pytest 08-proteinstability/tests -q   # should end with "46 passed"
-pytest 09-biodataforge/tests -q       # should end with "59 passed"
+pytest 09-biodataforge/tests -q       # should end with "60 passed"
 pytest 10-bioautoreport/tests -q      # should end with "32 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast

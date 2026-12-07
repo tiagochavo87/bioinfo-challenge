@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Formats](https://img.shields.io/badge/formats-FASTA%20%C2%B7%20GFF3%20%C2%B7%20GTF%20%C2%B7%20BED%20%C2%B7%20genePred%20%C2%B7%20GenBank%20%C2%B7%20VCF%20%C2%B7%20TSV-5b3fa8)
 ![Validated](https://img.shields.io/badge/samtools%20%C2%B7%20gffread%20%C2%B7%20bcftools%20norm%20%C2%B7%20bedtools-identical-008a17)
-![Tests](https://img.shields.io/badge/tests-59-2a9d8f)
+![Tests](https://img.shields.io/badge/tests-60-2a9d8f)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 <img src="docs/img/biodataforge_card.png" alt="BioDataForge summary" width="900">
@@ -148,7 +148,7 @@ Every command writes one self-contained HTML file (figures and data embedded; it
 | **`bcftools norm -m -any -f`** | phase 3, 10 Mb: 308,792 → 310,472 records (1,580 split, 28 left-shifted, 414 trimmed); NYGC 30x 10 Mb: 473,183; both 40 kb windows; **identical, including INFO and genotypes**. 58,600 indels re-spelled at their right-most equivalent position all returned to the original spelling |
 | **bedtools intersect** | 473,183 variants against hg38 RefSeq: 53,420 inside a transcript and 1,998 inside a CDS, same sets |
 
-The 59 tests (no external tools needed) cover digests and the `.fai` on Windows line endings and gzip, every annotation reader and writer on a toy genome with known answers (both strands, phases, stop codons peeled and joined, 0- and 1-based starts), translation statuses and genetic codes, multi-allelic splitting with Number=A/R/G fields, left-alignment cases from Tan et al., build detection, substitution and indel counts between contig versions (synthetic and hg19 chrM), the report blocks, region classes, table tidying and spreadsheet gene names, every command end to end, a non-UTF-8 locale, LF output, and the headline numbers of the committed examples.
+The 60 tests (no external tools needed) cover digests and the `.fai` on Windows line endings and gzip, every annotation reader and writer on a toy genome with known answers (both strands, phases, stop codons peeled and joined, 0- and 1-based starts), translation statuses and genetic codes, multi-allelic splitting with Number=A/R/G fields, left-alignment cases from Tan et al., build detection, substitution and indel counts between contig versions (synthetic and hg19 chrM), the report blocks, region classes, table tidying and spreadsheet gene names, every command end to end, a non-UTF-8 locale, LF output, and the headline numbers of the committed examples.
 
 ---
 
@@ -161,7 +161,7 @@ cd X:\bioinfo-challenge-git
 .\.venv\Scripts\Activate.ps1
 pip install --no-deps -e 09-biodataforge   # once, to add the biodataforge command
 
-pytest 09-biodataforge\tests -q             # should end with "59 passed"
+pytest 09-biodataforge\tests -q             # should end with "60 passed"
 
 cd 09-biodataforge
 # which build is each VCF on, and which genes do the variants hit?
@@ -218,7 +218,7 @@ Labels are optional (`LABEL=PATH`; the file name is used otherwise). Useful opti
 ├── examples/          the reports above (HTML, Markdown, JSON, TSV, PNG) and conversions
 ├── scripts/           fetch_data.py · validate.py · make_card.py
 ├── docs/              validation.md, figures
-└── tests/             59 tests
+└── tests/             60 tests
 ```
 
 ---
