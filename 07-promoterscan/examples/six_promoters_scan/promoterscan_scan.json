@@ -1,0 +1,179 @@
+{
+  "sequences": 6,
+  "motifs": 14,
+  "sites": 52,
+  "pvalue": 0.0001,
+  "background": "input composition",
+  "top_motifs": [
+    {
+      "motif": "MA0108.3",
+      "tf": "TBP",
+      "consensus": "TATAAAA",
+      "length": 7,
+      "threshold": 10.77,
+      "sites": 19,
+      "expected_by_chance": 1.7928000000000002,
+      "seqs": 6
+    },
+    {
+      "motif": "MA0079.5",
+      "tf": "SP1",
+      "consensus": "GGGGCGGGG",
+      "length": 9,
+      "threshold": 10.7,
+      "sites": 13,
+      "expected_by_chance": 1.7904,
+      "seqs": 4
+    },
+    {
+      "motif": "MA0088.2",
+      "tf": "ZNF143",
+      "consensus": "TACCCACAATGCAttG",
+      "length": 16,
+      "threshold": 0.63,
+      "sites": 5,
+      "expected_by_chance": 1.782,
+      "seqs": 4
+    },
+    {
+      "motif": "MA0095.4",
+      "tf": "Yy1",
+      "consensus": "CAAAATGG",
+      "length": 8,
+      "threshold": 10.11,
+      "sites": 4,
+      "expected_by_chance": 1.7916,
+      "seqs": 2
+    },
+    {
+      "motif": "MA0060.4",
+      "tf": "NFYA",
+      "consensus": "CCAATCAG",
+      "length": 8,
+      "threshold": 9.9,
+      "sites": 2,
+      "expected_by_chance": 1.7916,
+      "seqs": 2
+    },
+    {
+      "motif": "MA0028.3",
+      "tf": "ELK1",
+      "consensus": "ACCGGAAGT",
+      "length": 9,
+      "threshold": 9.75,
+      "sites": 2,
+      "expected_by_chance": 1.7904,
+      "seqs": 2
+    },
+    {
+      "motif": "MA1957.1",
+      "tf": "HOXB2::ELK1",
+      "consensus": "aCCGGAAGTcATTA",
+      "length": 14,
+      "threshold": 7.79,
+      "sites": 2,
+      "expected_by_chance": 1.7844,
+      "seqs": 2
+    },
+    {
+      "motif": "MA0506.3",
+      "tf": "Nrf1",
+      "consensus": "CTGCGCcTGCGC",
+      "length": 12,
+      "threshold": 9.95,
+      "sites": 2,
+      "expected_by_chance": 1.7868000000000002,
+      "seqs": 1
+    },
+    {
+      "motif": "MA0018.5",
+      "tf": "CREB1",
+      "consensus": "TGATGTCA",
+      "length": 8,
+      "threshold": 10.43,
+      "sites": 1,
+      "expected_by_chance": 1.7916,
+      "seqs": 1
+    },
+    {
+      "motif": "MA1932.2",
+      "tf": "ELK1::HOXB13",
+      "consensus": "ACCGGAAGTtGTAAA",
+      "length": 15,
+      "threshold": 6.41,
+      "sites": 1,
+      "expected_by_chance": 1.7832000000000001,
+      "seqs": 1
+    },
+    {
+      "motif": "MA1933.2",
+      "tf": "ELK1::SREBF2",
+      "consensus": "CCGGAAGTgGCGTGA",
+      "length": 15,
+      "threshold": 7.97,
+      "sites": 1,
+      "expected_by_chance": 1.7832000000000001,
+      "seqs": 1
+    },
+    {
+      "motif": "MA1931.1",
+      "tf": "ELK1::HOXA1",
+      "consensus": "ACCGGAAGTAATTA",
+      "length": 14,
+      "threshold": 8.06,
+      "sites": 0,
+      "expected_by_chance": 1.7844,
+      "seqs": 0
+    },
+    {
+      "motif": "MA1954.2",
+      "tf": "FOXO1::ELK1",
+      "consensus": "atcAACAGGAAGT",
+      "length": 13,
+      "threshold": 8.94,
+      "sites": 0,
+      "expected_by_chance": 1.7856,
+      "seqs": 0
+    },
+    {
+      "motif": "MA1958.2",
+      "tf": "HOXD12::ELK1",
+      "consensus": "CGGAAGTCGTAAA",
+      "length": 13,
+      "threshold": 2.71,
+      "sites": 0,
+      "expected_by_chance": 1.7856,
+      "seqs": 0
+    }
+  ],
+  "meta": {
+    "command": "promoterscan scan examples/core_promoters.fa data/JASPAR2024_CORE_vertebrates_nr.jaspar --tf TBP,NFYA,SP1,YY1,NRF1,ELK1,CREB1,ZNF143 --name six human core promoters -o examples/six_promoters_scan",
+    "inputs": {
+      "sequences": {
+        "path": "examples/core_promoters.fa",
+        "sha256": "27f07d39a889dec97bbc160a00db72578f41505d5a0403a0c9132709f9ac249f"
+      },
+      "motifs": {
+        "path": "data/JASPAR2024_CORE_vertebrates_nr.jaspar",
+        "sha256": "70b5935666510e814ee49b19bf26beff365e1ec8f0a7e295e83c6e962cbff85f"
+      }
+    },
+    "parameters": {
+      "tf": "TBP,NFYA,SP1,YY1,NRF1,ELK1,CREB1,ZNF143",
+      "pvalue": 0.0001,
+      "pseudocount": 0.8,
+      "uniform": false,
+      "mask_lowercase": false
+    },
+    "versions": {
+      "promoterscan": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2",
+      "biopython": "1.88"
+    },
+    "date": "2026-12-07 00:44:47"
+  }
+}

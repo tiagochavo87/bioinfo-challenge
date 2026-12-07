@@ -1,0 +1,58 @@
+{
+  "criteria": "Gardiner-Garden & Frommer 1987 (>=200 bp, GC > 50 %, o/e > 0.6)",
+  "sequences": 1,
+  "total_bp": 46709983,
+  "islands": 1589,
+  "island_bp": 677842,
+  "median_length": 321.0,
+  "mask_lower": true,
+  "tss_overlap": [
+    {
+      "label": "protein-coding gene TSSs",
+      "n": 215,
+      "covered": 127,
+      "pct": 59.06976744186046
+    },
+    {
+      "label": "random positions",
+      "n": 215,
+      "covered": 6,
+      "pct": 2.7906976744186047
+    }
+  ],
+  "meta": {
+    "command": "promoterscan cpg data/large/hg38/chr21.fa --criteria ggf --mask-lowercase --tss data/large/refGene.txt --name hg38 chr21, Gardiner-Garden & Frommer -o examples/chr21_cpg_islands_ggf",
+    "inputs": {
+      "sequences": {
+        "path": "data/large/hg38/chr21.fa",
+        "sha256": "a44cf4cd4f6cb2565f7fc4520f3f3d908ec3dfa05de1f50d4ed655b0f640a207"
+      },
+      "tss": {
+        "path": "data/large/refGene.txt",
+        "sha256": "744a69749c2928801a734b04097c5fff8ac41c1273ca9ffa9145bb586a043cd8"
+      }
+    },
+    "parameters": {
+      "criteria": "ggf",
+      "rules": {
+        "min_len": 200,
+        "gc": 0.5,
+        "oe": 0.6,
+        "strict": true,
+        "gap": 0
+      },
+      "mask_lower": true,
+      "flank": 500
+    },
+    "versions": {
+      "promoterscan": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2",
+      "biopython": "1.88"
+    },
+    "date": "2026-12-07 00:54:24"
+  }
+}

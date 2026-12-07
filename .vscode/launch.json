@@ -193,6 +193,37 @@
         "${workspaceFolder}/06-genenetwork/results/${fileBasenameNoExtension}"
       ],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "PromoterScan: TATA, NF-Y and SP1 in human promoters (committed data)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "promoterscan",
+      "cwd": "${workspaceFolder}/07-promoterscan",
+      "args": [
+        "analyze",
+        "data/hg38_refseq_promoters.fa.gz",
+        "data/JASPAR2024_CORE_vertebrates_nr.jaspar",
+        "--tf",
+        "TBP,NFYA,SP1,YY1,NRF1,ELK1,CREB1,ZNF143",
+        "-o",
+        "results/key_motifs"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "PromoterScan: CpG islands in the FASTA open in editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "promoterscan",
+      "cwd": "${workspaceFolder}/07-promoterscan",
+      "args": [
+        "cpg",
+        "${file}",
+        "-o",
+        "${workspaceFolder}/07-promoterscan/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
     }
   ]
 }

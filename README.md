@@ -7,7 +7,7 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-6%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-7%20of%2010-5b3fa8)
 
 </div>
 
@@ -30,7 +30,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 #### 🧬 Variation & regulation
 - 🔎 **[VariantScope](05-variantscope/)** · `05` · ✅ *v0.1.0*: VCF statistics in pure Python (matches bcftools stats), Ts/Tv by FILTER, 96-channel spectra, per-sample QC, F<sub>ST</sub>, π, Tajima's D and PCA; region fetch over HTTP via tabix.
 - 🕸️ **[GeneNetwork](06-genenetwork/)** · `06` · ✅ *v0.1.0*: STRING, BioGRID or edge lists; exact betweenness and every other centrality (match igraph), hubs and bottlenecks, Louvain modules and module roles, robustness to hub removal, and gene-set tests (essential genes are central: AUC 0.93).
-- 🎛️ **PromoterScan** · `07`: finds CpG islands and transcription factor binding motifs upstream of genes.
+- 🎛️ **[PromoterScan](07-promoterscan/)** · `07` · ✅ *v0.1.0*: promoters cut around annotated TSSs, CpG islands (Gardiner-Garden & Frommer, Takai & Jones) from a gene to a whole genome, CpG promoter classes, JASPAR motif scanning with exact p-values (matches Biopython), enrichment over shuffles and preferred positions (TATA box at −26 bp in 19,094 human promoters).
 
 #### 🧫 Proteins
 - 💧 **ProteinStability** · `08`: hydropathy (GRAVY), isoelectric point and instability index.
@@ -51,7 +51,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 <details>
 <summary>🧰 Libraries used across the toolbox</summary>
 
-Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only) · python-igraph (GeneNetwork validation only)
+Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only) · python-igraph (GeneNetwork validation only) · pyJASPAR (exporting the JASPAR 2024 matrices only)
 
 External tools: NCBI BLAST+ (native, in the toolbox Docker image or via `ncbi/blast`) · DIAMOND (optional)
 
@@ -84,7 +84,7 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork
+pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
 pytest 02-phylocompare/tests -q       # should end with "45 passed"
@@ -92,6 +92,7 @@ pytest 03-orthologfinder/tests -q     # "26 passed, 2 skipped" (27 passed if BLA
 pytest 04-evorate/tests -q            # should end with "29 passed"
 pytest 05-variantscope/tests -q       # should end with "49 passed"
 pytest 06-genenetwork/tests -q        # should end with "44 passed"
+pytest 07-promoterscan/tests -q       # should end with "59 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
@@ -122,6 +123,11 @@ cd ..
 cd 06-genenetwork
 genenetwork analyze data\9606.protein.links.v12.0.min700.txt.gz --info data\9606.protein.info.v12.0.names.txt.gz --aliases data\9606.protein.aliases.v12.0.genes.txt.gz --gene-set essential=data\CEGv2.txt --control non_essential=data\NEGv1.txt -o results\essential
 start results\essential\genenetwork_report.html
+cd ..
+
+cd 07-promoterscan
+promoterscan analyze data\hg38_refseq_promoters.fa.gz data\JASPAR2024_CORE_vertebrates_nr.jaspar --tf "TBP,NFYA,SP1,YY1,NRF1,ELK1,CREB1,ZNF143" -j 4 -o results\key_motifs
+start results\key_motifs\promoterscan_report.html
 cd ..
 ```
 
@@ -160,7 +166,7 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 bioinfo-challenge/
 ├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
 ├── Dockerfile           single image for every project (includes BLAST+)
-├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, docker-*
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, promoterscan-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
@@ -169,7 +175,8 @@ bioinfo-challenge/
 ├── 03-orthologfinder/   project 03
 ├── 04-evorate/          project 04
 ├── 05-variantscope/     project 05
-└── 06-genenetwork/      project 06
+├── 06-genenetwork/      project 06
+└── 07-promoterscan/     project 07
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -177,4 +184,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪⬜⬜⬜⬜ <b>6 / 10</b> · next up: 🎛️ PromoterScan</p>
+<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪🟪⬜⬜⬜ <b>7 / 10</b> · next up: 💧 ProteinStability</p>

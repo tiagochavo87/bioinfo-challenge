@@ -1,0 +1,54 @@
+{
+  "criteria": "Takai & Jones 2002 (>=500 bp, GC >= 55 %, o/e >= 0.65)",
+  "sequences": 24,
+  "total_bp": 3088269832,
+  "islands": 25076,
+  "island_bp": 22368594,
+  "median_length": 780.0,
+  "mask_lower": true,
+  "tss_overlap": [
+    {
+      "label": "protein-coding gene TSSs",
+      "n": 19094,
+      "covered": 11532,
+      "pct": 60.395935896093015
+    },
+    {
+      "label": "random positions",
+      "n": 19094,
+      "covered": 341,
+      "pct": 1.7859013302608149
+    }
+  ],
+  "meta": {
+    "command": "promoterscan cpg data/large/hg38 --criteria tj --mask-lowercase --tss data/large/refGene.txt --name hg38, 24 chromosomes, Takai-Jones -o examples/hg38_cpg_islands_tj",
+    "inputs": {
+      "tss": {
+        "path": "data/large/refGene.txt",
+        "sha256": "744a69749c2928801a734b04097c5fff8ac41c1273ca9ffa9145bb586a043cd8"
+      }
+    },
+    "parameters": {
+      "criteria": "tj",
+      "rules": {
+        "min_len": 500,
+        "gc": 0.55,
+        "oe": 0.65,
+        "strict": false,
+        "gap": 100
+      },
+      "mask_lower": true,
+      "flank": 500
+    },
+    "versions": {
+      "promoterscan": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2",
+      "biopython": "1.88"
+    },
+    "date": "2026-12-07 00:54:05"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "scores": {
+    "motifs": 879,
+    "positions_compared": 158204018,
+    "max_abs_diff": 3.0517578125e-05,
+    "sites_promoterscan": 25465,
+    "sites_biopython": 25463,
+    "sites_shared": 25463,
+    "seconds_promoterscan": 31.068106174468994,
+    "seconds_biopython": 10.118561267852783
+  },
+  "pvalues": [
+    {
+      "motif": "MA1501.2",
+      "tf": "HOXB7",
+      "length": 7,
+      "threshold": 10.96,
+      "threshold_biopython": 10.93383060064609,
+      "empirical_fpr": 9.5e-05
+    },
+    {
+      "motif": "MA0490.3",
+      "tf": "JUNB",
+      "length": 9,
+      "threshold": 10.34,
+      "threshold_biopython": 10.3394637030866,
+      "empirical_fpr": 0.0001005
+    },
+    {
+      "motif": "MA0778.2",
+      "tf": "NFKB2",
+      "length": 11,
+      "threshold": 8.9,
+      "threshold_biopython": 8.908811436208666,
+      "empirical_fpr": 9.75e-05
+    },
+    {
+      "motif": "MA0905.2",
+      "tf": "HOXC10",
+      "length": 9,
+      "threshold": 10.74,
+      "threshold_biopython": 10.726781447786806,
+      "empirical_fpr": 9.75e-05
+    },
+    {
+      "motif": "MA0104.5",
+      "tf": "MYCN",
+      "length": 8,
+      "threshold": 10.98,
+      "threshold_biopython": 10.956728345584168,
+      "empirical_fpr": 7.4e-05
+    },
+    {
+      "motif": "MA0142.1",
+      "tf": "Pou5f1::Sox2",
+      "length": 15,
+      "threshold": 8.85,
+      "threshold_biopython": 8.822955750041707,
+      "empirical_fpr": 9.875e-05
+    },
+    {
+      "motif": "MA1715.1",
+      "tf": "ZNF707",
+      "length": 15,
+      "threshold": 6.75,
+      "threshold_biopython": 6.721350287690953,
+      "empirical_fpr": 8.825e-05
+    },
+    {
+      "motif": "MA0056.3",
+      "tf": "MZF1",
+      "length": 8,
+      "threshold": 10.71,
+      "threshold_biopython": 10.701846189079404,
+      "empirical_fpr": 9.7e-05
+    },
+    {
+      "motif": "MA1602.2",
+      "tf": "ZSCAN29",
+      "length": 11,
+      "threshold": 9.2,
+      "threshold_biopython": 9.16912320485092,
+      "empirical_fpr": 9.575e-05
+    },
+    {
+      "motif": "MA1126.2",
+      "tf": "FOS::JUN",
+      "length": 10,
+      "threshold": 10.35,
+      "threshold_biopython": 10.329283540071906,
+      "empirical_fpr": 0.00010025
+    },
+    {
+      "motif": "MA0745.3",
+      "tf": "SNAI2",
+      "length": 8,
+      "threshold": 10.55,
+      "threshold_biopython": 10.552416484107603,
+      "empirical_fpr": 0.00010275
+    },
+    {
+      "motif": "MA0772.2",
+      "tf": "IRF7",
+      "length": 13,
+      "threshold": 6.36,
+      "threshold_biopython": 6.3681845659931895,
+      "empirical_fpr": 9.575e-05
+    },
+    {
+      "motif": "MA1941.2",
+      "tf": "ETV2::FIGLA",
+      "length": 13,
+      "threshold": 9.38,
+      "threshold_biopython": 9.37967668883006,
+      "empirical_fpr": 8.875e-05
+    },
+    {
+      "motif": "MA1541.2",
+      "tf": "NR6A1",
+      "length": 14,
+      "threshold": 9.07,
+      "threshold_biopython": 9.069686524815431,
+      "empirical_fpr": 9.65e-05
+    },
+    {
+      "motif": "MA0114.5",
+      "tf": "HNF4A",
+      "length": 9,
+      "threshold": 9.98,
+      "threshold_biopython": 9.961600065801875,
+      "empirical_fpr": 9.575e-05
+    },
+    {
+      "motif": "MA1597.1",
+      "tf": "ZNF528",
+      "length": 17,
+      "threshold": 5.31,
+      "threshold_biopython": 5.311503183710229,
+      "empirical_fpr": 9.775e-05
+    },
+    {
+      "motif": "MA0492.2",
+      "tf": "JUND",
+      "length": 11,
+      "threshold": 8.45,
+      "threshold_biopython": 8.457706517570927,
+      "empirical_fpr": 0.0001035
+    },
+    {
+      "motif": "MA0632.3",
+      "tf": "TCFL5",
+      "length": 8,
+      "threshold": 11.25,
+      "threshold_biopython": 11.205422294702856,
+      "empirical_fpr": 7.5e-05
+    },
+    {
+      "motif": "MA0046.3",
+      "tf": "HNF1A",
+      "length": 13,
+      "threshold": 7.92,
+      "threshold_biopython": 7.914065780706039,
+      "empirical_fpr": 9.95e-05
+    },
+    {
+      "motif": "MA0798.3",
+      "tf": "RFX3",
+      "length": 16,
+      "threshold": -0.02,
+      "threshold_biopython": -0.022600171885045484,
+      "empirical_fpr": 9.8e-05
+    },
+    {
+      "motif": "MA0857.1",
+      "tf": "Rarb",
+      "length": 16,
+      "threshold": -5.74,
+      "threshold_biopython": -5.774175597922863,
+      "empirical_fpr": 9.875e-05
+    },
+    {
+      "motif": "MA0604.1",
+      "tf": "Atf1",
+      "length": 8,
+      "threshold": 11.07,
+      "threshold_biopython": 11.030341673790502,
+      "empirical_fpr": 9.825e-05
+    },
+    {
+      "motif": "MA0818.2",
+      "tf": "BHLHE22",
+      "length": 10,
+      "threshold": 9.7,
+      "threshold_biopython": 9.678123087900488,
+      "empirical_fpr": 0.0001055
+    },
+    {
+      "motif": "MA0474.4",
+      "tf": "Erg",
+      "length": 10,
+      "threshold": 10.3,
+      "threshold_biopython": 10.287349140497597,
+      "empirical_fpr": 9.225e-05
+    },
+    {
+      "motif": "MA0690.3",
+      "tf": "TBX21",
+      "length": 10,
+      "threshold": 9.8,
+      "threshold_biopython": 9.776377574945869,
+      "empirical_fpr": 0.0001045
+    }
+  ],
+  "cpg": null
+}

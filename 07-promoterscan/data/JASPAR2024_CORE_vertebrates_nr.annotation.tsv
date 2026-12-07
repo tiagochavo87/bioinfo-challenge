@@ -1,0 +1,880 @@
+motif	tf	class	family	species	data_type	uniprot
+MA0002.3	Runx1	Runt domain factors	Runt-related factors	10090	ChIP-seq	Q01196
+MA0003.5	TFAP2A	Basic helix-span-helix factors (bHSH)	AP-2	9606	ChIP-seq	P05549
+MA0004.1	Arnt	Basic helix-loop-helix factors (bHLH)	PAS domain factors	10090	SELEX	P53762
+MA0006.2	Ahr::Arnt	Basic helix-loop-helix factors (bHLH); Basic helix-loop-helix factors (bHLH)	PAS domain factors; PAS domain factors	10090	SELEX	P30561; P53762
+MA0007.4	Ar	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	10090	HT-SELEX	P19091
+MA0009.2	TBXT	T-Box factors	Brachyury-related factors	9606	HT-SELEX	O15178
+MA0014.4	PAX5	Paired box factors	Paired domain only	9606	ChIP-seq	Q02548
+MA0017.3	NR2F1	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P10589
+MA0018.5	CREB1	Basic leucine zipper factors (bZIP)	CREB-related factors	9606	ChIP-seq	P16220
+MA0019.2	Ddit3::Cebpa	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	CEBP-related; CEBP-related	10116	SELEX	P05554; Q62857
+MA0024.3	E2F1	Fork head/winged helix factors	E2F	9606	HT-SELEX	Q01094
+MA0025.3	NFIL3	Basic leucine zipper factors (bZIP)	CEBP-related	9606	ChIP-seq	Q16649
+MA0027.3	EN1	Homeo domain factors	NK	9606	HT-SELEX	Q05925
+MA0028.3	ELK1	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	P19419
+MA0029.2	Mecom	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10090	SELEX	A4QPC8
+MA0030.2	FOXF2	Fork head/winged helix factors	FOX	9606	SELEX	Q12947
+MA0031.2	FOXD1	Fork head/winged helix factors	FOX	9606	SELEX	Q16676
+MA0032.2	FOXC1	Fork head/winged helix factors	FOX	9606	HT-SELEX	Q12948
+MA0033.2	FOXL1	Fork head/winged helix factors	FOX	9606	HT-SELEX	Q12952
+MA0035.5	GATA1	Other C4 zinc finger-type factors	C4-GATA-related	9606	ChIP-seq	P15976
+MA0036.4	GATA2	Other C4 zinc finger-type factors	C4-GATA-related	9606	ChIP-seq	P23769
+MA0037.5	Gata3	Other C4 zinc finger-type factors	C4-GATA-related	10090		P23772
+MA0038.3	GFI1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q99684
+MA0039.5	KLF4	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	O43474
+MA0040.2	Foxq1	Fork head/winged helix factors	FOX	10116	SELEX	Q63244
+MA0041.3	FOXD3	Fork head/winged helix factors	FOX	9606	CAP-SELEX	Q9UJU5
+MA0042.2	FOXI1	Fork head/winged helix factors	FOX	9606	HT-SELEX	Q12951
+MA0043.4	HLF	Basic leucine zipper factors (bZIP)	CEBP-related	9606	ChIP-seq	Q16534
+MA0046.3	HNF1A	Homeo domain factors	POU domain factors	9606	HT-SELEX	P20823
+MA0047.4	FOXA2	Fork head/winged helix factors	FOX	9606	ChIP-seq	Q9Y261
+MA0048.3	NHLH1	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q02575
+MA0050.4	Irf1	Tryptophan cluster factors	Interferon-regulatory factors	10090		P15314
+MA0051.2	IRF2	Tryptophan cluster factors	Interferon-regulatory factors	9606	SELEX	P14316
+MA0052.5	MEF2A	MADS box factors	Regulators of differentiation	9606	ChIP-seq	Q02078
+MA0056.3	MZF1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P28698
+MA0058.4	MAX	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	P61244
+MA0059.2	MAX::MYC	Basic helix-loop-helix factors (bHLH); Basic helix-loop-helix factors (bHLH)	bHLH-ZIP; bHLH-ZIP	9606	SELEX	P01106; P61244
+MA0060.4	NFYA	Heteromeric CCAAT-binding factors	Heteromeric CCAAT-binding	9606	ChIP-seq	P23511
+MA0062.4	GABPA	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	Q06546
+MA0063.3	NKX2-5	Homeo domain factors	NK	9606	ChIP-seq	P52952
+MA0065.3	Pparg::Rxra	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1); RXR-related receptors (NR2)	10090	ChIP-seq	P28700; P37238
+MA0066.2	PPARG	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	SELEX	P37231
+MA0067.3	PAX2	Paired box factors	Paired domain only	9606	CAP-SELEX	Q02962
+MA0068.2	PAX4	Paired box factors	Paired plus homeo domain	9606	HT-SELEX	O43316
+MA0069.1	PAX6	Paired box factors	Paired plus homeo domain	9606	SELEX	P26367
+MA0070.2	PBX1	Homeo domain factors	TALE-type homeo domain factors	9606	SELEX	P40424
+MA0071.1	RORA	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	SELEX	P35398
+MA0072.2	RORA	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	SELEX	P35398
+MA0073.2	RREB1	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	SELEX	Q92766
+MA0074.1	RXRA::VDR	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2); Thyroid hormone receptor-related factors (NR1)	9606	SELEX	P11473; P19793
+MA0075.4	PRRX2	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q99811
+MA0076.3	ELK4	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	P28324
+MA0077.2	SOX9	High-mobility group (HMG) domain factors	SOX-related factors	9606	SELEX	P48436
+MA0078.3	Sox17	High-mobility group (HMG) domain factors	SOX-related factors	10090		Q61473
+MA0079.5	SP1	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	P08047
+MA0080.7	Spi1	Tryptophan cluster factors	Ets-related	10090		P17433
+MA0081.3	SPIB	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	Q01892
+MA0083.3	SRF	MADS box factors	Responders to external signals (SRF/RLM1)	9606	HT-SELEX	P11831
+MA0084.2	SRY	High-mobility group (HMG) domain factors	SOX-related factors	9606	SELEX	Q05066
+MA0087.3	Sox5	High-mobility group (HMG) domain factors	SOX-related factors	10090		P35710
+MA0088.2	ZNF143	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	P52747
+MA0089.3	MAFG::NFE2L1	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Maf-related; Jun-related	9606	ChIP-seq	Q14494
+MA0090.4	TEAD1	TEA domain factors	TEF-1-related factors	9606	ChIP-seq	P28347
+MA0091.2	TAL1::TCF3	Basic helix-loop-helix factors (bHLH); Basic helix-loop-helix factors (bHLH)	Tal-related; E2A	9606	SELEX	P15923; P17542
+MA0092.2	Hand1::Tcf3	Basic helix-loop-helix factors (bHLH); Basic helix-loop-helix factors (bHLH)	Tal-related; E2A	10090	SELEX	P15806; Q64279
+MA0093.4	USF1	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	P22415
+MA0095.4	Yy1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090		Q00899
+MA0098.4	ETS1	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	P14921
+MA0099.4	FOS::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P01100; P05412
+MA0100.4	MYB	Tryptophan cluster factors	Myb/SANT domain factors	9606	ChIP-seq	P10242
+MA0101.1	REL	Rel homology region (RHR) factors	NF-kappaB-related factors	9606	SELEX	Q04864
+MA0102.5	CEBPA	Basic leucine zipper factors (bZIP)	CEBP-related	9606	ChIP-seq	P49715
+MA0103.4	ZEB1	Homeo domain factors	HD-ZF factors	9606	ChIP-seq	P37275
+MA0104.5	MYCN	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	P04198
+MA0105.4	NFKB1	Rel homology region (RHR) factors	NF-kappaB-related factors	9606	HT-SELEX	P19838
+MA0106.3	TP53	p53 domain factors	p53-related factors	9606	HT-SELEX	P04637
+MA0107.1	RELA	Rel homology region (RHR) factors	NF-kappaB-related factors	9606	SELEX	Q04206
+MA0108.3	TBP	TATA-binding proteins	TBP-related factors			P20226
+MA0111.1	Spz1	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	10090	SELEX	Q99MY0
+MA0112.4	ESR1	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	9606	HT-SELEX	P03372
+MA0113.4	NR3C1	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	9606	HT-SELEX	P04150
+MA0114.5	HNF4A	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	ChIP-seq	P41235
+MA0115.1	NR1H2::RXRA	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1); RXR-related receptors (NR2)	9606	SELEX	P19793; P55055
+MA0116.1	Znf423	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10116	SELEX	O08961
+MA0117.3	Mafb	Basic leucine zipper factors (bZIP)	Maf-related	10090	HT-SELEX	P54841
+MA0119.1	NFIC::TLX1	SMAD/NF-1 DNA-binding domain factors; Homeo domain factors	Nuclear factor 1; NK	9606	SELEX	P08651; P31314
+MA0122.4	Nkx3-2	Homeo domain factors	NK	10090	ChIP-seq	P97503
+MA0124.3	Nkx3-1	Homeo domain factors	NK	10090	HT-SELEX	P97436
+MA0125.2	Nobox	Homeo domain factors	Paired-related HD factors	10090	SELEX	Q8VIH1
+MA0130.1	ZNF354C	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	SELEX	Q86Y25
+MA0131.3	HINFP	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	HT-SELEX	Q9BQA5
+MA0132.3	PDX1	Homeo domain factors	HOX	9606	HT-SELEX	P52945
+MA0135.2	Lhx3	Homeo domain factors	HD-LIM	10090	SELEX	P50481
+MA0136.4	Elf5	Tryptophan cluster factors	Ets-related	10090		Q8VDK3
+MA0137.4	STAT1	STAT domain factors	STAT factors	9606	ChIP-seq	P42224
+MA0138.3	REST	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q13127
+MA0139.2	CTCF	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P49711
+MA0140.3	GATA1::TAL1	Other C4 zinc finger-type factors; Basic helix-loop-helix factors (bHLH)	C4-GATA-related; Tal-related	9606	ChIP-seq	P15976; P17542
+MA0141.4	ESRRB	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	9606	HT-SELEX	O95718
+MA0142.1	Pou5f1::Sox2	Homeo domain factors; High-mobility group (HMG) domain factors	POU domain factors; SOX-related factors	10090	ChIP-seq	P20263; P48432
+MA0143.5	SOX2	High-mobility group (HMG) domain factors	SOX-related factors	9606	ChIP-seq	P48431
+MA0144.3	STAT3	STAT domain factors	STAT factors	9606	ChIP-seq	P40763
+MA0145.2	Tfcp2l1	Grainyhead domain factors	CP2-related factors	10090	ChIP-seq	Q3UNW5
+MA0146.3	Zfx	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090	ChIP-seq	P17012
+MA0147.4	MYC	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	P01106
+MA0148.5	FOXA1	Fork head/winged helix factors	FOX	9606	ChIP-seq	P55317
+MA0149.1	EWSR1-FLI1	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	F1JVV7; F1JVV8
+MA0150.3	Nfe2l2	Basic leucine zipper factors (bZIP)	Jun-related	10090	ChIP-seq	Q60795
+MA0151.1	Arid3a	ARID	ARID-related	10090	SELEX	Q62431
+MA0152.3	Nfatc2	Rel homology region (RHR) factors	NFAT-related factors	10090		Q60591
+MA0153.2	HNF1B	Homeo domain factors	POU domain factors	9606	HT-SELEX	P35680
+MA0154.5	EBF1	Rel homology region (RHR) factors	Early B-Cell Factor-related factors	9606	ChIP-seq	Q9UH73
+MA0155.1	INSM1	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	COMPILED	Q01101
+MA0156.4	FEV	Tryptophan cluster factors	Ets-related	9606	CAP-SELEX	Q99581
+MA0157.4	Foxo3	Fork head/winged helix factors	FOX	10090		Q9WVH4
+MA0158.2	HOXA5	Homeo domain factors	HOX	9606	HT-SELEX	P20719
+MA0159.1	RARA::RXRA	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1); RXR-related receptors (NR2)	9606	COMPILED	P10276; P19793
+MA0160.3	NR4A2	Nuclear receptors with C4 zinc fingers	NGFI-B-related receptors (NR4)	9606	CAP-SELEX	P43354
+MA0161.3	NFIC	SMAD/NF-1 DNA-binding domain factors	Nuclear factor 1	9606	ChIP-seq	P08651
+MA0162.5	EGR1	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	P18146
+MA0163.1	PLAG1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	bacterial 1-hybrid	Q6DJT9
+MA0164.2	Nr2e3	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	10090	SELEX	Q9QXZ7
+MA0258.2	ESR2	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	9606	ChIP-seq	Q92731
+MA0259.2	ARNT::HIF1A	Basic helix-loop-helix factors (bHLH); Basic helix-loop-helix factors (bHLH)	PAS domain factors; PAS domain factors	9606; 9986; 10090; 10117	COMPILED	P27540; Q16665
+MA0442.3	SOX10	High-mobility group (HMG) domain factors	SOX-related factors	9606	ChIP-seq	P56693
+MA0461.3	Atoh1	Basic helix-loop-helix factors (bHLH)	Tal-related	10090	HT-SELEX	P48985
+MA0462.3	BATF::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	B-ATF-related factors; Jun-related	9606	ChIP-seq	P05412; Q16520
+MA0463.3	BCL6	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	P41182
+MA0464.3	BHLHE40	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	O14503
+MA0465.3	CDX2	Homeo domain factors	HOX	9606	ChIP-seq	Q99626
+MA0466.4	CEBPB	Basic leucine zipper factors (bZIP)	CEBP-related	9606	CAP-SELEX	P17676
+MA0467.3	Crx	Homeo domain factors	Paired-related HD factors	10090		O54751
+MA0468.1	DUX4	Homeo domain factors	Paired-related HD factors	9606	ChIP-seq	Q9UBX2
+MA0469.4	E2F3	Fork head/winged helix factors	E2F	9606	HT-SELEX	O00716
+MA0470.3	E2F4	Fork head/winged helix factors	E2F	9606	HT-SELEX	Q16254
+MA0471.3	E2F6	Fork head/winged helix factors	E2F	9606	ChIP-seq	O75461
+MA0472.2	EGR2	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	P11161
+MA0473.4	ELF1	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	P32519
+MA0474.4	Erg	Tryptophan cluster factors	Ets-related	10090		P81270
+MA0475.3	FLI1	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	Q01543
+MA0476.2	FOS	Basic leucine zipper factors (bZIP)	Fos-related	9606	ChIP-seq	P01100
+MA0477.3	FOSL1	Basic leucine zipper factors (bZIP)	Fos-related	9606	ChIP-seq	P15407
+MA0478.2	FOSL2	Basic leucine zipper factors (bZIP)	Fos-related	9606	ChIP-seq	P15408
+MA0479.2	FOXH1	Fork head/winged helix factors	FOX	9606	ChIP-seq	O75593
+MA0480.3	Foxo1	Fork head/winged helix factors	FOX	10090		Q9R1E0
+MA0481.4	FOXP1	Fork head/winged helix factors	FOX	9606	ChIP-seq	Q9H334
+MA0482.3	GATA4	Other C4 zinc finger-type factors	C4-GATA-related	9606	ChIP-seq	P43694
+MA0483.2	Gfi1B	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090	ChIP-seq	O70237
+MA0484.3	HNF4G	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	ChIP-seq	Q14541
+MA0485.3	HOXC9	Homeo domain factors	HOX	9606	HT-SELEX	P31274
+MA0486.2	HSF1	Heat shock factors	HSF factors	9606	HT-SELEX	Q00613
+MA0488.2	JUN	Basic leucine zipper factors (bZIP)	Jun-related	9606	ChIP-seq	P05412
+MA0489.3	Jun	Basic leucine zipper factors (bZIP)	Jun-related	10090		P05627
+MA0490.3	JUNB	Basic leucine zipper factors (bZIP)	Jun-related	9606	ChIP-seq	P17275
+MA0491.3	JUND	Basic leucine zipper factors (bZIP)	Jun-related	9606	ChIP-seq	P17535
+MA0492.2	JUND	Basic leucine zipper factors (bZIP)	Jun-related	9606	ChIP-seq	P17535
+MA0493.3	KLF1	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q13351
+MA0494.2	Nr1h3::Rxra	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1); RXR-related receptors (NR2)	10090	ChIP-seq	P28700; Q9Z0Y9
+MA0495.4	MAFF	Basic leucine zipper factors (bZIP)	Maf-related	9606	ChIP-seq	Q9ULX9
+MA0496.4	MAFK	Basic leucine zipper factors (bZIP)	Maf-related	9606	ChIP-seq	O60675
+MA0497.2	MEF2C	MADS box factors	Regulators of differentiation	9606	ChIP-seq	Q06413
+MA0498.3	MEIS1	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	O00470
+MA0499.3	MYOD1	Basic helix-loop-helix factors (bHLH)	MyoD/ASC-related factors	9606	ChIP-seq	P15172
+MA0500.3	MYOG	Basic helix-loop-helix factors (bHLH)	MyoD/ASC-related factors	9606	ChIP-seq	P15173
+MA0501.2	MAF::NFE2	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Maf-related; Jun-related	9606	ChIP-seq	O75444; Q16621
+MA0502.3	NFYB	Heteromeric CCAAT-binding factors	Heteromeric CCAAT-binding	9606	ChIP-seq	P25208
+MA0504.2	NR2C2	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	ChIP-seq	P49116
+MA0505.3	Nr5A2	Nuclear receptors with C4 zinc fingers	FTZF1related(NR5A)	10090		P45448
+MA0506.3	Nrf1			10090		Q9WU00
+MA0507.3	POU2F2	Homeo domain factors	POU domain factors	9606	CAP-SELEX	P09086
+MA0508.4	PRDM1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O75626
+MA0509.3	RFX1	Fork head/winged helix factors	RFX-related factors	9606	ChIP-seq	P48743
+MA0510.3	RFX5	Fork head/winged helix factors	RFX-related factors	9606	HT-SELEX	P48382
+MA0511.2	RUNX2	Runt domain factors	Runt-related factors	9606	HT-SELEX	Q13950
+MA0512.2	Rxra	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	10090	HT-SELEX	P28700
+MA0514.3	Sox3	High-mobility group (HMG) domain factors	SOX-related factors	10090		P53784
+MA0515.1	Sox6	High-mobility group (HMG) domain factors	SOX-related factors	10090	ChIP-seq	P40645
+MA0516.3	SP2	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q02086
+MA0517.2	STAT1::STAT2	STAT domain factors; STAT domain factors	STAT factors; STAT factors	9606	ChIP-seq	P42224; P52630
+MA0518.2	Stat4	STAT domain factors	STAT factors	10090	ChIP-seq	P42228
+MA0519.2	Stat5a::Stat5b	STAT domain factors; STAT domain factors	STAT factors; STAT factors	10090	ChIP-seq	P42230; P42232
+MA0520.2	Stat6	STAT domain factors	STAT factors	10090	ChIP-seq	P52633
+MA0521.3	Tcf12	Basic helix-loop-helix factors (bHLH)	E2A	10090		Q61286
+MA0522.4	TCF3	Basic helix-loop-helix factors (bHLH)	E2A	9606	ChIP-seq	P15923
+MA0523.2	TCF7L2	High-mobility group (HMG) domain factors	TCF-7-related factors	9606	ChIP-seq	Q9NQB0
+MA0524.3	TFAP2C	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	Q92754
+MA0525.2	TP63	p53 domain factors	p53-related factors	9606	HT-SELEX	Q9H3D4
+MA0526.5	USF2	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	CAP-SELEX	Q15853
+MA0527.2	ZBTB33	C2H2 zinc finger factors	Other factors with up to three adjacent zinc fingers	9606	ChIP-seq	Q86T24
+MA0528.3	ZNF263	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O14978
+MA0591.2	Bach1::Mafk	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Jun-related; Maf-related	10090	ChIP-seq	P97302; Q61827
+MA0592.4	ESRRA	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	9606	ChIP-seq	P11474
+MA0593.2	FOXP2	Fork head/winged helix factors	FOX	9606	ChIP-seq	O15409
+MA0594.3	HOXA9	Homeo domain factors	HOX	9606	HT-SELEX	P31269
+MA0595.1	SREBF1	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	P36956
+MA0596.1	SREBF2	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	Q12772
+MA0597.3	THAP1	C2CH THAP-type zinc finger factors	THAP-related factors	9606		Q9NVV9
+MA0598.4	EHF	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	Q9NZC4
+MA0599.1	KLF5	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q13887
+MA0600.3	RFX2	Fork head/winged helix factors	RFX-related factors	9606	HT-SELEX	P48378
+MA0601.2	Arid3b	ARID	ARID-related	10090	PBM	Q9Z1N7
+MA0602.2	Arid5a	ARID	ARID-related	10090	PBM	Q3U108
+MA0603.2	Arntl	Basic helix-loop-helix factors (bHLH)	PAS domain factors	10090	PBM	Q9WTL8
+MA0604.1	Atf1	Basic leucine zipper factors (bZIP)	CREB-related factors	10090	PBM	P81269
+MA0605.3	ATF3	Basic leucine zipper factors (bZIP)	Fos-related	9606	HT-SELEX	P18847
+MA0606.3	Nfat5	Rel homology region (RHR) factors	NFAT-related factors	10090		Q9WV30
+MA0607.2	BHLHA15	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	CAP-SELEX	Q7RTS1
+MA0608.1	Creb3l2	Basic leucine zipper factors (bZIP)	CREB-related factors	10090	PBM	Q8BH52
+MA0609.3	CREM	Basic leucine zipper factors (bZIP)	CREB-related factors	9606	ChIP-seq	Q03060
+MA0610.2	DMRT3	DM-type intertwined zinc finger factors	DMRT factors	9606	PBM	Q9NQL9
+MA0611.3	Dux	Homeo domain factors	Paired-related HD factors	10090		A1JVI8
+MA0612.3	EMX1	Homeo domain factors	NK	9606	HT-SELEX	Q04741
+MA0613.1	FOXG1	Fork head/winged helix factors	FOX	9606	PBM	P55316
+MA0614.1	Foxj2	Fork head/winged helix factors	FOX	10090	PBM	Q9ES18
+MA0615.2	Gmeb1	SAND domain factors	GMEB	10090	PBM	Q9JL60
+MA0616.3	HES2	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	Q9Y543
+MA0618.2	LBX1	Homeo domain factors	NK	9606	PBM	P52954
+MA0619.2	LIN54	CRC domain	tesmin/TSO1-family	9031	PBM	A0A8V0XB38
+MA0620.4	MITF	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	O75030
+MA0621.2	mix-a	Homeo domain factors	Paired-related HD factors	8355	PBM	P21711
+MA0622.2	Mlxip	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	10090	PBM	Q2VPU4
+MA0623.2	NEUROG1	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q92886
+MA0624.3	Nfatc1	Rel homology region (RHR) factors	NFAT-related factors	10090		O88942
+MA0625.3	NFATC3	Rel homology region (RHR) factors	NFAT-related factors	9606	NCAP-SELEX	Q12968
+MA0626.2	Npas2	Basic helix-loop-helix factors (bHLH)	PAS domain factors	10090	PBM	P97460
+MA0627.3	POU2F3	Homeo domain factors	POU domain factors	9606	ChIP-seq	Q9UKI9
+MA0628.2	POU6F1	Homeo domain factors	POU domain factors	9606	PBM	Q14863
+MA0629.2	Rhox11	Homeo domain factors	Paired-related HD factors	10090	PBM	Q810N8
+MA0630.2	SHOX	Homeo domain factors	Paired-related HD factors	9606	PBM	O15266
+MA0631.2	Six3	Homeo domain factors	HD-SINE	10090	PBM	Q62233
+MA0632.3	TCFL5	Basic helix-loop-helix factors (bHLH)	PAS domain factors	9606	HT-SELEX	Q9UL49
+MA0633.3	Twist2	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		Q9D030
+MA0634.2	ALX3	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	O95076
+MA0635.2	BARHL2	Homeo domain factors	NK	9606	HT-SELEX	Q9NY43
+MA0636.1	BHLHE41	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	Q9C0J9
+MA0638.2	CREB3	Basic leucine zipper factors (bZIP)	CREB-related factors	9606	HT-SELEX	O43889
+MA0639.2	DBP	Basic leucine zipper factors (bZIP)	CEBP-related	9606	HT-SELEX	Q10586
+MA0640.3	ELF3	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	P78545
+MA0641.1	ELF4	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	Q99607
+MA0642.3	EN2	Homeo domain factors	NK	9606	NCAP-SELEX	P19622
+MA0643.2	Esrrg	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	10090	HT-SELEX	P62509
+MA0644.3	ESX1	Homeo domain factors	Paired-related HD factors	9606	CAP-SELEX	Q8N693
+MA0645.2	ETV6	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	P41212
+MA0646.2	GCM1	GCM domain factors	GCM	9606	HT-SELEX	Q9NP62
+MA0647.2	GRHL1	Grainyhead domain factors	Grainyhead-related factors	9606	HT-SELEX	Q9NZI5
+MA0648.2	GSC	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	P56915
+MA0649.2	HEY2	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	Q9UBP5
+MA0650.4	Hoxa13	Homeo domain factors	HOX	10090		Q62424
+MA0651.3	HOXC11	Homeo domain factors	HOX	9606	CAP-SELEX	O43248
+MA0652.2	IRF8	Tryptophan cluster factors	Interferon-regulatory factors	9606	HT-SELEX	Q02556
+MA0653.1	IRF9	Tryptophan cluster factors	Interferon-regulatory factors	9606	HT-SELEX	Q00978
+MA0654.2	ISX	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q2M1V0
+MA0655.1	JDP2	Basic leucine zipper factors (bZIP)	Fos-related	9606	HT-SELEX	Q8WYK2
+MA0656.2	JDP2	Basic leucine zipper factors (bZIP)	Fos-related	9606	HT-SELEX	Q8WYK2
+MA0657.2	KLF13	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q9Y2Y9
+MA0658.2	LHX6	Homeo domain factors	HD-LIM	9606	HT-SELEX	Q9UPM6
+MA0659.4	Mafg	Basic leucine zipper factors (bZIP)	Maf-related	10090		O54790
+MA0660.1	MEF2B	MADS box factors	Regulators of differentiation	9606	HT-SELEX	Q02080
+MA0661.2	MEOX1	Homeo domain factors	HOX	9606	HT-SELEX	P50221
+MA0662.2	MIXL1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q9H2W2
+MA0663.1	MLX	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	Q9UH92
+MA0664.2	MLXIPL	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	Q9NP71
+MA0665.1	MSC	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	O60682
+MA0666.3	MSX1	Homeo domain factors	NK	9606	CAP-SELEX	P28360
+MA0667.1	MYF6	Basic helix-loop-helix factors (bHLH)	MyoD/ASC-related factors	9606	HT-SELEX	P23409
+MA0668.3	Neurod2	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		Q62414
+MA0669.1	NEUROG2	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q9H2A3
+MA0670.2	NFIA	SMAD/NF-1 DNA-binding domain factors	Nuclear factor 1	9606	HT-SELEX	Q12857
+MA0671.2	NFIX	SMAD/NF-1 DNA-binding domain factors	Nuclear factor 1	9606	HT-SELEX	Q14938
+MA0672.2	NKX2-3	Homeo domain factors	NK	9606	HT-SELEX	Q8TAU0
+MA0673.2	NKX2-8	Homeo domain factors	NK	9606	HT-SELEX	O15522
+MA0674.2	NKX6-1	Homeo domain factors	NK	9606	HT-SELEX	P78426
+MA0675.2	NKX6-2	Homeo domain factors	NK	9606	HT-SELEX	Q9C056
+MA0676.1	Nr2e1	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	10090	HT-SELEX	Q9Y466
+MA0677.2	Nr2f6	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	10090	HT-SELEX	P43136
+MA0678.1	OLIG2	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q13516
+MA0679.3	ONECUT1	Homeo domain factors	HD-CUT	9606	ChIP-seq	Q9UBC0
+MA0680.3	Pax7	Paired box factors	Paired plus homeo domain	10090		P47239
+MA0681.3	PHOX2B	Homeo domain factors	Paired-related HD factors	9606	ChIP-seq	Q99453
+MA0682.3	PITX1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	P78337
+MA0683.2	POU4F2	Homeo domain factors	POU domain factors	9606	HT-SELEX	Q12837
+MA0684.3	RUNX3	Runt domain factors	Runt-related factors	9606	ChIP-seq	Q13761
+MA0685.2	SP4	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q02446
+MA0686.2	SPDEF	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	O95238
+MA0687.2	SPIC	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	Q8N5J4
+MA0688.2	TBX2	T-Box factors	TBX2-related factors	9606	HT-SELEX	Q13207
+MA0689.1	TBX20	T-Box factors	TBX1-related factors	9606	HT-SELEX	Q9UMR3
+MA0690.3	TBX21	T-Box factors	TBrain-related factors	9606	CAP-SELEX	Q9UL17
+MA0691.1	TFAP4	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	Q01664
+MA0692.2	TFEB	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	P19484
+MA0693.4	Vdr	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090		P48281
+MA0694.2	ZBTB7B	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	O15156
+MA0695.2	ZBTB7C	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	A1YPR0
+MA0696.1	ZIC1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q15915
+MA0697.3	Zic3	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090		Q62521
+MA0698.2	ZBTB18	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q99592
+MA0699.2	LBX2	Homeo domain factors	NK	9606	HT-SELEX	Q6XYB7
+MA0700.3	LHX2	Homeo domain factors	HD-LIM	9606	ChIP-seq	P50458
+MA0701.3	LHX9	Homeo domain factors	HD-LIM	9606	HT-SELEX	Q9NQ69
+MA0702.3	LMX1A	Homeo domain factors	HD-LIM	9606	HT-SELEX	Q8TE12
+MA0703.3	LMX1B	Homeo domain factors	HD-LIM	9606	HT-SELEX	O60663
+MA0704.2	Lhx4	Homeo domain factors	HD-LIM	10090	HT-SELEX	P53776
+MA0705.2	Lhx8	Homeo domain factors	HD-LIM	10090	HT-SELEX	O35652
+MA0706.2	MEOX2	Homeo domain factors	HOX	9606	HT-SELEX	Q6FHY5
+MA0707.3	MNX1	Homeo domain factors	HOX	9606	CAP-SELEX	P50219
+MA0708.3	MSX2	Homeo domain factors	NK	9606	CAP-SELEX	P35548
+MA0709.2	Msx3	Homeo domain factors	NK	10090	HT-SELEX	P70354
+MA0710.2	NOTO	Homeo domain factors	NK	9606	HT-SELEX	A8MTQ0
+MA0711.2	OTX1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	P32242
+MA0712.3	OTX2	Homeo domain factors	Paired-related HD factors	9606	ChIP-seq	P32243
+MA0713.1	PHOX2A	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	O14813
+MA0714.2	PITX3	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	O75364
+MA0715.1	PROP1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	O75360
+MA0716.2	PRRX1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	P54821
+MA0717.2	RAX2	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q96IS3
+MA0718.2	RAX	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q9Y2V3
+MA0719.2	RHOXF1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q8NHV9
+MA0720.2	Shox2	Homeo domain factors	Paired-related HD factors	10090	HT-SELEX	P70390
+MA0721.2	UNCX	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	A6NJT0
+MA0722.2	VAX1	Homeo domain factors	NK	9606	HT-SELEX	Q5SQQ9
+MA0723.3	VAX2	Homeo domain factors	NK	9606	NCAP-SELEX	Q9UIW0
+MA0724.1	VENTX	Homeo domain factors	NK	9606	HT-SELEX	O95231
+MA0725.2	VSX1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q9NZR4
+MA0726.2	VSX2	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	P58304
+MA0727.2	NR3C2	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	9606	HT-SELEX	P08235
+MA0728.1	Nr2F6	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	10090	HT-SELEX	P43136
+MA0729.1	RARA	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P10276
+MA0730.1	RARA	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P10276
+MA0731.1	BCL6B	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	A8KA13
+MA0732.2	EGR3	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q06889
+MA0733.2	EGR4	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q05215
+MA0734.4	Gli2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090		Q0VGT2
+MA0735.2	GLIS1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q8NBF1
+MA0736.1	GLIS2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q9BZE0
+MA0737.1	GLIS3	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q8NEA6
+MA0738.2	HIC2	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	HT-SELEX	Q96JB3
+MA0739.2	Hic1	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10090	HT-SELEX	Q9R1Y5
+MA0740.2	KLF14	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q8TD94
+MA0741.1	KLF16	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q9BXK1
+MA0742.2	KLF12	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q9Y4X4
+MA0743.3	SCRT1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9BWW7
+MA0744.3	SCRT2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9NQ03
+MA0745.3	SNAI2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O43623
+MA0746.3	SP3	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q02447
+MA0747.2	SP8	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q8IXZ3
+MA0748.3	YY2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O15391
+MA0749.2	ZBED1	C2H2 zinc finger factors	BED zinc finger factors	9606	HT-SELEX	O96006
+MA0750.3	ZBTB7A	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O95365
+MA0751.2	ZIC4	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q8N9L1
+MA0752.2	ZNF410	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q86VK4
+MA0753.3	ZNF740	C2H2 zinc finger factors	Other factors with up to three adjacent zinc fingers	9606	HT-SELEX	Q8NDX6
+MA0754.3	CUX1	Homeo domain factors	HD-CUT	9606	CAP-SELEX	P39880
+MA0755.2	CUX2	Homeo domain factors	HD-CUT	9606	HT-SELEX	O14529
+MA0756.3	ONECUT2	Homeo domain factors	HD-CUT	9606	CAP-SELEX	O95948
+MA0757.2	ONECUT3	Homeo domain factors	HD-CUT	9606	HT-SELEX	O60422
+MA0758.1	E2F7	Fork head/winged helix factors	E2F	9606	HT-SELEX	Q96AV8
+MA0759.3	ELK3	Tryptophan cluster factors	Ets-related	9606	CAP-SELEX	P41970
+MA0760.2	ERF	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	P50548
+MA0761.3	ETV1	Tryptophan cluster factors	Ets-related	9606	ChIP-seq	P50549
+MA0762.2	ETV2	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	Q3KNT2
+MA0763.2	ETV3	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	P41162
+MA0764.4	ETV4	Tryptophan cluster factors	Ets-related	9606	CAP-SELEX	P43268
+MA0765.4	ETV5	Tryptophan cluster factors	Ets-related	9606	CAP-SELEX	P41161
+MA0766.3	GATA5	Other C4 zinc finger-type factors	C4-GATA-related	9606	HT-SELEX	Q9BWX5
+MA0767.2	GCM2	GCM domain factors	GCM	9606	HT-SELEX	O75603
+MA0768.3	Lef1	High-mobility group (HMG) domain factors	TCF-7-related factors	10090		P27782
+MA0769.3	TCF7	High-mobility group (HMG) domain factors	TCF-7-related factors	9606	ChIP-seq	P36402
+MA0770.1	HSF2	Heat shock factors	HSF factors	9606	HT-SELEX	Q03933
+MA0771.1	HSF4	Heat shock factors	HSF factors	9606	HT-SELEX	Q9ULV5
+MA0772.2	IRF7	Tryptophan cluster factors	Interferon-regulatory factors	9606	HT-SELEX	Q92985
+MA0773.1	MEF2D	MADS box factors	Regulators of differentiation	9606	HT-SELEX	Q05BX2
+MA0774.1	MEIS2	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	O14770
+MA0775.2	MEIS3	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	Q99687
+MA0776.1	MYBL1	Tryptophan cluster factors	Myb/SANT domain factors	9606	HT-SELEX	P10243
+MA0777.1	MYBL2	Tryptophan cluster factors	Myb/SANT domain factors	9606	HT-SELEX	P10244
+MA0778.2	NFKB2	Rel homology region (RHR) factors	NF-kappaB-related factors	9606	HT-SELEX	Q00653
+MA0779.2	PAX1	Paired box factors	Paired domain only	9606	HT-SELEX	P15863
+MA0780.1	PAX3	Paired box factors	Paired plus homeo domain	9606	HT-SELEX	P23760
+MA0781.2	PAX9	Paired box factors	Paired domain only	9606	HT-SELEX	P55771
+MA0782.3	PKNOX1	Homeo domain factors	TALE-type homeo domain factors	9606	ChIP-seq	P55347
+MA0783.1	PKNOX2	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	Q96KN3
+MA0784.3	POU1F1	Homeo domain factors	POU domain factors	9606	CAP-SELEX	P28069
+MA0785.2	POU2F1	Homeo domain factors	POU domain factors	9606	HT-SELEX	P14859
+MA0786.2	POU3F1	Homeo domain factors	POU domain factors	9606	HT-SELEX	Q03052
+MA0787.1	POU3F2	Homeo domain factors	POU domain factors	9606	HT-SELEX	P20265
+MA0788.1	POU3F3	Homeo domain factors	POU domain factors	9606	HT-SELEX	P20264
+MA0789.1	POU3F4	Homeo domain factors	POU domain factors	9606	HT-SELEX	P49335
+MA0790.2	POU4F1	Homeo domain factors	POU domain factors	9606	HT-SELEX	Q01851
+MA0791.2	POU4F3	Homeo domain factors	POU domain factors	9606	HT-SELEX	Q15319
+MA0792.1	POU5F1B	Homeo domain factors	POU domain factors	9606	HT-SELEX	Q06416
+MA0793.2	POU6F2	Homeo domain factors	POU domain factors	9606	HT-SELEX	P78424
+MA0794.1	PROX1	Homeo domain factors	HD-PROS factors	9606	HT-SELEX	Q92786
+MA0795.1	SMAD3	SMAD/NF-1 DNA-binding domain factors	SMAD factors	9606	HT-SELEX	P84022
+MA0796.1	TGIF1	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	Q15583
+MA0797.1	TGIF2	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	Q9GZN2
+MA0798.3	RFX3	Fork head/winged helix factors	RFX-related factors	9606	NCAP-SELEX	P48380
+MA0799.3	RFX4	Fork head/winged helix factors	RFX-related factors	9606	CAP-SELEX	Q33E94
+MA0800.2	EOMES	T-Box factors	TBrain-related factors	9606	HT-SELEX	O95936
+MA0801.1	MGA	T-Box factors	TBX6-related factors	9606	HT-SELEX	Q8IWI9
+MA0802.2	TBR1	T-Box factors	TBrain-related factors	9606	HT-SELEX	Q16650
+MA0803.1	TBX15	T-Box factors	TBX1-related factors	9606	HT-SELEX	Q96SF7
+MA0804.2	TBX19	T-Box factors	Brachyury-related factors	9606	HT-SELEX	O60806
+MA0805.1	TBX1	T-Box factors	TBX1-related factors	9606	HT-SELEX	O43435
+MA0806.1	TBX4	T-Box factors	TBX2-related factors	9606	HT-SELEX	P57082
+MA0807.1	TBX5	T-Box factors	TBX2-related factors	9606	HT-SELEX	Q99593
+MA0808.1	TEAD3	TEA domain factors	TEF-1-related factors	9606	HT-SELEX	Q99594
+MA0809.3	TEAD4	TEA domain factors	TEF-1-related factors	9606	ChIP-seq	Q15561
+MA0810.2	TFAP2A	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	P05549
+MA0811.2	TFAP2B	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	Q92481
+MA0812.2	TFAP2B	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	Q92481
+MA0813.1	TFAP2B	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	Q92481
+MA0814.3	TFAP2C	Basic helix-span-helix factors (bHSH)	AP-2	9606	ChIP-seq	Q92754
+MA0815.1	TFAP2C	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	Q92754
+MA0816.1	Ascl2	Basic helix-loop-helix factors (bHLH)	MyoD/ASC-related factors	10090	HT-SELEX	O35885
+MA0817.2	BHLHE23	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q8NDY6
+MA0818.2	BHLHE22	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	CAP-SELEX	Q8NFJ8
+MA0819.3	CLOCK	Basic helix-loop-helix factors (bHLH)	PAS domain factors	9606	CAP-SELEX	O15516
+MA0820.2	FIGLA	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q6QHK4
+MA0821.2	HES5	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	CAP-SELEX	Q5TA89
+MA0822.1	HES7	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	Q9BYE0
+MA0823.1	HEY1	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	Q9Y5J3
+MA0825.2	MNT	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	Q99583
+MA0826.1	OLIG1	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q8TAK6
+MA0827.1	OLIG3	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q7RTU3
+MA0828.3	SREBF2	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	CAP-SELEX	Q12772
+MA0829.3	SREBF1	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	P36956
+MA0830.3	TCF4	Basic helix-loop-helix factors (bHLH)	E2A	9606	ChIP-seq	P15884
+MA0831.3	TFE3	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	CAP-SELEX	P19532
+MA0832.2	Tcf21	Basic helix-loop-helix factors (bHLH)	Tal-related	10090	HT-SELEX	O35437
+MA0833.3	ATF4	Basic leucine zipper factors (bZIP)	ATF-4-related factors	9606	ChIP-seq	P18848
+MA0834.2	ATF7	Basic leucine zipper factors (bZIP)	Jun-related	9606	HT-SELEX	P17544
+MA0835.3	BATF3	Basic leucine zipper factors (bZIP)	B-ATF-related factors	9606	ChIP-seq	Q9NR55
+MA0836.3	CEBPD	Basic leucine zipper factors (bZIP)	CEBP-related	9606	ChIP-seq	P49716
+MA0837.3	CEBPE	Basic leucine zipper factors (bZIP)	CEBP-related	9606	CAP-SELEX	Q15744
+MA0838.1	CEBPG	Basic leucine zipper factors (bZIP)	CEBP-related	9606	HT-SELEX	P53567
+MA0839.2	CREB3L1	Basic leucine zipper factors (bZIP)	CREB-related factors	9606	HT-SELEX	Q96BA8
+MA0840.2	Creb5	Basic leucine zipper factors (bZIP)	CREB-related factors	10090	HT-SELEX	Q8K1L0
+MA0841.2	NFE2	Basic leucine zipper factors (bZIP)	Jun-related	9606	HT-SELEX	Q16621
+MA0842.3	NRL	Basic leucine zipper factors (bZIP)	Maf-related	9606	HT-SELEX	P54845
+MA0843.2	TEF	Basic leucine zipper factors (bZIP)	CEBP-related	9606	HT-SELEX	Q10587
+MA0844.2	XBP1	Basic leucine zipper factors (bZIP)	XBP-1-related factors	9606	HT-SELEX	P17861
+MA0845.1	FOXB1	Fork head/winged helix factors	FOX	9606	HT-SELEX	Q99853
+MA0846.2	FOXC2	Fork head/winged helix factors	FOX	9606	HT-SELEX	Q99958
+MA0847.4	FOXD2	Fork head/winged helix factors	FOX	9606	CAP-SELEX	O60548
+MA0848.1	FOXO4	Fork head/winged helix factors	FOX	9606	HT-SELEX	P98177
+MA0849.1	FOXO6	Fork head/winged helix factors	FOX	9606	HT-SELEX	A8MYZ6
+MA0850.1	FOXP3	Fork head/winged helix factors	FOX	9606	HT-SELEX	B7ZLG1
+MA0851.2	Foxj3	Fork head/winged helix factors	FOX	10090	PBM	Q8BUR3
+MA0852.3	FOXK1	Fork head/winged helix factors	FOX	9606	ChIP-seq	P85037
+MA0853.2	Alx4	Homeo domain factors	Paired-related HD factors	10090	PBM	O35137
+MA0854.2	Alx1	Homeo domain factors	Paired-related HD factors	10090	PBM	Q8C8B0
+MA0855.1	RXRB	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P28702
+MA0856.1	RXRG	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P48443
+MA0857.1	Rarb	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090	HT-SELEX	P22605
+MA0858.1	Rarb	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090	HT-SELEX	P22605
+MA0859.2	Rarg	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090	HT-SELEX	P18911
+MA0860.1	Rarg	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090	HT-SELEX	P18911
+MA0861.2	TP73	p53 domain factors	p53-related factors	9606	HT-SELEX	O15350
+MA0862.1	GMEB2	SAND domain factors	GMEB	9606	HT-SELEX	Q9UKD1
+MA0863.1	MTF1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q14872
+MA0864.3	E2F2	Fork head/winged helix factors	E2F	9606	HT-SELEX	Q14209
+MA0865.3	E2F8	Fork head/winged helix factors	E2F	9606	CAP-SELEX	A0AVK6
+MA0866.1	SOX21	High-mobility group (HMG) domain factors	SOX-related factors	9606	HT-SELEX	Q9Y651
+MA0867.3	SOX4	High-mobility group (HMG) domain factors	SOX-related factors	9606	HT-SELEX	Q06945
+MA0868.3	SOX8	High-mobility group (HMG) domain factors	SOX-related factors	9606	HT-SELEX	P57073
+MA0869.3	Sox11	High-mobility group (HMG) domain factors	SOX-related factors	10090		Q7M6Y2
+MA0870.1	Sox1	High-mobility group (HMG) domain factors	SOX-related factors	10090	HT-SELEX	P53783
+MA0871.3	TFEC	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	O14948
+MA0872.1	TFAP2A	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	P05549
+MA0873.2	HOXD12	Homeo domain factors	HOX	9606	HT-SELEX	P35452
+MA0874.2	Arx	Homeo domain factors	Paired-related HD factors	10090	PBM	O35085
+MA0875.2	BARX1	Homeo domain factors	NK	9606	HT-SELEX	Q9HBU1
+MA0876.2	BSX	Homeo domain factors	NK	9606	HT-SELEX	Q3C1V8
+MA0877.4	BARHL1	Homeo domain factors	NK	9606	CAP-SELEX	Q9BZE3
+MA0878.3	CDX1	Homeo domain factors	HOX	9606	CAP-SELEX	P47902
+MA0879.3	DLX1	Homeo domain factors	NK	9606	NCAP-SELEX	P56177
+MA0880.2	Dlx3	Homeo domain factors	NK	10090	PBM	Q64205
+MA0881.2	Dlx4	Homeo domain factors	NK	10090	PBM	P70436
+MA0882.2	DLX6	Homeo domain factors	NK	9606	HT-SELEX	P56179
+MA0883.2	Dmbx1	Homeo domain factors	Paired-related HD factors	10090	PBM	Q91ZK4
+MA0884.2	DUXA	Homeo domain factors	Paired-related HD factors	9606	CAP-SELEX	A6NLW8
+MA0885.3	Dlx2	Homeo domain factors	NK	10090		P40764
+MA0886.2	EMX2	Homeo domain factors	NK	9606	HT-SELEX	Q04743
+MA0887.2	EVX1	Homeo domain factors	HOX	9606	HT-SELEX	P49640
+MA0888.2	EVX2	Homeo domain factors	HOX	9606	HT-SELEX	Q03828
+MA0889.2	GBX1	Homeo domain factors	HOX	9606	HT-SELEX	Q14549
+MA0890.2	GBX2	Homeo domain factors	HOX	9606	HT-SELEX	P52951
+MA0891.2	GSC2	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	O15499
+MA0892.2	GSX1	Homeo domain factors	HOX	9606	HT-SELEX	A4IFQ3
+MA0893.3	GSX2	Homeo domain factors	HOX	9606	HT-SELEX	Q9BZM3
+MA0894.2	HESX1	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	Q9UBX0
+MA0895.2	HMBOX1	Homeo domain factors	POU domain factors	9606	HT-SELEX	Q6NT76
+MA0896.2	Hmx1	Homeo domain factors	NK	10090	PBM	O70218
+MA0897.2	Hmx2	Homeo domain factors	NK	10090	PBM	P43687
+MA0898.2	Hmx3	Homeo domain factors	NK	10090	PBM	P42581
+MA0899.2	HOXA10	Homeo domain factors	HOX	9606	HT-SELEX	P31260
+MA0900.3	HOXA2	Homeo domain factors	HOX	9606	HT-SELEX	O43364
+MA0901.3	HOXB13	Homeo domain factors	HOX	9606	ChIP-seq	Q92826
+MA0902.3	HOXB2	Homeo domain factors	HOX	9606	HT-SELEX	P14652
+MA0903.2	HOXB3	Homeo domain factors	HOX	9606	HT-SELEX	P14651
+MA0904.3	HOXB5	Homeo domain factors	HOX	9606	HT-SELEX	P09067
+MA0905.2	HOXC10	Homeo domain factors	HOX	9606	HT-SELEX	Q9NYD6
+MA0906.2	HOXC12	Homeo domain factors	HOX	9606	HT-SELEX	P31275
+MA0907.2	HOXC13	Homeo domain factors	HOX	9606	HT-SELEX	P31276
+MA0908.2	HOXD11	Homeo domain factors	HOX	9606	HT-SELEX	P31277
+MA0909.4	Hoxd13	Homeo domain factors	HOX	10090		P70217
+MA0910.3	HOXD8	Homeo domain factors	HOX	9606	HT-SELEX	P13378
+MA0911.2	Hoxa11	Homeo domain factors	HOX	10090	HT-SELEX	P31270
+MA0912.2	HOXD3	Homeo domain factors	HOX	9606	HT-SELEX	P31249
+MA0913.3	HOXD9	Homeo domain factors	HOX	9606	HT-SELEX	P28356
+MA0914.2	ISL2	Homeo domain factors	HD-LIM	9606	HT-SELEX	Q96A47
+MA1099.3	HES1	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	Q14469
+MA1100.3	ASCL1	Basic helix-loop-helix factors (bHLH)	MyoD/ASC-related factors	9606	HT-SELEX	P50553
+MA1101.3	BACH2	Basic leucine zipper factors (bZIP)	Jun-related	9606	HT-SELEX	Q9BYV9
+MA1102.3	CTCFL	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8NI51
+MA1103.3	FOXK2	Fork head/winged helix factors	FOX	9606	ChIP-seq	Q01167
+MA1104.3	GATA6	Other C4 zinc finger-type factors	C4-GATA-related	9606	ChIP-seq	Q92908
+MA1105.3	GRHL2	Grainyhead domain factors	Grainyhead-related factors	9606	ChIP-seq	Q6ISB3
+MA1106.2	HIF1A	Basic helix-loop-helix factors (bHLH)	PAS domain factors	9606	ChIP-seq	Q16665
+MA1107.3	KLF9	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q13886
+MA1108.3	MXI1	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	ChIP-seq	P50539
+MA1109.2	NEUROD1	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	ChIP-seq	Q13562
+MA1110.3	Nr1H4	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090		Q60641
+MA1111.2	NR2F2	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	ChIP-seq	P24468
+MA1112.3	NR4A1	Nuclear receptors with C4 zinc fingers	NGFI-B-related receptors (NR4)	9606	ChIP-seq	P22736
+MA1113.3	PBX2	Homeo domain factors	TALE-type homeo domain factors	9606	ChIP-seq	P40425
+MA1114.2	PBX3	Homeo domain factors	TALE-type homeo domain factors	9606	ChIP-seq	P40426
+MA1115.2	POU5F1	Homeo domain factors	POU domain factors	9606	ChIP-seq	Q01860
+MA1116.2	RBPJ	Rel homology region (RHR) factors	CSL-related factors	9606	ChIP-seq	Q06330
+MA1117.2	RELB	Rel homology region (RHR) factors	NF-kappaB-related factors	9606	ChIP-seq	Q01201
+MA1118.2	SIX1	Homeo domain factors	HD-SINE	9606	ChIP-seq	Q15475
+MA1119.2	SIX2	Homeo domain factors	HD-SINE	9606	ChIP-seq	Q9NPC8
+MA1120.2	SOX13	High-mobility group (HMG) domain factors	SOX-related factors	9606	ChIP-seq	Q9UN79
+MA1121.2	TEAD2	TEA domain factors	TEF-1-related factors	9606	ChIP-seq	Q15562
+MA1122.2	TFDP1	Fork head/winged helix factors	E2F	9606	ChIP-seq	Q14186
+MA1123.3	TWIST1	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	ChIP-seq	Q15672
+MA1124.1	ZNF24	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P17028
+MA1125.2	ZNF384	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8TF68
+MA1126.2	FOS::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P01100; P05412
+MA1127.1	FOSB::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P05412; P53539
+MA1128.2	FOSL1::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P05412; P15407
+MA1129.1	FOSL1::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P05412; P15407
+MA1130.2	FOSL2::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P05412; P15408
+MA1131.2	FOSL2::JUN	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P05412; P15408
+MA1132.2	JUN::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Jun-related; Jun-related	9606	SMiLE-seq	P05412; P17275
+MA1133.2	JUN::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Jun-related; Jun-related	9606	SMiLE-seq	P05412; P17275
+MA1134.2	FOS::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P01100; P17275
+MA1135.2	FOSB::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P17275; P53539
+MA1136.1	FOSB::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P17275; P53539
+MA1137.2	FOSL1::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P15407; P17275
+MA1138.2	FOSL2::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P15408; P17275
+MA1139.2	FOSL2::JUNB	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P15408; P17275
+MA1140.3	JUNB	Basic leucine zipper factors (bZIP)	Jun-related	9606	HT-SELEX	P17275
+MA1141.2	FOS::JUND	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P01100; P17535
+MA1142.2	FOSL1::JUND	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P15407; P17535
+MA1143.2	FOSL1::JUND	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P15407; P17535
+MA1144.2	FOSL2::JUND	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P15408; P17535
+MA1145.2	FOSL2::JUND	Basic leucine zipper factors (bZIP); Basic leucine zipper factors (bZIP)	Fos-related; Jun-related	9606	SMiLE-seq	P15408; P17535
+MA1146.2	NR1H4::RXRA	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1); RXR-related receptors (NR2)	9606	SMiLE-seq	P19793; Q96RI1
+MA1147.2	NR4A2::RXRA	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	NGFI-B-related receptors (NR4); RXR-related receptors (NR2)	9606	SMiLE-seq	P19793; P43354
+MA1148.2	PPARA::RXRA	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1); RXR-related receptors (NR2)	9606	SMiLE-seq	P19793; Q07869
+MA1149.2	RARA::RXRG	Nuclear receptors with C4 zinc fingers; Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1); RXR-related receptors (NR2)	9606	SMiLE-seq	P10276; P48443
+MA1150.2	RORB	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	SMiLE-seq	Q92753
+MA1151.2	RORC	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	SMiLE-seq	P51449
+MA1152.2	SOX15	High-mobility group (HMG) domain factors	SOX-related factors	9606	SMiLE-seq	O60248
+MA1153.2	Smad4	SMAD/NF-1 DNA-binding domain factors	SMAD factors	10090	SMiLE-seq	P97471
+MA1154.2	ZNF282	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q9UDV7
+MA1155.1	ZSCAN4	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q8NAM6
+MA1418.2	IRF3	Tryptophan cluster factors	Interferon-regulatory factors	9606	HT-SELEX	Q14653
+MA1419.2	IRF4	Tryptophan cluster factors	Interferon-regulatory factors	9606	HT-SELEX	Q15306
+MA1420.1	IRF5	Tryptophan cluster factors	Interferon-regulatory factors	9606	HT-SELEX	Q13568
+MA1421.1	TCF7L1	High-mobility group (HMG) domain factors	TCF-7-related factors	9606	HT-SELEX	Q9HCS4
+MA1463.2	ARGFX	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	A6NJG6
+MA1464.2	ARNT2	Basic helix-loop-helix factors (bHLH)	PAS domain factors	9606	HT-SELEX	Q9HBZ2
+MA1466.2	ATF6	Basic leucine zipper factors (bZIP)	Jun-related	9606	HT-SELEX	P18850
+MA1467.3	Atoh1	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		P48985
+MA1468.1	ATOH7	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q8N100
+MA1470.2	BACH2	Basic leucine zipper factors (bZIP)	Jun-related	9606	HT-SELEX	Q9BYV9
+MA1471.2	BARX2	Homeo domain factors	NK	9606	HT-SELEX	Q9UMQ3
+MA1472.3	Bhlha15	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		Q9QYC3
+MA1473.2	CDX4	Homeo domain factors	HOX	9606	HT-SELEX	O14627
+MA1474.2	CREB3L4	Basic leucine zipper factors (bZIP)	CREB-related factors	9606	HT-SELEX	Q8TEY5
+MA1475.2	CREB3L4	Basic leucine zipper factors (bZIP)	CREB-related factors	9606	HT-SELEX	Q8TEY5
+MA1476.3	Dlx5	Homeo domain factors	NK	10090		P70396
+MA1478.2	DMRTA2	DM-type intertwined zinc finger factors	DMRT factors	9606	HT-SELEX	Q96SC8
+MA1479.2	DMRTC2	DM-type intertwined zinc finger factors	DMRT factors	9606	HT-SELEX	Q8IXT2
+MA1480.2	DPRX	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	A6NFQ7
+MA1481.2	DRGX	Homeo domain factors	Paired-related HD factors	9606	HT-SELEX	A6NNA5
+MA1483.3	ELF2	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	Q15723
+MA1484.2	ETS2	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	P15036
+MA1485.1	FERD3L	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q96RJ6
+MA1487.3	FOXE1	Fork head/winged helix factors	FOX	9606	CAP-SELEX	O00358
+MA1489.1	FOXN3	Fork head/winged helix factors	FOX	9606	PBM	O00409
+MA1491.3	GLI3	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	CAP-SELEX	P10071
+MA1493.1	HES6	Basic helix-loop-helix factors (bHLH)	Hairy-related factors	9606	HT-SELEX	Q96HZ4
+MA1494.2	HNF4A	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P41235
+MA1495.2	HOXA1	Homeo domain factors	HOX	9606	HT-SELEX	P49639
+MA1496.2	HOXA4	Homeo domain factors	HOX	9606	HT-SELEX	Q00056
+MA1497.2	HOXA6	Homeo domain factors	HOX	9606	HT-SELEX	P31267
+MA1498.3	HOXA7	Homeo domain factors	HOX	9606	HT-SELEX	P31268
+MA1499.2	HOXB4	Homeo domain factors	HOX	9606	HT-SELEX	P17483
+MA1500.2	HOXB6	Homeo domain factors	HOX	9606	HT-SELEX	P17509
+MA1501.2	HOXB7	Homeo domain factors	HOX	9606	HT-SELEX	P09629
+MA1502.2	HOXB8	Homeo domain factors	HOX	9606	HT-SELEX	P17481
+MA1503.2	HOXB9	Homeo domain factors	HOX	9606	HT-SELEX	P17482
+MA1504.2	HOXC4	Homeo domain factors	HOX	9606	HT-SELEX	P09017
+MA1505.2	HOXC8	Homeo domain factors	HOX	9606	HT-SELEX	P31273
+MA1506.2	HOXD10	Homeo domain factors	HOX	9606	HT-SELEX	P28358
+MA1507.2	HOXD4	Homeo domain factors	HOX	9606	HT-SELEX	P09016
+MA1508.2	IKZF1	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q13422
+MA1509.1	IRF6	Tryptophan cluster factors	Interferon-regulatory factors	9606	HT-SELEX	O14896
+MA1511.2	KLF10	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q13118
+MA1512.2	KLF11	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	O14901
+MA1513.2	KLF15	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	Q9UIH9
+MA1514.2	KLF17	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q5JT82
+MA1515.2	KLF2	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q9Y5W3
+MA1516.2	KLF3	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	P57682
+MA1517.2	KLF6	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	Q99612
+MA1518.3	Lhx1	Homeo domain factors	HD-LIM	10090		P63006
+MA1519.2	LHX5	Homeo domain factors	HD-LIM	9606	HT-SELEX	Q9H2C1
+MA1520.2	MAF	Basic leucine zipper factors (bZIP)	Maf-related	9606	HT-SELEX	O75444
+MA1521.2	MAFA	Basic leucine zipper factors (bZIP)	Maf-related	9606	HT-SELEX	Q8NHW3
+MA1522.2	MAZ	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P56270
+MA1523.2	MSANTD3	Tryptophan cluster factors	Myb/SANT domain factors	9606	PBM	Q96H12
+MA1524.3	Msgn1	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		Q9JK54
+MA1525.3	NFATC4	Rel homology region (RHR) factors	NFAT-related factors	9606	CAP-SELEX	Q14934
+MA1527.2	NFIC	SMAD/NF-1 DNA-binding domain factors	Nuclear factor 1	9606	HT-SELEX	P08651
+MA1528.2	NFIX	SMAD/NF-1 DNA-binding domain factors	Nuclear factor 1	9606	HT-SELEX	Q14938
+MA1529.2	NHLH2	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	Q02577
+MA1530.2	NKX6-3	Homeo domain factors	NK	9606	HT-SELEX	A6NJ46
+MA1531.2	NR1D1	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P20393
+MA1532.2	NR1D2	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	Q14995
+MA1533.2	NR1I2	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	O75469
+MA1534.2	NR1I3	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	Q14994
+MA1535.2	NR2C1	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P13056
+MA1536.2	NR2C2	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P49116
+MA1537.2	NR2F1	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P10589
+MA1538.1	NR2F1	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P10589
+MA1539.1	NR2F6	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P10588
+MA1540.3	NR5A1	Nuclear receptors with C4 zinc fingers	FTZF1related(NR5A)	10090		P33242
+MA1541.2	NR6A1	Nuclear receptors with C4 zinc fingers	GCNF-related receptors (NR6)	9606	HT-SELEX	Q15406
+MA1542.2	OSR1	C2H2 zinc finger factors	Other factors with up to three adjacent zinc fingers	9606	HT-SELEX	Q8TAX0
+MA1544.2	OVOL1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	O14753
+MA1545.2	OVOL2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q9BRP0
+MA1546.2	PAX3	Paired box factors	Paired plus homeo domain	9606	HT-SELEX	P23760
+MA1547.2	PITX2	Homeo domain factors	Paired-related HD factors	9606	CAP-SELEX	Q99697
+MA1548.2	PLAGL2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	PBM	Q9UPG8
+MA1549.2	POU6F1	Homeo domain factors	POU domain factors	9606	HT-SELEX	Q14863
+MA1550.2	PPARD	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	Q03181
+MA1552.2	RARB	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P10826
+MA1553.2	RARG	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P13631
+MA1554.2	RFX7	Fork head/winged helix factors	RFX-related factors	9606	HT-SELEX	O14593
+MA1555.1	RXRB	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P28702
+MA1556.1	RXRG	Nuclear receptors with C4 zinc fingers	RXR-related receptors (NR2)	9606	HT-SELEX	P48443
+MA1557.1	SMAD5	SMAD/NF-1 DNA-binding domain factors	SMAD factors	9606	HT-SELEX	Q99717
+MA1558.2	SNAI1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	O95863
+MA1559.2	SNAI3	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q3KNW1
+MA1560.2	SOHLH2	Basic helix-loop-helix factors (bHLH)	PAS domain factors	9606	HT-SELEX	Q9NX45
+MA1561.2	SOX12	High-mobility group (HMG) domain factors	SOX-related factors	9606	HT-SELEX	O15370
+MA1562.2	SOX14	High-mobility group (HMG) domain factors	SOX-related factors	9606	HT-SELEX	O95416
+MA1563.2	SOX18	High-mobility group (HMG) domain factors	SOX-related factors	9606	CAP-SELEX	P35713
+MA1564.2	SP9	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	HT-SELEX	P0CG40
+MA1565.2	TBX18	T-Box factors	TBX1-related factors	9606	HT-SELEX	O95935
+MA1566.3	TBX3	T-Box factors	TBX2-related factors	9606	CAP-SELEX	O15119
+MA1567.3	Tbx6	T-Box factors	TBX6-related factors	10090		P70327
+MA1568.2	TCF21	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	HT-SELEX	O43680
+MA1569.2	TFAP2E	Basic helix-span-helix factors (bHSH)	AP-2	9606	HT-SELEX	Q6VUC0
+MA1570.1	TFAP4	Basic helix-loop-helix factors (bHLH)	bHLH-ZIP	9606	HT-SELEX	Q01664
+MA1571.1	TGIF2LX	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	Q8IUE1
+MA1572.1	TGIF2LY	Homeo domain factors	TALE-type homeo domain factors	9606	HT-SELEX	Q8IUE0
+MA1573.2	Thap11	C2CH THAP-type zinc finger factors	THAP-related factors	10090		Q9JJD0
+MA1574.2	THRB	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P10828
+MA1575.2	THRB	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P10828
+MA1576.2	THRB	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606	HT-SELEX	P10828
+MA1577.2	TLX2	Homeo domain factors	NK	9606	HT-SELEX	O43763
+MA1578.2	VEZF1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	PBM	Q14119
+MA1579.2	ZBTB26	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9HCK0
+MA1580.1	ZBTB32	C2H2 zinc finger factors	Other factors with up to three adjacent zinc fingers	9606	HT-SELEX	Q9Y2Y4
+MA1581.2	ZBTB6	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q15916
+MA1583.2	ZFP57	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q9NU63
+MA1584.2	ZIC5	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q96T25
+MA1585.2	ZKSCAN1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P17029
+MA1587.1	ZNF135	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P52742
+MA1588.1	ZNF136	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P52737
+MA1589.2	ZNF140	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P52738
+MA1592.2	ZNF274	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q96GC6
+MA1593.2	ZNF317	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q96PQ6
+MA1594.1	ZNF382	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q96SR6
+MA1596.1	ZNF460	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q14592
+MA1597.1	ZNF528	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q3MIS6
+MA1599.2	ZNF682	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O95780
+MA1600.2	ZNF684	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q5T5D7
+MA1601.2	ZNF75D	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	P51815
+MA1602.2	ZSCAN29	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8IWY8
+MA1603.2	Dmrt1	DM-type intertwined zinc finger factors	DMRT factors	10090	ChIP-seq	Q9QZ59
+MA1604.2	Ebf2	Rel homology region (RHR) factors	Early B-Cell Factor-related factors	10090	ChIP-seq	O08792
+MA1606.2	Foxf1	Fork head/winged helix factors	FOX	10090	ChIP-seq	Q61080
+MA1607.2	Foxl2	Fork head/winged helix factors	FOX	10090	ChIP-seq	O88470
+MA1608.2	Isl1	Homeo domain factors	HD-LIM	10090	ChIP-seq	P61372
+MA1615.2	Plagl1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090	ChIP-seq	O35745
+MA1616.2	Prdm15	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10090	ChIP-seq	E9Q8T2
+MA1618.2	Ptf1A			10090	ChIP-seq	Q9QX98
+MA1619.2	Ptf1A	Basic helix-loop-helix factors (bHLH)	Tal-related	10090	ChIP-seq	Q9QX98
+MA1620.2	Ptf1A	Basic helix-loop-helix factors (bHLH)	Tal-related	10090	ChIP-seq	Q9QX98
+MA1623.2	Stat2	STAT domain factors	STAT factors	10090	ChIP-seq	Q9WVL2
+MA1624.2	Stat5a	STAT domain factors	STAT factors	10090	ChIP-seq	P42230
+MA1625.2	Stat5b	STAT domain factors	STAT factors	10090	ChIP-seq	P42232
+MA1627.2	Wt1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090	ChIP-seq	P22561
+MA1628.2	Zic1::Zic2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers; More than 3 adjacent zinc fingers	10090	ChIP-seq	P46684; Q62520
+MA1629.2	Zic2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090	ChIP-seq	Q62520
+MA1630.3	ZNF281	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9Y2X9
+MA1631.2	ASCL1	Basic helix-loop-helix factors (bHLH)	MyoD/ASC-related factors	9606	ChIP-seq	P50553
+MA1632.2	ATF2	Basic leucine zipper factors (bZIP)	Jun-related	9606	ChIP-seq	P15336
+MA1633.2	BACH1	Basic leucine zipper factors (bZIP)	Jun-related	9606	HT-SELEX	O14867
+MA1634.2	BATF	Basic leucine zipper factors (bZIP)	B-ATF-related factors	9606	ChIP-seq	Q16520
+MA1635.2	BHLHE22	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	ChIP-seq	Q8NFJ8
+MA1636.2	CEBPG	Basic leucine zipper factors (bZIP)	CEBP-related	9606	ChIP-seq	P53567
+MA1637.2	EBF3	Rel homology region (RHR) factors	Early B-Cell Factor-related factors	9606	ChIP-seq	Q9H4W6
+MA1638.2	HAND2	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	ChIP-seq	P61296
+MA1639.2	MEIS1	Homeo domain factors	TALE-type homeo domain factors	9606	ChIP-seq	O00470
+MA1640.2	MEIS2	Homeo domain factors	TALE-type homeo domain factors	9606	ChIP-seq	O14770
+MA1641.2	MYF5	Basic helix-loop-helix factors (bHLH)	MyoD/ASC-related factors	9606	ChIP-seq	P13349
+MA1642.2	NEUROG2	Basic helix-loop-helix factors (bHLH)	Tal-related	9606	ChIP-seq	Q9H2A3
+MA1643.2	NFIB	SMAD/NF-1 DNA-binding domain factors	Nuclear factor 1	9606	ChIP-seq	O00712
+MA1644.2	NFYC	Heteromeric CCAAT-binding factors	Heteromeric CCAAT-binding	9606	ChIP-seq	Q13952
+MA1645.2	NKX2-2	Homeo domain factors	NK	9606	ChIP-seq	O95096
+MA1646.2	OSR2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8N2R0
+MA1647.3	Prdm4	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10090		Q80V63
+MA1648.2	TCF12	Basic helix-loop-helix factors (bHLH)	E2A	9606	ChIP-seq	Q99081
+MA1649.2	ZBTB12	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9Y330
+MA1650.2	ZBTB14	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O43829
+MA1651.2	ZFP42	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q96MM3
+MA1652.2	ZKSCAN5	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q9Y2L8
+MA1653.2	ZNF148	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9UQR1
+MA1654.2	ZNF16	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P17020
+MA1655.2	ZNF341	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q9BYN7
+MA1656.2	ZNF449	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q6P9G9
+MA1657.2	ZNF652	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9Y2D9
+MA1683.2	FOXA3	Fork head/winged helix factors	FOX	9606	ChIP-seq	P55318
+MA1684.1	Foxn1	Fork head/winged helix factors	FOX	10090	ChIP-seq	Q61575
+MA1707.2	DMRTA1	DM-type intertwined zinc finger factors	DMRT factors	9606	HT-SELEX	Q5VZB9
+MA1708.2	ETV7	Tryptophan cluster factors	Ets-related	9606	HT-SELEX	Q9Y603
+MA1709.2	ZIM3	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q96PE6
+MA1710.2	ZNF257	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q9Y2Q1
+MA1711.2	ZNF343	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q6P1L6
+MA1712.2	ZNF454	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q8N9F8
+MA1713.2	ZNF610	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8N9Z0
+MA1714.2	ZNF675	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8TD23
+MA1715.1	ZNF707	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q96C28
+MA1716.2	ZNF76	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	P36508
+MA1717.2	ZNF784	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	HT-SELEX	Q8NCA9
+MA1718.1	ZNF8	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	P17098
+MA1719.2	ZNF816	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q0VGE8
+MA1720.2	ZNF85	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q03923
+MA1721.2	ZNF93	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P35789
+MA1722.2	ZSCAN31	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q96LW9
+MA1723.2	PRDM9	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-exo	Q9NQV7
+MA1724.2	Rfx6	Fork head/winged helix factors	RFX-related factors	10090	ChIP-seq	Q8C7R7
+MA1725.2	ZNF189	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O75820
+MA1726.2	ZNF331	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9NQX6
+MA1727.2	ZNF417	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-exo	Q8TAU3
+MA1728.2	ZNF549	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q6P9A3
+MA1729.2	ZNF680	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8NEM1
+MA1730.2	ZNF708	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P17019
+MA1731.2	ZNF768	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9H5H4
+MA1928.2	BNC2	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606		Q6ZN30
+MA1929.2	CTCF	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P49711
+MA1930.2	CTCF	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P49711
+MA1931.1	ELK1::HOXA1	Tryptophan cluster factors; Homeo domain factors	Ets-related; HOX-related factors	9606	HT-SELEX	P19419; P49639
+MA1932.2	ELK1::HOXB13	Tryptophan cluster factors; Homeo domain factors	Ets-related; HOX-related factors	9606	HT-SELEX	P19419; Q92826
+MA1933.2	ELK1::SREBF2	Tryptophan cluster factors; Basic helix-loop-helix factors (bHLH)	Ets-related; bHLH-ZIP	9606	HT-SELEX	P19419; Q12772
+MA1934.2	ERF::FIGLA	Tryptophan cluster factors; Basic helix-loop-helix factors (bHLH)	Ets-related; Tal-related	9606	HT-SELEX	P50548; Q6QHK4
+MA1935.2	ERF::FOXI1	Tryptophan cluster factors; Fork head/winged helix factors	Ets-related; FOX	9606	HT-SELEX	P50548; Q12951
+MA1936.2	ERF::FOXO1	Tryptophan cluster factors; Fork head/winged helix factors	Ets-related; FOX	9606	HT-SELEX	P50548; Q9R1E0
+MA1937.2	ERF::HOXB13	Tryptophan cluster factors; Homeo domain factors	Ets-related; HOX-related factors	9606	HT-SELEX	P50548; Q92826
+MA1938.2	ERF::NHLH1	Tryptophan cluster factors; Basic helix-loop-helix factors (bHLH)	Ets-related; Tal-related	9606	HT-SELEX	P50548; Q02575
+MA1939.2	ERF::SREBF2	Tryptophan cluster factors; Basic helix-loop-helix factors (bHLH)	Ets-related; bHLH-ZIP	9606	HT-SELEX	P50548; Q12772
+MA1940.2	ETV2::DRGX	Tryptophan cluster factors; Homeo domain factors	Ets-related; Paired-related HD factors	9606	HT-SELEX	A6NNA5; Q3KNT2
+MA1941.2	ETV2::FIGLA	Tryptophan cluster factors; Basic helix-loop-helix factors (bHLH)	Ets-related; Tal-related	9606	HT-SELEX	Q3KNT2; Q6QHK4
+MA1942.2	ETV2::FOXI1	Tryptophan cluster factors; Fork head/winged helix factors	Ets-related; FOX	9606	HT-SELEX	Q12951; Q3KNT2
+MA1943.2	ETV2::HOXB13	Tryptophan cluster factors; Homeo domain factors	Ets-related; HOX-related factors	9606	HT-SELEX	Q3KNT2; Q92826
+MA1944.2	ETV5::DRGX	Tryptophan cluster factors; Homeo domain factors	Ets-related; Paired-related HD factors	9606	HT-SELEX	A6NNA5; P41161
+MA1945.2	ETV5::FIGLA	Tryptophan cluster factors; Basic helix-loop-helix factors (bHLH)	Ets-related; Tal-related	9606	HT-SELEX	P41161; Q6QHK4
+MA1946.2	ETV5::FOXI1	Tryptophan cluster factors; Fork head/winged helix factors	Ets-related; FOX	9606	HT-SELEX	P41161; Q12951
+MA1947.2	ETV5::FOXO1	Tryptophan cluster factors; Fork head/winged helix factors	Ets-related; FOX	9606	HT-SELEX	P41161; Q12778
+MA1948.2	ETV5::HOXA2	Tryptophan cluster factors; Homeo domain factors	Ets-related; HOX-related factors	9606	HT-SELEX	O43364; P41161
+MA1949.2	FLI1::DRGX	Homeo domain factors; Tryptophan cluster factors	Paired-related HD factors; Ets-related	9606	HT-SELEX	A6NNA5; Q01543
+MA1950.2	FLI1::FOXI1	Tryptophan cluster factors; Fork head/winged helix factors	Ets-related; FOX	9606	HT-SELEX	Q01543; Q12953
+MA1951.2	FOS	Basic leucine zipper factors (bZIP)	Fos-related	9606	HT-SELEX	P01100
+MA1952.2	FOXJ2::ELF1	Fork head/winged helix factors; Tryptophan cluster factors	FOX; Ets-related	9606	HT-SELEX	P32519; Q9P0K8
+MA1953.2	FOXO1::ELF1	Fork head/winged helix factors; Tryptophan cluster factors	FOX; Ets-related	9606	HT-SELEX	P32519; Q12778
+MA1954.2	FOXO1::ELK1	Fork head/winged helix factors; Tryptophan cluster factors	FOX; Ets-related	9606	HT-SELEX	P19419; Q12778
+MA1955.2	FOXO1::ELK3	Fork head/winged helix factors; Tryptophan cluster factors	FOX; Ets-related	9606	HT-SELEX	P41970; Q12778
+MA1956.2	FOXO1::FLI1	Fork head/winged helix factors; Tryptophan cluster factors	FOX; Ets-related	9606	HT-SELEX	Q01543; Q12778
+MA1957.1	HOXB2::ELK1	Homeo domain factors; Tryptophan cluster factors	HOX; Ets-related	9606	HT-SELEX	P14652; P19419
+MA1958.2	HOXD12::ELK1	Homeo domain factors; Tryptophan cluster factors	HOX; Ets-related	9606	HT-SELEX	P19419; P35452
+MA1959.2	KLF7	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606	ChIP-seq	O75840
+MA1960.2	MGA::EVX1	T-Box factors; Homeo domain factors	TBX6-related factors; HOX	9606	HT-SELEX	P49640; Q8IWI9
+MA1961.2	PATZ1	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q9HBE1
+MA1962.1	POU2F1::SOX2	Homeo domain factors; High-mobility group (HMG) domain factors	POU domain factors; SOX-related factors	9606	HT-SELEX	P14859; P48431
+MA1963.2	SATB1	Homeo domain factors	HD-CUT	9606		Q01826
+MA1964.2	SMAD2	SMAD/NF-1 DNA-binding domain factors	SMAD factors	9606		Q15796
+MA1965.2	SP5	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	9606		Q6BEB4
+MA1966.2	TFAP4::ETV1	Basic helix-loop-helix factors (bHLH); Tryptophan cluster factors	bHLH-ZIP; Ets-related	9606	HT-SELEX	P50549; Q01664
+MA1967.2	TFAP4::FLI1	Basic helix-loop-helix factors (bHLH); Tryptophan cluster factors	bHLH-ZIP; Ets-related	9606	HT-SELEX	Q01543; Q01664
+MA1968.2	TFCP2	Grainyhead domain factors	CP2-related factors	9606	HT-SELEX	Q12800
+MA1969.2	THRA	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	9606		P10827
+MA1970.2	TRPS1	Other C4 zinc finger-type factors	C4-GATA-related	9606		Q9UHF7
+MA1971.2	ZBED2	C2H2 zinc finger factors	BED zinc finger factors	9606		Q9BTP6
+MA1972.1	ZFP14	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-exo	Q9HCL3
+MA1973.2	ZKSCAN3	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606		Q9BRR0
+MA1974.2	ZNF211	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606		Q13398
+MA1975.2	ZNF214	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9UL59
+MA1976.2	ZNF320	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	A2RRD8
+MA1977.2	ZNF324	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O75467
+MA1978.2	ZNF354A	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	O60765
+MA1979.2	ZNF416	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606		Q8NA42
+MA1980.1	ZNF418	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q8TF45
+MA1981.2	ZNF530	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q6P9A1
+MA1982.2	ZNF574	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q6ZN55
+MA1983.2	ZNF582	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606		Q96NG8
+MA1984.2	ZNF667	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q5HYK9
+MA1985.1	ZNF669	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q96BR6
+MA1986.2	ZNF692	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606		Q9BU19
+MA1987.2	ZNF701	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q9NV72
+MA1988.2	Atf3	Basic leucine zipper factors (bZIP)	Fos-related	10090		Q60765
+MA1989.2	Bcl11B	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10090		Q99PV8
+MA1990.2	Gli1	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090		P47806
+MA1991.2	Hnf1A	Homeo domain factors	POU domain factors	10090		P22361
+MA1992.2	Ikzf3	C2H2 zinc finger factors	Three-zinc finger Kruppel-related	10090		O08900
+MA1993.2	Neurod2	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		Q62414
+MA1994.2	Nkx2-1	Homeo domain factors	NK	10090		P50220
+MA1995.2	Npas4	Basic helix-loop-helix factors (bHLH)	PAS domain factors	10090		Q8BGD7
+MA1996.2	Nr1H2	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090		
+MA1997.2	Olig2	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		Q13516
+MA1998.2	Prdm14	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090		E9Q3T6
+MA1999.2	Prdm5	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090		Q9CXE0
+MA2001.2	Six4	Homeo domain factors	HD-SINE	10090		Q61321
+MA2002.2	Zfp335	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10090		A2A5K6
+MA2003.2	NKX2-4	Homeo domain factors	NK	9606	CAP-SELEX	Q9H2Z4
+MA2093.1	HOXB1	Homeo domain factors	HOX	9606	HT-SELEX	P14653
+MA2094.1	PAX8	Paired box factors	Paired domain only	9606	HT-SELEX	Q06710
+MA2095.1	Sox7	High-mobility group (HMG) domain factors	SOX-related factors	10090	ChIP-seq	P40646
+MA2096.1	ZNF524	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q96C55
+MA2097.1	ZNF75A	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q96N20
+MA2098.1	ZNF766	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q5HY98
+MA2099.1	ZNF770	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q6IQ21
+MA2100.1	ZSCAN16	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	HT-SELEX	Q9H4T2
+MA2101.1	ZNF677	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q86XU0
+MA2102.1	ZBTB17	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q13105
+MA2117.1	FOXP4	Fork head/winged helix factors	FOX	9606		Q8IVH2
+MA2118.1	FOXS1	Fork head/winged helix factors	FOX	9606		O43638
+MA2119.1	HOXA3	Homeo domain factors	HOX	9606	HT-SELEX	O43365
+MA2120.1	ZNF184	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q99676
+MA2121.1	ZNF213	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O14771
+MA2122.1	Ebf4	Rel homology region (RHR) factors	EBF-related	10090		Q8K4J2
+MA2123.1	Hand1	Basic helix-loop-helix factors (bHLH)	Tal-related	10090		O96004
+MA2124.1	Hmga1	TATA-binding proteins	HMGA	10090		P17096
+MA2125.1	Zfp809	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090	ChIP-seq	G3X9G7
+MA2126.1	Zfp961	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	10090		E9Q4R5
+MA2323.1	Pgr	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	10116	ChIP-seq	Q63449
+MA2324.1	BCL11A	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q9H165
+MA2325.1	EPAS1	Basic helix-loop-helix factors (bHLH)	PAS domain factors	9606	ChIP-seq	Q99814
+MA2326.1	IKZF2	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	9606	ChIP-seq	Q9UKS7
+MA2327.1	PGR	Nuclear receptors with C4 zinc fingers	Steroid hormone receptors (NR3)	9606	ChIP-seq	P06401
+MA2328.1	ZBED4	C2H2 zinc finger factors	BED zinc finger factors	9606	ChIP-seq	O75132
+MA2329.1	ZBTB11	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O95625
+MA2330.1	ZBTB24	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	O43167
+MA2331.1	ZNF157	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P51786
+MA2332.1	ZNF175	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9Y473
+MA2333.1	ZNF35	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	P13682
+MA2334.1	ZNF547	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q8IVP9
+MA2335.1	ZNF558	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q96NG5
+MA2336.1	ZSCAN21	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-seq	Q9Y5A6
+MA2337.1	Nr1h3	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090	ChIP-seq	Q9Z0Y9
+MA2338.1	Ppara	Nuclear receptors with C4 zinc fingers	Thyroid hormone receptor-related factors (NR1)	10090	ChIP-seq	P23204
+MA2339.1	Nanog	Homeo domain factors	NK	10090	ChIP-seq	Q80Z64
+MA2340.1	Zbtb2	C2H2 zinc finger factors	Factors with multiple dispersed zinc fingers	10090	ChIP-seq	Q3V1Q5
+MA2341.1	FEZF2	C2H2 zinc finger factors	More than 3 adjacent zinc fingers	9606	ChIP-exo	Q8TBJ5

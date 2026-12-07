@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan"
       },
       "problemMatcher": []
     },
@@ -213,6 +213,39 @@
       "problemMatcher": []
     },
     {
+      "label": "PromoterScan: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 07-promoterscan/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 07-promoterscan/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PromoterScan: human promoters and JASPAR 2024",
+      "type": "shell",
+      "command": "../.venv/bin/promoterscan analyze data/hg38_refseq_promoters.fa.gz data/JASPAR2024_CORE_vertebrates_nr.jaspar -j 4 -o results/hg38_promoters",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\promoterscan analyze data/hg38_refseq_promoters.fa.gz data/JASPAR2024_CORE_vertebrates_nr.jaspar -j 4 -o results/hg38_promoters"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/07-promoterscan"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PromoterScan: download hg38 and RefSeq (3 GB)",
+      "type": "shell",
+      "command": "../.venv/bin/python scripts/fetch_data.py --ucsc",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\python scripts/fetch_data.py --ucsc"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/07-promoterscan"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -221,7 +254,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests 07-promoterscan/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },
