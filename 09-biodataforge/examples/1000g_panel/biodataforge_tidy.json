@@ -1,4 +1,9 @@
 {
+  "findings": [
+    "rows with fewer cells than the widest row (padded): **2,504**.",
+    "columns with no values (dropped): **2**.",
+    "Columns 6 → 4. Read with pandas as is, the file would have carried `Unnamed: 4`, `Unnamed: 5` or similar placeholder columns."
+  ],
   "issues": [
     {
       "severity": "warning",
@@ -71,6 +76,6 @@
       "biopython": "1.88",
       "matplotlib": "3.11.2"
     },
-    "date": "2026-12-07 12:00:43"
+    "date": "2026-12-07 13:03:31"
   }
 }

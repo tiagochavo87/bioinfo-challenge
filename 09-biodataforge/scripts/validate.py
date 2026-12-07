@@ -362,6 +362,8 @@ def write_report():
     (HERE / "docs").mkdir(exist_ok=True)
     (HERE / "docs" / "validation.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     (HERE / "docs" / "validation.json").write_text(json.dumps(R, indent=2, default=str), encoding="utf-8")
+    (HERE / "src" / "biodataforge" / "validation.json").write_text(json.dumps(R, indent=2, default=str),
+                                                                  encoding="utf-8")  # shown in every report
 
 
 def main() -> int:

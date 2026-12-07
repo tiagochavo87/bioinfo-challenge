@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Formats](https://img.shields.io/badge/formats-FASTA%20%C2%B7%20GFF3%20%C2%B7%20GTF%20%C2%B7%20BED%20%C2%B7%20genePred%20%C2%B7%20GenBank%20%C2%B7%20VCF%20%C2%B7%20TSV-5b3fa8)
 ![Validated](https://img.shields.io/badge/samtools%20%C2%B7%20gffread%20%C2%B7%20bcftools%20norm%20%C2%B7%20bedtools-identical-008a17)
-![Tests](https://img.shields.io/badge/tests-53-2a9d8f)
+![Tests](https://img.shields.io/badge/tests-59-2a9d8f)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 <img src="docs/img/biodataforge_card.png" alt="BioDataForge summary" width="900">
@@ -59,6 +59,10 @@ Contig names are mapped in this order: identical name and sequence, an alias tab
 
 R64, sacCer3 and NCBI build 3.1 are the same 12,157,105 bases under two naming systems (`I` against `chrI`): the digests prove it, and `contigs` writes the alias table that connects them. Ensembl EF2 uses exactly the same chromosome names as R64, yet 16 of its 17 chromosomes have a different sequence (it is the assembly of Ensembl release 60, before the 2011 R64 update) and it carries the 2-micron plasmid. A name check (`--check`) calls the R64 annotation an exact fit to EF2; only the sequence says otherwise.
 
+<img src="docs/img/yeast_drift.png" width="900">
+
+How different are they? `contigs` anchors every same-name pair on the 31-mers that occur once in both and compares the bases between anchors. Across the 16 chromosomes EF2 differs from R64 by **611 substitutions and 261 insertions/deletions**; each indel moves every coordinate downstream, by up to 362 bp (chromosome XI). The differences are small as sequence, and fatal for coordinates.
+
 <img src="docs/img/yeast_assembly_fit.png" width="820">
 
 The functional test is to translate every CDS of the R64 annotation on each FASTA:
@@ -71,7 +75,9 @@ The functional test is to translate every CDS of the R64 annotation on each FAST
 
 <img src="docs/img/yeast_cds_map.png" width="900">
 
-On R64 the two failures are *FLO8* (stop at codon 142, the known nonsense mutation of the S288C laboratory strain) and *CRS5* (stop at codon 9; cause not checked). On EF2 the genes fall off their exons chromosome by chromosome, except on the identical mitochondrion. The mitochondrial genes need genetic code 3: with the standard code, 20 of them show internal stops (`--mito-code 3` fixes that). The same report also flags **183 multi-exon transcripts** in the iGenomes copy of the Ensembl GTF whose `phase` column holds the number of bases already used modulo 3 rather than the GTF value; 176 of them have no `stop_codon` feature and keep the stop inside the CDS. Translation is unaffected because BioDataForge splices by coordinates, but a tool that trusts the phase column would shift frame.
+On R64 the two failures are *FLO8* (stop at codon 142, the known nonsense mutation of the S288C laboratory strain) and *CRS5* (stop at codon 9; cause not checked). On EF2 the genes fall off their exons chromosome by chromosome, except on the identical mitochondrion. Most premature stops on EF2 fall in the first 5 % of the CDS: an indel upstream has moved the gene's coordinates off-frame, so translation breaks within a few codons.
+
+<img src="docs/img/yeast_stop_positions.png" width="700"> The mitochondrial genes need genetic code 3: with the standard code, 20 of them show internal stops (`--mito-code 3` fixes that). The same report also flags **183 multi-exon transcripts** in the iGenomes copy of the Ensembl GTF whose `phase` column holds the number of bases already used modulo 3 rather than the GTF value; 176 of them have no `stop_codon` feature and keep the stop inside the CDS. Translation is unaffected because BioDataForge splices by coordinates, but a tool that trusts the phase column would shift frame.
 
 ### 2️⃣ The human mitochondrion in five references
 
@@ -79,7 +85,9 @@ On R64 the two failures are *FLO8* (stop at codon 142, the known nonsense mutati
 
 <img src="docs/img/human_mt_grid.png" width="760">
 
-Four of the five are the revised Cambridge Reference Sequence (rCRS, NC_012920; 16,569 bp, MD5 `c68f52674c9fb33aef52dcf399755519`), whether named `chrM` or `MT`. **UCSC hg19's chrM is a different sequence** (16,571 bp, NC_001807, MD5 `d2ed829b…`): aligned to rCRS it differs at 39 positions plus 4 gap positions, and because the gaps shift the coordinates only 4,938 of 16,569 positions carry the same base at the same position number. hg19 nuclear chromosomes match GRCh37, so a pipeline that maps `chrM`→`MT` by name joins two different molecules; BioDataForge reports the pair as *same name key, different sequence* and refuses to map it unless asked.
+Four of the five are the revised Cambridge Reference Sequence (rCRS, NC_012920; 16,569 bp, MD5 `c68f52674c9fb33aef52dcf399755519`), whether named `chrM` or `MT`. **UCSC hg19's chrM is a different sequence** (16,571 bp, NC_001807, MD5 `d2ed829b…`): aligned to rCRS it differs at 39 positions plus 4 gap positions, and because the gaps shift the coordinates only 4,938 of 16,569 positions carry the same base at the same position number. hg19 nuclear chromosomes match GRCh37, so a pipeline that maps `chrM`→`MT` by name joins two different molecules; BioDataForge reports the pair as *same name key, different sequence* and refuses to map it unless asked. The k-mer comparison places the differences: 35 substitutions and 3 indels, the coordinates shift by +2 bp from about position 310, fall back to +1 at 3,107 (where rCRS keeps an `N` to preserve the original Cambridge numbering) and return to +2 near 16,190.
+
+<img src="docs/img/human_mt_drift.png" width="620">
 
 ### 3️⃣ Which build is this VCF on?
 
@@ -94,9 +102,13 @@ Four of the five are the revised Cambridge Reference Sequence (rCRS, NC_012920; 
 
 A REF allele matches a random base about a quarter of the time, so 21–22 % is the level of chance and 100 % identifies the build. BioDataForge then uses the matching reference's genes: in phase 3 it finds 746 alleles in *APOL1* (67 coding) and 172 in *MYH9*; in NYGC 1,052 in *APOL1*, 106 in *APOL2* and 33 in *MYH9*. Normalisation splits 8 multi-allelic phase 3 records and trims 3.
 
-<img src="docs/img/apol1_regions.png" width="820">
+<img src="docs/img/apol1_ref_matrix.png" width="900">
 
-What happens when the build is assumed instead of checked (`--build GRCh38` on the GRCh37 file): the coordinates are about 400 kb off on chr22 and **all 1,431 alleles land in *CACNG2***, a calcium-channel gene with no relation to the kidney-disease risk variants in *APOL1*. Nothing crashes; every row just names the wrong gene.
+On the right build every single-base REF sits on the diagonal; on the wrong one the counts follow base composition, as for unrelated sequence.
+
+What happens when the build is assumed instead of checked (`--build GRCh38` on the GRCh37 file): the coordinates are about 400 kb off on chr22 and **all 1,431 alleles land in *CACNG2***, a calcium-channel gene with no relation to the kidney-disease risk variants in *APOL1*. The reverse error puts all 2,051 NYGC alleles in *RBFOX2*. Nothing crashes; every row just names the wrong gene. With `--genes` for both builds the report shows both readings side by side:
+
+<img src="docs/img/apol1_build_map.png" width="900">
 
 ### 4️⃣ A chloroplast from GenBank, and a sample sheet
 
@@ -107,6 +119,19 @@ What happens when the build is assumed instead of checked (`--build GRCh38` on t
 84 of 85 CDS translate to exactly NCBI's protein. The exception is *ndhD*, whose ACG start codon is converted to AUG by RNA editing; NCBI writes Met at position 1 and BioDataForge reports the difference as *first residue only*. *rps12* is assembled by trans-splicing: its first exon sits on the minus strand at 69.6 kb and the other two in the inverted repeats (98.8 kb and, for the second copy, 140.6 kb). BioDataForge keeps the GenBank part order, flags both records as trans-spliced and still produces NCBI's protein for each. The record converts to GFF3, GTF, BED12, spliced CDS and proteins ([`examples/conversions`](examples/conversions)).
 
 The 1000 Genomes panel looks like a clean four-column file but its header has six cells: two trailing empty columns, which `pandas.read_csv` turns into `Unnamed: 4` and `Unnamed: 5`. `tidy` drops them and reports it. `inspect` over every committed input finds no errors and three warnings (the 183 phase disagreements and the two panel issues).
+
+---
+
+## 🧾 The reports
+
+Every command writes one self-contained HTML file (figures and data embedded; it opens offline and can be mailed), the same content as Markdown, a JSON with every number, and the TSV tables. Each HTML report opens with **key findings** written from the data (green: fine, red: problem, amber: check), then the figures and tables behind them, sortable by any column and filterable when long, and ends with **how the tool was validated** against samtools, gffread, bcftools and bedtools (that check needs Linux tools, so its result travels inside the package) and the exact command, input SHA-256 and versions. Open any of [`examples/`](examples) in a browser to see them.
+
+| command | figures |
+|---|---|
+| `contigs` | contig grid across sources, shared-sequence matrix, length × GC, **coordinate drift** of every same-name pair (substitutions and indels) |
+| `annotation` | annotation at a glance (biotypes, exons, CDS length), translation status per FASTA, proteins identical across FASTA files, every CDS on its chromosome, position of the first premature stop |
+| `variants` | REF concordance per build, **REF × reference base matrix**, **gene models of each build under the variants**, call-set profile (allele types, indel lengths, frequency spectrum), normalisation actions, region classes |
+| `tidy` / `inspect` | completeness of every original column, category counts; issues per file by severity |
 
 ---
 
@@ -123,7 +148,7 @@ The 1000 Genomes panel looks like a clean four-column file but its header has si
 | **`bcftools norm -m -any -f`** | phase 3, 10 Mb: 308,792 → 310,472 records (1,580 split, 28 left-shifted, 414 trimmed); NYGC 30x 10 Mb: 473,183; both 40 kb windows; **identical, including INFO and genotypes**. 58,600 indels re-spelled at their right-most equivalent position all returned to the original spelling |
 | **bedtools intersect** | 473,183 variants against hg38 RefSeq: 53,420 inside a transcript and 1,998 inside a CDS, same sets |
 
-The 53 tests (no external tools needed) cover digests and the `.fai` on Windows line endings and gzip, every annotation reader and writer on a toy genome with known answers (both strands, phases, stop codons peeled and joined, 0- and 1-based starts), translation statuses and genetic codes, multi-allelic splitting with Number=A/R/G fields, left-alignment cases from Tan et al., build detection, region classes, table tidying and spreadsheet gene names, every command end to end, a non-UTF-8 locale, LF output, and the headline numbers of the committed examples.
+The 59 tests (no external tools needed) cover digests and the `.fai` on Windows line endings and gzip, every annotation reader and writer on a toy genome with known answers (both strands, phases, stop codons peeled and joined, 0- and 1-based starts), translation statuses and genetic codes, multi-allelic splitting with Number=A/R/G fields, left-alignment cases from Tan et al., build detection, substitution and indel counts between contig versions (synthetic and hg19 chrM), the report blocks, region classes, table tidying and spreadsheet gene names, every command end to end, a non-UTF-8 locale, LF output, and the headline numbers of the committed examples.
 
 ---
 
@@ -136,7 +161,7 @@ cd X:\bioinfo-challenge-git
 .\.venv\Scripts\Activate.ps1
 pip install --no-deps -e 09-biodataforge   # once, to add the biodataforge command
 
-pytest 09-biodataforge\tests -q             # should end with "53 passed"
+pytest 09-biodataforge\tests -q             # should end with "59 passed"
 
 cd 09-biodataforge
 # which build is each VCF on, and which genes do the variants hit?
@@ -193,7 +218,7 @@ Labels are optional (`LABEL=PATH`; the file name is used otherwise). Useful opti
 ├── examples/          the reports above (HTML, Markdown, JSON, TSV, PNG) and conversions
 ├── scripts/           fetch_data.py · validate.py · make_card.py
 ├── docs/              validation.md, figures
-└── tests/             53 tests
+└── tests/             59 tests
 ```
 
 ---

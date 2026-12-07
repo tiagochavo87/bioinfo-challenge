@@ -2,9 +2,19 @@
 
 BioDataForge variants · REF checked against every reference, multi-allelic records split, alleles trimmed and left-aligned (bcftools norm -m -any rules), one row per allele
 
-| VCF files | records | indels left-aligned | multi-allelic split |
-|---|---|---|---|
-| **1** | **1,421** | **0** | **8** |
+| VCF files | records | on the build used | multi-allelic split | alleles re-spelled (trim / left-align) |
+|---|---|---|---|---|
+| **1** | **1,421** | **0/1** | **8** | **0** |
+
+Coordinates mean nothing without the reference they refer to. A VCF does not always say which build it was called on, contig names (`22` or `chr22`) do not tell builds apart, and a GRCh37 file read on GRCh38 raises no error: it just puts every variant in the wrong place. The REF column does tell: on the right reference every REF allele equals the reference bases.
+
+## Key findings
+
+- ✅ **phase3_chr22_APOL1_40kb** is on **GRCh37**: REF equals the reference for 100.0 % of 1,421 records (against GRCh38 22.1 %: chance level).
+- ❌ **phase3_chr22_APOL1_40kb** was processed on **GRCh38** because `--build` said so, but its REF alleles match GRCh38 for only 22.1 %. Every position, gene and region below is placed on the wrong sequence.
+- ✅ On **GRCh37** genes, 918 of 1,431 alleles of phase3_chr22_APOL1_40kb fall in genes: APOL1 746 (67 CDS), MYH9 172 (7 CDS).
+- ❌ On **GRCh38** genes (the build used here), where REF matches only 22.1 %, the same positions of phase3_chr22_APOL1_40kb fall in: CACNG2 1,431. No error is raised; only the gene names are wrong.
+- ℹ️ Normalisation: 8 multi-allelic records split, 0 alleles trimmed and 0 indels moved to their left-most position (identical to bcftools norm on the validation data).
 
 ## Which reference is each VCF on?
 
@@ -17,17 +27,40 @@ For SNVs a random base matches the REF allele about one time in four, so ~25 % m
 
 ![ref_concordance](plots/ref_concordance.png)
 
-## Summary
+![ref_matrix](plots/ref_matrix.png)
+
+*Single-base REF alleles against the reference base at the same position. On the right build everything sits on the diagonal; on the wrong one the counts follow base composition, as for unrelated sequence.*
+
+## Which genes? It depends on the build
+
+The same positions looked up in the genes of every build given with `--genes`. Only the build whose REF alleles match gives meaningful gene names.
+
+| vcf | gene_build | genes_from | ref_match_% | used | alleles | in_genes | coding | genes_hit |
+|---|---|---|---|---|---|---|---|---|
+| phase3_chr22_APOL1_40kb | GRCh37 | Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz | 100 | False | 1431 | 918 | 74 | APOL1 746 (67 CDS), MYH9 172 (7 CDS) |
+| phase3_chr22_APOL1_40kb | GRCh38 | UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz | 22.1 | True | 1431 | 1431 | 0 | CACNG2 1,431 |
+
+![build_map](plots/build_map.png)
+
+*Variant density over the gene models of each build. Green: the build the REF alleles match. Red: another build; the gene names there are an artefact of the coordinates.*
+
+## The call sets
 
 | vcf | records | samples | alleles | reference | ref_match_% | SNV | indels | other | genes_from | warning |
 |---|---|---|---|---|---|---|---|---|---|---|
 | phase3_chr22_APOL1_40kb | 1421 | 2504 | 1431 | GRCh38 | 22.1 | 1386 | 42 | 3 | UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz | REF agrees with GRCh38 for only 22.1% of records |
 
+![callset_profile](plots/callset_profile.png)
+
 ## Normalisation
+
+Multi-allelic records are split into one record per ALT (INFO Number=A/R/G fields and genotypes split with them), then each allele is trimmed to its shortest form and indels in repeats are moved to the left-most equivalent position (Tan et al. 2015). The result is what `bcftools norm -m -any -f` writes, so two call sets can be compared allele by allele.
 
 | vcf | reference | records_in | multiallelic_split | records_after_split | left_shifted | trimmed | unchanged | skipped_symbolic | skipped_ref_mismatch | skipped_no_reference |
 |---|---|---|---|---|---|---|---|---|---|---|
 | phase3_chr22_APOL1_40kb | GRCh38 | 1421 | 8 | 1431 | 0 | 0 | 315 | 0 | 1116 | 0 |
+
+![normalisation](plots/normalisation.png)
 
 ## Where the variants fall
 
@@ -48,11 +81,24 @@ For SNVs a random base matches the REF allele about one time in four, so ~25 % m
 | info | multiallelic | multi-allelic records (split with --split) | 8 | 22:36646195 | phase3_chr22_APOL1_40kb |
 | error | build | REF agrees with GRCh38 for only 22.1% of records | 1 | GRCh38 | phase3_chr22_APOL1_40kb |
 
+## How these numbers were validated
+
+BioDataForge was run on public data next to the reference tools and every output compared, record by record (scripts/validate.py; it needs samtools 1.19.2 · bcftools 1.19 · gffread 0.12.7 · bedtools v2.31.1, so it runs on Linux or WSL). This is a check of the tool, not of the files in this report.
+
+| area | reference tool | compared | result |
+|---|---|---|---|
+| VCF normalisation | bcftools norm -m -any -f | phase3 40kb window: 1,421 records | identical incl. INFO and GT (8 split, 0 left-shifted, 3 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | nygc30x 40kb window: 2,051 records | identical incl. INFO and GT (0 split, 0 left-shifted, 0 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | phase3 10Mb: 308,792 records | identical incl. INFO and GT (1,580 split, 28 left-shifted, 414 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | nygc30x 10Mb: 473,183 records | identical incl. INFO and GT (0 split, 0 left-shifted, 0 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | right shifted indels: 58,600 records | identical incl. INFO and GT (0 split, 58,600 left-shifted, 0 trimmed) |
+| variant–gene overlap | bedtools intersect | 473,183 variants | 53,420 in transcripts, 1,998 in CDS: same sets |
+
 ## Reproducibility
 
 ```json
 {
-  "command": "biodataforge variants data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --genes GRCh38=data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --build GRCh38 --allow-name-match --name What happens when the build is assumed: GRCh37 variants on GRCh38 genes -o examples/apol1_wrong_build",
+  "command": "biodataforge variants data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz --fasta GRCh37=data/human_chr22/GRCh37_22_two_windows.fa --fasta GRCh38=data/human_chr22/GRCh38_chr22_two_windows.fa --genes GRCh37=data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz --genes GRCh38=data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz --build GRCh38 --allow-name-match --name What happens when the build is assumed: GRCh37 variants on GRCh38 genes -o examples/apol1_wrong_build",
   "inputs": {
     "vcf[0]": {
       "path": "data/human_chr22/phase3_chr22_APOL1_40kb.vcf.gz",
@@ -67,6 +113,10 @@ For SNVs a random base matches the REF allele about one time in four, so ~25 % m
       "sha256": "20c6bd8523500e8df6de27bf6c9d54b1e17a5346f9a77e1a41f1d6fc3db56259"
     },
     "genes[0]": {
+      "path": "data/human_chr22/Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+      "sha256": "2cf5ad26e04f1ec06628a05410804032fe6cfb6c50c31e5c66a2a7945d53a29e"
+    },
+    "genes[1]": {
       "path": "data/human_chr22/UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
       "sha256": "67b29b099ce895440235b1f6d9a85b2ee82218eb4c17bf045de0292fb3b1cc91"
     }
@@ -85,6 +135,6 @@ For SNVs a random base matches the REF allele about one time in four, so ~25 % m
     "biopython": "1.88",
     "matplotlib": "3.11.2"
   },
-  "date": "2026-12-07 12:00:43"
+  "date": "2026-12-07 13:03:30"
 }
 ```

@@ -36,7 +36,12 @@ for src, dst in [("yeast_assemblies/plots/contig_grid.png", "yeast_contig_grid.p
                  ("human_mitochondrion/plots/contig_grid.png", "human_mt_grid.png"),
                  ("apol1_two_builds/plots/ref_concordance.png", "apol1_concordance.png"),
                  ("apol1_two_builds/plots/regions.png", "apol1_regions.png"),
-                 ("chloroplast_genbank/plots/cds_map.png", "chloroplast_cds.png")]:
+                 ("chloroplast_genbank/plots/cds_map.png", "chloroplast_cds.png"),
+                 ("yeast_assemblies/plots/drift.png", "yeast_drift.png"),
+                 ("human_mitochondrion/plots/drift.png", "human_mt_drift.png"),
+                 ("yeast_annotation/plots/stop_positions.png", "yeast_stop_positions.png"),
+                 ("apol1_two_builds/plots/build_map.png", "apol1_build_map.png"),
+                 ("apol1_two_builds/plots/ref_matrix.png", "apol1_ref_matrix.png")]:
     if Path(f"examples/{src}").exists():
         shutil.copy(f"examples/{src}", f"docs/img/{dst}")
 

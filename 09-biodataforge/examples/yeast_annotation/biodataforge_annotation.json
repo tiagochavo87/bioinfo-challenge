@@ -1,4 +1,14 @@
 {
+  "findings": [
+    "On **Ensembl_R64**, **99.97 %** of 6,692 coding transcripts translate cleanly (2 internal stop).",
+    "On **UCSC_sacCer3** (contigs found by alias), **99.97 %** of 6,692 coding transcripts translate cleanly (2 internal stop).",
+    "On **Ensembl_EF2**, only **15.4 %** translate cleanly (5,039 internal stop; 621 no stop codon): the annotation was not made on this sequence, even where the contig names agree.",
+    "**UCSC_sacCer3** gives exactly the same proteins as Ensembl_R64.",
+    "**Ensembl_EF2** gives the same protein as Ensembl_R64 for 15.2 % of transcripts.",
+    "Failing on Ensembl_R64: FLO8 (internal stop at codon 142); CRS5 (internal stop at codon 9). A handful of failures on the right assembly are usually real (strain-specific nonsense mutations, RNA editing of a start codon, pseudogenes annotated as coding, selenoproteins).",
+    "28 mitochondrial CDS translated with genetic code 3: 28 ok.",
+    "183 coding transcripts have a `phase` column that disagrees with the lengths of their CDS pieces. Splicing by coordinates (as here, and as gffread does) is unaffected; a tool that trusts the phase column would read them in the wrong frame."
+  ],
   "fit": [
     {
       "fasta": "Ensembl_R64",
@@ -14,7 +24,8 @@
       "sequence missing": 0,
       "ok_percent": 99.97,
       "reference_identical": 0,
-      "reference_differs": 0
+      "reference_differs": 0,
+      "same_protein_as_Ensembl_R64_%": 100.0
     },
     {
       "fasta": "UCSC_sacCer3",
@@ -30,7 +41,8 @@
       "sequence missing": 0,
       "ok_percent": 99.97,
       "reference_identical": 0,
-      "reference_differs": 0
+      "reference_differs": 0,
+      "same_protein_as_Ensembl_R64_%": 100.0
     },
     {
       "fasta": "Ensembl_EF2",
@@ -46,7 +58,8 @@
       "sequence missing": 0,
       "ok_percent": 15.42,
       "reference_identical": 0,
-      "reference_differs": 0
+      "reference_differs": 0,
+      "same_protein_as_Ensembl_R64_%": 15.24
     }
   ],
   "status": {
@@ -161,6 +174,6 @@
       "biopython": "1.88",
       "matplotlib": "3.11.2"
     },
-    "date": "2026-12-07 12:00:39"
+    "date": "2026-12-07 13:03:23"
   }
 }

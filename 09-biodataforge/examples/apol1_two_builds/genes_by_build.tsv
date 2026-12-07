@@ -1,0 +1,5 @@
+vcf	gene_build	genes_from	ref_match_%	used	alleles	in_genes	coding	genes_hit
+phase3_chr22_APOL1_40kb	GRCh37	Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz	100	True	1431	918	74	APOL1 746 (67 CDS), MYH9 172 (7 CDS)
+phase3_chr22_APOL1_40kb	GRCh38	UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz	22.1	False	1431	1431	0	CACNG2 1,431
+nygc30x_chr22_APOL1_40kb.sites	GRCh37	Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz	21.26	False	2051	2051	0	RBFOX2 2,051
+nygc30x_chr22_APOL1_40kb.sites	GRCh38	UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz	100	True	2051	1191	64	APOL1 1,052 (64 CDS), APOL2 106, MYH9 33

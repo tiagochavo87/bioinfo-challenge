@@ -1,4 +1,13 @@
 {
+  "findings": [
+    "**phase3_chr22_APOL1_40kb** is on **GRCh37**: REF equals the reference for 100.0 % of 1,421 records (against GRCh38 22.1 %: chance level).",
+    "**nygc30x_chr22_APOL1_40kb.sites** is on **GRCh38**: REF equals the reference for 100.0 % of 2,051 records (against GRCh37 21.26 %: chance level).",
+    "On **GRCh37** genes, 918 of 1,431 alleles of phase3_chr22_APOL1_40kb fall in genes: APOL1 746 (67 CDS), MYH9 172 (7 CDS).",
+    "On **GRCh38** genes, where REF matches only 22.1 %, the same positions of phase3_chr22_APOL1_40kb fall in: CACNG2 1,431. No error is raised; only the gene names are wrong.",
+    "On **GRCh38** genes, 1,191 of 2,051 alleles of nygc30x_chr22_APOL1_40kb.sites fall in genes: APOL1 1,052 (64 CDS), APOL2 106, MYH9 33.",
+    "On **GRCh37** genes, where REF matches only 21.26 %, the same positions of nygc30x_chr22_APOL1_40kb.sites fall in: RBFOX2 2,051. No error is raised; only the gene names are wrong.",
+    "Normalisation: 8 multi-allelic records split, 3 alleles trimmed and 0 indels moved to their left-most position (identical to bcftools norm on the validation data)."
+  ],
   "concordance": [
     {
       "vcf": "phase3_chr22_APOL1_40kb",
@@ -113,6 +122,52 @@
       "skipped_no_reference": 0
     }
   ],
+  "genes_by_build": [
+    {
+      "vcf": "phase3_chr22_APOL1_40kb",
+      "gene_build": "GRCh37",
+      "genes_from": "Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+      "ref_match_%": 100.0,
+      "used": true,
+      "alleles": 1431,
+      "in_genes": 918,
+      "coding": 74,
+      "genes_hit": "APOL1 746 (67 CDS), MYH9 172 (7 CDS)"
+    },
+    {
+      "vcf": "phase3_chr22_APOL1_40kb",
+      "gene_build": "GRCh38",
+      "genes_from": "UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+      "ref_match_%": 22.1,
+      "used": false,
+      "alleles": 1431,
+      "in_genes": 1431,
+      "coding": 0,
+      "genes_hit": "CACNG2 1,431"
+    },
+    {
+      "vcf": "nygc30x_chr22_APOL1_40kb.sites",
+      "gene_build": "GRCh37",
+      "genes_from": "Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz",
+      "ref_match_%": 21.26,
+      "used": false,
+      "alleles": 2051,
+      "in_genes": 2051,
+      "coding": 0,
+      "genes_hit": "RBFOX2 2,051"
+    },
+    {
+      "vcf": "nygc30x_chr22_APOL1_40kb.sites",
+      "gene_build": "GRCh38",
+      "genes_from": "UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz",
+      "ref_match_%": 100.0,
+      "used": true,
+      "alleles": 2051,
+      "in_genes": 1191,
+      "coding": 64,
+      "genes_hit": "APOL1 1,052 (64 CDS), APOL2 106, MYH9 33"
+    }
+  ],
   "regions": [
     {
       "vcf": "nygc30x_chr22_APOL1_40kb.sites",
@@ -187,6 +242,6 @@
       "biopython": "1.88",
       "matplotlib": "3.11.2"
     },
-    "date": "2026-12-07 12:00:42"
+    "date": "2026-12-07 13:03:28"
   }
 }

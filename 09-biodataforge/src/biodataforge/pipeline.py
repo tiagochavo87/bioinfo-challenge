@@ -258,12 +258,48 @@ def run_inspect(files: list[str], outdir, o: Options, fasta: list[str] | None = 
         fit = pd.DataFrame(rows)
         write_tsv(fit, outdir / "contig_fit.tsv")
     title = o.name or f"Inspection of {len(files)} file(s)"
+    plots = {}
+    if o.plots and len(all_issues):
+        plots["issues"] = P.issue_overview(all_issues, outdir / "plots" / "issues.png")
+    findings = []
+    ne, nw = int(overview.errors.sum()), int(overview.warnings.sum())
+    findings.append(("good" if not ne else "bad", f"{len(files)} file(s) in {overview.format.nunique()} formats "
+                     f"({', '.join(f'{k} {v}' for k, v in overview.format.value_counts().items())}): "
+                     f"**{ne} errors, {nw} warnings**."))
+    for r in all_issues[all_issues.severity.isin(["error", "warning"])].itertuples():
+        findings.append(("bad" if r.severity == "error" else "warn",
+                         f"`{r.file}`: {r.message} ({int(r.count):,}" + (f"; e.g. {r.example}" if str(r.example)
+                                                                         not in ("", "nan", "''") else "") + ")."))
+    if fit is not None and len(fit):
+        for f, g in fit.groupby("file", sort=False):
+            exact = list(g[g.verdict == "works as is"].fasta)
+            alias_ok = list(g[g.verdict.str.startswith("works after")].fasta)
+            guess = list(g[g.verdict.str.startswith("names match only")].fasta)
+            none = (g.by_exact + g.by_alias + g.by_name_key).sum() == 0
+            if exact:
+                findings.append(("good", f"`{f}`: every contig name exists in **{', '.join(exact)}**"
+                                 + (f"; on {', '.join(guess)} only by a name guess" if guess else "") + "."))
+            elif alias_ok:
+                findings.append(("good", f"`{f}`: fits **{', '.join(alias_ok)}** after renaming with the alias table."))
+            elif guess:
+                findings.append(("warn", f"`{f}`: its contigs match {', '.join(guess)} only by a name guess "
+                                         "(chr22 / 22); prove the sequence with `contigs` or `variants`."))
+            elif none:
+                findings.append(("info", f"`{f}`: no contig in common with the references given (another genome)."))
+            else:
+                findings.append(("bad", f"`{f}`: some contigs are missing from every reference given."))
     rep = Report(title, "BioDataForge inspect · format sniffed from content, never from the extension",
                  meta=_meta({"files": files, "fasta": list(refs.values()), "alias": alias}, {}, o.command))
-    rep.tiles = [(str(len(files)), "files"), (str(int(overview.errors.sum())), "errors"),
-                 (str(int(overview.warnings.sum())), "warnings")]
+    rep.tiles = [(str(len(files)), "files"), (str(ne), "errors", "bad" if ne else "good"),
+                 (str(nw), "warnings", "warn" if nw else "good")]
+    rep.lead("A first look at any set of files before they enter a pipeline: what each one is (from its content, "
+             "not its extension), whether it is internally consistent, and whether its contig names exist in the "
+             "reference it will be used with.")
+    rep.h2("Key findings")
+    rep.findings(findings)
     rep.h2("Files")
     rep.table(overview)
+    rep.figure(plots.get("issues"))
     if fit is not None and len(fit):
         rep.h2("Do the contig names fit the reference?")
         rep.text("Every contig named in each file looked up in each FASTA: by exact name, through an alias table "
@@ -278,6 +314,7 @@ def run_inspect(files: list[str], outdir, o: Options, fasta: list[str] | None = 
             rep.table(iss)
         else:
             rep.note("No issues found.")
+    rep.validation()
     rep.write(outdir, "biodataforge_inspect", {"files": {Path(f).name: {"summary": r["summary"],
                                                                          "issues": issues_df(r["issues"]).to_dict("records")}
                                                           for f, r in results.items()},
@@ -347,16 +384,41 @@ def run_contigs(fastas: list[str], outdir, o: Options, reference: str | None = N
     if len(usage):
         write_tsv(usage, outdir / "file_usage.tsv")
     shared_all = int((comp["sequences"]["sources"] == len(labels)).sum())
+    diffs, drift_items = _contig_differences(tables, srcs, danger, reference, o)
+    if len(diffs):
+        write_tsv(diffs, outdir / "differences.tsv")
+        if o.plots:
+            plots.append(P.drift(drift_items, outdir / "plots" / "drift.png"))
+    if o.plots and len(labels) > 1:
+        plots.append(P.length_gc(tables, outdir / "plots" / "length_gc.png"))
+    findings = _contig_findings(tables, comp, danger, diffs, usage, reference)
     title = o.name or f"Contigs of {len(labels)} sequence sources"
     rep = Report(title, "BioDataForge contigs · sequences matched by GA4GH refget digest (sha512t24u) and MD5, "
                  "never by name", meta=_meta({"fasta": list(srcs.values()), "check": check or []},
                                               {"reference": reference}, o.command))
     rep.tiles = [(str(len(labels)), "sources"), (_fmt_int(len(comp["sequences"])), "distinct sequences"),
-                 (_fmt_int(shared_all), "in every source"), (_fmt_int(len(danger)), "names that lie")]
+                 (_fmt_int(shared_all), "in every source", "good" if shared_all else ""),
+                 (_fmt_int(len(diffs) if len(diffs) else len(danger)), "contigs whose name hides a different sequence",
+                  "bad" if len(danger) else "good")]
+    if len(diffs):
+        rep.tiles.append((_fmt_int(int(diffs.indel_events.fillna(0).sum())), "indels that shift coordinates", "bad"))
+    rep.lead("Two files that use the same contig name do not necessarily hold the same sequence, and two files "
+             "with different names may hold identical ones. Here every sequence is identified by its content "
+             "(the GA4GH refget digest and the MD5 used in SAM/CRAM headers), so names are compared only after "
+             "the sequences are.")
+    rep.h2("Key findings")
+    rep.findings(findings)
     rep.h2("Sources")
     rep.table(src_summary)
     for p in plots:
-        rep.figure(p)
+        if p.stem in ("contig_grid", "shared_sequences", "length_gc"):
+            rep.figure(p, {"contig_grid": f"Each row is one contig (by what its name means); each column a source. "
+                           f"Green: same sequence and name as {reference}; blue: same sequence under another name; "
+                           "red: a name that means the same contig, but the sequence differs.",
+                           "shared_sequences": "Number (and share of the smaller set) of byte-identical sequences "
+                           "between every pair of sources.",
+                           "length_gc": "Identical sequences sit exactly on top of each other; a dot that moves "
+                           "slightly is a different version of the contig."}[p.stem])
     if len(labels) > 1:
         rep.h2("Pairs")
         rep.table(comp["pairs"])
@@ -365,23 +427,149 @@ def run_contigs(fastas: list[str], outdir, o: Options, reference: str | None = N
             rep.text("The same name, or names that any converter would treat as equivalent (chr1 / 1, chrM / MT), "
                      "for different sequences. Data placed on one of these contigs cannot be moved to the other "
                      "by renaming.")
-            rep.table(danger)
+            rep.table(danger, collapsed=len(danger) > 12)
         else:
             rep.note("None: every shared name refers to the same sequence.")
+        if len(diffs):
+            rep.h2("How the conflicting contigs differ")
+            rep.text("Each pair was anchored by the 31-mers that occur once in both sequences; anchors with the same "
+                     "offset form gap-free runs whose bases are compared one by one. A change of offset between "
+                     "runs is an insertion or deletion: from there on, every coordinate (gene, variant, read "
+                     "alignment) is shifted. Counts are alignment-free estimates; a dedicated aligner may place "
+                     "indels in repeats a few bases differently.")
+            for p in plots:
+                if p.stem == "drift":
+                    rep.figure(p, "Offset between the two versions along the contig. A flat line at 0 with red "
+                               "ticks means substitutions only; every step moves all downstream coordinates.")
+            rep.table(diffs)
         rep.h2("Alias table")
-        rep.text("Names that denote the same sequence; pass alias.tsv to --alias of the other commands.")
-        rep.table(alias.drop(columns=["sha512t24u"]), max_rows=60)
+        rep.text("Names that denote the same sequence; pass `alias.tsv` to `--alias` of the other commands.")
+        rep.table(alias.drop(columns=["sha512t24u"]), max_rows=60, collapsed=len(alias) > 20)
     if len(usage):
         rep.h2("Contig names used by other files")
+        rep.text("Each file's contig names looked up in each FASTA. `exact` only means the name exists there; "
+                 "it says nothing about whether the sequence is the one the file was made on (see Key findings).")
         rep.table(usage)
     rep.h2("Every sequence")
-    rep.table(per.drop(columns=["description"]), max_rows=120)
-    rep.write(outdir, "biodataforge_contigs", {"sources": src_summary.to_dict("records"),
+    rep.table(per.drop(columns=["description"]), max_rows=120, collapsed=True)
+    rep.validation(("fasta",))
+    rep.write(outdir, "biodataforge_contigs", {"findings": [t for _, t in findings],
+                                               "sources": src_summary.to_dict("records"),
                                                "pairs": comp["pairs"].to_dict("records"),
                                                "conflicts": danger.to_dict("records"),
+                                               "differences": diffs.to_dict("records"),
                                                "file_usage": usage.to_dict("records")})
     return {"sources": len(labels), "sequences": len(comp["sequences"]), "shared_by_all": shared_all,
-            "conflicts": len(danger), "pairs": comp["pairs"]}
+            "conflicts": len(danger), "pairs": comp["pairs"], "differences": diffs}
+
+
+def _contig_differences(tables, srcs, danger, reference, o):
+    """Run seqdiff on every distinct pair of sequences that share a name (or name key) but not a digest."""
+    from . import seqdiff
+    from .seqs import read_fasta
+    if not len(danger):
+        return pd.DataFrame(), []
+    dig = {(lab, n): d for lab, t in tables.items() for n, d in zip(t.name, t.sha512t24u)}
+    pairs, seen = [], set()
+    order = [reference] + [lab for lab in tables if lab != reference]
+    rank = danger.assign(_r=[sorted((order.index(x), order.index(y))) for x, y in
+                             zip(danger.source, danger.other_source)]).sort_values("_r", kind="stable")
+    for r in rank.itertuples():
+        a, b = (r.source, r.name), (r.other_source, r.other_name)
+        if order.index(a[0]) > order.index(b[0]):
+            a, b = b, a
+        key = frozenset((dig.get(a), dig.get(b)))
+        if key in seen:
+            continue
+        seen.add(key)
+        pairs.append((a, b))
+    pos = {(lab, n): i for lab, t in tables.items() for i, n in enumerate(t.name)}
+    pairs.sort(key=lambda p: (order.index(p[0][0]), pos.get(p[0], 0)))
+    need = {lab for p in pairs for lab, _ in p}
+    seqs = {}
+    for lab in need:
+        o.log(f"comparing sequences of {lab}")
+        seqs[lab] = read_fasta(srcs[lab])
+    rows, items = [], []
+    for (la, na), (lb, nb) in pairs:
+        res = seqdiff.compare(seqs[la][na], seqs[lb][nb])
+        rows.append({"source_a": la, "contig_a": na, "source_b": lb, "contig_b": nb,
+                     **{k: v for k, v in res.items() if k not in ("runs", "substitution_positions")}})
+        lab = f"{la} {na}  →  {lb} {nb}" if na != nb else f"{na}: {la} → {lb}"
+        items.append((lab, res))
+    return pd.DataFrame(rows), items
+
+
+def _contig_findings(tables, comp, danger, diffs, usage, reference) -> list[tuple[str, str]]:
+    out = []
+    labels = list(tables)
+    groups: dict[frozenset, list[str]] = {}
+    for lab, t in tables.items():
+        groups.setdefault(frozenset(t.sha512t24u), []).append(lab)
+    for dset, members in groups.items():
+        if len(members) > 1:
+            naming = {tuple(sorted(tables[m].name)) for m in members}
+            extra = (f", under {len(naming)} naming systems (e.g. "
+                     + " / ".join(dict.fromkeys(tables[m].name.iloc[0] for m in members)) + "): "
+                     "alias.tsv maps one to the other") if len(naming) > 1 else ", with the same names"
+            what = f"the same {len(dset)} sequences" if len(dset) > 1 else "the same sequence"
+            out.append(("good", f"**{', '.join(members)}** hold exactly {what} (identical digests){extra}."))
+    group_of = {m: i for i, members in enumerate(groups.values()) for m in members}
+    members_of = {i: members for i, members in enumerate(groups.values())}
+    if len(danger):
+        d2 = danger.assign(_ga=danger.source.map(group_of), _gb=danger.other_source.map(group_of))
+        d2["_key"] = [tuple(sorted((x, y))) for x, y in zip(d2._ga, d2._gb)]
+        for key, sub in d2.groupby("_key", sort=False):
+            ga, gb = key
+            ref_g = group_of[reference]
+            if gb == ref_g:
+                ga, gb = gb, ga
+            names_a = ", ".join(members_of[ga])
+            names_b = ", ".join(members_of[gb])
+            dig = {(lab, nm): d for lab, t in tables.items() for nm, d in zip(t.name, t.sha512t24u)}
+            n = len({dig[(r.source, r.name)] if r.source in members_of[gb] else dig[(r.other_source, r.other_name)]
+                     for r in sub.itertuples()})
+            how = ""
+            if len(diffs):
+                d = diffs[(diffs.source_a.map(group_of).isin([ga, gb])) & (diffs.source_b.map(group_of).isin([ga, gb]))]
+                if len(d):
+                    subs = int(d.substitutions.fillna(0).sum())
+                    ind = int(d.indel_events.fillna(0).sum())
+                    how = (f" Across them: **{subs:,} substitutions and {ind:,} insertions/deletions**; coordinates "
+                           f"drift by up to {int(d.max_shift.fillna(0).max()):,} bp")
+                    if d.first_difference.notna().any():
+                        how += f", from position {int(d.first_difference.min()):,} on"
+                    how += "."
+            same = sub.status.str.startswith("same name").any()
+            kind = "the same name" if same else "names any converter treats as equal (chrM / MT, chr1 / 1)"
+            out.append(("bad", f"**{names_a}** and **{names_b}** use {kind} for {n} contig{'s' if n > 1 else ''} "
+                               f"whose sequences differ.{how} Annotations or variants made on one cannot be used on "
+                               "the other by renaming."))
+    allseq = comp["sequences"]
+    if len(labels) > 1:
+        for lab in labels:
+            col = allseq[lab].fillna("").astype(str) if lab in allseq else pd.Series(dtype=str)
+            names = list(col[(allseq.sources == 1) & (col != "")])
+            if len(danger):
+                names = [n for n in names if not ((danger.source == lab) & (danger.name == n)).any()]
+            if names:
+                out.append(("info", f"**{lab}** has {len(names)} sequence{'s' if len(names) > 1 else ''} found in "
+                                    f"no other source: {', '.join(names[:6])}."))
+    if len(usage):
+        conflicting = set()
+        for r in danger.itertuples():
+            conflicting.add(frozenset((r.source, r.other_source)))
+        for f, u in usage.groupby("file"):
+            fits = list(u[(u.missing == 0) & (u.name_guess_only == 0) & (u.via_alias == 0)].fasta)
+            bad = [(x, y) for i, x in enumerate(fits) for y in fits[i + 1:] if frozenset((x, y)) in conflicting]
+            if bad:
+                x, y = bad[0]
+                out.append(("warn", f"`{f}`: every contig name exists in both **{x}** and **{y}**, so a name check "
+                                    "passes on both, but those sequences differ. Test which one it belongs to with "
+                                    "`biodataforge annotation` (translation) or `variants` (REF concordance)."))
+    if not out:
+        out.append(("good", "Nothing to reconcile: one source, or every source agrees."))
+    return out
 
 
 # ======================================================================================================= annotation
@@ -439,6 +627,11 @@ def run_annotation(annot: str, fastas: list[str] | None, outdir, o: Options, ali
     best = fit.sort_values("ok_percent", ascending=False).iloc[0]
     primary = next(iter(genomes))
     df = checks[primary]
+    if len(genomes) > 1:
+        base = df.set_index("transcript_id").protein
+        fit[f"same_protein_as_{primary}_%"] = [
+            round(100 * float((checks[lab].set_index("transcript_id").protein.reindex(base.index) == base).mean()), 2)
+            for lab in fit.fasta]
     write_tsv(fit, outdir / "assembly_fit.tsv")
     write_tsv(pd.concat(maps, ignore_index=True), outdir / "contig_map.tsv")
     write_tsv(df.drop(columns=["protein"]), outdir / "cds_check.tsv.gz")
@@ -456,11 +649,15 @@ def run_annotation(annot: str, fastas: list[str] | None, outdir, o: Options, ali
                            next(t.id for t in ann.transcripts if t.phase_conflicts)))
     iss = issues_df(ann.issues)
     write_tsv(iss, outdir / "issues.tsv")
-    plots = []
+    tt = F.transcript_table(ann)
+    plots = {}
     if o.plots and len(df):
+        plots["overview"] = P.annotation_overview(tt, outdir / "plots" / "annotation_overview.png",
+                                                  f"{Path(annot).name} at a glance")
         if len(fit) > 1:
-            plots.append(P.status_bars(fit, outdir / "plots" / "assembly_fit.png",
-                                       f"{Path(annot).name}: does it fit each sequence?"))
+            plots["fit"] = P.status_bars(fit, outdir / "plots" / "assembly_fit.png",
+                                         f"{Path(annot).name}: does it fit each sequence?")
+            plots["agree"] = P.protein_agreement(fit, primary, outdir / "plots" / "protein_agreement.png")
         # every panel on the main FASTA's contig names, so the rows line up
         cmap = pd.concat(maps, ignore_index=True)
         to_primary = {}
@@ -472,12 +669,15 @@ def run_annotation(annot: str, fastas: list[str] | None, outdir, o: Options, ali
                for lab in list(checks)[:3]}
         prim_lengths = {n: genomes[primary].span(n)[1] for n in genomes[primary].names}
         if len(prim_lengths) <= 60:
-            plots.append(P.cds_map(sub, prim_lengths, outdir / "plots" / "cds_map.png",
-                                   f"Every CDS of {Path(annot).name}, translated"))
+            plots["map"] = P.cds_map(sub, prim_lengths, outdir / "plots" / "cds_map.png",
+                                     f"Every CDS of {Path(annot).name}, translated")
+        if any((d.status == "internal stop").sum() >= 20 for d in checks.values()):
+            plots["stops"] = P.stop_positions(checks, outdir / "plots" / "stop_positions.png")
     by_contig = df.groupby("seqid").status.value_counts().unstack(fill_value=0).reset_index()
     problems = df[df.status != "ok"].drop(columns=["protein"])
     diffs = df[df.reference == "differs"].drop(columns=["protein"])
     codes = df.transl_table.value_counts().rename_axis("transl_table").reset_index(name="transcripts")
+    findings = _annotation_findings(ann, df, fit, checks, primary, diffs, bool(reference), mito)
     title = o.name or f"Annotation check: {Path(annot).name}"
     rep = Report(title, "BioDataForge annotation · every CDS extracted, translated with its genetic code and "
                  "checked for start, stop, frame and internal stops",
@@ -485,20 +685,49 @@ def run_annotation(annot: str, fastas: list[str] | None, outdir, o: Options, ali
                              "proteins": proteins}, {"code": code, "mito_code": mito, "plastid_code": plastid,
                                                      "allow_name_match": o.allow_name_match}, o.command))
     ok = int((df.status == "ok").sum())
+    okp = 100 * ok / max(len(df), 1)
     rep.tiles = [(_fmt_int(len(ann.transcripts)), "transcripts"), (_fmt_int(len(df)), "coding"),
-                 (f"{100 * ok / max(len(df), 1):.1f} %", f"translate cleanly on {primary}"),
-                 (str(best.fasta), "best-fitting sequence")]
+                 (f"{okp:.2f} %" if 99 < okp < 100 else f"{okp:.1f} %", f"translate cleanly on {primary}", "good" if okp >= 99 else ("warn" if okp >= 90
+                                                                                               else "bad")),
+                 (str(best.fasta), "best-fitting sequence", "good")]
+    worst = fit.sort_values("ok_percent").iloc[0]
+    if len(fit) > 1 and worst.ok_percent < 90:
+        rep.tiles.append((f"{worst.ok_percent:.1f} %", f"on {worst.fasta}", "bad"))
+    if reference:
+        n_ref = int((df.reference == "identical").sum())
+        rep.tiles.append((f"{n_ref}/{int(df.reference.isin(['identical', 'differs']).sum())}",
+                          "identical to the reference proteins", "good"))
+    rep.lead("A gene annotation is a list of coordinates; it only means something on the sequence it was made "
+             "for. The functional test is to translate every coding sequence: on the right assembly almost all "
+             "start with a start codon, end with a stop and have no stop in between; on a different assembly with "
+             "the same contig names, every insertion or deletion breaks the reading frame of the genes downstream.")
+    rep.h2("Key findings")
+    rep.findings(findings)
+    rep.h2("The annotation")
+    rep.table(pd.DataFrame([{"file": Path(annot).name, "format": ann.fmt, "transcripts": len(ann.transcripts),
+                             "genes": len({t.gene_id for t in ann.transcripts}), "coding": len(df),
+                             "contigs": len(ann.contig_usage()),
+                             "multi-exon": int((tt.exons > 1).sum()),
+                             "trans-spliced": int(tt.trans_spliced.sum()) if "trans_spliced" in tt else 0}]))
+    rep.figure(plots.get("overview"))
     rep.h2("Does the annotation fit the sequence?")
     rep.text("A CDS 'translates cleanly' when it starts with a start codon of its genetic code, ends with a stop, "
-             "has a length divisible by three and no stop codon inside. On the assembly an annotation was made "
-             "for, nearly all do; on another assembly with the same contig names, everything past the first "
-             "insertion or deletion breaks.")
+             "has a length divisible by three and no stop codon inside.")
     rep.table(fit)
-    for p in plots:
-        rep.figure(p)
+    rep.figure(plots.get("fit"), "Share of coding transcripts in each translation class, per FASTA.")
+    rep.figure(plots.get("agree"), f"Proteins translated on each FASTA compared residue by residue with those from "
+               f"{primary}. A protein can be 'ok' on both and still differ by a substitution.")
+    rep.figure(plots.get("map"), "Every CDS at its position, coloured by the check. Clusters of red past a point "
+               "on a chromosome mark an insertion or deletion between the assemblies.")
+    rep.figure(plots.get("stops"), "Position of the first premature stop inside each failing CDS. When an "
+               "insertion or deletion upstream has moved a gene's coordinates by a number of bases that is not a "
+               "multiple of three, the whole gene is read off-frame and a stop appears within the first few codons; "
+               "a genuine nonsense mutation can sit anywhere.")
     rep.h2(f"Status by contig ({primary})")
-    rep.table(by_contig, max_rows=100)
+    rep.table(by_contig, max_rows=100, collapsed=len(by_contig) > 25)
     rep.h2("Genetic codes used")
+    rep.text("NCBI translation tables: 1 standard, 2 vertebrate mitochondrial, 3 yeast mitochondrial, 4 mould and "
+             "Mycoplasma, 11 bacterial and plastid. GenBank `/transl_table` wins over the command-line codes.")
     rep.table(codes)
     if len(diffs):
         rep.h2("Translations that differ from the reference protein")
@@ -508,17 +737,81 @@ def run_annotation(annot: str, fastas: list[str] | None, outdir, o: Options, ali
         rep.table(diffs)
     rep.h2("Coding transcripts that fail a check")
     if len(problems):
-        rep.table(problems, max_rows=150)
+        rep.table(problems, max_rows=150, collapsed=len(problems) > 15)
     else:
         rep.note("None.")
     rep.h2("Annotation file issues")
     rep.table(iss) if len(iss) else rep.note("None.")
-    rep.write(outdir, "biodataforge_annotation", {"fit": fit.to_dict("records"),
+    rep.validation(("annotation",))
+    rep.write(outdir, "biodataforge_annotation", {"findings": [t for _, t in findings],
+                                                  "fit": fit.to_dict("records"),
                                                   "status": df.status.value_counts().to_dict(),
                                                   "problems": problems.head(500).to_dict("records"),
                                                   "reference_differs": diffs.to_dict("records"),
                                                   "issues": iss.to_dict("records")})
     return {"transcripts": len(ann.transcripts), "coding": len(df), "ok": ok, "fit": fit, "best": best.fasta}
+
+
+def _annotation_findings(ann, df, fit, checks, primary, diffs, has_ref, mito) -> list[tuple[str, str]]:
+    out = []
+    for r in fit.sort_values("ok_percent", ascending=False).itertuples():
+        bad = {k: v for k, v in zip([s for s in TR.STATUS_ORDER if s != "ok"],
+                                    [fit.loc[fit.fasta == r.fasta, s].iloc[0] for s in TR.STATUS_ORDER if s != "ok"])
+               if v}
+        what = "; ".join(f"{v:,} {k}" for k, v in sorted(bad.items(), key=lambda x: -x[1]))
+        via = f" (contigs found by {r.found_by})" if r.found_by and r.found_by != C.EXACT else ""
+        if r.ok_percent >= 99:
+            out.append(("good", f"On **{r.fasta}**{via}, **{r.ok_percent:.2f} %** of {r.coding_transcripts:,} coding "
+                                f"transcripts translate cleanly" + (f" ({what})." if what else ".")))
+        elif r.ok_percent >= 90:
+            out.append(("warn", f"On **{r.fasta}**{via}, {r.ok_percent:.1f} % translate cleanly ({what})."))
+        else:
+            out.append(("bad", f"On **{r.fasta}**{via}, only **{r.ok_percent:.1f} %** translate cleanly ({what}): "
+                               "the annotation was not made on this sequence, even where the contig names agree."))
+    col = f"same_protein_as_{primary}_%"
+    if col in fit:
+        for r in fit[fit.fasta != primary].itertuples():
+            v = fit.loc[fit.fasta == r.fasta, col].iloc[0]
+            if v >= 99.99:
+                out.append(("good", f"**{r.fasta}** gives exactly the same proteins as {primary}."))
+            else:
+                out.append(("bad" if v < 90 else "warn",
+                            f"**{r.fasta}** gives the same protein as {primary} for {v:.1f} % of transcripts."))
+    fails = df[df.status != "ok"]
+    if 0 < len(fails) <= 8:
+        out.append(("info", f"Failing on {primary}: " + "; ".join(
+            f"{r.gene_name or r.gene_id} ({r.status}"
+            + (f" at codon {int(r.first_internal_stop)}" if r.status == "internal stop" and
+               pd.notna(r.first_internal_stop) else "") + ")" for r in fails.itertuples())
+            + ". A handful of failures on the right assembly are usually real (strain-specific nonsense "
+              "mutations, RNA editing of a start codon, pseudogenes annotated as coding, selenoproteins)."))
+    mt = df[df.seqid.map(lambda c: C.name_key(str(c)) == "mt")]
+    if len(mt) and mito is None and (mt.transl_table == 1).any() and (mt.status == "internal stop").sum() >= 3:
+        out.append(("warn", f"{int((mt.status == 'internal stop').sum())} mitochondrial CDS have internal stops "
+                            "with the standard code: give `--mito-code` (2 vertebrate, 3 yeast, 4 mould, 5 "
+                            "invertebrate)."))
+    elif len(mt) and mito:
+        out.append(("good", f"{len(mt)} mitochondrial CDS translated with genetic code {mito}: "
+                            f"{int((mt.status == 'ok').sum())} ok."))
+    if has_ref and "reference" in df:
+        n = int((df.reference == "identical").sum())
+        tot = int(df.reference.isin(["identical", "differs"]).sum())
+        out.append(("good" if n == tot else "info", f"**{n}/{tot}** translations identical to the reference "
+                                                    "proteins" + (f"; the {tot - n} other"
+                                                                  f"{'s' if tot - n > 1 else ''}: " + "; ".join(
+                                                                      f"{r.gene_name}: {r.detail}" for r in
+                                                                      diffs.head(3).itertuples()) if tot > n else ".")))
+    ts = [t for t in ann.transcripts if t.trans_spliced]
+    if ts:
+        out.append(("info", f"{len(ts)} trans-spliced transcript{'s' if len(ts) > 1 else ''} "
+                            f"({', '.join(sorted({t.gene_name or t.gene_id for t in ts}))}): pieces joined in the "
+                            "order the file gives, not by coordinate."))
+    pc = sum(t.phase_conflicts > 0 for t in ann.transcripts)
+    if pc:
+        out.append(("warn", f"{pc:,} coding transcripts have a `phase` column that disagrees with the lengths of "
+                            "their CDS pieces. Splicing by coordinates (as here, and as gffread does) is unaffected; "
+                            "a tool that trusts the phase column would read them in the wrong frame."))
+    return out
 
 
 # ======================================================================================================= variants
@@ -549,6 +842,7 @@ def run_variants(vcfs: list[str], fastas: list[str], outdir, o: Options, genes: 
                              f"give --alias or --allow-name-match")
         indexes[lab] = (GeneIndex(F.rename(ann, mapping).transcripts), Path(f).name)
     conc_all, summaries, tidy_all, issues_all, norm_rows = [], [], [], [], []
+    mats, by_build, panels, forced = [], [], [], {}
     for vf in vcfs:
         o.log(f"reading {vf}")
         v = V.read_vcf(vf)
@@ -560,6 +854,7 @@ def run_variants(vcfs: list[str], fastas: list[str], outdir, o: Options, genes: 
         chosen = build or (conc.sort_values("match_percent", ascending=False).iloc[0]["reference"]
                            if conc.match_percent.notna().any() else None)
         row = conc.set_index("reference").loc[chosen] if chosen else None
+        forced[lab_v] = build is not None
         warn = ""
         if row is None or (row.match_percent or 0) < 99:
             warn = (f"REF agrees with {chosen} for only {row.match_percent}% of records"
@@ -588,6 +883,30 @@ def run_variants(vcfs: list[str], fastas: list[str], outdir, o: Options, genes: 
         write_tsv(td, outdir / f"{lab_v}.variants.tsv.gz")
         td.insert(0, "vcf", lab_v)
         tidy_all.append(td)
+        mats.extend(_ref_matrices(v, lab_v, genomes, resolvers, conc))
+        for blab, (gi, gname) in indexes.items():
+            m = conc.set_index("reference").match_percent.get(blab)
+            contig_of = {c: resolvers[blab].resolve(c)[0] for c in v.contig_usage()}
+            hits = [gi.classify(contig_of.get(c) or c, p, p + max(len(r), 1) - 1)
+                    for c, p, r in zip(td.chrom, td.pos, td.ref)]
+            hit = pd.DataFrame(hits, columns=["region", "gene", "gene_id"])
+            gcount = hit[hit.gene != ""].groupby("gene").size().sort_values(ascending=False)
+            coding = hit[hit.region == "CDS"].groupby("gene").size()
+            by_build.append({"vcf": lab_v, "gene_build": blab, "genes_from": gname, "ref_match_%": m,
+                             "used": blab == chosen, "alleles": len(hit),
+                             "in_genes": int((hit.gene != "").sum()), "coding": int((hit.region == "CDS").sum()),
+                             "genes_hit": ", ".join(f"{g} {n:,}" + (f" ({int(coding.get(g, 0))} CDS)"
+                                                                    if coding.get(g, 0) else "")
+                                                    for g, n in gcount.head(5).items()) or "none"})
+            main_contig = max(contig_of.values(), key=lambda c: (c is not None,
+                                                                   list(contig_of.values()).count(c)))
+            panels.append({"label": f"{lab_v} on {blab} genes · REF matches {blab} for "
+                                    f"{m if m is not None else '–'} %" + ("" if (m or 0) >= 99 else
+                                                                          ": wrong build"),
+                           "ok": (m or 0) >= 99, "contig": main_contig or "?",
+                           "positions": [p for c, p in zip(td.chrom, td.pos) if contig_of.get(c) == main_contig],
+                           "transcripts": gi.by_contig.get(main_contig, []),
+                           "hit_genes": set(gcount.head(6).index)})
         summaries.append({"vcf": lab_v, "records": len(v.records), "samples": len(v.samples),
                           "alleles": len(td), "reference": chosen,
                           "ref_match_%": row.match_percent if row is not None else None,
@@ -611,46 +930,157 @@ def run_variants(vcfs: list[str], fastas: list[str], outdir, o: Options, genes: 
                      .agg(alleles=("pos", "size"), coding=("region", lambda s: int((s == "CDS").sum())))
                      .reset_index().sort_values(["vcf", "alleles"], ascending=[True, False]))
         write_tsv(genes_tab, outdir / "genes.tsv")
-    plots = []
+    by_build = pd.DataFrame(by_build)
+    if len(by_build):
+        write_tsv(by_build, outdir / "genes_by_build.tsv")
+    plots = {}
     if o.plots and len(conc):
-        plots.append(P.concordance(conc, outdir / "plots" / "ref_concordance.png"))
+        plots["conc"] = P.concordance(conc, outdir / "plots" / "ref_concordance.png")
+        if mats:
+            plots["matrix"] = P.ref_matrix(mats, outdir / "plots" / "ref_matrix.png")
+        if panels:
+            plots["map"] = P.build_map(panels, outdir / "plots" / "build_map.png")
+        if len(tidy):
+            plots["profile"] = P.callset_profile(tidy, outdir / "plots" / "callset_profile.png")
+        if len(norm):
+            plots["norm"] = P.norm_actions(norm, outdir / "plots" / "normalisation.png")
         if len(tidy) and "region" in tidy:
-            plots.append(P.region_bars(tidy.assign(run=tidy.vcf + " · " + tidy.genes_from.fillna("")),
-                                       outdir / "plots" / "regions.png"))
+            plots["regions"] = P.region_bars(tidy.assign(run=tidy.vcf + " · " + tidy.genes_from.fillna("")),
+                                             outdir / "plots" / "regions.png")
+    findings = _variant_findings(conc, summ, norm, by_build, forced, iss)
     title = o.name or f"Variants: {', '.join(stem(v) for v in vcfs)}"
     rep = Report(title, "BioDataForge variants · REF checked against every reference, multi-allelic records split, "
                  "alleles trimmed and left-aligned (bcftools norm -m -any rules), one row per allele",
                  meta=_meta({"vcf": vcfs, "fasta": list(refs.values()), "genes": list(gene_files.values()),
                              "alias": alias or []}, {"split": do_split, "rename": rename, "build": build,
                                                      "allow_name_match": o.allow_name_match}, o.command))
-    rep.tiles = [(str(len(vcfs)), "VCF files"), (_fmt_int(sum(s["records"] for s in summaries)), "records"),
-                 (_fmt_int(int(norm.left_shifted.sum()) if len(norm) else 0), "indels left-aligned"),
-                 (_fmt_int(int(norm.multiallelic_split.sum()) if len(norm) else 0), "multi-allelic split")]
+    used_ok = [s_["ref_match_%"] is not None and s_["ref_match_%"] >= 99 for s_ in summaries]
+    rep.tiles = [(str(len(vcfs)), "VCF files"), (_fmt_int(sum(s_["records"] for s_ in summaries)), "records"),
+                 (f"{sum(used_ok)}/{len(summaries)}", "on the build used", "good" if all(used_ok) else "bad"),
+                 (_fmt_int(int(norm.multiallelic_split.sum()) if len(norm) else 0), "multi-allelic split"),
+                 (_fmt_int(int(norm.left_shifted.sum() + norm.trimmed.sum()) if len(norm) else 0),
+                  "alleles re-spelled (trim / left-align)")]
+    rep.lead("Coordinates mean nothing without the reference they refer to. A VCF does not always say which build it "
+             "was called on, contig names (`22` or `chr22`) do not tell builds apart, and a GRCh37 file read on "
+             "GRCh38 raises no error: it just puts every variant in the wrong place. The REF column does tell: on "
+             "the right reference every REF allele equals the reference bases.")
+    rep.h2("Key findings")
+    rep.findings(findings)
     rep.h2("Which reference is each VCF on?")
     rep.text("For SNVs a random base matches the REF allele about one time in four, so ~25 % means wrong build "
              "(or shifted coordinates) and ~100 % means the right one. Contig names are resolved first; a name "
              "that matches only by guess (chr22 vs 22) is reported as such.")
     rep.table(conc)
-    if plots:
-        rep.figure(plots[0])
-    rep.h2("Summary")
+    rep.figure(plots.get("conc"))
+    rep.figure(plots.get("matrix"), "Single-base REF alleles against the reference base at the same position. "
+               "On the right build everything sits on the diagonal; on the wrong one the counts follow base "
+               "composition, as for unrelated sequence.")
+    if len(by_build):
+        rep.h2("Which genes? It depends on the build")
+        rep.text("The same positions looked up in the genes of every build given with `--genes`. Only the build "
+                 "whose REF alleles match gives meaningful gene names.")
+        rep.table(by_build)
+        rep.figure(plots.get("map"), "Variant density over the gene models of each build. Green: the build the "
+                   "REF alleles match. Red: another build; the gene names there are an artefact of the coordinates.")
+    rep.h2("The call sets")
     rep.table(summ)
+    rep.figure(plots.get("profile"))
     rep.h2("Normalisation")
+    rep.text("Multi-allelic records are split into one record per ALT (INFO Number=A/R/G fields and genotypes "
+             "split with them), then each allele is trimmed to its shortest form and indels in repeats are moved "
+             "to the left-most equivalent position (Tan et al. 2015). The result is what `bcftools norm -m -any "
+             "-f` writes, so two call sets can be compared allele by allele.")
     rep.table(norm)
+    rep.figure(plots.get("norm"))
     if len(regions):
         rep.h2("Where the variants fall")
         rep.table(regions)
-        if len(plots) > 1:
-            rep.figure(plots[1])
+        rep.figure(plots.get("regions"))
         rep.table(genes_tab, max_rows=40)
     rep.h2("Issues")
     rep.table(iss) if len(iss) else rep.note("None.")
-    rep.write(outdir, "biodataforge_variants", {"concordance": conc.to_dict("records"),
+    rep.validation(("variants",))
+    rep.write(outdir, "biodataforge_variants", {"findings": [t for _, t in findings],
+                                                "concordance": conc.to_dict("records"),
                                                 "summary": summ.to_dict("records"),
                                                 "normalisation": norm.to_dict("records"),
+                                                "genes_by_build": by_build.to_dict("records"),
                                                 "regions": regions.to_dict("records"),
                                                 "issues": iss.to_dict("records")})
-    return {"concordance": conc, "summary": summ, "normalisation": norm}
+    return {"concordance": conc, "summary": summ, "normalisation": norm, "genes_by_build": by_build}
+
+
+def _ref_matrices(v, lab_v, genomes, resolvers, conc, limit: int = 20000):
+    out = []
+    idx = {b: i for i, b in enumerate("ACGT")}
+    for lab, g in genomes.items():
+        m = np.zeros((4, 4), dtype=int)
+        n = 0
+        names = {c: resolvers[lab].resolve(c)[0] for c in v.contig_usage()}
+        for r in v.records:
+            if len(r.ref) != 1 or r.ref.upper() not in idx or not names.get(r.chrom):
+                continue
+            b = g.fetch(names[r.chrom], r.pos, r.pos)
+            if b is None or b.upper() not in idx:
+                continue
+            m[idx[r.ref.upper()], idx[b.upper()]] += 1
+            n += 1
+            if n >= limit:
+                break
+        if n:
+            pct = conc.set_index("reference").match_percent.get(lab)
+            out.append((f"{lab_v}\non {lab}", m, (pct or 0) >= 99))
+    return out
+
+
+def _variant_findings(conc, summ, norm, by_build, forced, iss) -> list[tuple[str, str]]:
+    out = []
+    for vcf, c in conc.groupby("vcf", sort=False):
+        c = c.sort_values("match_percent", ascending=False)
+        best = c.iloc[0]
+        others = "; ".join(f"{r.reference} {r.match_percent} %" for r in c.iloc[1:].itertuples()
+                           if r.match_percent is not None)
+        used = summ.set_index("vcf").reference.get(vcf) if len(summ) else None
+        if best.match_percent is not None and best.match_percent >= 99:
+            msg = (f"**{vcf}** is on **{best.reference}**: REF equals the reference for {best.match_percent} % of "
+                   f"{int(best.tested):,} records" + (f" (against {others}: chance level)." if others else "."))
+            if "name-key" in str(best.found_by):
+                msg += " Its contig names matched only by guess (e.g. 22 → chr22), which the REF check now backs up."
+            out.append(("good", msg))
+        else:
+            out.append(("bad", f"**{vcf}** matches none of the references well (best: {best.reference}, "
+                               f"{best.match_percent} %). Check the build, or whether REF was left-aligned on another "
+                               "sequence."))
+        if used and used != best.reference:
+            u = c.set_index("reference").match_percent.get(used)
+            out.append(("bad", f"**{vcf}** was processed on **{used}** because `--build` said so, but its REF alleles "
+                               f"match {used} for only {u} %. Every position, gene and region below is placed on the "
+                               "wrong sequence."))
+    if len(by_build):
+        for vcf, b in by_build.groupby("vcf", sort=False):
+            good = b[b["ref_match_%"].fillna(0) >= 99]
+            bad = b[b["ref_match_%"].fillna(0) < 99]
+            for r in good.itertuples():
+                out.append(("good", f"On **{r.gene_build}** genes, {r.in_genes:,} of {r.alleles:,} alleles of {vcf} "
+                                    f"fall in genes: {r.genes_hit}."))
+            for _, r in bad.iterrows():
+                used = " (the build used here)" if r["used"] else ""
+                out.append(("bad", f"On **{r['gene_build']}** genes{used}, where REF matches only "
+                                   f"{r['ref_match_%']} %, the same positions of {vcf} fall in: {r['genes_hit']}. "
+                                   "No error is raised; only the gene names are wrong."))
+    if len(norm):
+        sp = int(norm.multiallelic_split.sum())
+        ls = int(norm.left_shifted.sum())
+        tr = int(norm.trimmed.sum())
+        out.append(("info", f"Normalisation: {sp:,} multi-allelic records split, {tr:,} alleles trimmed and "
+                            f"{ls:,} indels moved to their left-most position (identical to bcftools norm on the "
+                            "validation data)."))
+    if len(iss):
+        e = iss[iss.severity == "error"]
+        e = e[e.code != "build"]
+        if len(e):
+            out.append(("bad", f"{len(e)} record-level error(s): " + "; ".join(e.message.head(3)) + "."))
+    return out
 
 
 # ======================================================================================================= tidy
@@ -668,16 +1098,49 @@ def run_tidy(path: str, outdir, o: Options) -> dict:
     write_tsv(issues, outdir / "issues.tsv")
     if len(dates):
         write_tsv(dates, outdir / "date_genes.tsv")
+    plots = {}
+    if o.plots:
+        plots["cols"] = P.table_columns(raw, cols, T.NA_TOKENS, outdir / "plots" / "columns.png")
+        plots["cats"] = P.categories(df, cols, outdir / "plots" / "categories.png")
+    findings = []
+    dropped = raw.shape[1] - df.shape[1]
+    if not len(issues):
+        findings.append(("good", f"Nothing to fix: {len(raw):,} rows × {raw.shape[1]} columns, read as is."))
+    for r in issues.itertuples():
+        kind = {"error": "bad", "warning": "warn"}.get(r.severity, "info")
+        ex = f" (e.g. `{r.example}`)" if str(r.example) not in ("", "nan", "''") else ""
+        findings.append((kind, f"{r.message}: **{int(r.count):,}**{ex}."))
+    if dropped > 0:
+        findings.append(("info", f"Columns {raw.shape[1]} → {df.shape[1]}. Read with pandas as is, the file would "
+                                 "have carried " + ", ".join(f"`Unnamed: {i}`" for i, c in enumerate(raw.columns)
+                                                              if not str(c).strip())[:200]
+                                 + " or similar placeholder columns." if any(not str(c).strip() for c in raw.columns)
+                         else f"Columns {raw.shape[1]} → {df.shape[1]}."))
+    if len(dates):
+        findings.append(("bad", f"{len(dates)} value(s) look like gene symbols turned into dates by a spreadsheet; "
+                                "they cannot be repaired automatically."))
     rep = Report(o.name or f"Tidy table: {Path(path).name}",
                  "BioDataForge tidy · NA spellings, whitespace, empty and duplicated columns, numbers, categories, "
                  "dates that used to be gene symbols", meta=_meta({"table": path}, {}, o.command))
-    rep.tiles = [(_fmt_int(len(raw)), "rows"), (f"{raw.shape[1]} → {df.shape[1]}", "columns"),
-                 (str(int((issues.severity == 'error').sum())), "errors"),
-                 (str(int((issues.severity == 'warning').sum())), "warnings")]
+    rep.tiles = [(_fmt_int(len(raw)), "rows"), (f"{raw.shape[1]} → {df.shape[1]}", "columns",
+                                                "warn" if dropped else "good"),
+                 (str(int((issues.severity == 'error').sum())), "errors",
+                  "bad" if (issues.severity == 'error').any() else "good"),
+                 (str(int((issues.severity == 'warning').sum())), "warnings",
+                  "warn" if (issues.severity == 'warning').any() else "good"),
+                 (str(len(dates)), "gene symbols turned into dates", "bad" if len(dates) else "good")]
+    rep.lead("Sample sheets and supplementary tables break pipelines in small ways: a trailing tab that creates an "
+             "empty column, `NA`, `n/a` and `-` meaning the same thing, numbers with decimal commas, `Male` and "
+             "`male` as two categories, and gene symbols such as SEPT2 or MARCH1 converted to dates. This report "
+             "lists what was found and what was changed; the tidy table is written as UTF-8 TSV.")
+    rep.h2("Key findings")
+    rep.findings(findings)
     rep.h2("Issues")
     rep.table(issues) if len(issues) else rep.note("None.")
     rep.h2("Columns")
+    rep.figure(plots.get("cols"), "Each column of the original file. Grey with a red outline: dropped (no values).")
     rep.table(cols)
+    rep.figure(plots.get("cats"), "Category columns after unifying case and whitespace.")
     if len(dates):
         rep.h2("Gene symbols that became dates")
         rep.text("These cannot be restored automatically: '1-Mar' was MARCH1 (now MARCHF1) or MARC1 (now MTARC1). "
@@ -685,7 +1148,8 @@ def run_tidy(path: str, outdir, o: Options) -> dict:
         rep.table(dates)
     rep.h2("First rows after tidying")
     rep.table(df.head(15))
-    rep.write(outdir, "biodataforge_tidy", {"issues": issues.to_dict("records"), "columns": cols.to_dict("records"),
+    rep.write(outdir, "biodataforge_tidy", {"findings": [t for _, t in findings],
+                                            "issues": issues.to_dict("records"), "columns": cols.to_dict("records"),
                                             "date_genes": dates.to_dict("records")})
     return {"rows": len(df), "columns_in": raw.shape[1], "columns_out": df.shape[1], "issues": len(issues),
             "output": str(out)}

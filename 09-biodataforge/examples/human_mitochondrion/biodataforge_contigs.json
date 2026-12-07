@@ -1,4 +1,8 @@
 {
+  "findings": [
+    "**UCSC_hg38, 1000G_GRCh38, iGenomes_NCBI_GRCh38, Broad_b37** hold exactly the same sequence (identical digests), under 2 naming systems (e.g. chrM / MT): alias.tsv maps one to the other.",
+    "**UCSC_hg38, 1000G_GRCh38, iGenomes_NCBI_GRCh38, Broad_b37** and **UCSC_hg19** use the same name for 1 contig whose sequences differ. Across them: **35 substitutions and 3 insertions/deletions**; coordinates drift by up to 2 bp, from position 73 on. Annotations or variants made on one cannot be used on the other by renaming."
+  ],
   "sources": [
     {
       "source": "UCSC_hg38",
@@ -231,6 +235,25 @@
       "status": "same name, different sequence"
     }
   ],
+  "differences": [
+    {
+      "source_a": "UCSC_hg38",
+      "contig_a": "chrM",
+      "source_b": "UCSC_hg19",
+      "contig_b": "chrM",
+      "length_a": 16569,
+      "length_b": 16571,
+      "anchors": 15378,
+      "aligned_bp": 16549,
+      "aligned_percent_a": 99.879,
+      "substitutions": 35,
+      "indel_events": 3,
+      "max_shift": 2,
+      "net_length_change": 2,
+      "out_of_order_runs": 0,
+      "first_difference": 73
+    }
+  ],
   "file_usage": [],
   "meta": {
     "command": "biodataforge contigs UCSC_hg38=data/human_mt/UCSC_hg38_chrM.fa 1000G_GRCh38=data/human_mt/1000G_GRCh38_chrM.fa iGenomes_NCBI_GRCh38=data/human_mt/iGenomes_NCBI_GRCh38_chrM.fa Broad_b37=data/human_mt/Broad_b37_MT.fa UCSC_hg19=data/human_mt/UCSC_hg19_chrM.fa --name The human mitochondrion in five references -o examples/human_mitochondrion",
@@ -267,6 +290,6 @@
       "biopython": "1.88",
       "matplotlib": "3.11.2"
     },
-    "date": "2026-12-07 12:00:40"
+    "date": "2026-12-07 13:03:24"
   }
 }

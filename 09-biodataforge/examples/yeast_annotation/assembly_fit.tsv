@@ -1,4 +1,4 @@
-fasta	contigs_used	contigs_found	found_by	coding_transcripts	ok	no start codon	no stop codon	internal stop	length not a multiple of 3	sequence missing	ok_percent	reference_identical	reference_differs
-Ensembl_R64	17	17	exact	6692	6690	0	0	2	0	0	99.97	0	0
-UCSC_sacCer3	17	17	alias	6692	6690	0	0	2	0	0	99.97	0	0
-Ensembl_EF2	17	17	exact	6692	1032	0	621	5039	0	0	15.42	0	0
+fasta	contigs_used	contigs_found	found_by	coding_transcripts	ok	no start codon	no stop codon	internal stop	length not a multiple of 3	sequence missing	ok_percent	reference_identical	reference_differs	same_protein_as_Ensembl_R64_%
+Ensembl_R64	17	17	exact	6692	6690	0	0	2	0	0	99.97	0	0	100
+UCSC_sacCer3	17	17	alias	6692	6690	0	0	2	0	0	99.97	0	0	100
+Ensembl_EF2	17	17	exact	6692	1032	0	621	5039	0	0	15.42	0	0	15.24

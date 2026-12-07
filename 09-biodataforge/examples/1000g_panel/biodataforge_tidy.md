@@ -2,9 +2,17 @@
 
 BioDataForge tidy · NA spellings, whitespace, empty and duplicated columns, numbers, categories, dates that used to be gene symbols
 
-| rows | columns | errors | warnings |
-|---|---|---|---|
-| **2,504** | **6 → 4** | **0** | **2** |
+| rows | columns | errors | warnings | gene symbols turned into dates |
+|---|---|---|---|---|
+| **2,504** | **6 → 4** | **0** | **2** | **0** |
+
+Sample sheets and supplementary tables break pipelines in small ways: a trailing tab that creates an empty column, `NA`, `n/a` and `-` meaning the same thing, numbers with decimal commas, `Male` and `male` as two categories, and gene symbols such as SEPT2 or MARCH1 converted to dates. This report lists what was found and what was changed; the tidy table is written as UTF-8 TSV.
+
+## Key findings
+
+- ⚠️ rows with fewer cells than the widest row (padded): **2,504**.
+- ⚠️ columns with no values (dropped): **2**.
+- ℹ️ Columns 6 → 4. Read with pandas as is, the file would have carried `Unnamed: 4`, `Unnamed: 5` or similar placeholder columns.
 
 ## Issues
 
@@ -15,12 +23,20 @@ BioDataForge tidy · NA spellings, whitespace, empty and duplicated columns, num
 
 ## Columns
 
+![columns](plots/columns.png)
+
+*Each column of the original file. Grey with a red outline: dropped (no values).*
+
 | column | original | filled | empty | distinct | kind | action |
 |---|---|---|---|---|---|---|
 | sample | sample | 2504 | 0 | 2504 | text |  |
 | pop | pop | 2504 | 0 | 26 | category |  |
 | super_pop | super_pop | 2504 | 0 | 5 | category |  |
 | gender | gender | 2504 | 0 | 2 | category |  |
+
+![categories](plots/categories.png)
+
+*Category columns after unifying case and whitespace.*
 
 ## First rows after tidying
 
@@ -62,6 +78,6 @@ BioDataForge tidy · NA spellings, whitespace, empty and duplicated columns, num
     "biopython": "1.88",
     "matplotlib": "3.11.2"
   },
-  "date": "2026-12-07 12:00:43"
+  "date": "2026-12-07 13:03:31"
 }
 ```

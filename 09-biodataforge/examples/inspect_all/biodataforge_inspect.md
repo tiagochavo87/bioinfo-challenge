@@ -6,19 +6,38 @@ BioDataForge inspect · format sniffed from content, never from the extension
 |---|---|---|
 | **9** | **0** | **3** |
 
+A first look at any set of files before they enter a pipeline: what each one is (from its content, not its extension), whether it is internally consistent, and whether its contig names exist in the reference it will be used with.
+
+## Key findings
+
+- ✅ 9 file(s) in 6 formats (fasta 2, gtf 2, vcf 2, genepred 1, genbank 1, table 1): **0 errors, 3 warnings**.
+- ⚠️ `Ensembl_R64-1-1.genes.gtf.gz`: coding transcripts whose CDS phases disagree with the segment lengths (183; e.g. YAL003W).
+- ⚠️ `1000g_phase3.panel`: rows with fewer cells than the widest row (padded) (2,504).
+- ⚠️ `1000g_phase3.panel`: columns with no values (dropped) (2).
+- ✅ `Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz`: every contig name exists in **GRCh37**; on GRCh38 only by a name guess.
+- ⚠️ `GRCh38_chr22_two_windows.fa`: its contigs match GRCh37 only by a name guess (chr22 / 22); prove the sequence with `contigs` or `variants`.
+- ✅ `UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz`: every contig name exists in **GRCh38**; on GRCh37 only by a name guess.
+- ✅ `nygc30x_chr22_APOL1_40kb.sites.vcf.gz`: every contig name exists in **GRCh38**; on GRCh37 only by a name guess.
+- ✅ `phase3_chr22_APOL1_40kb.vcf.gz`: every contig name exists in **GRCh37**; on GRCh38 only by a name guess.
+- ℹ️ `Ensembl_R64-1-1.genes.gtf.gz`: no contig in common with the references given (another genome).
+- ℹ️ `NC_000932.gb`: no contig in common with the references given (another genome).
+- ⚠️ `GRCh37_22_two_windows.fa`: its contigs match GRCh38 only by a name guess (chr22 / 22); prove the sequence with `contigs` or `variants`.
+
 ## Files
 
 | file | format | size_bytes | errors | warnings | records | contigs |
 |---|---|---|---|---|---|---|
-| Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz | genepred | 12472 | 0 | 0 | 344 | 1 |
-| GRCh37_22_two_windows.fa | fasta | 81382 | 0 | 0 | 2 | 1 |
-| GRCh38_chr22_two_windows.fa | fasta | 81388 | 0 | 0 | 2 | 1 |
-| UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz | gtf | 10145 | 0 | 0 | 1317 | 1 |
-| nygc30x_chr22_APOL1_40kb.sites.vcf.gz | vcf | 75182 | 0 | 0 | 2051 | 1 |
-| phase3_chr22_APOL1_40kb.vcf.gz | vcf | 274352 | 0 | 0 | 1421 | 1 |
-| Ensembl_R64-1-1.genes.gtf.gz | gtf | 590965 | 0 | 1 | 34945 | 17 |
-| NC_000932.gb | genbank | 305622 | 0 | 0 | 1 | 1 |
-| 1000g_phase3.panel | table | 55156 | 0 | 2 | 2504 | – |
+| Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz | genepred | 12,472 | 0 | 0 | 344 | 1 |
+| GRCh37_22_two_windows.fa | fasta | 81,382 | 0 | 0 | 2 | 1 |
+| GRCh38_chr22_two_windows.fa | fasta | 81,388 | 0 | 0 | 2 | 1 |
+| UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz | gtf | 10,145 | 0 | 0 | 1317 | 1 |
+| nygc30x_chr22_APOL1_40kb.sites.vcf.gz | vcf | 75,182 | 0 | 0 | 2051 | 1 |
+| phase3_chr22_APOL1_40kb.vcf.gz | vcf | 274,352 | 0 | 0 | 1421 | 1 |
+| Ensembl_R64-1-1.genes.gtf.gz | gtf | 590,965 | 0 | 1 | 34,945 | 17 |
+| NC_000932.gb | genbank | 305,622 | 0 | 0 | 1 | 1 |
+| 1000g_phase3.panel | table | 55,156 | 0 | 2 | 2504 | – |
+
+![issues](plots/issues.png)
 
 ## Do the contig names fit the reference?
 
@@ -31,14 +50,14 @@ Every contig named in each file looked up in each FASTA: by exact name, through 
 | UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz | GRCh37 | 1 | 1317 | 0 | 0 | 1317 | 0 | chr22 | names match only by guess (chr prefix / MT): prove it with `contigs` |
 | nygc30x_chr22_APOL1_40kb.sites.vcf.gz | GRCh37 | 1 | 2051 | 0 | 0 | 2051 | 0 | chr22 | names match only by guess (chr prefix / MT): prove it with `contigs` |
 | phase3_chr22_APOL1_40kb.vcf.gz | GRCh37 | 1 | 1421 | 1421 | 0 | 0 | 0 |  | works as is |
-| Ensembl_R64-1-1.genes.gtf.gz | GRCh37 | 17 | 34945 | 0 | 0 | 0 | 34945 | I, II, III, IV, IX, MT | contigs missing |
+| Ensembl_R64-1-1.genes.gtf.gz | GRCh37 | 17 | 34,945 | 0 | 0 | 0 | 34,945 | I, II, III, IV, IX, MT | contigs missing |
 | NC_000932.gb | GRCh37 | 1 | 288 | 0 | 0 | 0 | 288 | NC_000932.1 | contigs missing |
 | Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz | GRCh38 | 1 | 344 | 0 | 0 | 344 | 0 | 22 | names match only by guess (chr prefix / MT): prove it with `contigs` |
 | GRCh37_22_two_windows.fa | GRCh38 | 1 | 2 | 0 | 0 | 2 | 0 | 22 | names match only by guess (chr prefix / MT): prove it with `contigs` |
 | UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz | GRCh38 | 1 | 1317 | 1317 | 0 | 0 | 0 |  | works as is |
 | nygc30x_chr22_APOL1_40kb.sites.vcf.gz | GRCh38 | 1 | 2051 | 2051 | 0 | 0 | 0 |  | works as is |
 | phase3_chr22_APOL1_40kb.vcf.gz | GRCh38 | 1 | 1421 | 0 | 0 | 1421 | 0 | 22 | names match only by guess (chr prefix / MT): prove it with `contigs` |
-| Ensembl_R64-1-1.genes.gtf.gz | GRCh38 | 17 | 34945 | 0 | 0 | 0 | 34945 | I, II, III, IV, IX, MT | contigs missing |
+| Ensembl_R64-1-1.genes.gtf.gz | GRCh38 | 17 | 34,945 | 0 | 0 | 0 | 34,945 | I, II, III, IV, IX, MT | contigs missing |
 | NC_000932.gb | GRCh38 | 1 | 288 | 0 | 0 | 0 | 288 | NC_000932.1 | contigs missing |
 
 ## Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz · genepred
@@ -47,7 +66,7 @@ Every contig named in each file looked up in each FASTA: by exact name, through 
 |---|---|
 | file | Ensembl75_GRCh37_refFlat_22_35.9-38.1Mb.txt.gz |
 | format | genepred |
-| size_bytes | 12472 |
+| size_bytes | 12,472 |
 | features | 344 |
 | feature_types | transcript 344 |
 | transcripts | 344 |
@@ -67,13 +86,13 @@ Every contig named in each file looked up in each FASTA: by exact name, through 
 |---|---|
 | file | GRCh37_22_two_windows.fa |
 | format | fasta |
-| size_bytes | 81382 |
+| size_bytes | 81,382 |
 | kind | nucleotide |
 | sequences | 2 |
-| total_length | 80004 |
-| min_length | 40001 |
-| max_length | 40003 |
-| N50 | 40003 |
+| total_length | 80,004 |
+| min_length | 40,001 |
+| max_length | 40,003 |
+| N50 | 40,003 |
 | gc_percent | 43.53 |
 | n_count | 0 |
 | lowercase_percent | 0 |
@@ -89,13 +108,13 @@ No issues found.
 |---|---|
 | file | GRCh38_chr22_two_windows.fa |
 | format | fasta |
-| size_bytes | 81388 |
+| size_bytes | 81,388 |
 | kind | nucleotide |
 | sequences | 2 |
-| total_length | 80004 |
-| min_length | 40001 |
-| max_length | 40003 |
-| N50 | 40003 |
+| total_length | 80,004 |
+| min_length | 40,001 |
+| max_length | 40,003 |
+| N50 | 40,003 |
 | gc_percent | 47.02 |
 | n_count | 0 |
 | lowercase_percent | 0 |
@@ -111,7 +130,7 @@ No issues found.
 |---|---|
 | file | UCSC_hg38_refGene_chr22_35.5-37.7Mb.gtf.gz |
 | format | gtf |
-| size_bytes | 10145 |
+| size_bytes | 10,145 |
 | features | 1317 |
 | feature_types | exon 629, CDS 542, start_codon 73, stop_codon 73 |
 | transcripts | 82 |
@@ -131,7 +150,7 @@ No issues found.
 |---|---|
 | file | nygc30x_chr22_APOL1_40kb.sites.vcf.gz |
 | format | vcf |
-| size_bytes | 75182 |
+| size_bytes | 75,182 |
 | records | 2051 |
 | samples | 0 |
 | contigs | 1 |
@@ -148,7 +167,7 @@ No issues found.
 |---|---|
 | file | phase3_chr22_APOL1_40kb.vcf.gz |
 | format | vcf |
-| size_bytes | 274352 |
+| size_bytes | 274,352 |
 | records | 1421 |
 | samples | 2504 |
 | contigs | 1 |
@@ -167,8 +186,8 @@ No issues found.
 |---|---|
 | file | Ensembl_R64-1-1.genes.gtf.gz |
 | format | gtf |
-| size_bytes | 590965 |
-| features | 34945 |
+| size_bytes | 590,965 |
+| features | 34,945 |
 | feature_types | exon 7553, transcript 7126, CDS 7050, start_codon 6700, stop_codon 6516 |
 | transcripts | 7126 |
 | coding_transcripts | 6692 |
@@ -189,7 +208,7 @@ No issues found.
 |---|---|
 | file | NC_000932.gb |
 | format | genbank |
-| size_bytes | 305622 |
+| size_bytes | 305,622 |
 | features | 288 |
 | feature_types | gene 131, CDS 104, tRNA 45, rRNA 7, source 1 |
 | transcripts | 129 |
@@ -197,7 +216,7 @@ No issues found.
 | genes | 129 |
 | contigs | 1 |
 | sequences | 1 |
-| total_length | 154478 |
+| total_length | 154,478 |
 | errors | 0 |
 | warnings | 0 |
 
@@ -211,7 +230,7 @@ No issues found.
 |---|---|
 | file | 1000g_phase3.panel |
 | format | table |
-| size_bytes | 55156 |
+| size_bytes | 55,156 |
 | rows | 2504 |
 | columns | 6 |
 | delimiter | tab |
@@ -222,6 +241,36 @@ No issues found.
 |---|---|---|---|---|
 | warning | ragged | rows with fewer cells than the widest row (padded) | 2504 |  |
 | warning | empty_columns | columns with no values (dropped) | 2 | '' |
+
+## How these numbers were validated
+
+BioDataForge was run on public data next to the reference tools and every output compared, record by record (scripts/validate.py; it needs samtools 1.19.2 · bcftools 1.19 · gffread 0.12.7 · bedtools v2.31.1, so it runs on Linux or WSL). This is a check of the tool, not of the files in this report.
+
+| area | reference tool | compared | result |
+|---|---|---|---|
+| FASTA index and digests | samtools faidx / dict | 11 FASTA files, 76 sequences | 11/11 .fai identical; MD5 = M5 for every sequence |
+| GA4GH refget digest | published test values | yeast chrI, ACGT | identical |
+| CDS / proteins | gffread | yeast gtf: 6,692 | identical |
+| CDS / proteins | gffread | yeast written as gff3: 6,692 | identical |
+| CDS / proteins | gffread | yeast gff3 read back: 6,692 | identical |
+| CDS / proteins | gffread | yeast written as gtf: 6,692 | identical |
+| CDS / proteins | gffread | yeast gtf read back: 6,692 | identical |
+| CDS / proteins | gffread | yeast written as bed: 6,692 | identical |
+| CDS / proteins | gffread | yeast bed read back: 6,692 | identical |
+| CDS / proteins | gffread | yeast nuclear proteins vs gffread y: 6,664 | identical |
+| CDS / proteins | Biopython | yeast translation vs biopython: 6,692 | identical |
+| CDS / proteins | gffread | hg38 refGene gtf: 73 | identical |
+| CDS / proteins | gffread | ensembl refFlat via gff3: 213 | identical |
+| CDS / proteins | gffread | genbank NC 000932.gb: 83 | identical |
+| CDS / proteins | gffread | genbank NC 005816.gb: 10 | identical |
+| GenBank translation | NCBI protein FASTA | NC_000932.gb: 85 CDS | 84/85 identical (ndhD: first residue only: ACG start read as M in the reference) |
+| GenBank translation | NCBI protein FASTA | NC_005816.gb: 10 CDS | 10/10 identical |
+| VCF normalisation | bcftools norm -m -any -f | phase3 40kb window: 1,421 records | identical incl. INFO and GT (8 split, 0 left-shifted, 3 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | nygc30x 40kb window: 2,051 records | identical incl. INFO and GT (0 split, 0 left-shifted, 0 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | phase3 10Mb: 308,792 records | identical incl. INFO and GT (1,580 split, 28 left-shifted, 414 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | nygc30x 10Mb: 473,183 records | identical incl. INFO and GT (0 split, 0 left-shifted, 0 trimmed) |
+| VCF normalisation | bcftools norm -m -any -f | right shifted indels: 58,600 records | identical incl. INFO and GT (0 split, 58,600 left-shifted, 0 trimmed) |
+| variant–gene overlap | bedtools intersect | 473,183 variants | 53,420 in transcripts, 1,998 in CDS: same sets |
 
 ## Reproducibility
 
@@ -283,6 +332,6 @@ No issues found.
     "biopython": "1.88",
     "matplotlib": "3.11.2"
   },
-  "date": "2026-12-07 12:00:45"
+  "date": "2026-12-07 13:03:32"
 }
 ```

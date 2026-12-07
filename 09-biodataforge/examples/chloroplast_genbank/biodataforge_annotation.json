@@ -1,4 +1,10 @@
 {
+  "findings": [
+    "On **NC_000932**, 98.8 % translate cleanly (1 no start codon).",
+    "Failing on NC_000932: ndhD (no start codon). A handful of failures on the right assembly are usually real (strain-specific nonsense mutations, RNA editing of a start codon, pseudogenes annotated as coding, selenoproteins).",
+    "**84/85** translations identical to the reference proteins; the 1 other: ndhD: first residue only: ACG start read as M in the reference",
+    "2 trans-spliced transcripts (rps12): pieces joined in the order the file gives, not by coordinate."
+  ],
   "fit": [
     {
       "fasta": "NC_000932",
@@ -96,6 +102,6 @@
       "biopython": "1.88",
       "matplotlib": "3.11.2"
     },
-    "date": "2026-12-07 12:00:40"
+    "date": "2026-12-07 13:03:25"
   }
 }

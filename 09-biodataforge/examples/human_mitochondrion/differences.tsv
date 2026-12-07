@@ -1,0 +1,2 @@
+source_a	contig_a	source_b	contig_b	length_a	length_b	anchors	aligned_bp	aligned_percent_a	substitutions	indel_events	max_shift	net_length_change	out_of_order_runs	first_difference
+UCSC_hg38	chrM	UCSC_hg19	chrM	16569	16571	15378	16549	99.879	35	3	2	2	0	73
