@@ -1,0 +1,613 @@
+{
+  "proteomes": [
+    {
+      "proteome": "aaeo",
+      "proteins": 788,
+      "instability": 33.8495391705069,
+      "aliphatic": 96.48022253192381,
+      "gravy": -0.2735824742268042,
+      "pi": 6.981126070022583,
+      "ivywrel": 0.458788022251154,
+      "cvp_bias": 15.512942525281197,
+      "charged": 0.296875,
+      "aromaticity": 0.09334508774807282,
+      "disorder_promoting": 0.48628793983346763,
+      "length": 256.5,
+      "unstable_fraction": 0.2233502538071066,
+      "acidic_fraction": 0.501269035532995,
+      "membrane_fraction": 0.25380710659898476,
+      "taxid": 224324,
+      "organism": "Aquifex aeolicus VF5",
+      "ogt_c": 85,
+      "habitat": "hyperthermophile"
+    },
+    {
+      "proteome": "aful",
+      "proteins": 1043,
+      "instability": 35.29596874999999,
+      "aliphatic": 96.47619047619048,
+      "gravy": -0.15450819672131155,
+      "pi": 5.9201701283454895,
+      "ivywrel": 0.4503311258278146,
+      "cvp_bias": 14.058956916099774,
+      "charged": 0.2830188679245283,
+      "aromaticity": 0.08605851979345955,
+      "disorder_promoting": 0.4885057471264368,
+      "length": 198.0,
+      "unstable_fraction": 0.3211888782358581,
+      "acidic_fraction": 0.6433365292425696,
+      "membrane_fraction": 0.2722914669223394,
+      "taxid": 224325,
+      "organism": "Archaeoglobus fulgidus DSM 4304",
+      "ogt_c": 83,
+      "habitat": "hyperthermophile"
+    },
+    {
+      "proteome": "bsub",
+      "proteins": 4191,
+      "instability": 35.58269720101779,
+      "aliphatic": 91.2295081967213,
+      "gravy": -0.26878980891719745,
+      "pi": 6.076914370059967,
+      "ivywrel": 0.40061162079510704,
+      "cvp_bias": 5.3475935828877,
+      "charged": 0.24942263279445728,
+      "aromaticity": 0.08754208754208755,
+      "disorder_promoting": 0.46808510638297873,
+      "length": 254.0,
+      "unstable_fraction": 0.3252207110474827,
+      "acidic_fraction": 0.6301598663803388,
+      "membrane_fraction": 0.3376282510140778,
+      "taxid": 224308,
+      "organism": "Bacillus subtilis 168",
+      "ogt_c": 37,
+      "habitat": "mesophile"
+    },
+    {
+      "proteome": "cpsy",
+      "proteins": 442,
+      "instability": 34.775136697650694,
+      "aliphatic": 92.97351524879615,
+      "gravy": -0.1971849427168575,
+      "pi": 5.499873876571655,
+      "ivywrel": 0.3810797282400846,
+      "cvp_bias": 4.538732394366198,
+      "charged": 0.24122480427745546,
+      "aromaticity": 0.06935378080394791,
+      "disorder_promoting": 0.475959315765141,
+      "length": 284.0,
+      "unstable_fraction": 0.2579185520361991,
+      "acidic_fraction": 0.744343891402715,
+      "membrane_fraction": 0.1515837104072398,
+      "taxid": 167879,
+      "organism": "Colwellia psychrerythraea 34H",
+      "ogt_c": 8,
+      "habitat": "psychrophile, Arctic marine sediment"
+    },
+    {
+      "proteome": "dpsy",
+      "proteins": 321,
+      "instability": 35.58088235294117,
+      "aliphatic": 95.10344827586206,
+      "gravy": -0.14683153013910355,
+      "pi": 5.794700801372528,
+      "ivywrel": 0.4008810572687225,
+      "cvp_bias": 6.417112299465244,
+      "charged": 0.2463768115942029,
+      "aromaticity": 0.06705882352941177,
+      "disorder_promoting": 0.4897959183673469,
+      "length": 295.0,
+      "unstable_fraction": 0.3052959501557632,
+      "acidic_fraction": 0.6728971962616822,
+      "membrane_fraction": 0.205607476635514,
+      "taxid": 177439,
+      "organism": "Desulfotalea psychrophila LSv54",
+      "ogt_c": 10,
+      "habitat": "psychrophile, Arctic marine sediment"
+    },
+    {
+      "proteome": "ecoli",
+      "proteins": 4538,
+      "instability": 37.37380952380951,
+      "aliphatic": 93.03552769070009,
+      "gravy": -0.1597637868286238,
+      "pi": 6.232681035995483,
+      "ivywrel": 0.3977272727272727,
+      "cvp_bias": 2.0040160642570277,
+      "charged": 0.21730070119920758,
+      "aromaticity": 0.07905138339920949,
+      "disorder_promoting": 0.4752202253028836,
+      "length": 268.0,
+      "unstable_fraction": 0.4006170118995152,
+      "acidic_fraction": 0.6112825033054209,
+      "membrane_fraction": 0.34067871308946673,
+      "taxid": 83333,
+      "organism": "Escherichia coli K-12",
+      "ogt_c": 37,
+      "habitat": "mesophile"
+    },
+    {
+      "proteome": "hsal",
+      "proteins": 495,
+      "instability": 33.41528878822204,
+      "aliphatic": 84.1919191919192,
+      "gravy": -0.3097457627118644,
+      "pi": 4.428339421749115,
+      "ivywrel": 0.3865979381443299,
+      "cvp_bias": 9.943181818181815,
+      "charged": 0.26865671641791045,
+      "aromaticity": 0.05656565656565657,
+      "disorder_promoting": 0.49444444444444446,
+      "length": 279.0,
+      "unstable_fraction": 0.2727272727272727,
+      "acidic_fraction": 0.9272727272727272,
+      "membrane_fraction": 0.15555555555555556,
+      "taxid": 64091,
+      "organism": "Halobacterium salinarum NRC-1",
+      "ogt_c": 42,
+      "habitat": "extreme halophile, ~4 M NaCl"
+    },
+    {
+      "proteome": "human",
+      "proteins": 20611,
+      "instability": 48.17999999999999,
+      "aliphatic": 81.29604365620737,
+      "gravy": -0.3623762376237623,
+      "pi": 7.07363361120224,
+      "ivywrel": 0.3777697057755176,
+      "cvp_bias": 1.6081871345029226,
+      "charged": 0.22756410256410256,
+      "aromaticity": 0.07735849056603773,
+      "disorder_promoting": 0.5046153846153846,
+      "length": 412.0,
+      "unstable_fraction": 0.776818203871719,
+      "acidic_fraction": 0.4912425403910533,
+      "membrane_fraction": 0.3895007520256174,
+      "taxid": 9606,
+      "organism": "Homo sapiens",
+      "ogt_c": 37,
+      "habitat": "mesophile"
+    },
+    {
+      "proteome": "mjan",
+      "proteins": 1786,
+      "instability": 32.3988643323126,
+      "aliphatic": 102.16803760282022,
+      "gravy": -0.20139016095762224,
+      "pi": 6.856709420681,
+      "ivywrel": 0.4444444444444444,
+      "cvp_bias": 14.49489905115217,
+      "charged": 0.2958881777563096,
+      "aromaticity": 0.08843537414965986,
+      "disorder_promoting": 0.442038751513731,
+      "length": 240.0,
+      "unstable_fraction": 0.22284434490481522,
+      "acidic_fraction": 0.5111982082866742,
+      "membrane_fraction": 0.25699888017917133,
+      "taxid": 243232,
+      "organism": "Methanocaldococcus jannaschii DSM 2661",
+      "ogt_c": 85,
+      "habitat": "hyperthermophile"
+    },
+    {
+      "proteome": "mtub",
+      "proteins": 2342,
+      "instability": 36.64661014006889,
+      "aliphatic": 93.00485436893203,
+      "gravy": -0.05828389756489541,
+      "pi": 5.92039293050766,
+      "ivywrel": 0.3940677966101695,
+      "cvp_bias": 4.942634035684684,
+      "charged": 0.21544537903717703,
+      "aromaticity": 0.060633912655971484,
+      "disorder_promoting": 0.5118377152008542,
+      "length": 299.0,
+      "unstable_fraction": 0.3659265584970111,
+      "acidic_fraction": 0.6797608881298036,
+      "membrane_fraction": 0.3561058923996584,
+      "taxid": 83332,
+      "organism": "Mycobacterium tuberculosis H37Rv",
+      "ogt_c": 37,
+      "habitat": "mesophile, GC-rich genome"
+    },
+    {
+      "proteome": "pfal",
+      "proteins": 322,
+      "instability": 39.949861394557814,
+      "aliphatic": 85.35002568630875,
+      "gravy": -0.5194354304058062,
+      "pi": 7.697459638118744,
+      "ivywrel": 0.38164251207729466,
+      "cvp_bias": 1.8259613247388313,
+      "charged": 0.2624349096392639,
+      "aromaticity": 0.10225251027697285,
+      "disorder_promoting": 0.3911694946177705,
+      "length": 478.5,
+      "unstable_fraction": 0.5,
+      "acidic_fraction": 0.43478260869565216,
+      "membrane_fraction": 0.4658385093167702,
+      "taxid": 36329,
+      "organism": "Plasmodium falciparum 3D7",
+      "ogt_c": 37,
+      "habitat": "mesophile, AT-rich genome"
+    },
+    {
+      "proteome": "pfur",
+      "proteins": 512,
+      "instability": 34.58780404727423,
+      "aliphatic": 98.32094062007357,
+      "gravy": -0.20380674448767838,
+      "pi": 6.680155813694,
+      "ivywrel": 0.4583333333333333,
+      "cvp_bias": 15.90252233315817,
+      "charged": 0.29285309132161086,
+      "aromaticity": 0.08196721311475409,
+      "disorder_promoting": 0.4931606993132982,
+      "length": 256.0,
+      "unstable_fraction": 0.259765625,
+      "acidic_fraction": 0.53515625,
+      "membrane_fraction": 0.15234375,
+      "taxid": 186497,
+      "organism": "Pyrococcus furiosus DSM 3638",
+      "ogt_c": 100,
+      "habitat": "hyperthermophile"
+    },
+    {
+      "proteome": "ssol",
+      "proteins": 505,
+      "instability": 34.35725190839694,
+      "aliphatic": 100.25210084033614,
+      "gravy": -0.20357142857142854,
+      "pi": 7.176814377307892,
+      "ivywrel": 0.4411764705882353,
+      "cvp_bias": 9.849521203830369,
+      "charged": 0.2720763723150358,
+      "aromaticity": 0.08173076923076923,
+      "disorder_promoting": 0.4645161290322581,
+      "length": 265.0,
+      "unstable_fraction": 0.24356435643564356,
+      "acidic_fraction": 0.48118811881188117,
+      "membrane_fraction": 0.12475247524752475,
+      "taxid": 273057,
+      "organism": "Saccharolobus solfataricus P2",
+      "ogt_c": 80,
+      "habitat": "hyperthermophile, acidophile"
+    },
+    {
+      "proteome": "tmar",
+      "proteins": 567,
+      "instability": 35.21462686567165,
+      "aliphatic": 95.31088082901555,
+      "gravy": -0.2348837209302327,
+      "pi": 6.058750569820404,
+      "ivywrel": 0.4498327759197324,
+      "cvp_bias": 14.625850340136056,
+      "charged": 0.2926829268292683,
+      "aromaticity": 0.08235294117647059,
+      "disorder_promoting": 0.4826388888888889,
+      "length": 287.0,
+      "unstable_fraction": 0.2892416225749559,
+      "acidic_fraction": 0.6666666666666666,
+      "membrane_fraction": 0.19929453262786595,
+      "taxid": 243274,
+      "organism": "Thermotoga maritima MSB8",
+      "ogt_c": 80,
+      "habitat": "hyperthermophile"
+    },
+    {
+      "proteome": "tthe",
+      "proteins": 444,
+      "instability": 36.794850505050555,
+      "aliphatic": 97.96211180124223,
+      "gravy": -0.17435009941821927,
+      "pi": 6.437986969947815,
+      "ivywrel": 0.4633182760111514,
+      "cvp_bias": 15.706806282722512,
+      "charged": 0.26714899178491414,
+      "aromaticity": 0.07038479059305869,
+      "disorder_promoting": 0.5429339477726574,
+      "length": 276.0,
+      "unstable_fraction": 0.36486486486486486,
+      "acidic_fraction": 0.5990990990990991,
+      "membrane_fraction": 0.19144144144144143,
+      "taxid": 300852,
+      "organism": "Thermus thermophilus HB8",
+      "ogt_c": 70,
+      "habitat": "thermophile"
+    },
+    {
+      "proteome": "yeast",
+      "proteins": 6733,
+      "instability": 41.986830357142836,
+      "aliphatic": 85.69506726457399,
+      "gravy": -0.35738161559888576,
+      "pi": 7.1447901129722595,
+      "ivywrel": 0.37735849056603776,
+      "cvp_bias": 0.0,
+      "charged": 0.23645320197044334,
+      "aromaticity": 0.08923076923076922,
+      "disorder_promoting": 0.457286432160804,
+      "length": 357.0,
+      "unstable_fraction": 0.5836922619931679,
+      "acidic_fraction": 0.48581612951136194,
+      "membrane_fraction": 0.32288727164711123,
+      "taxid": 559292,
+      "organism": "Saccharomyces cerevisiae S288C",
+      "ogt_c": 30,
+      "habitat": "mesophile"
+    }
+  ],
+  "trait_correlations": [
+    {
+      "index": "charged fraction (DEKR)",
+      "column": "charged",
+      "spearman_rho": 0.8506381634854508,
+      "p": 2.967795659981707e-05,
+      "proteomes": 16,
+      "expected_up_with_temperature": "Cambillau & Claverie 2000"
+    },
+    {
+      "index": "CvP bias (%)",
+      "column": "cvp_bias",
+      "spearman_rho": 0.8042940807648026,
+      "p": 0.00017268207222175035,
+      "proteomes": 16,
+      "expected_up_with_temperature": "Suhre & Claverie 2003"
+    },
+    {
+      "index": "IVYWREL fraction",
+      "column": "ivywrel",
+      "spearman_rho": 0.7714047317372454,
+      "p": 0.00046616689990990675,
+      "proteomes": 16,
+      "expected_up_with_temperature": "Zeldovich et al. 2007"
+    },
+    {
+      "index": "aliphatic index",
+      "column": "aliphatic",
+      "spearman_rho": 0.6951612408097271,
+      "p": 0.002794939090212369,
+      "proteomes": 16,
+      "expected_up_with_temperature": "Ikai 1980"
+    },
+    {
+      "index": "length",
+      "column": "length",
+      "spearman_rho": -0.6607769213718265,
+      "p": 0.00532573013634724,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    },
+    {
+      "index": "instability index",
+      "column": "instability",
+      "spearman_rho": -0.5875233712649951,
+      "p": 0.01670368312516646,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    },
+    {
+      "index": "unstable_fraction",
+      "column": "unstable_fraction",
+      "spearman_rho": -0.5426742589546901,
+      "p": 0.02985483087412736,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    },
+    {
+      "index": "aromaticity",
+      "column": "aromaticity",
+      "spearman_rho": 0.3378633127376308,
+      "p": 0.2005922585689884,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    },
+    {
+      "index": "acidic_fraction",
+      "column": "acidic_fraction",
+      "spearman_rho": -0.23471035442392935,
+      "p": 0.3815732747309353,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    },
+    {
+      "index": "isoelectric point",
+      "column": "pi",
+      "spearman_rho": 0.22125562073083788,
+      "p": 0.41021684011382753,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    },
+    {
+      "index": "disorder-promoting fraction",
+      "column": "disorder_promoting",
+      "spearman_rho": 0.07325355010683145,
+      "p": 0.7874624502441204,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    },
+    {
+      "index": "GRAVY",
+      "column": "gravy",
+      "spearman_rho": -0.03139437861721348,
+      "p": 0.9081135227480757,
+      "proteomes": 16,
+      "expected_up_with_temperature": ""
+    }
+  ],
+  "family_summary": [
+    {
+      "index": "CvP bias (%)",
+      "column": "cvp_bias",
+      "families": 230,
+      "median_rho": 0.735259383813964,
+      "families_rising": 226,
+      "sign_test_p": 1.3400768465362236e-61
+    },
+    {
+      "index": "charged fraction (DEKR)",
+      "column": "charged",
+      "families": 230,
+      "median_rho": 0.7205737060252679,
+      "families_rising": 221,
+      "sign_test_p": 3.985613836232933e-55
+    },
+    {
+      "index": "IVYWREL fraction",
+      "column": "ivywrel",
+      "families": 230,
+      "median_rho": 0.7075275528876865,
+      "families_rising": 228,
+      "sign_test_p": 3.0793365812238136e-65
+    },
+    {
+      "index": "aromaticity",
+      "column": "aromaticity",
+      "families": 230,
+      "median_rho": 0.44163572035745075,
+      "families_rising": 194,
+      "sign_test_p": 2.2269916657432302e-27
+    },
+    {
+      "index": "isoelectric point",
+      "column": "pi",
+      "families": 230,
+      "median_rho": 0.37715742332384183,
+      "families_rising": 168,
+      "sign_test_p": 9.479689435683935e-13
+    },
+    {
+      "index": "aliphatic index",
+      "column": "aliphatic",
+      "families": 230,
+      "median_rho": 0.31003886958552285,
+      "families_rising": 177,
+      "sign_test_p": 8.516029364754468e-17
+    },
+    {
+      "index": "disorder-promoting fraction",
+      "column": "disorder_promoting",
+      "families": 230,
+      "median_rho": 0.005988131309566295,
+      "families_rising": 115,
+      "sign_test_p": 0.9472167120692366
+    },
+    {
+      "index": "instability index",
+      "column": "instability",
+      "families": 230,
+      "median_rho": -0.05996890823497269,
+      "families_rising": 99,
+      "sign_test_p": 0.047191245918051426
+    },
+    {
+      "index": "GRAVY",
+      "column": "gravy",
+      "families": 230,
+      "median_rho": -0.2807588530202516,
+      "families_rising": 69,
+      "sign_test_p": 1.19328336067908e-09
+    },
+    {
+      "index": "length",
+      "column": "length",
+      "families": 230,
+      "median_rho": -0.2964564454721458,
+      "families_rising": 70,
+      "sign_test_p": 2.7856840908303207e-09
+    }
+  ],
+  "meta": {
+    "command": "proteinstability compare data/proteomes/aaeo.fasta.gz data/proteomes/aful.fasta.gz data/proteomes/bsub.fasta.gz data/proteomes/cpsy.fasta.gz data/proteomes/dpsy.fasta.gz data/proteomes/ecoli.fasta.gz data/proteomes/hsal.fasta.gz data/proteomes/human.fasta.gz data/proteomes/mjan.fasta.gz data/proteomes/mtub.fasta.gz data/proteomes/pfal.fasta.gz data/proteomes/pfur.fasta.gz data/proteomes/ssol.fasta.gz data/proteomes/tmar.fasta.gz data/proteomes/tthe.fasta.gz data/proteomes/yeast.fasta.gz --meta data/organisms.tsv --trait ogt_c --name From 8 to 100 C: 16 reviewed proteomes -o examples/growth_temperature",
+    "inputs": {
+      "proteomes[0]": {
+        "path": "data/proteomes/aaeo.fasta.gz",
+        "sha256": "eebfc183a58d10e9bc8609a61f7c1eaa18f22ad3fd28988a19dac82b2cb6f606"
+      },
+      "proteomes[1]": {
+        "path": "data/proteomes/aful.fasta.gz",
+        "sha256": "ddcc7adcb2a0939a2298aa0eefde21128a7d999dafbc62cb07e512a756ce90c5"
+      },
+      "proteomes[2]": {
+        "path": "data/proteomes/bsub.fasta.gz",
+        "sha256": "04a94e6188c1d473a8f2753afc565fc8fe212aa10576de2d21e6a6f2ccc7b750"
+      },
+      "proteomes[3]": {
+        "path": "data/proteomes/cpsy.fasta.gz",
+        "sha256": "8b9c32ee7d7413f41db720ef4e28a6684a0c56484ce6e722ed92f3b5107e964b"
+      },
+      "proteomes[4]": {
+        "path": "data/proteomes/dpsy.fasta.gz",
+        "sha256": "571a727784a3b30e496792a8f79e0ee7d4cf0e35035628d827fc17f08df26e9d"
+      },
+      "proteomes[5]": {
+        "path": "data/proteomes/ecoli.fasta.gz",
+        "sha256": "09ecdb331f7d42635080ed3772cd45fcb42d75505ca7eddd3bf948a43fe3f3de"
+      },
+      "proteomes[6]": {
+        "path": "data/proteomes/hsal.fasta.gz",
+        "sha256": "e309e49a70255d704810cfde4db290e16b4b750cea38008522fa3660c12d2c4f"
+      },
+      "proteomes[7]": {
+        "path": "data/proteomes/human.fasta.gz",
+        "sha256": "838c63c9ff2201f85ff2da11de8cde10afddf1657068c3d5a859e24996c9390b"
+      },
+      "proteomes[8]": {
+        "path": "data/proteomes/mjan.fasta.gz",
+        "sha256": "5c5aedbb9497ca5e4ad8f037818f4f08c129a6b119146db5bdbda5233bb361c0"
+      },
+      "proteomes[9]": {
+        "path": "data/proteomes/mtub.fasta.gz",
+        "sha256": "f020c97d202e5cbcf4e650c2700abcda410d298a68752aabe5216e963fd23e48"
+      },
+      "proteomes[10]": {
+        "path": "data/proteomes/pfal.fasta.gz",
+        "sha256": "3d2d6e7400d2dd174b2884f72968a8aa576d285c66ced0e4010fcf513c95d759"
+      },
+      "proteomes[11]": {
+        "path": "data/proteomes/pfur.fasta.gz",
+        "sha256": "1031ddd62bdde0e16ee20d4e0fa5e6327a582adbba25e2f03dd6d8ff833ce5d5"
+      },
+      "proteomes[12]": {
+        "path": "data/proteomes/ssol.fasta.gz",
+        "sha256": "5ae10311183484a08a4343123019db727c22d900c28a5f46e40a47d99942a817"
+      },
+      "proteomes[13]": {
+        "path": "data/proteomes/tmar.fasta.gz",
+        "sha256": "0d28aedbfeaaa8fa184977e78117facb796b8c8a290b47293a7e524a8f5ec76b"
+      },
+      "proteomes[14]": {
+        "path": "data/proteomes/tthe.fasta.gz",
+        "sha256": "eca179fc10f2198236274cc53bc8b3a3ed2df886e5e5cc96964305ffab8ce6b9"
+      },
+      "proteomes[15]": {
+        "path": "data/proteomes/yeast.fasta.gz",
+        "sha256": "a79040e8361638ba52d14199496b7abc667f97ce8b74684c8ab12ac00d2a99e5"
+      },
+      "meta": {
+        "path": "data/organisms.tsv",
+        "sha256": "599f4ae413dd6cd74a89ec6ec0f041bcab9029b4aea56a8b2b1f1b46e6924af0"
+      }
+    },
+    "parameters": {
+      "ph": 7.0,
+      "pka_set": "bjellqvist",
+      "hydropathy_scale": "kd",
+      "min_length": 1,
+      "instability_cutoff": 40,
+      "membrane_window": 19,
+      "membrane_threshold": 1.6,
+      "trait": "ogt_c",
+      "min_family": 8
+    },
+    "versions": {
+      "proteinstability": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 02:16:09"
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "stable_vs_unstable": [
+    {
+      "organism": "bsub",
+      "stable (II < 40)": 795,
+      "unstable (II >= 40)": 388,
+      "median Tm stable": 44.05,
+      "median Tm unstable": 44.197500000000005,
+      "difference (C)": -0.14750000000000796,
+      "Mann-Whitney p": 0.4199308348391867
+    },
+    {
+      "organism": "ecoli",
+      "stable (II < 40)": 1790,
+      "unstable (II >= 40)": 1100,
+      "median Tm stable": 52.081,
+      "median Tm unstable": 50.9795,
+      "difference (C)": 1.1015000000000015,
+      "Mann-Whitney p": 2.476565720912138e-06
+    },
+    {
+      "organism": "human",
+      "stable (II < 40)": 2349,
+      "unstable (II >= 40)": 7744,
+      "median Tm stable": 54.425,
+      "median Tm unstable": 50.7725,
+      "difference (C)": 3.6524999999999963,
+      "Mann-Whitney p": 1.9429135470347878e-173
+    },
+    {
+      "organism": "yeast",
+      "stable (II < 40)": 709,
+      "unstable (II >= 40)": 886,
+      "median Tm stable": 49.338,
+      "median Tm unstable": 49.691,
+      "difference (C)": -0.35300000000000153,
+      "Mann-Whitney p": 0.057136314507228926
+    }
+  ],
+  "correlations": [
+    {
+      "organism": "bsub",
+      "index": "instability index",
+      "column": "instability",
+      "proteins": 1183,
+      "spearman_rho": 0.05578796778124993,
+      "p": 0.05507555392396531,
+      "rho_given_length": 0.0514924588999354
+    },
+    {
+      "organism": "bsub",
+      "index": "aliphatic index",
+      "column": "aliphatic",
+      "proteins": 1183,
+      "spearman_rho": -0.18693374404799143,
+      "p": 9.175495237451057e-11,
+      "rho_given_length": -0.18478326340131287
+    },
+    {
+      "organism": "bsub",
+      "index": "GRAVY",
+      "column": "gravy",
+      "proteins": 1183,
+      "spearman_rho": -0.11515756322997824,
+      "p": 7.191974191357376e-05,
+      "rho_given_length": -0.10854603739135406
+    },
+    {
+      "organism": "bsub",
+      "index": "isoelectric point",
+      "column": "pi",
+      "proteins": 1183,
+      "spearman_rho": -0.20322274516498268,
+      "p": 1.7115878367369884e-12,
+      "rho_given_length": -0.20209934426096265
+    },
+    {
+      "organism": "bsub",
+      "index": "IVYWREL fraction",
+      "column": "ivywrel",
+      "proteins": 1183,
+      "spearman_rho": -0.03718828009988333,
+      "p": 0.2011887241379119,
+      "rho_given_length": -0.049586797190782725
+    },
+    {
+      "organism": "bsub",
+      "index": "CvP bias (%)",
+      "column": "cvp_bias",
+      "proteins": 1183,
+      "spearman_rho": 0.0756486960356657,
+      "p": 0.009243916101707474,
+      "rho_given_length": 0.055069744726414106
+    },
+    {
+      "organism": "bsub",
+      "index": "charged fraction (DEKR)",
+      "column": "charged",
+      "proteins": 1183,
+      "spearman_rho": 0.05485626652569766,
+      "p": 0.05926878341815735,
+      "rho_given_length": 0.035320845330179186
+    },
+    {
+      "organism": "bsub",
+      "index": "aromaticity",
+      "column": "aromaticity",
+      "proteins": 1183,
+      "spearman_rho": 0.05160307449074211,
+      "p": 0.07603312904915456,
+      "rho_given_length": 0.058314719833138594
+    },
+    {
+      "organism": "bsub",
+      "index": "disorder-promoting fraction",
+      "column": "disorder_promoting",
+      "proteins": 1183,
+      "spearman_rho": -0.034016836914937294,
+      "p": 0.24236227301575367,
+      "rho_given_length": -0.029662860410794294
+    },
+    {
+      "organism": "bsub",
+      "index": "length",
+      "column": "length",
+      "proteins": 1183,
+      "spearman_rho": -0.10401901168323906,
+      "p": 0.00033882253801740576,
+      "rho_given_length": null
+    },
+    {
+      "organism": "ecoli",
+      "index": "instability index",
+      "column": "instability",
+      "proteins": 2890,
+      "spearman_rho": -0.11858366890399547,
+      "p": 1.608389113951743e-10,
+      "rho_given_length": -0.12569183763283662
+    },
+    {
+      "organism": "ecoli",
+      "index": "aliphatic index",
+      "column": "aliphatic",
+      "proteins": 2890,
+      "spearman_rho": 0.007571941384823707,
+      "p": 0.6840905343566034,
+      "rho_given_length": -0.0003731117584262413
+    },
+    {
+      "organism": "ecoli",
+      "index": "GRAVY",
+      "column": "gravy",
+      "proteins": 2890,
+      "spearman_rho": 0.10625993465537538,
+      "p": 1.0273866494100229e-08,
+      "rho_given_length": 0.11254116916219051
+    },
+    {
+      "organism": "ecoli",
+      "index": "isoelectric point",
+      "column": "pi",
+      "proteins": 2890,
+      "spearman_rho": -0.013028886387700458,
+      "p": 0.4838380263954193,
+      "rho_given_length": -0.027876680028931365
+    },
+    {
+      "organism": "ecoli",
+      "index": "IVYWREL fraction",
+      "column": "ivywrel",
+      "proteins": 2890,
+      "spearman_rho": -0.1427005307089831,
+      "p": 1.282520335695788e-14,
+      "rho_given_length": -0.16751499043618748
+    },
+    {
+      "organism": "ecoli",
+      "index": "CvP bias (%)",
+      "column": "cvp_bias",
+      "proteins": 2890,
+      "spearman_rho": -0.14586857434260547,
+      "p": 3.2607506982899474e-15,
+      "rho_given_length": -0.1817505979674073
+    },
+    {
+      "organism": "ecoli",
+      "index": "charged fraction (DEKR)",
+      "column": "charged",
+      "proteins": 2890,
+      "spearman_rho": -0.15630980196065286,
+      "p": 2.8788816024047125e-17,
+      "rho_given_length": -0.19262416452102749
+    },
+    {
+      "organism": "ecoli",
+      "index": "aromaticity",
+      "column": "aromaticity",
+      "proteins": 2890,
+      "spearman_rho": -0.0003396750017011332,
+      "p": 0.9854373455062506,
+      "rho_given_length": 0.021946076059850123
+    },
+    {
+      "organism": "ecoli",
+      "index": "disorder-promoting fraction",
+      "column": "disorder_promoting",
+      "proteins": 2890,
+      "spearman_rho": -0.046800619568472104,
+      "p": 0.01186171634023169,
+      "rho_given_length": -0.04958005654799461
+    },
+    {
+      "organism": "ecoli",
+      "index": "length",
+      "column": "length",
+      "proteins": 2890,
+      "spearman_rho": -0.19709111365360488,
+      "p": 1.0643089746596995e-26,
+      "rho_given_length": null
+    },
+    {
+      "organism": "human",
+      "index": "instability index",
+      "column": "instability",
+      "proteins": 10093,
+      "spearman_rho": -0.3042901708672512,
+      "p": 3.2215455106611545e-215,
+      "rho_given_length": -0.2466995590432049
+    },
+    {
+      "organism": "human",
+      "index": "aliphatic index",
+      "column": "aliphatic",
+      "proteins": 10093,
+      "spearman_rho": 0.17742479470713401,
+      "p": 3.6436969526346064e-72,
+      "rho_given_length": 0.1554117686300704
+    },
+    {
+      "organism": "human",
+      "index": "GRAVY",
+      "column": "gravy",
+      "proteins": 10093,
+      "spearman_rho": 0.3027562804470742,
+      "p": 5.723356228879033e-213,
+      "rho_given_length": 0.2793104076552883
+    },
+    {
+      "organism": "human",
+      "index": "isoelectric point",
+      "column": "pi",
+      "proteins": 10093,
+      "spearman_rho": 0.03806853484128118,
+      "p": 0.00013054547576744823,
+      "rho_given_length": -0.013788727304364755
+    },
+    {
+      "organism": "human",
+      "index": "IVYWREL fraction",
+      "column": "ivywrel",
+      "proteins": 10093,
+      "spearman_rho": 0.04626438115448293,
+      "p": 3.322324470461599e-06,
+      "rho_given_length": 0.0010103773919477575
+    },
+    {
+      "organism": "human",
+      "index": "CvP bias (%)",
+      "column": "cvp_bias",
+      "proteins": 10093,
+      "spearman_rho": -0.10389144875413822,
+      "p": 1.2590312221437082e-25,
+      "rho_given_length": -0.18832763745592065
+    },
+    {
+      "organism": "human",
+      "index": "charged fraction (DEKR)",
+      "column": "charged",
+      "proteins": 10093,
+      "spearman_rho": -0.2342745048336995,
+      "p": 6.892694461011852e-126,
+      "rho_given_length": -0.26742416965905375
+    },
+    {
+      "organism": "human",
+      "index": "aromaticity",
+      "column": "aromaticity",
+      "proteins": 10093,
+      "spearman_rho": 0.20340970524240903,
+      "p": 9.958861102190871e-95,
+      "rho_given_length": 0.15842816499855966
+    },
+    {
+      "organism": "human",
+      "index": "disorder-promoting fraction",
+      "column": "disorder_promoting",
+      "proteins": 10093,
+      "spearman_rho": -0.2401257520894467,
+      "p": 2.4128204939722106e-132,
+      "rho_given_length": -0.2195406689797587
+    },
+    {
+      "organism": "human",
+      "index": "length",
+      "column": "length",
+      "proteins": 10093,
+      "spearman_rho": -0.3696179191526438,
+      "p": 0.0,
+      "rho_given_length": null
+    },
+    {
+      "organism": "yeast",
+      "index": "instability index",
+      "column": "instability",
+      "proteins": 1595,
+      "spearman_rho": 0.06055043422132998,
+      "p": 0.015582355341625933,
+      "rho_given_length": 0.06579611565419743
+    },
+    {
+      "organism": "yeast",
+      "index": "aliphatic index",
+      "column": "aliphatic",
+      "proteins": 1595,
+      "spearman_rho": -0.08561264651567922,
+      "p": 0.0006198971437753009,
+      "rho_given_length": -0.08711085652010733
+    },
+    {
+      "organism": "yeast",
+      "index": "GRAVY",
+      "column": "gravy",
+      "proteins": 1595,
+      "spearman_rho": -0.04082649868018708,
+      "p": 0.10312103625598593,
+      "rho_given_length": -0.04025604841799659
+    },
+    {
+      "organism": "yeast",
+      "index": "isoelectric point",
+      "column": "pi",
+      "proteins": 1595,
+      "spearman_rho": -0.29291079163600897,
+      "p": 6.334904783647725e-33,
+      "rho_given_length": -0.306545937106929
+    },
+    {
+      "organism": "yeast",
+      "index": "IVYWREL fraction",
+      "column": "ivywrel",
+      "proteins": 1595,
+      "spearman_rho": -0.15905218534132706,
+      "p": 1.6822034697693866e-10,
+      "rho_given_length": -0.16398762127884062
+    },
+    {
+      "organism": "yeast",
+      "index": "CvP bias (%)",
+      "column": "cvp_bias",
+      "proteins": 1595,
+      "spearman_rho": -0.13744390197557,
+      "p": 3.567420815989126e-08,
+      "rho_given_length": -0.1555496427337745
+    },
+    {
+      "organism": "yeast",
+      "index": "charged fraction (DEKR)",
+      "column": "charged",
+      "proteins": 1595,
+      "spearman_rho": -0.06303196066003493,
+      "p": 0.011806815493631226,
+      "rho_given_length": -0.07313594423664062
+    },
+    {
+      "organism": "yeast",
+      "index": "aromaticity",
+      "column": "aromaticity",
+      "proteins": 1595,
+      "spearman_rho": -0.07770632529090978,
+      "p": 0.001898572572907122,
+      "rho_given_length": -0.07330571948226582
+    },
+    {
+      "organism": "yeast",
+      "index": "disorder-promoting fraction",
+      "column": "disorder_promoting",
+      "proteins": 1595,
+      "spearman_rho": -0.05360291246886426,
+      "p": 0.032304339826419164,
+      "rho_given_length": -0.06052942041303402
+    },
+    {
+      "organism": "yeast",
+      "index": "length",
+      "column": "length",
+      "proteins": 1595,
+      "spearman_rho": -0.04805567406235187,
+      "p": 0.0550064706433696,
+      "rho_given_length": null
+    }
+  ],
+  "models": [
+    {
+      "organism": "bsub",
+      "predictor": "composition",
+      "cv_r2": 0.07706604160954977,
+      "cv_spearman": 0.3195962654138366
+    },
+    {
+      "organism": "bsub",
+      "predictor": "instability",
+      "cv_r2": 0.00043669463158191313,
+      "cv_spearman": 0.03511452862650223
+    },
+    {
+      "organism": "bsub",
+      "predictor": "aliphatic",
+      "cv_r2": 0.03233351992801703,
+      "cv_spearman": 0.1820791370702763
+    },
+    {
+      "organism": "bsub",
+      "predictor": "gravy",
+      "cv_r2": 0.022860314622503042,
+      "cv_spearman": 0.10923256784877311
+    },
+    {
+      "organism": "bsub",
+      "predictor": "ivywrel",
+      "cv_r2": -0.00016869729057056304,
+      "cv_spearman": 0.028004529313121813
+    },
+    {
+      "organism": "bsub",
+      "predictor": "cvp_bias",
+      "cv_r2": 0.004726621801784958,
+      "cv_spearman": 0.062226321616750645
+    },
+    {
+      "organism": "ecoli",
+      "predictor": "composition",
+      "cv_r2": 0.11580813390223088,
+      "cv_spearman": 0.3210541547234828
+    },
+    {
+      "organism": "ecoli",
+      "predictor": "instability",
+      "cv_r2": 0.01135745989241177,
+      "cv_spearman": 0.11412627765555232
+    },
+    {
+      "organism": "ecoli",
+      "predictor": "aliphatic",
+      "cv_r2": 0.0007263785766785658,
+      "cv_spearman": -0.0014453990390429039
+    },
+    {
+      "organism": "ecoli",
+      "predictor": "gravy",
+      "cv_r2": 0.01934250261713666,
+      "cv_spearman": 0.10110188866932127
+    },
+    {
+      "organism": "ecoli",
+      "predictor": "ivywrel",
+      "cv_r2": 0.02005443875469448,
+      "cv_spearman": 0.1403097555110992
+    },
+    {
+      "organism": "ecoli",
+      "predictor": "cvp_bias",
+      "cv_r2": 0.02048048657402224,
+      "cv_spearman": 0.14375062282077783
+    },
+    {
+      "organism": "human",
+      "predictor": "composition",
+      "cv_r2": 0.23932405488442432,
+      "cv_spearman": 0.500322074856661
+    },
+    {
+      "organism": "human",
+      "predictor": "instability",
+      "cv_r2": 0.06831491665383871,
+      "cv_spearman": 0.3037682999764751
+    },
+    {
+      "organism": "human",
+      "predictor": "aliphatic",
+      "cv_r2": 0.02714226574417178,
+      "cv_spearman": 0.17639607160854853
+    },
+    {
+      "organism": "human",
+      "predictor": "gravy",
+      "cv_r2": 0.08723164196702637,
+      "cv_spearman": 0.3023789136642788
+    },
+    {
+      "organism": "human",
+      "predictor": "ivywrel",
+      "cv_r2": 0.00017632584946858376,
+      "cv_spearman": 0.03973868679696987
+    },
+    {
+      "organism": "human",
+      "predictor": "cvp_bias",
+      "cv_r2": 0.005999337779774239,
+      "cv_spearman": 0.10175504973363389
+    },
+    {
+      "organism": "yeast",
+      "predictor": "composition",
+      "cv_r2": 0.2253004459437311,
+      "cv_spearman": 0.4513547211158534
+    },
+    {
+      "organism": "yeast",
+      "predictor": "instability",
+      "cv_r2": 0.003284835543242437,
+      "cv_spearman": 0.04620627317365343
+    },
+    {
+      "organism": "yeast",
+      "predictor": "aliphatic",
+      "cv_r2": 0.007212484858845514,
+      "cv_spearman": 0.07634845737333525
+    },
+    {
+      "organism": "yeast",
+      "predictor": "gravy",
+      "cv_r2": 0.0001571262055491962,
+      "cv_spearman": 0.019561202665264028
+    },
+    {
+      "organism": "yeast",
+      "predictor": "ivywrel",
+      "cv_r2": 0.023037384318101095,
+      "cv_spearman": 0.15258151740881545
+    },
+    {
+      "organism": "yeast",
+      "predictor": "cvp_bias",
+      "cv_r2": 0.014251287054498518,
+      "cv_spearman": 0.13114966983542214
+    }
+  ],
+  "meta": {
+    "command": "proteinstability tm data/meltome_tm.tsv.gz --name Sequence indices vs Meltome melting temperatures -o examples/meltome_tm",
+    "inputs": {
+      "table": {
+        "path": "data/meltome_tm.tsv.gz",
+        "sha256": "91b47c544d510c09a4706f3a0da0de2c83e797fd262861a7b0faf4f027809735"
+      }
+    },
+    "parameters": {
+      "ph": 7.0,
+      "pka_set": "bjellqvist",
+      "hydropathy_scale": "kd",
+      "min_length": 1,
+      "instability_cutoff": 40,
+      "membrane_window": 19,
+      "membrane_threshold": 1.6,
+      "tm_column": "tm",
+      "group": "organism",
+      "folds": 5
+    },
+    "versions": {
+      "proteinstability": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 02:16:13"
+  }
+}

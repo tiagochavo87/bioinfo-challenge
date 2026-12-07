@@ -1,0 +1,5 @@
+organism	stable (II < 40)	unstable (II >= 40)	median Tm stable	median Tm unstable	difference (C)	Mann-Whitney p
+bsub	795	388	44.05	44.1975	-0.1475	0.419931
+ecoli	1790	1100	52.081	50.9795	1.1015	2.47657e-06
+human	2349	7744	54.425	50.7725	3.6525	1.94291e-173
+yeast	709	886	49.338	49.691	-0.353	0.0571363

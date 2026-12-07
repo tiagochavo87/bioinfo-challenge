@@ -1,0 +1,13 @@
+index	column	spearman_rho	p	proteomes	expected_up_with_temperature
+charged fraction (DEKR)	charged	0.850638	2.9678e-05	16	Cambillau & Claverie 2000
+CvP bias (%)	cvp_bias	0.804294	0.000172682	16	Suhre & Claverie 2003
+IVYWREL fraction	ivywrel	0.771405	0.000466167	16	Zeldovich et al. 2007
+aliphatic index	aliphatic	0.695161	0.00279494	16	Ikai 1980
+length	length	-0.660777	0.00532573	16	
+instability index	instability	-0.587523	0.0167037	16	
+unstable_fraction	unstable_fraction	-0.542674	0.0298548	16	
+aromaticity	aromaticity	0.337863	0.200592	16	
+acidic_fraction	acidic_fraction	-0.23471	0.381573	16	
+isoelectric point	pi	0.221256	0.410217	16	
+disorder-promoting fraction	disorder_promoting	0.0732536	0.787462	16	
+GRAVY	gravy	-0.0313944	0.908114	16	

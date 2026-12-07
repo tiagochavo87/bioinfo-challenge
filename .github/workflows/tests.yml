@@ -22,7 +22,7 @@ jobs:
         run: |
           python -m pip install -U pip
           pip install -r requirements.txt
-          pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan
+          pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability
       - name: GenoQC tests
         run: pytest 01-genoqc/tests -q
       - name: PhyloCompare tests
@@ -37,3 +37,5 @@ jobs:
         run: pytest 06-genenetwork/tests -q
       - name: PromoterScan tests
         run: pytest 07-promoterscan/tests -q
+      - name: ProteinStability tests
+        run: pytest 08-proteinstability/tests -q

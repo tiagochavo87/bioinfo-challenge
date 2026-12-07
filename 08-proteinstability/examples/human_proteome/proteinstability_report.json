@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "proteins": 20611,
+    "residues": 11462402,
+    "median_length": 412.0,
+    "median_mw_kda": 45.954015240000004,
+    "median_pi": 7.07363361120224,
+    "acidic_fraction": 0.4912425403910533,
+    "acidic_mode": 5.875,
+    "basic_mode": 8.875,
+    "median_instability": 48.17999999999999,
+    "unstable_fraction": 0.776818203871719,
+    "median_gravy": -0.3623762376237623,
+    "hydrophobic_fraction": 0.16428120906312163,
+    "membrane_fraction": 0.3895007520256174,
+    "median_aliphatic": 81.29604365620737,
+    "uv_invisible": 110,
+    "nonstandard_proteins": 25
+  },
+  "index_correlations": {
+    "instability index": {
+      "instability index": 1.0,
+      "aliphatic index": -0.4467,
+      "GRAVY": -0.4668,
+      "isoelectric point": 0.0159,
+      "IVYWREL fraction": -0.2028,
+      "CvP bias (%)": 0.0779,
+      "charged fraction (DEKR)": 0.1978,
+      "aromaticity": -0.4652,
+      "disorder-promoting fraction": 0.6126,
+      "length": 0.0795
+    },
+    "aliphatic index": {
+      "instability index": -0.4467,
+      "aliphatic index": 1.0,
+      "GRAVY": 0.8026,
+      "isoelectric point": -0.031,
+      "IVYWREL fraction": 0.6877,
+      "CvP bias (%)": -0.1715,
+      "charged fraction (DEKR)": -0.3701,
+      "aromaticity": 0.3004,
+      "disorder-promoting fraction": -0.642,
+      "length": -0.0514
+    },
+    "GRAVY": {
+      "instability index": -0.4668,
+      "aliphatic index": 0.8026,
+      "GRAVY": 1.0,
+      "isoelectric point": 0.0142,
+      "IVYWREL fraction": 0.349,
+      "CvP bias (%)": -0.4577,
+      "charged fraction (DEKR)": -0.7282,
+      "aromaticity": 0.4425,
+      "disorder-promoting fraction": -0.6567,
+      "length": -0.1496
+    },
+    "isoelectric point": {
+      "instability index": 0.0159,
+      "aliphatic index": -0.031,
+      "GRAVY": 0.0142,
+      "isoelectric point": 1.0,
+      "IVYWREL fraction": -0.0896,
+      "CvP bias (%)": -0.0879,
+      "charged fraction (DEKR)": -0.1455,
+      "aromaticity": 0.0509,
+      "disorder-promoting fraction": 0.0864,
+      "length": -0.1851
+    },
+    "IVYWREL fraction": {
+      "instability index": -0.2028,
+      "aliphatic index": 0.6877,
+      "GRAVY": 0.349,
+      "isoelectric point": -0.0896,
+      "IVYWREL fraction": 1.0,
+      "CvP bias (%)": 0.2905,
+      "charged fraction (DEKR)": 0.1199,
+      "aromaticity": 0.2803,
+      "disorder-promoting fraction": -0.4124,
+      "length": -0.0471
+    },
+    "CvP bias (%)": {
+      "instability index": 0.0779,
+      "aliphatic index": -0.1715,
+      "GRAVY": -0.4577,
+      "isoelectric point": -0.0879,
+      "IVYWREL fraction": 0.2905,
+      "CvP bias (%)": 1.0,
+      "charged fraction (DEKR)": 0.8401,
+      "aromaticity": -0.192,
+      "disorder-promoting fraction": 0.2862,
+      "length": -0.0137
+    },
+    "charged fraction (DEKR)": {
+      "instability index": 0.1978,
+      "aliphatic index": -0.3701,
+      "GRAVY": -0.7282,
+      "isoelectric point": -0.1455,
+      "IVYWREL fraction": 0.1199,
+      "CvP bias (%)": 0.8401,
+      "charged fraction (DEKR)": 1.0,
+      "aromaticity": -0.3231,
+      "disorder-promoting fraction": 0.3614,
+      "length": 0.1013
+    },
+    "aromaticity": {
+      "instability index": -0.4652,
+      "aliphatic index": 0.3004,
+      "GRAVY": 0.4425,
+      "isoelectric point": 0.0509,
+      "IVYWREL fraction": 0.2803,
+      "CvP bias (%)": -0.192,
+      "charged fraction (DEKR)": -0.3231,
+      "aromaticity": 1.0,
+      "disorder-promoting fraction": -0.6749,
+      "length": -0.1084
+    },
+    "disorder-promoting fraction": {
+      "instability index": 0.6126,
+      "aliphatic index": -0.642,
+      "GRAVY": -0.6567,
+      "isoelectric point": 0.0864,
+      "IVYWREL fraction": -0.4124,
+      "CvP bias (%)": 0.2862,
+      "charged fraction (DEKR)": 0.3614,
+      "aromaticity": -0.6749,
+      "disorder-promoting fraction": 1.0,
+      "length": 0.0597
+    },
+    "length": {
+      "instability index": 0.0795,
+      "aliphatic index": -0.0514,
+      "GRAVY": -0.1496,
+      "isoelectric point": -0.1851,
+      "IVYWREL fraction": -0.0471,
+      "CvP bias (%)": -0.0137,
+      "charged fraction (DEKR)": 0.1013,
+      "aromaticity": -0.1084,
+      "disorder-promoting fraction": 0.0597,
+      "length": 1.0
+    }
+  },
+  "membrane_vs_soluble": [
+    {
+      "index": "GRAVY",
+      "membrane (median)": -0.13818539167560662,
+      "soluble (median)": -0.4979141104294479,
+      "Mann-Whitney p": 0.0
+    },
+    {
+      "index": "instability index",
+      "membrane (median)": 44.77770729888001,
+      "soluble (median)": 50.840612244898,
+      "Mann-Whitney p": 2.1150126764524973e-262
+    },
+    {
+      "index": "aliphatic index",
+      "membrane (median)": 89.67370775475106,
+      "soluble (median)": 76.21382161842882,
+      "Mann-Whitney p": 0.0
+    },
+    {
+      "index": "isoelectric point",
+      "membrane (median)": 7.461359024047852,
+      "soluble (median)": 6.933408439159393,
+      "Mann-Whitney p": 0.009726887482543379
+    }
+  ],
+  "meta": {
+    "command": "proteinstability profile data/proteomes/human.fasta.gz --name Human proteome (Swiss-Prot, 20,611 proteins) -o examples/human_proteome",
+    "inputs": {
+      "proteins": {
+        "path": "data/proteomes/human.fasta.gz",
+        "sha256": "838c63c9ff2201f85ff2da11de8cde10afddf1657068c3d5a859e24996c9390b"
+      }
+    },
+    "parameters": {
+      "ph": 7.0,
+      "pka_set": "bjellqvist",
+      "hydropathy_scale": "kd",
+      "min_length": 1,
+      "instability_cutoff": 40,
+      "membrane_window": 19,
+      "membrane_threshold": 1.6
+    },
+    "versions": {
+      "proteinstability": "0.1.0",
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2"
+    },
+    "date": "2026-12-07 02:15:59"
+  }
+}

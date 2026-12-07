@@ -1,0 +1,2 @@
+Non-redundant UniProtKB/SwissProt sequences
+NCBI BLAST database dated Oct 12, 2026  6:19 AM

@@ -1,0 +1,202 @@
+{
+  "expasy": {
+    "table": [
+      {
+        "property": "molecular weight",
+        "identical as printed": "47/47",
+        "within one last digit": "47/47",
+        "largest difference": 0.0
+      },
+      {
+        "property": "theoretical pI",
+        "identical as printed": "44/47",
+        "within one last digit": "44/47",
+        "largest difference": 0.040000000000000036
+      },
+      {
+        "property": "instability index",
+        "identical as printed": "39/47",
+        "within one last digit": "44/47",
+        "largest difference": 0.8000000000000043
+      },
+      {
+        "property": "aliphatic index",
+        "identical as printed": "47/47",
+        "within one last digit": "47/47",
+        "largest difference": 0.0
+      },
+      {
+        "property": "GRAVY",
+        "identical as printed": "47/47",
+        "within one last digit": "47/47",
+        "largest difference": 0.0
+      },
+      {
+        "property": "ext. coefficient, cystines",
+        "identical as printed": "47/47",
+        "within one last digit": "47/47",
+        "largest difference": 0.0
+      },
+      {
+        "property": "ext. coefficient, reduced",
+        "identical as printed": "47/47",
+        "within one last digit": "47/47",
+        "largest difference": 0.0
+      },
+      {
+        "property": "molecular formula",
+        "identical as printed": "45/47",
+        "within one last digit": "",
+        "largest difference": NaN
+      }
+    ],
+    "outside": {
+      "mw": [],
+      "pi": [
+        "P06454 (3.66 vs 3.69)",
+        "Q60268 (4.62 vs 4.66)",
+        "P02945 (4.58 vs 4.62)"
+      ],
+      "instability": [
+        "P07203 (47.96 vs 47.16)",
+        "P33369 (34.9 vs 34.94)",
+        "ambiguous_BZX (35.7 vs 35.79)"
+      ],
+      "aliphatic": [],
+      "gravy": [],
+      "ext_cystines": [],
+      "ext_reduced": []
+    },
+    "proteins": 47
+  },
+  "biopython": {
+    "version": "1.88",
+    "table": [
+      {
+        "property": "mw",
+        "proteins": 45582,
+        "largest |difference|": 46.909540000837296,
+        "median |difference|": 0.434240000002319,
+        "note": "largest relative difference 1.5e-05 (different mass tables, see below)"
+      },
+      {
+        "property": "pi",
+        "proteins": 45582,
+        "largest |difference|": 1.301517832279206,
+        "median |difference|": 1.4889240264714942e-05,
+        "note": "308 proteins at Biopython's search limits (4.05 or 12); largest difference for the others 3.3e-05"
+      },
+      {
+        "property": "gravy",
+        "proteins": 45582,
+        "largest |difference|": 4.440892098500626e-16,
+        "median |difference|": 5.551115123125783e-17,
+        "note": ""
+      },
+      {
+        "property": "instability",
+        "proteins": 45582,
+        "largest |difference|": 2.842170943040401e-14,
+        "median |difference|": 0.0,
+        "note": ""
+      },
+      {
+        "property": "aromaticity",
+        "proteins": 45582,
+        "largest |difference|": 5.551115123125783e-17,
+        "median |difference|": 0.0,
+        "note": ""
+      },
+      {
+        "property": "ext_cystines",
+        "proteins": 45582,
+        "largest |difference|": 0.0,
+        "median |difference|": 0.0,
+        "note": ""
+      },
+      {
+        "property": "ext_reduced",
+        "proteins": 45582,
+        "largest |difference|": 0.0,
+        "median |difference|": 0.0,
+        "note": ""
+      },
+      {
+        "property": "charge",
+        "proteins": 45582,
+        "largest |difference|": 3.552713678800501e-13,
+        "median |difference|": 3.552713678800501e-15,
+        "note": ""
+      },
+      {
+        "property": "helix",
+        "proteins": 45582,
+        "largest |difference|": 1.1102230246251565e-16,
+        "median |difference|": 0.0,
+        "note": ""
+      },
+      {
+        "property": "turn",
+        "proteins": 45582,
+        "largest |difference|": 1.1102230246251565e-16,
+        "median |difference|": 0.0,
+        "note": ""
+      },
+      {
+        "property": "sheet",
+        "proteins": 45582,
+        "largest |difference|": 1.1102230246251565e-16,
+        "median |difference|": 0.0,
+        "note": ""
+      }
+    ],
+    "seconds_ours": 1.287616491317749,
+    "seconds_biopython": 4.738945484161377
+  },
+  "peptides": {
+    "version": "0.5.0",
+    "proteins": 6793,
+    "table": [
+      {
+        "property": "aliphatic index",
+        "largest |difference|": 5.684341886080802e-14
+      },
+      {
+        "property": "instability index",
+        "largest |difference|": 0.023529411764727115
+      },
+      {
+        "property": "charge at pH 7.4, EMBOSS pKa set",
+        "largest |difference|": 6.394884621840902e-14
+      },
+      {
+        "property": "charge at pH 7.4, Lehninger pKa set",
+        "largest |difference|": 4.529709940470639e-14
+      },
+      {
+        "property": "charge at pH 7.4, Solomon pKa set",
+        "largest |difference|": 5.684341886080802e-14
+      },
+      {
+        "property": "charge at pH 7.4, Sillero pKa set",
+        "largest |difference|": 3.197442310920451e-14
+      },
+      {
+        "property": "charge at pH 7.4, Rodwell pKa set",
+        "largest |difference|": 4.263256414560601e-14
+      },
+      {
+        "property": "charge at pH 7.4, Stryer pKa set",
+        "largest |difference|": 4.263256414560601e-14
+      },
+      {
+        "property": "charge at pH 7.4, Dawson pKa set",
+        "largest |difference|": 5.684341886080802e-14
+      },
+      {
+        "property": "charge at pH 7.4, Murray pKa set",
+        "largest |difference|": 4.618527782440651e-14
+      }
+    ]
+  }
+}

@@ -7,7 +7,7 @@
 [![tests](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagochavo87/bioinfo-challenge/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Tools shipped](https://img.shields.io/badge/tools%20shipped-7%20of%2010-5b3fa8)
+![Tools shipped](https://img.shields.io/badge/tools%20shipped-8%20of%2010-5b3fa8)
 
 </div>
 
@@ -33,7 +33,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 - 🎛️ **[PromoterScan](07-promoterscan/)** · `07` · ✅ *v0.1.0*: promoters cut around annotated TSSs, CpG islands (Gardiner-Garden & Frommer, Takai & Jones) from a gene to a whole genome, CpG promoter classes, JASPAR motif scanning with exact p-values (matches Biopython), enrichment over shuffles and preferred positions (TATA box at −26 bp in 19,094 human promoters).
 
 #### 🧫 Proteins
-- 💧 **ProteinStability** · `08`: hydropathy (GRAVY), isoelectric point and instability index.
+- 💧 **[ProteinStability](08-proteinstability/)** · `08` · ✅ *v0.1.0*: the ExPASy ProtParam set for one protein or a whole proteome (identical MW, GRAVY, aliphatic index, extinction and formula), nine pKa sets, thermal-adaptation signatures across 16 proteomes from 8 to 100 °C (IVYWREL rises with growth temperature in 228 of 230 shared protein families; the instability index does not), and every index tested against 15,761 Meltome melting temperatures.
 
 #### 🗃️ Data & reporting
 - 🧹 **BioDataForge** · `09`: converts and tidies FASTA, GenBank, GFF, VCF and tabular data into one schema.
@@ -43,7 +43,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 
 | | Rule | In practice |
 |:-:|---|---|
-| 🧾 | Public data only | Every example cites its public source (NCBI accession, 1000 Genomes release, STRING version, published study) and how to download it |
+| 🧾 | Public data only | Every example cites its public source (NCBI accession, 1000 Genomes release, STRING version, Swiss-Prot release, published study) and how to download it |
 | ✅ | Tested before shipped | `pytest` runs on Python 3.10 and 3.12 for every push |
 | 📦 | One environment | A single `requirements.txt`, `.venv` and Docker image serve all ten folders |
 | 🔁 | Re-runnable | Reports record the input SHA-256, parameters and software versions |
@@ -51,7 +51,7 @@ The ten tools follow the path of a typical analysis, from checking a sequence to
 <details>
 <summary>🧰 Libraries used across the toolbox</summary>
 
-Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only) · python-igraph (GeneNetwork validation only) · pyJASPAR (exporting the JASPAR 2024 matrices only)
+Biopython · pandas · NumPy · SciPy · matplotlib · seaborn · NetworkX · scikit-learn · pytest · DendroPy (test cross-validation only) · pysam and scikit-allel (VariantScope validation only) · python-igraph (GeneNetwork validation only) · pyJASPAR (exporting the JASPAR 2024 matrices only) · peptides (ProteinStability validation only)
 
 External tools: NCBI BLAST+ (native, in the toolbox Docker image or via `ncbi/blast`) · DIAMOND (optional)
 
@@ -84,7 +84,7 @@ Open `Terminal > New Terminal` in VS Code (it starts in the `bioinfo-challenge` 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # the prompt now shows (.venv)
 pip install -r requirements.txt
-pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan
+pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability
 
 pytest 01-genoqc/tests -q             # should end with "34 passed"
 pytest 02-phylocompare/tests -q       # should end with "45 passed"
@@ -93,6 +93,7 @@ pytest 04-evorate/tests -q            # should end with "29 passed"
 pytest 05-variantscope/tests -q       # should end with "49 passed"
 pytest 06-genenetwork/tests -q        # should end with "44 passed"
 pytest 07-promoterscan/tests -q       # should end with "59 passed"
+pytest 08-proteinstability/tests -q   # should end with "46 passed"
 cd 01-genoqc
 genoqc data\NC_000932.gb -o examples\arabidopsis_chloroplast
 start examples\arabidopsis_chloroplast\genoqc_report.html   # opens the report in the browser
@@ -128,6 +129,12 @@ cd ..
 cd 07-promoterscan
 promoterscan analyze data\hg38_refseq_promoters.fa.gz data\JASPAR2024_CORE_vertebrates_nr.jaspar --tf "TBP,NFYA,SP1,YY1,NRF1,ELK1,CREB1,ZNF143" -j 4 -o results\key_motifs
 start results\key_motifs\promoterscan_report.html
+cd ..
+
+cd 08-proteinstability
+proteinstability profile data\proteomes\human.fasta.gz -o results\human
+start results\human\proteinstability_report.html
+proteinstability tm data\meltome_tm.tsv.gz -o results\meltome
 cd ..
 ```
 
@@ -166,7 +173,7 @@ work the same way (interpreter `/usr/local/bin/python`; in the terminal, call `g
 bioinfo-challenge/
 ├── requirements.txt     shared dependencies (Biopython, pandas, NumPy, SciPy, matplotlib, seaborn, NetworkX, scikit-learn, DendroPy, pytest)
 ├── Dockerfile           single image for every project (includes BLAST+)
-├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, promoterscan-demo, docker-*
+├── Makefile             shortcuts: setup, test, genoqc-demo, phylocompare-demo, orthologfinder-demo, evorate-demo, variantscope-demo, genenetwork-demo, promoterscan-demo, proteinstability-demo, docker-*
 ├── .github/workflows/   CI: runs the tests on every push
 ├── .vscode/             tasks, debugging, tests and recommended extensions
 ├── .devcontainer/       Dev Container configuration
@@ -176,7 +183,8 @@ bioinfo-challenge/
 ├── 04-evorate/          project 04
 ├── 05-variantscope/     project 05
 ├── 06-genenetwork/      project 06
-└── 07-promoterscan/     project 07
+├── 07-promoterscan/     project 07
+└── 08-proteinstability/ project 08
 ```
 
 To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then add
@@ -184,4 +192,4 @@ To add a new project: create `NN-name/` with `pyproject.toml` and `src/`, then a
 
 ---
 
-<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪🟪⬜⬜⬜ <b>7 / 10</b> · next up: 💧 ProteinStability</p>
+<p align="center">📈 Progress: 🟪🟪🟪🟪🟪🟪🟪🟪⬜⬜ <b>8 / 10</b> · next up: 🧹 BioDataForge</p>

@@ -224,6 +224,34 @@
         "${workspaceFolder}/07-promoterscan/results/${fileBasenameNoExtension}"
       ],
       "console": "integratedTerminal"
+    },
+    {
+      "name": "ProteinStability: human proteome (committed data)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "proteinstability",
+      "cwd": "${workspaceFolder}/08-proteinstability",
+      "args": [
+        "profile",
+        "data/proteomes/human.fasta.gz",
+        "-o",
+        "results/human"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ProteinStability: protein FASTA open in editor",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "proteinstability",
+      "cwd": "${workspaceFolder}/08-proteinstability",
+      "args": [
+        "profile",
+        "${file}",
+        "-o",
+        "${workspaceFolder}/08-proteinstability/results/${fileBasenameNoExtension}"
+      ],
+      "console": "integratedTerminal"
     }
   ]
 }

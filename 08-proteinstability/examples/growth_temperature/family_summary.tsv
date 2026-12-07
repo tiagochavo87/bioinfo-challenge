@@ -1,0 +1,11 @@
+index	column	families	median_rho	families_rising	sign_test_p
+CvP bias (%)	cvp_bias	230	0.735259	226	1.34008e-61
+charged fraction (DEKR)	charged	230	0.720574	221	3.98561e-55
+IVYWREL fraction	ivywrel	230	0.707528	228	3.07934e-65
+aromaticity	aromaticity	230	0.441636	194	2.22699e-27
+isoelectric point	pi	230	0.377157	168	9.47969e-13
+aliphatic index	aliphatic	230	0.310039	177	8.51603e-17
+disorder-promoting fraction	disorder_promoting	230	0.00598813	115	0.947217
+instability index	instability	230	-0.0599689	99	0.0471912
+GRAVY	gravy	230	-0.280759	69	1.19328e-09
+length	length	230	-0.296456	70	2.78568e-09

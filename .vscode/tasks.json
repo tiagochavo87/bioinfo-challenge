@@ -4,9 +4,9 @@
     {
       "label": "1. Create environment (.venv + dependencies)",
       "type": "shell",
-      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability",
       "windows": {
-        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan"
+        "command": "python -m venv .venv; .venv\\Scripts\\pip install -U pip; .venv\\Scripts\\pip install -r requirements.txt; .venv\\Scripts\\pip install --no-deps -e 01-genoqc -e 02-phylocompare -e 03-orthologfinder -e 04-evorate -e 05-variantscope -e 06-genenetwork -e 07-promoterscan -e 08-proteinstability"
       },
       "problemMatcher": []
     },
@@ -246,6 +246,27 @@
       "problemMatcher": []
     },
     {
+      "label": "ProteinStability: tests",
+      "type": "shell",
+      "command": ".venv/bin/pytest 08-proteinstability/tests -q",
+      "windows": {
+        "command": ".venv\\Scripts\\pytest 08-proteinstability/tests -q"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ProteinStability: 16 proteomes vs growth temperature",
+      "type": "shell",
+      "command": "../.venv/bin/proteinstability compare data/proteomes/*.fasta.gz --meta data/organisms.tsv --trait ogt_c -o results/temperature",
+      "windows": {
+        "command": "..\\.venv\\Scripts\\proteinstability compare (Get-ChildItem data/proteomes/*.fasta.gz).FullName --meta data/organisms.tsv --trait ogt_c -o results/temperature"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/08-proteinstability"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Docker: build",
       "type": "shell",
       "command": "docker build -t bioinfo-challenge .",
@@ -254,7 +275,7 @@
     {
       "label": "Docker: tests",
       "type": "shell",
-      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests 07-promoterscan/tests -q",
+      "command": "docker run --rm -v \"${workspaceFolder}:/workspace\" bioinfo-challenge pytest 01-genoqc/tests 02-phylocompare/tests 03-orthologfinder/tests 04-evorate/tests 05-variantscope/tests 06-genenetwork/tests 07-promoterscan/tests 08-proteinstability/tests -q",
       "dependsOn": "Docker: build",
       "problemMatcher": []
     },

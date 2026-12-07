@@ -1,0 +1,17 @@
+key	taxid	organism	ogt_c	habitat	proteins
+cpsy	167879	Colwellia psychrerythraea 34H	8	psychrophile, Arctic marine sediment	442
+dpsy	177439	Desulfotalea psychrophila LSv54	10	psychrophile, Arctic marine sediment	321
+yeast	559292	Saccharomyces cerevisiae S288C	30	mesophile	6733
+ecoli	83333	Escherichia coli K-12	37	mesophile	4538
+bsub	224308	Bacillus subtilis 168	37	mesophile	4191
+mtub	83332	Mycobacterium tuberculosis H37Rv	37	mesophile, GC-rich genome	2342
+pfal	36329	Plasmodium falciparum 3D7	37	mesophile, AT-rich genome	322
+human	9606	Homo sapiens	37	mesophile	20611
+hsal	64091	Halobacterium salinarum NRC-1	42	extreme halophile, ~4 M NaCl	495
+tthe	300852	Thermus thermophilus HB8	70	thermophile	444
+tmar	243274	Thermotoga maritima MSB8	80	hyperthermophile	567
+ssol	273057	Saccharolobus solfataricus P2	80	hyperthermophile, acidophile	505
+aful	224325	Archaeoglobus fulgidus DSM 4304	83	hyperthermophile	1043
+aaeo	224324	Aquifex aeolicus VF5	85	hyperthermophile	788
+mjan	243232	Methanocaldococcus jannaschii DSM 2661	85	hyperthermophile	1786
+pfur	186497	Pyrococcus furiosus DSM 3638	100	hyperthermophile	512

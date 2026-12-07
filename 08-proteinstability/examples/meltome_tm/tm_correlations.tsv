@@ -1,0 +1,41 @@
+organism	index	column	proteins	spearman_rho	p	rho_given_length
+bsub	instability index	instability	1183	0.055788	0.0550756	0.0514925
+bsub	aliphatic index	aliphatic	1183	-0.186934	9.1755e-11	-0.184783
+bsub	GRAVY	gravy	1183	-0.115158	7.19197e-05	-0.108546
+bsub	isoelectric point	pi	1183	-0.203223	1.71159e-12	-0.202099
+bsub	IVYWREL fraction	ivywrel	1183	-0.0371883	0.201189	-0.0495868
+bsub	CvP bias (%)	cvp_bias	1183	0.0756487	0.00924392	0.0550697
+bsub	charged fraction (DEKR)	charged	1183	0.0548563	0.0592688	0.0353208
+bsub	aromaticity	aromaticity	1183	0.0516031	0.0760331	0.0583147
+bsub	disorder-promoting fraction	disorder_promoting	1183	-0.0340168	0.242362	-0.0296629
+bsub	length	length	1183	-0.104019	0.000338823	
+ecoli	instability index	instability	2890	-0.118584	1.60839e-10	-0.125692
+ecoli	aliphatic index	aliphatic	2890	0.00757194	0.684091	-0.000373112
+ecoli	GRAVY	gravy	2890	0.10626	1.02739e-08	0.112541
+ecoli	isoelectric point	pi	2890	-0.0130289	0.483838	-0.0278767
+ecoli	IVYWREL fraction	ivywrel	2890	-0.142701	1.28252e-14	-0.167515
+ecoli	CvP bias (%)	cvp_bias	2890	-0.145869	3.26075e-15	-0.181751
+ecoli	charged fraction (DEKR)	charged	2890	-0.15631	2.87888e-17	-0.192624
+ecoli	aromaticity	aromaticity	2890	-0.000339675	0.985437	0.0219461
+ecoli	disorder-promoting fraction	disorder_promoting	2890	-0.0468006	0.0118617	-0.0495801
+ecoli	length	length	2890	-0.197091	1.06431e-26	
+human	instability index	instability	10093	-0.30429	3.22155e-215	-0.2467
+human	aliphatic index	aliphatic	10093	0.177425	3.6437e-72	0.155412
+human	GRAVY	gravy	10093	0.302756	5.72336e-213	0.27931
+human	isoelectric point	pi	10093	0.0380685	0.000130545	-0.0137887
+human	IVYWREL fraction	ivywrel	10093	0.0462644	3.32232e-06	0.00101038
+human	CvP bias (%)	cvp_bias	10093	-0.103891	1.25903e-25	-0.188328
+human	charged fraction (DEKR)	charged	10093	-0.234275	6.89269e-126	-0.267424
+human	aromaticity	aromaticity	10093	0.20341	9.95886e-95	0.158428
+human	disorder-promoting fraction	disorder_promoting	10093	-0.240126	2.41282e-132	-0.219541
+human	length	length	10093	-0.369618	0	
+yeast	instability index	instability	1595	0.0605504	0.0155824	0.0657961
+yeast	aliphatic index	aliphatic	1595	-0.0856126	0.000619897	-0.0871109
+yeast	GRAVY	gravy	1595	-0.0408265	0.103121	-0.040256
+yeast	isoelectric point	pi	1595	-0.292911	6.3349e-33	-0.306546
+yeast	IVYWREL fraction	ivywrel	1595	-0.159052	1.6822e-10	-0.163988
+yeast	CvP bias (%)	cvp_bias	1595	-0.137444	3.56742e-08	-0.15555
+yeast	charged fraction (DEKR)	charged	1595	-0.063032	0.0118068	-0.0731359
+yeast	aromaticity	aromaticity	1595	-0.0777063	0.00189857	-0.0733057
+yeast	disorder-promoting fraction	disorder_promoting	1595	-0.0536029	0.0323043	-0.0605294
+yeast	length	length	1595	-0.0480557	0.0550065	

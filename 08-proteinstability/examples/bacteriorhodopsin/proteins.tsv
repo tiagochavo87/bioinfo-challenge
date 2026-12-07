@@ -1,0 +1,2 @@
+id	name	organism	length	mw	mw_mono	pi	charge_ph7	gravy	instability	aliphatic	aromaticity	ext_reduced	ext_cystines	abs01_reduced	abs01_cystines	helix	turn	sheet	ivywrel	cvp_bias	charged	acidic	basic	disorder_promoting	tm_segments	first_residue	nonstandard	stable
+P02945	Bacteriorhodopsin	Halobacterium salinarum NRC-1	262	28256.3	28237.9	4.62127	-7.47239	0.722519	27.031	117.29	0.122137	60390	60390	2.13723	2.13723	0.370229	0.248092	0.48855	0.435115	-1.9084	0.133588	0.0801527	0.0534351	0.423664	6	M	0	True

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proteinstability"
+version = "0.1.0"
+description = "Protein physicochemical properties and stability indices (ExPASy ProtParam conventions) for single proteins and whole proteomes, thermal-adaptation signatures across proteomes and tests against measured melting temperatures"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "matplotlib>=3.7", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "biopython>=1.81"]
+
+[project.scripts]
+proteinstability = "proteinstability.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
